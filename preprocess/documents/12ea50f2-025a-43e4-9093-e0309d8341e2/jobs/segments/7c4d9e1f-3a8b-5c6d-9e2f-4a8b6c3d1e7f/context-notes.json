@@ -1,0 +1,26 @@
+{
+  "segmentId": "7c4d9e1f-3a8b-5c6d-9e2f-4a8b6c3d1e7f",
+  "model": "editor",
+  "inputHash": "sha256:6d083352ce34f5a7c83469147ac15596c1e4ad925cf5ae45cdef45c11f699c2f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1a714717-9775-4925-a44a-6e64ffc29f16",
+      "anchorTokenIds": [
+        "5d6c2e55-e3cd-46f0-90a0-cac2f4310aff",
+        "108a6934-802b-40cb-a765-88059b5be65c",
+        "310737a1-902e-41a1-8ebd-8bd17bf2d2e4",
+        "adec52a8-4f2c-41fd-ba28-c44742383168"
+      ],
+      "body": "Traditional commentators read 聞 'hear of' and 知 'know' as two different levels. Cao Cao (曹操) and Zhang Yu (張預) say every general has heard of the five factors, but only one who deeply understands how they change and reach their limits (變極) wins. Wang Xi (王晳) adds that even full knowledge of the five factors needs the comparisons (計) that follow to bring out the real situation.",
+      "sources": [
+        {
+          "label": "孫子集註, 始計 (Wikisource)",
+          "excerpt": "張預曰，巳上五事，人人同聞，但深暁變極之理，則勝，不然則敗。……曹操曰：同聞五者，將知其變極卽勝也。……王晳曰：當盡知也。言雖周知五事，待七計以盡其情也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

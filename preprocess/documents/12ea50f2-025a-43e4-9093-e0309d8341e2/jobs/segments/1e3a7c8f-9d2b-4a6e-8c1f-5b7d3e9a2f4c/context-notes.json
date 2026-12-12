@@ -1,0 +1,59 @@
+{
+  "segmentId": "1e3a7c8f-9d2b-4a6e-8c1f-5b7d3e9a2f4c",
+  "model": "editor",
+  "inputHash": "sha256:9f908e3ae976c7a01a29e1a4d227d48ab460db3043ce484698d0a9a22f4a4897",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "28c5ce78-2e41-4170-bb80-bba13ff43891",
+      "anchorTokenIds": [
+        "6f8d53e9-9a36-4308-b3fa-bec93edb4fd9"
+      ],
+      "body": "Commentators read 時制 as acting in accordance with the seasons: Cao Cao glosses it as following the 'regulation of yin-yang and the four seasons', and both he and Mei Yaochen cite the *Sima fa* rule that one does not raise troops in winter or summer, out of care for the people.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 計篇 (Wikisource)",
+          "excerpt": "曹操曰：順天行誅，因陰陽四時之制。故《司馬法》曰：「冬夏不興師，所以兼愛民也。」梅堯臣曰：兵必參天道，順氣候，以時制之，所謂制也。《司馬法》曰：「冬夏不興師，所以兼愛民也。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "6a9fefa2-4ac7-4149-9720-2c52af34112d",
+      "anchorTokenIds": [
+        "31e72b21-1eb1-4b83-8149-4795681979b1",
+        "96080178-fe9a-4192-8f54-4def03839653",
+        "f8570151-75b7-409d-bfff-84949f96e0b3",
+        "de921762-b04e-401c-ac36-4ae62395d95e",
+        "fdbf990e-7960-4614-966c-1afe3f1ca25f"
+      ],
+      "body": "Cao Cao calls these the five virtues (五德) a general should possess in full. Mei Yaochen explains each by its function: wisdom to devise plans, trustworthiness to make rewards and punishments credible, benevolence to win the troops' attachment, courage to act decisively, and strictness to establish authority. Du Mu remarks that the military school puts 智 first, where the way of the former kings puts 仁 first.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 計篇 (Wikisource)",
+          "excerpt": "曹操曰：將宜五德備也。杜牧曰：先王之道，以仁爲首；兵家者流，用智爲先。梅堯臣曰：智能發謀，信能賞罰，仁能附衆，勇能果斷，嚴能立威。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "607075c0-b54b-4936-a08e-6e7467116236",
+      "anchorTokenIds": [
+        "5103481a-b103-4e88-895d-aa0ce07978fc",
+        "dc83bc8e-64e1-47a1-9364-3dac1aaeff2c",
+        "c3a282d2-1220-49ca-8d03-de041e67e5ab"
+      ],
+      "body": "The three terms under 法 are terse and commentators divide them differently. Cao Cao takes 曲制 as the system of army units (部曲), banners, gongs and drums; splits 官道 into 官 'the division of officers' ranks' and 道 'supply routes'; and reads 主用 as control of army expenditure. Mei Yaochen instead reads them as three pairs: unit organization, the proper chain of command among officers, and the budgeting of the army's grain and materiel.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 計篇 (Wikisource)",
+          "excerpt": "曹操曰：曲制者，部曲、旛幟、金鼓之制也。官者，百官之分也。道者，糧路也。主者，主軍費用也。梅堯臣曰：曲制，部曲隊伍分畫必有制也。官道，裨校首長統率必有道也。主用，主軍之資糧百物必有用度也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "a7b3c9d1-e5f6-4a8b-9c2d-1e3f5a7b9c1d",
+  "model": "editor",
+  "inputHash": "sha256:d3894bac0e5cbb5e285251c167514174853b479d6db819f5a61060c9c41b1bfb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9bea2776-a048-42f6-afaa-0f48fec4b50e",
+      "anchorTokenIds": [
+        "4ac59659-9980-4672-857d-5c74d8fd5f20"
+      ],
+      "body": "The five factors named here are each defined in the lines that follow: 道 is making the people one in purpose with their ruler; 天 is yin and yang, cold and heat, and the seasons; 地 is terrain (high or low, far or near, difficult or easy, wide or narrow, deadly or safe); 將 is the general's wisdom, trustworthiness, benevolence, courage and strictness; 法 is organization, official duties and supply.",
+      "sources": [
+        {
+          "label": "孫子兵法 (Wikisource), 計篇",
+          "excerpt": "道者，令民與上同意，可與之死，可與之生，而不畏危也。天者，陰陽、寒暑、時制也。地者，高下、遠近、險易、廣狹、死生也。將者，智、信、仁、勇、嚴也。法者，曲制、官道、主用也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "ca844503-71ba-45b4-a48f-e8465c429ee4",
+      "anchorTokenIds": [
+        "59aa4fe2-98fd-48ed-93e7-2a6c7089b1f8"
+      ],
+      "body": "計 here points ahead to the 'seven calculations' (七計) later in the chapter: seven questions comparing one's own side with the enemy, such as which ruler has the Way, which general is more able, and which side has the advantages of heaven and earth.",
+      "sources": [
+        {
+          "label": "孫子兵法 (Wikisource), 計篇",
+          "excerpt": "故校之以七計而索其情，曰：主孰有道？將孰有能？天地孰得？法令孰行？兵眾孰強？士卒孰練？賞罰孰明？吾以此知勝負矣。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

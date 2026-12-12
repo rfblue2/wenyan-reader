@@ -1,0 +1,21 @@
+{
+  "segmentId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "model": "editor",
+  "inputHash": "sha256:40415f583c5d0cdd4a0d16719e4de88a43e5beb35da05e707aed82f3b078b559",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b97fb5fa-86f9-4a08-a225-9ba4a535708d",
+      "anchorTokenIds": ["2b81fdef-0bd3-4bad-9689-fcd28666cc7b", "b6637b3f-11b2-4968-9083-5234eb4a3000"],
+      "body": "Cao Cao's commentary explains 詭道 briefly: armies have no fixed form and take deception as their method. Later commentators in the *Sunzi jizhu* qualify this. Wang Xi says deception is how one defeats the enemy, but commanding one's own troops must rest on trust. Zhang Yu says warfare is grounded in benevolence and righteousness, yet victory depends on deception. Their reading limits 詭 to dealings with the enemy.",
+      "sources": [
+        {
+          "label": "孫子集注（四部叢刊本）卷第一 · 計篇 (Wikisource)",
+          "excerpt": "兵者詭道也。曹操曰：兵無常形以詭詐爲道。… 王晳曰：詭者所以求勝敵御衆必以信也。… 張預曰：用兵雖本於仁義然其取勝必在詭詐",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E6%B3%A8_(%E5%9B%9B%E9%83%A8%E5%8F%A2%E5%88%8A%E6%9C%AC)/%E5%8D%B7%E7%AC%AC%E4%B8%80",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

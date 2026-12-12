@@ -1,0 +1,1 @@
+{"paragraphId":"2f7cf685-2c06-4bfe-b148-d34faa66c622","inputHash":"sha256:205ac76a8cd317c1298daa049f44ae382dc391eca01abb400f49d6add26b0581","status":"failed","checks":[{"code":"segment-reconstruction","message":"concatenated segment texts do not match draft"}]}

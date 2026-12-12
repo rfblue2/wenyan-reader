@@ -1,0 +1,75 @@
+{
+  "segmentId": "6c8a92f4-5e7b-4c3a-b1d9-f2e8a7c6b5d4",
+  "model": "editor",
+  "inputHash": "sha256:e5a3d31328618f734ee0bb79573a2d51ef69a126aea475440ea8bcaf56d52713",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bbd2fb6a-76ce-483b-8844-7536a6420e0f",
+      "anchorTokenIds": [
+        "71f34d62-e918-47df-a2f4-a824f73dcc7c",
+        "8ad25979-780a-4360-a7d4-be57510c02b8",
+        "36e904f9-822b-45b4-bb04-0fd11506454e"
+      ],
+      "body": "The 計 here are the seven comparisons that follow, which traditional commentators call the 'seven matters' (七事). Cao Cao glosses the closing line as 'reckon by the seven matters and you know victory and defeat', and Du Mu explains 校之以計 as weighing the strengths of both sides on the five factors listed earlier, then searching out their actual conditions.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 計篇 (Wikisource)",
+          "excerpt": "故校之以計，而索其情， … 杜牧曰：謂上五事，將欲聞知，校量計算彼我之優劣，然後搜索其情狀，乃能必勝 … 吾以此知勝負矣。〈曹操曰：以七事計之，知勝負矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "19505174-de90-4200-a151-14f9834e183b",
+      "anchorTokenIds": [
+        "43bbd554-9ee6-45cc-b016-fdcca051e2ab",
+        "d52ed0d8-c6d0-4eda-a5f3-f9cd588e514d"
+      ],
+      "body": "Commentators read 主 as the ruler of each side. Cao Cao glosses 有道 as 'virtue, wisdom and ability'. Du Mu reads it as asking which ruler keeps flatterers at a distance, stays close to worthy men, and trusts the people he appoints.",
+      "sources": [
+        {
+          "label": "孫子集注 · 卷第一 計篇 (Wikisource, 四部叢刊本)",
+          "excerpt": "主孰有道 曹操曰：道德智能 杜牧曰：孰誰也言我與敵人之主誰能逺倿親賢任人不疑也",
+          "url": "https://zh.wikisource.org/wiki/孫子集注_(四部叢刊本)/卷第一",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "91be7319-f738-4d52-98f1-44bb0b6acf00",
+      "anchorTokenIds": [
+        "a9a20113-c34f-4c6c-9278-0d1367a09386",
+        "1fa8e35f-3bba-4722-8e5e-570b8b7b11f8"
+      ],
+      "body": "Cao Cao and Li Quan both gloss 天地 as 'the timing of heaven and the advantages of terrain' (天時地利). Zhang Yu reads the question as asking which of the two armies, in its operations, has gained those advantages.",
+      "sources": [
+        {
+          "label": "孫子集注 · 卷第一 計篇 (Wikisource, 四部叢刊本)",
+          "excerpt": "天地孰得 曹操、李筌並曰：天時地利 張預曰：觀兩軍所舉誰得天時地利",
+          "url": "https://zh.wikisource.org/wiki/孫子集注_(四部叢刊本)/卷第一",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "028a2f09-4cdb-4892-9b6a-6f6c3108eed0",
+      "anchorTokenIds": [
+        "bbcbe982-39b7-4671-a181-1e48d424ab70",
+        "46beb527-23d9-4b9b-ae07-95a904da90d1",
+        "63be9309-0d26-49c5-9b91-47d63538b8b2",
+        "80476c0a-7a38-4621-b001-3278d509b24c"
+      ],
+      "body": "For 法令孰行, Cao Cao says that once laws are set no one should break them, and anyone who does must be punished. Du Mu adds that prohibitions apply equally to noble and humble. For 賞罰孰明, Du Mu reads 明 as rewards that are not excessive and punishments that are not indiscriminate. Zhang Yu says the deserving are rewarded even if they are personal enemies, and the guilty are punished even if they are one's own father or son.",
+      "sources": [
+        {
+          "label": "孫子集注 · 卷第一 計篇 (Wikisource, 四部叢刊本)",
+          "excerpt": "法令孰行 曹操曰：設而不犯犯而必誅 杜牧曰：縣法設禁貴賤如一 … 賞罰孰明 杜牧曰：賞不僣刑不濫 張預曰：當賞者雖仇怨必録當罰者雖父子不舍",
+          "url": "https://zh.wikisource.org/wiki/孫子集注_(四部叢刊本)/卷第一",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
