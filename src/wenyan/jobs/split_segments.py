@@ -11,13 +11,14 @@ from wenyan.core.ports.artifact_ref import (
 )
 from wenyan.core.ports.artifact_store import ArtifactWrite
 from wenyan.core.ports.prompt_context import PromptTextSlice
+from wenyan.core.spans import validate_segment_texts
 from wenyan.jobs.context import JobContext, JobOptions
 from wenyan_models.artifacts.paragraph import ParagraphDraft
 from wenyan_models.artifacts.segment import SegmentInput
 from wenyan_models.artifacts.structure import ChapterProposal, ParagraphProposal
 from wenyan_models.domain.ids import DocumentId, ParagraphId, chapter_id, segment_id
 from wenyan_models.domain.results import JobFailure, JobOutcome, Promoted, Skipped
-from wenyan_models.domain.validation import ValidationReport
+from wenyan_models.domain.enums import ValidationStatus
 
 
 def run_split_segments(
@@ -76,17 +77,18 @@ def run_split_segments(
             "attempts": 1,
         },
     )
-    validation = ValidationReport.from_checks()
+    validation = validate_segment_texts(paragraph_text, [segment.text for segment in draft.segments])
+    validation_ref = ParagraphRef(ParagraphArtifactKind.DRAFT_VALIDATION, document_id, paragraph_id_value)
+    if validation.status == ValidationStatus.FAILED:
+        if not options.dry_run:
+            ctx.artifacts.write(validation_ref, validation, dry_run=False)
+        return JobFailure(
+            code="validation-failed",
+            message="; ".join(check.message for check in validation.checks),
+        )
     writes: list[ArtifactWrite] = [
         ArtifactWrite(ref=draft_ref, payload=draft),
-        ArtifactWrite(
-            ref=ParagraphRef(
-                ParagraphArtifactKind.DRAFT_VALIDATION,
-                document_id,
-                paragraph_id_value,
-            ),
-            payload=validation,
-        ),
+        ArtifactWrite(ref=validation_ref, payload=validation),
     ]
     for segment in draft.segments:
         writes.append(

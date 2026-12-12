@@ -93,7 +93,7 @@ Sends the full chapter text to the model, which proposes paragraph spans. Spans 
 
 ### `split-segments`
 
-Sends one paragraph to the model, which proposes segment texts and optional paragraph-level context notes. Writes the draft, a validation artifact (currently always `passed` with no checks), and one `input.json` per segment.
+Sends one paragraph to the model, which proposes segment texts and optional paragraph-level context notes. Checks that segments reconstruct the paragraph; on success writes the draft, a passed validation artifact, and one `input.json` per segment. On failure writes only the failed validation and exits 1.
 
 ### Segment jobs
 

@@ -1,10 +1,12 @@
 from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import TOKENIZATION_STAGE
+from wenyan.core.spans import validate_tokens
 from wenyan.jobs.context import JobContext, JobOptions
 from wenyan.jobs.segment_runner import Prepared, SegmentAnnotateJobSpec, run_segment_job
 from wenyan_models.artifacts.segment import SegmentInput, TokenizationArtifact
 from wenyan_models.text.tokenization import drop_punctuation_tokens
+from wenyan_models.domain.enums import ValidationStatus
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
 from wenyan_models.domain.targets import SegmentTarget
@@ -33,9 +35,19 @@ def _post_process_tokenize(
     ctx: JobContext,
     document_id: DocumentId,
     segment_id_value: SegmentId,
-) -> TokenizationArtifact:
-    del ctx, document_id, segment_id_value
-    return artifact.model_copy(update={"tokens": drop_punctuation_tokens(artifact.tokens)})
+) -> TokenizationArtifact | JobFailure:
+    segment_input = ctx.artifacts.read(
+        SegmentRef(SegmentArtifactKind.INPUT, document_id, segment_id_value),
+        SegmentInput,
+    )
+    tokens = drop_punctuation_tokens(artifact.tokens)
+    validation = validate_tokens(segment_input.segment_text, tokens)
+    if validation.status == ValidationStatus.FAILED:
+        return JobFailure(
+            code="validation-failed",
+            message="; ".join(check.message for check in validation.checks),
+        )
+    return artifact.model_copy(update={"text": segment_input.segment_text, "tokens": tokens})
 
 
 _TOKENIZE_SPEC = SegmentAnnotateJobSpec(

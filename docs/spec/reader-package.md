@@ -118,4 +118,4 @@ Notes live in the segment they annotate.
 | Every `glossId` and `newGlossIds` entry exists in the gloss index | package |
 | Chapter and paragraph ids unique; chapters/paragraphs reachable from the manifest | package (in memory, not on disk) |
 
-Not checked: token offsets against `text`, segment/note/gloss id uniqueness across the document, existence of referenced files on disk.
+Token offsets are checked at `tokenize-segment` ([Quality Gates](quality-gates.md)). Not checked here: segment/note/gloss id uniqueness across the document, existence of referenced files on disk.

@@ -51,7 +51,7 @@ class SegmentAnnotateJobSpec[T: SegmentArtifact]:
     prompt_name: str
     output_model: type[T]
     prepare: Prepare
-    post_process: Callable[[T, JobContext, DocumentId, SegmentId], T] | None = None
+    post_process: Callable[[T, JobContext, DocumentId, SegmentId], T | JobFailure] | None = None
     empty_message: str
     skip_reason: str
 
@@ -70,7 +70,10 @@ class SegmentAnnotateJobSpec[T: SegmentArtifact]:
             return Skipped(reason=self.skip_reason)
         artifact = _complete(ctx, self.prompt_name, self.output_model, prepared, segment_id_value)
         if self.post_process is not None:
-            artifact = self.post_process(artifact, ctx, document_id, segment_id_value)
+            processed = self.post_process(artifact, ctx, document_id, segment_id_value)
+            if isinstance(processed, JobFailure):
+                return processed
+            artifact = processed
         if options.dry_run:
             return Promoted(artifact=artifact)
         review_ref = SegmentRef(self.stage.review_kind, document_id, segment_id_value)

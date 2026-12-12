@@ -24,8 +24,6 @@ When asked what to work on next, start here and cross-check against the tree (`s
 
 | # | Gap | P | Notes |
 |---|---|---|---|
-| G-C1 | Segment reconstruction not checked at split | P1 | `split-segments` writes `passed` with no checks; segment spans are never validated for contiguity or coverage. |
-| G-C2 | Token offsets never checked | P1 | Verify `surface == text[start:end]`, order, non-overlap, and coverage of non-punctuation characters at promote time. |
 | G-C3 | No staleness for segment drafts and reviews | P1 | Status ignores `inputHash` except for assembly. Hand-edited drafts leave approved reviews "complete". Rejected review with unchanged input skips with exit 0. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-C4 | No downstream invalidation | P2 | Re-tokenizing leaves glosses and grammar complete; deleting a draft shows its review `pending`, not stale. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-C5 | Prompt changes invalidate nothing | P2 | Add a prompt template hash to each job's `inputHash`. [Proposal](proposals/artifact-graph-integrity.md). |
@@ -60,7 +58,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | H2 | **DRY and simplify** | P2 | Reduce duplication in code and workflow. |
 | H3 | Re-audit architecture and code | P3 | Redo the removed audits once the gaps above are triaged. |
 | H6 | Code quality | P3 | Typed construction in `core/status/derivation.py`; wire `StatusReader`/`GraphValidator` through `JobContext`. |
-| H7 | Missing tests | P3 | `split-segments` reconstruction failure; stale approved review; golden-file status payload tests. |
+| H7 | Missing tests | P3 | Stale approved review; golden-file status payload tests. |
 | H8 | Layering deviations | P3 | See [Coding Style — Known deviations](architecture/coding-style.md#known-deviations). |
 | H9 | JSON Schema export | P3 | Export schemas from `wenyan-models` for the web app and non-Python validation. |
 | H10 | CLI output consolidation | P3 | One mechanism for shared flags; route all rendering through one output module (Rich vs JSON); map exit codes in one place instead of ad-hoc `typer.Exit`. |

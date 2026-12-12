@@ -87,7 +87,13 @@ class MockLLMClient(LLMClient):
         fixture_path = self._fixture_dir / fixture_name
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
         payload["segmentId"] = prompt.context_value("segment_id")
-        payload["text"] = prompt.context_value("segment_text")
+        text = prompt.context_value("segment_text")
+        if payload["text"] != text:
+            payload["tokens"] = [
+                {"id": f"t{index:02d}", "surface": character, "start": index, "end": index + 1}
+                for index, character in enumerate(text)
+            ]
+        payload["text"] = text
         artifact = TypeAdapter(model).validate_python(payload)
         if isinstance(artifact, TokenizationArtifact):
             return artifact.model_copy(
