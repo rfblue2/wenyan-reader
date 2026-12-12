@@ -1,6 +1,6 @@
 # Reader UX
 
-> **Product** — intended student-facing reading experience. **Not built yet**; see the [backlog](../backlog.md). Data comes from the [Reader Package](../spec/reader-package.md).
+> **Product** — intended student-facing reading experience. Built as [Web App](../architecture/webapp.md); open questions below. Data comes from the [Reader Package](../spec/reader-package.md).
 
 Prioritize uninterrupted reading. Glosses and notes support comprehension but never dominate the page.
 

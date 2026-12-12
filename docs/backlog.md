@@ -10,7 +10,6 @@ When asked what to work on next, start here and cross-check against the tree (`s
 
 | # | Item | P | Notes |
 |---|---|---|---|
-| F1 | **Reader web app** | P1 | Consume `content/`; UX in [Reader UX](product/reader-ux.md); stack undecided ([Web App](architecture/webapp.md)). |
 | F2 | **Automated context notes** | P2 | Replace stub commands and skills with a tool-enabled model that cites sources. Keep the current artifact shapes; set `model` to the real id. |
 | F3 | **Preprocessor CI** | P2 | Run `validate-artifacts` and package checks on committed `preprocess/` and `content/`. Depends on G-V1. |
 | F4 | **Document / PDF export** | P3 | Export curated documents from packaged content. |
@@ -18,6 +17,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | F6 | **Structured output enforcement** | P2 | [LLM output correctness](proposals/llm-output-correctness.md) phases 3–4: feedback retries, wire models for remaining jobs. |
 | F7 | **Bounded job context** | P3 | Chapter `summary.json`, entity/term indexes, neighbor-paragraph window, populated `localContext` in segment input. [Proposal](proposals/job-execution.md). |
 | F8 | **Lexicon lookup** | P3 | Use deterministic dictionaries before LLM gloss calls. [Proposal](proposals/model-routing.md). |
+| F10 | **Reader polish** | P3 | Open questions in [Reader UX](product/reader-ux.md); JS tests if the app grows past one page. |
 | F9 | **Document consistency review** | P3 | Check recurring names, gloss duplication, and first-occurrence order across the document at package time. |
 
 ## Correctness gaps

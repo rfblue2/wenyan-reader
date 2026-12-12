@@ -7,7 +7,7 @@ The content is made ahead of time. A preprocessing CLI, with LLM and agent help,
 | Part | State |
 |---|---|
 | Preprocessing CLI (`wenyan preprocess`) | Works end to end: ingest → paragraphs → segments → tokens/glosses/grammar → assembly → package. Context notes are written with agent skills. |
-| Reader web app | Not started. |
+| Reader web app | First version: `web/index.html`. Run `python3 -m http.server` from the repo root and open http://localhost:8000/web/. |
 
 Example document: [孫子兵法](sources/documents/sunzi-bingfa/) (`sunzi-bingfa`), partially processed in `preprocess/` and `content/`.
 
@@ -54,6 +54,7 @@ Walkthrough: [Editor Guide](docs/product/editor-guide.md). All commands: [CLI](d
 | `sources/` | Source texts and registry |
 | `preprocess/` | Intermediate artifacts (committed) |
 | `content/` | Reader packages (committed) |
+| `web/` | Reader web app (one static page) |
 | `.opencode/skills/` | Agent skills for chapter structure and context notes |
 | `docs/` | [Docs wiki](docs/index.md) |
 
@@ -69,4 +70,4 @@ CI runs the same three. Tests never call a live LLM.
 
 ## Roadmap
 
-See the [backlog](docs/backlog.md). Next up: the reader web app, structured LLM output, and deterministic checks for segment reconstruction, token offsets, and staleness.
+See the [backlog](docs/backlog.md). Next up: more packaged content, and the remaining P2 items.

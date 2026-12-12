@@ -42,3 +42,19 @@ class GlossIndex(BaseModel):
     model_config = DEFAULT_ARTIFACT_CONFIG
 
     glosses: tuple[GlossEntry, ...] = ()
+
+
+class LibraryItem(BaseModel):
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    id: DocumentIdField
+    title: str
+    path: str
+
+
+class LibraryIndex(BaseModel):
+    """`content/index.json`: every packaged document, for the reader's library view."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    documents: tuple[LibraryItem, ...] = ()

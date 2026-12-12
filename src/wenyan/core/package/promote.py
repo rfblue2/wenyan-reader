@@ -6,7 +6,7 @@ from pathlib import Path
 from pydantic import BaseModel
 
 from wenyan_models.domain.ids import ChapterId, DocumentId, ParagraphId
-from wenyan_models.reader.document import ChapterPackage, DocumentManifest, GlossIndex
+from wenyan_models.reader.document import ChapterPackage, DocumentManifest, GlossIndex, LibraryIndex, LibraryItem
 from wenyan_models.reader.paragraph import ParagraphPackage
 
 
@@ -27,6 +27,7 @@ def plan_content_writes(
     """Writes each file at the path the manifest and chapter packages reference."""
     root = repo_root / "content" / "documents" / str(document_id)
     writes = [
+        ContentWrite(repo_root / "content" / "index.json", _library_index(repo_root, manifest)),
         ContentWrite(root / "document.json", manifest),
         ContentWrite(root / manifest.gloss_index_path, gloss_index),
     ]
@@ -39,6 +40,20 @@ def plan_content_writes(
             for paragraph_nav in chapter.paragraphs
         )
     return tuple(writes)
+
+
+def _library_index(repo_root: Path, manifest: DocumentManifest) -> LibraryIndex:
+    """Index every document already under `content/documents/`, with `manifest` replacing its own entry."""
+    manifests = {manifest.id: manifest}
+    for path in (repo_root / "content" / "documents").glob("*/document.json"):
+        other = DocumentManifest.model_validate_json(path.read_text(encoding="utf-8"))
+        manifests.setdefault(other.id, other)
+    return LibraryIndex(
+        documents=tuple(
+            LibraryItem(id=item.id, title=item.title, path=f"documents/{item.id}/document.json")
+            for item in sorted(manifests.values(), key=lambda item: item.title)
+        ),
+    )
 
 
 def promote_content_writes(writes: Sequence[ContentWrite], *, dry_run: bool) -> None:

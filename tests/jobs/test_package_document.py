@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 from wenyan.core.ports.artifact_ref import DocumentArtifactKind, DocumentRef
@@ -29,6 +30,8 @@ def test_package_document_writes_content_files(tmp_workspace: Path) -> None:
     assert content_root.is_dir()
     assert (content_root / "document.json").is_file()
     assert (content_root / "glosses" / "index.json").is_file()
+    library = json.loads((tmp_workspace / "content" / "index.json").read_text(encoding="utf-8"))
+    assert [item["path"] for item in library["documents"]] == [f"documents/{doc_id}/document.json"]
     chapter_root = content_root / "chapters" / str(chapter_id_value)
     assert (chapter_root / "chapter.json").is_file()
     assert (chapter_root / "paragraphs" / f"{paragraph_id_value}.json").is_file()

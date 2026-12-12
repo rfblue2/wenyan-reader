@@ -7,6 +7,7 @@ The reader loads validated local files from `content/documents/<document-id>/`, 
 ## Layout
 
 ```text
+content/index.json                  {documents: [{id, title, path}]}, rebuilt by every package-document
 content/documents/<document-id>/
   document.json
   glosses/index.json

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wenyan reader</title>
+<meta name="claude:search" content="A quiet reader for Classical Chinese texts that shows one segment at a time in large type. Tap a word to see its pinyin and English gloss, reveal the new words a segment introduces, or show grammar and context notes. Works like an e-reader with previous and next buttons and arrow-key navigation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16181b,#ecebe6);--mute:light-dark(#6b6f76,#9a9ca1);--line:light-dark(#e6e4df,#2a2c30);--card:light-dark(#f6f5f2,#1b1c1f);--seal:light-dark(#c3271b,#ff6b5a);--ui:Inter,system-ui,sans-serif;--han:"Noto Serif TC","Songti TC","Noto Serif CJK TC",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);display:flex;flex-direction:column;overflow-x:clip}
+header,footer{display:flex;align-items:center;gap:12px;padding:12px max(16px,4vw);border-color:var(--line)}
+header{border-bottom:1px solid var(--line)}
+footer{border-top:1px solid var(--line);justify-content:space-between;flex-wrap:wrap}
+header a{color:inherit;text-decoration:none;font:700 20px/1.2 var(--han)}
+header .sp{flex:1}
+select,button{font:inherit;font-size:16px;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+select{max-width:14em;font-family:var(--han)}
+button:hover,select:hover{border-color:var(--mute)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.35;cursor:default}
+.mid{display:flex;gap:8px}
+main{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(24px,8vh,96px) max(16px,6vw) 32px}
+#text{position:relative;max-width:20em;font:500 clamp(30px,5.2vw,48px)/1.9 var(--han);letter-spacing:.06em}
+.tok{all:unset;cursor:pointer;border-radius:4px;transition:background .15s}
+.tok:hover,.tok.on{background:var(--card)}
+.tok:focus-visible{outline:2px solid var(--seal)}
+.notes .anc{text-decoration:underline dotted var(--seal) 2px;text-underline-offset:.3em}
+.mark{all:unset;cursor:pointer;font:600 13px/1 var(--ui);color:var(--seal);vertical-align:super;padding:2px 3px;margin-inline-start:1px}
+.mark:focus-visible{outline:2px solid var(--seal)}
+#pop{position:absolute;z-index:2;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgb(0 0 0/.12);padding:10px 14px;letter-spacing:0;min-width:10em;max-width:18em}
+#pop b{display:block;font:700 22px/1.3 var(--han)}
+#pop i{display:block;font:400 15px/1.4 var(--ui);color:var(--seal);font-style:normal}
+#pop span{display:block;font:400 15px/1.45 var(--ui)}
+#panel{width:min(100%,40em);margin-top:clamp(24px,5vh,48px)}
+#panel h2{font:600 13px/1 var(--ui);color:var(--mute);margin:0 0 12px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.w{display:grid;grid-template-columns:5em 7em minmax(0,1fr);gap:12px;padding:6px 0;align-items:baseline}
+.w b{font:700 22px/1.3 var(--han)}.w i{color:var(--seal);font-style:normal}
+.note{padding:10px 0}.note p{margin:0}.note small{display:block;color:var(--mute);margin-top:6px;font-size:13px}
+.note .k{font:600 13px/1 var(--ui);color:var(--seal);margin-right:8px}
+.pos{color:var(--mute);font-size:14px}
+.lib{width:min(100%,40em)}
+.lib h1{font:700 clamp(32px,5vw,48px)/1.05 var(--han);margin:0 0 24px}
+.lib a{display:block;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font:500 26px/1.3 var(--han)}
+.lib a:hover{color:var(--seal)}
+.lib p{color:var(--mute)}
+@media(max-width:600px){footer .pos{order:-1;width:100%;text-align:center}.w{grid-template-columns:4em minmax(0,1fr)}.w span{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.tok{transition:none}}
+</style>
+</head>
+<body>
+<header><a href="#" id="home">文言</a><span class="sp"></span><select id="chap" aria-label="Chapter" hidden></select></header>
+<main id="main"><p class="pos">Loading…</p></main>
+<footer id="bar" hidden>
+  <button id="prev" type="button">‹ Previous</button>
+  <span class="mid"><button id="words" type="button" aria-pressed="false">New words</button><button id="notes" type="button" aria-pressed="false">Notes</button></span>
+  <span class="pos" id="pos"></span>
+  <button id="next" type="button">Next ›</button>
+</footer>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cache = new Map();
+const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
+let base = 'content/';
+const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false};
+
+const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' : '../content/', () => '../content/');
+
+async function library() {
+  $('bar').hidden = true; $('chap').hidden = true;
+  const lib = await json(base + 'index.json');
+  $('main').innerHTML = `<div class="lib"><h1>文言 Reader</h1>${lib.documents.map(d =>
+    `<a href="#r-${esc(d.id)}">${esc(d.title)}</a>`).join('') || '<p>No packaged documents yet.</p>'}</div>`;
+}
+
+async function openDoc(id) {
+  if (S.doc?.id === id) return;
+  const root = `${base}documents/${id}/`;
+  const doc = await json(root + 'document.json');
+  const [glosses, chapters] = await Promise.all([
+    json(root + doc.glossIndexPath),
+    Promise.all(doc.chapters.map(c => json(root + c.path).then(ch => ({...ch, dir: root + c.path.replace(/[^/]+$/, '')})))),
+  ]);
+  S.doc = doc;
+  S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
+  S.paras = chapters.flatMap(ch => ch.paragraphs.map(p => ({id: p.id, url: ch.dir + p.path, chapter: ch})));
+  $('chap').innerHTML = chapters.map(ch => `<option value="${esc(ch.id)}">${esc(ch.title)}</option>`).join('');
+  document.title = doc.title;
+}
+
+async function show(pi, si) {
+  S.pi = pi; S.para = await json(S.paras[pi].url);
+  S.si = si < 0 ? S.para.segments.length - 1 : Math.min(si, S.para.segments.length - 1);
+  const hash = `#r-${S.doc.id}-${S.paras[pi].id}-${S.si + 1}`;
+  if (location.hash !== hash) history.replaceState(null, '', hash);
+  render();
+}
+
+function render() {
+  const seg = S.para.segments[S.si];
+  const anchors = new Map();
+  seg.notes.forEach((n, i) => n.anchorTokenIds.forEach(t => anchors.set(t, [...(anchors.get(t) || []), i])));
+  let html = '', at = 0;
+  [...seg.tokens].sort((a, b) => a.start - b.start).forEach(t => {
+    html += esc(seg.text.slice(at, t.start));
+    html += `<button class="tok${anchors.has(t.id) ? ' anc' : ''}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>`;
+    seg.notes.forEach((n, ni) => { if (n.anchorTokenIds.at(-1) === t.id && S.notes) html += `<button class="mark" data-n="${ni}" type="button" aria-label="${n.type} note">${n.type === 'grammar' ? '文' : '注'}</button>`; });
+    at = t.end;
+  });
+  html += esc(seg.text.slice(at));
+  $('main').innerHTML = `<div id="text" class="${S.notes ? 'notes' : ''}" lang="zh-Hant">${html}</div><section id="panel" aria-live="polite"></section>`;
+  if (S.words) wordsPanel(seg);
+  else if (S.notes) notesPanel(seg, null);
+  const total = S.paras.length;
+  $('pos').textContent = `${S.paras[S.pi].chapter.title} · ¶${S.pi + 1}/${total} · ${S.si + 1}/${S.para.segments.length}`;
+  $('chap').value = S.paras[S.pi].chapter.id;
+  $('prev').disabled = S.pi === 0 && S.si === 0;
+  $('next').disabled = S.pi === total - 1 && S.si === S.para.segments.length - 1;
+  $('words').setAttribute('aria-pressed', S.words);
+  $('notes').setAttribute('aria-pressed', S.notes);
+  $('bar').hidden = false; $('chap').hidden = false;
+}
+
+const entry = id => S.gloss.get(id);
+
+function wordsPanel(seg) {
+  const rows = seg.newGlossIds.map(entry).filter(Boolean);
+  $('panel').innerHTML = `<h2>New words in this segment</h2>${rows.map(g =>
+    `<div class="w"><b>${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`).join('') || '<p class="pos">None — every word here appeared earlier.</p>'}`;
+}
+
+function notesPanel(seg, only) {
+  const list = seg.notes.map((n, i) => [n, i]).filter(([, i]) => only === null || i === only);
+  $('panel').innerHTML = `<h2>${only === null ? 'Notes' : (list[0][0].type === 'grammar' ? 'Grammar note' : 'Context note')}</h2>${list.map(([n]) =>
+    `<div class="note"><p><span class="k">${n.type === 'grammar' ? 'Grammar' : 'Context'}</span>${esc(n.body)}</p>${(n.sources || []).map(s =>
+      `<small>${esc(s.label)}${s.detail ? ' — ' + esc(s.detail) : ''}</small>`).join('')}</div>`).join('') || '<p class="pos">No notes for this segment.</p>'}`;
+}
+
+function popover(btn) {
+  document.querySelector('#pop')?.remove();
+  document.querySelectorAll('.tok.on').forEach(b => b.classList.remove('on'));
+  const seg = S.para.segments[S.si];
+  const tok = seg.tokens.find(t => t.id === btn.dataset.t);
+  const g = tok && entry(tok.glossId);
+  if (!g) return;
+  btn.classList.add('on');
+  const pop = document.createElement('div');
+  pop.id = 'pop'; pop.setAttribute('role', 'dialog');
+  pop.innerHTML = `<b>${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span>`;
+  const box = $('text');
+  box.append(pop);
+  const r = btn.getBoundingClientRect(), b = box.getBoundingClientRect();
+  pop.style.top = `${r.bottom - b.top + 6}px`;
+  pop.style.left = `${Math.max(0, Math.min(r.left - b.left, b.width - pop.offsetWidth))}px`;
+}
+
+function step(d) {
+  const n = S.para.segments.length;
+  if (S.si + d >= 0 && S.si + d < n) return show(S.pi, S.si + d);
+  if (S.pi + d >= 0 && S.pi + d < S.paras.length) return show(S.pi + d, d > 0 ? 0 : -1);
+}
+
+async function route() {
+  try {
+    const m = location.hash.match(/^#r-([0-9a-f-]{36})(?:-([0-9a-f-]{36})-(\d+))?$/i);
+    if (!m) return library();
+    await openDoc(m[1]);
+    const pi = Math.max(0, S.paras.findIndex(p => p.id === m[2]));
+    await show(pi, m[3] ? +m[3] - 1 : 0);
+  } catch (e) {
+    $('main').innerHTML = `<p class="pos">Could not load content (${esc(e.message)}).</p>`;
+  }
+}
+
+$('main').addEventListener('click', e => {
+  const t = e.target.closest('.tok'), mk = e.target.closest('.mark');
+  if (mk) { notesPanel(S.para.segments[S.si], +mk.dataset.n); return; }
+  if (t) { popover(t); return; }
+  if (!e.target.closest('#pop')) document.querySelector('#pop')?.remove();
+});
+$('prev').onclick = () => step(-1);
+$('next').onclick = () => step(1);
+$('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
+$('notes').onclick = () => { S.notes = !S.notes; if (S.notes) S.words = false; render(); };
+$('chap').onchange = e => show(S.paras.findIndex(p => p.chapter.id === e.target.value), 0);
+document.addEventListener('keydown', e => {
+  if (!S.para || e.target.matches('select') || $('bar').hidden) return;
+  if (e.key === 'ArrowRight') step(1);
+  else if (e.key === 'ArrowLeft') step(-1);
+  else if (e.key === 'Escape') document.querySelector('#pop')?.remove();
+});
+addEventListener('hashchange', route);
+findBase().then(b => { base = b; route(); });
+}
+</script>
+</body>
+</html>
