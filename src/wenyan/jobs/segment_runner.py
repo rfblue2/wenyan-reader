@@ -82,7 +82,7 @@ class SegmentAnnotateJobSpec[R: BaseModel, T: SegmentArtifact]:
             return Skipped(reason=self.skip_reason)
         response = complete_or_pending(
             ctx,
-            ctx.prompts.build_prompt(self.prompt_name, prepared.context),
+            ctx.prompts.build_prompt(self.prompt_name, prepared.context | {"segment_id": str(segment_id_value)}),
             self.response_model,
         )
         if isinstance(response, JobFailure):
@@ -125,7 +125,7 @@ class SegmentReviewJobSpec:
             if ctx.artifacts.read(ref, self.stage.review_model).status == ReviewStatus.REJECTED:
                 return JobFailure(code="review-rejected", message=self.reject_message)
             return Skipped(reason=self.skip_reason)
-        verdict = complete_or_pending(ctx, ctx.prompts.build_prompt(self.prompt_name, prepared.context), ReviewVerdict)
+        verdict = complete_or_pending(ctx, ctx.prompts.build_prompt(self.prompt_name, prepared.context | {"segment_id": str(segment_id_value)}), ReviewVerdict)
         if isinstance(verdict, JobFailure):
             return verdict
         review = _stamp(
