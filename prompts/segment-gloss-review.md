@@ -17,11 +17,8 @@ Review the gloss decisions below for a Classical Chinese reader.
 
 Submit one result with the `submit` tool, matching its schema.
 
-- Set `segmentId` from SEGMENT_ID below.
-- Set `inputHash` from REVIEW_INPUT_HASH below. This hashes the gloss artifact you are reviewing.
 - Set `status` to `approved` only when gloss sense, **context-appropriate pinyin**, and homonym handling are all correct; otherwise set `status` to `rejected`.
 - When rejecting, include one or more objects in `findings` describing each problem (`tokenId`, `surface`, `problem`, `detail`); use an empty `findings` array when approved.
-- Never reject because review and gloss `inputHash` values differ from upstream artifacts.
 
 Segment text:
 {{segment_text}}
@@ -35,5 +32,3 @@ Glosses:
 Candidate glosses (entries whose surface appears among this segment's token surfaces — reuse these ids when matched):
 {{candidate_glosses_json}}
 
-SEGMENT_ID: {{segment_id}}
-REVIEW_INPUT_HASH: {{review_input_hash}}

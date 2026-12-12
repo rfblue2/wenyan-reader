@@ -79,6 +79,10 @@ uv run wenyan preprocess validate-artifacts <slug>
 
 Report: paragraphs packaged, segments blocked (with the review finding), and any rejected responses that kept failing.
 
+## Changing code mid-run
+
+Subagents run the CLI too. Make code changes in a separate worktree, or only while no subagent is running; a half-edited file breaks their commands. Prompt or schema changes alter request keys, so consume answered requests (step 2) before changing them.
+
 ## Quota and interruptions
 
 If you or your subagents hit a usage limit, stop dispatching. Everything written so far is on disk. Tell the user to rerun this skill later; it resumes at step 1.

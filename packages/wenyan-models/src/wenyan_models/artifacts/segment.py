@@ -60,7 +60,25 @@ class SegmentArtifact(BaseModel):
     attempts: int
 
 
+SEGMENT_METADATA_FIELDS = frozenset({"segment_id", "model", "input_hash", "attempts"})
+"""Fields code stamps on every segment artifact; LLM responses and prompts leave them out."""
+
+
+def unstamped(segment_id: str) -> dict[str, object]:
+    """Placeholder metadata for building an artifact from an LLM response; the runner stamps real values."""
+    return {"segmentId": segment_id, "model": "pending", "inputHash": "sha256:pending", "attempts": 1}
+
+
 class SegmentReview(SegmentArtifact):
+    status: ReviewStatus
+    findings: tuple[ReviewFinding, ...] = ()
+
+
+class ReviewVerdict(BaseModel):
+    """LLM response for segment reviews."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
     status: ReviewStatus
     findings: tuple[ReviewFinding, ...] = ()
 
@@ -156,6 +174,14 @@ class GlossResponse(BaseModel):
 
 
 class GrammarNotesArtifact(SegmentArtifact):
+    grammar_notes: tuple[NoteItem, ...] = Field(default=(), alias="grammarNotes")
+
+
+class GrammarNotesResponse(BaseModel):
+    """LLM response for `annotate-segment-grammar`."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
     grammar_notes: tuple[NoteItem, ...] = Field(default=(), alias="grammarNotes")
 
 

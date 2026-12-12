@@ -1,3 +1,4 @@
+from typing import Any
 import json
 import re
 import uuid
@@ -45,7 +46,7 @@ class MockLLMClient(LLMClient):
         if not fixture_path.is_file():
             raise LLMParseError(f"no fixture for prompt template: {name}")
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
-        return TypeAdapter(model).validate_python(payload)
+        return _fit(model, payload)
 
     def _paragraph_proposal[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
         text = prompt.context_value("chapter_text")
@@ -100,9 +101,7 @@ class MockLLMClient(LLMClient):
     ) -> T:
         fixture_path = self._fixture_dir / fixture_name
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
-        payload["segmentId"] = prompt.context_value("segment_id")
-        payload["inputHash"] = prompt.context_value("review_input_hash")
-        return TypeAdapter(model).validate_python(payload)
+        return _fit(model, payload)
 
     def _glosses[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
         tokenization = json.loads(prompt.context_value("tokenization_json"))
@@ -119,13 +118,9 @@ class MockLLMClient(LLMClient):
     def _gloss_review[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
         fixture_path = self._fixture_dir / "segment-gloss-review.json"
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
-        payload["segmentId"] = prompt.context_value("segment_id")
-        payload["inputHash"] = prompt.context_value("review_input_hash")
-        return TypeAdapter(model).validate_python(payload)
+        return _fit(model, payload)
 
     def _grammar_notes[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
-        segment_id_value = prompt.context_value("segment_id")
-        input_hash = prompt.context_value("input_hash")
         tokenization = json.loads(prompt.context_value("tokenization_json"))
         grammar_notes: list[dict[str, object]] = []
         zhi_tokens = [token for token in tokenization["tokens"] if token["surface"] == "之"]
@@ -137,21 +132,18 @@ class MockLLMClient(LLMClient):
                     "body": "之 links the modifier to its head noun.",
                 },
             )
-        payload = {
-            "segmentId": segment_id_value,
-            "model": "mock",
-            "inputHash": input_hash,
-            "attempts": 1,
-            "grammarNotes": grammar_notes,
-        }
-        return TypeAdapter(model).validate_python(payload)
+        return _fit(model, {"grammarNotes": grammar_notes})
 
     def _grammar_review[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
         fixture_path = self._fixture_dir / "segment-grammar-review.json"
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
-        payload["segmentId"] = prompt.context_value("segment_id")
-        payload["inputHash"] = prompt.context_value("review_input_hash")
-        return TypeAdapter(model).validate_python(payload)
+        return _fit(model, payload)
+
+
+def _fit[T: BaseModel](model: type[T], payload: dict[str, Any]) -> T:
+    """Validate a fixture payload against `model`, dropping keys it does not declare (stamped metadata)."""
+    names = {field.alias or name for name, field in model.model_fields.items()} | set(model.model_fields)
+    return model.model_validate({key: value for key, value in payload.items() if key in names})
 
 
 def _segments_from_sentences(text: str) -> tuple[ParagraphDraftSegment, ...]:

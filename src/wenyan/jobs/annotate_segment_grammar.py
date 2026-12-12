@@ -4,12 +4,19 @@ from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import GRAMMAR_STAGE
 from wenyan.jobs.context import JobContext, JobOptions
 from wenyan.jobs.segment_runner import (
+    content_json,
     Prepared,
     SegmentAnnotateJobSpec,
     load_approved_tokenization_review,
     run_segment_job,
 )
-from wenyan_models.artifacts.segment import GrammarNotesArtifact, SegmentInput, TokenizationArtifact
+from wenyan_models.artifacts.segment import (
+    GrammarNotesArtifact,
+    GrammarNotesResponse,
+    SegmentInput,
+    TokenizationArtifact,
+    unstamped,
+)
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
 from wenyan_models.domain.targets import SegmentTarget
@@ -36,17 +43,15 @@ def _prepare_grammar(
     segment_input = ctx.artifacts.read(input_ref, SegmentInput)
     input_hash = sha256_text(tokenization_review.model_dump_json(by_alias=True))
     context = {
-        "segment_id": str(segment_id_value),
         "segment_text": tokenization.text,
-        "input_hash": str(input_hash),
-        "tokenization_json": tokenization.model_dump_json(by_alias=True),
+        "tokenization_json": content_json(tokenization),
         "local_context_json": segment_input.local_context.model_dump_json(by_alias=True),
     }
     return Prepared(input_hash, context)
 
 
 def _post_process_grammar(
-    grammar_notes: GrammarNotesArtifact,
+    response: GrammarNotesResponse,
     ctx: JobContext,
     document_id: DocumentId,
     segment_id_value: SegmentId,
@@ -55,20 +60,14 @@ def _post_process_grammar(
         SegmentRef(SegmentArtifactKind.TOKENIZATION, document_id, segment_id_value),
         TokenizationArtifact,
     )
-    return grammar_notes.model_copy(
-        update={
-            "grammar_notes": normalize_grammar_notes(
-                grammar_notes.grammar_notes,
-                tokenization,
-            ),
-        },
-    )
+    notes = normalize_grammar_notes(response.grammar_notes, tokenization)
+    return GrammarNotesArtifact.model_validate(unstamped(segment_id_value) | {"grammarNotes": notes})
 
 
 _GRAMMAR_SPEC = SegmentAnnotateJobSpec(
     stage=GRAMMAR_STAGE,
     prompt_name="segment-grammar",
-    response_model=GrammarNotesArtifact,
+    response_model=GrammarNotesResponse,
     output_model=GrammarNotesArtifact,
     prepare=_prepare_grammar,
     post_process=_post_process_grammar,

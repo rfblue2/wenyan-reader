@@ -15,8 +15,6 @@ Review the grammar notes below for a Classical Chinese reader.
 
 Submit one result with the `submit` tool, matching its schema.
 
-- Set `segmentId` from SEGMENT_ID below.
-- Set `inputHash` from REVIEW_INPUT_HASH below. This hashes the grammar artifact you are reviewing.
 - Set `status` to `approved` only when grammar notes pass the checklist; otherwise set `status` to `rejected`.
 - When rejecting, include one or more objects in `findings`; use an empty `findings` array when approved.
 
@@ -29,11 +27,9 @@ Tokenization:
 Grammar notes:
 {{grammar_notes_json}}
 
-Glosses (optional — null when not yet drafted):
+Glosses chosen per token (null when not yet drafted):
 {{glosses_json}}
 
 Local context:
 {{local_context_json}}
 
-SEGMENT_ID: {{segment_id}}
-REVIEW_INPUT_HASH: {{review_input_hash}}

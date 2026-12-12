@@ -22,7 +22,7 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ),
     (
         "segment-tokenization-review",
-        ("tokenization_json", "segment_id", "review_input_hash"),
+        ("tokenization_json",),
     ),
     (
         "segment-gloss",
@@ -34,18 +34,16 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ),
     (
         "segment-gloss-review",
-        ("glosses_json", "segment_id", "review_input_hash", "segment_text", "tokenization_json", "candidate_glosses_json"),
+        ("glosses_json", "segment_text", "tokenization_json", "candidate_glosses_json"),
     ),
     (
         "segment-grammar",
-        ("segment_text", "segment_id", "input_hash", "tokenization_json", "local_context_json"),
+        ("segment_text", "tokenization_json", "local_context_json"),
     ),
     (
         "segment-grammar-review",
         (
             "grammar_notes_json",
-            "segment_id",
-            "review_input_hash",
             "segment_text",
             "tokenization_json",
             "glosses_json",

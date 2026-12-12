@@ -2,7 +2,7 @@ from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import TOKENIZATION_STAGE
 from wenyan.jobs.context import JobContext, JobOptions
-from wenyan.jobs.segment_runner import Prepared, SegmentReviewJobSpec, run_segment_job
+from wenyan.jobs.segment_runner import content_json, Prepared, SegmentReviewJobSpec, run_segment_job
 from wenyan_models.artifacts.segment import SegmentReview, TokenizationArtifact
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
@@ -20,9 +20,7 @@ def _prepare_tokenization_review(
     tokenization = ctx.artifacts.read(tokenization_ref, TokenizationArtifact)
     input_hash = sha256_text(tokenization.model_dump_json(by_alias=True))
     context = {
-        "segment_id": str(segment_id_value),
-        "review_input_hash": str(input_hash),
-        "tokenization_json": tokenization.model_dump_json(by_alias=True),
+        "tokenization_json": content_json(tokenization),
     }
     return Prepared(input_hash, context)
 

@@ -2,7 +2,7 @@ from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import GRAMMAR_STAGE
 from wenyan.jobs.context import JobContext, JobOptions
-from wenyan.jobs.segment_runner import Prepared, SegmentReviewJobSpec, run_segment_job
+from wenyan.jobs.segment_runner import content_json, Prepared, SegmentReviewJobSpec, run_segment_job
 from wenyan_models.artifacts.segment import (
     GlossesArtifact,
     GrammarNotesArtifact,
@@ -38,13 +38,11 @@ def _prepare_grammar_review(
     glosses_ref = SegmentRef(SegmentArtifactKind.GLOSSES, document_id, segment_id_value)
     if ctx.artifacts.exists(glosses_ref):
         glosses = ctx.artifacts.read(glosses_ref, GlossesArtifact)
-        glosses_json = glosses.model_dump_json(by_alias=True)
+        glosses_json = content_json(glosses)
     context = {
-        "segment_id": str(segment_id_value),
-        "review_input_hash": str(input_hash),
         "segment_text": segment_input.segment_text,
-        "tokenization_json": tokenization.model_dump_json(by_alias=True),
-        "grammar_notes_json": grammar_notes.model_dump_json(by_alias=True),
+        "tokenization_json": content_json(tokenization),
+        "grammar_notes_json": content_json(grammar_notes),
         "glosses_json": glosses_json,
         "local_context_json": segment_input.local_context.model_dump_json(by_alias=True),
     }

@@ -11,7 +11,7 @@ from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import GLOSS_STAGE
 from wenyan.jobs.context import JobContext, JobOptions
-from wenyan.jobs.segment_runner import Prepared, SegmentReviewJobSpec, run_segment_job
+from wenyan.jobs.segment_runner import content_json, Prepared, SegmentReviewJobSpec, run_segment_job
 from wenyan_models.artifacts.segment import GlossesArtifact, SegmentInput, SegmentReview, TokenizationArtifact
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
@@ -40,11 +40,9 @@ def _prepare_gloss_review(
     all_candidates = load_candidate_glosses(ctx.artifacts, document_id, segment_id_value)
     prompt_candidates = filter_candidates_by_token_surfaces(all_candidates, tokenization)
     context = {
-        "segment_id": str(segment_id_value),
-        "review_input_hash": str(input_hash),
         "segment_text": segment_input.segment_text,
-        "tokenization_json": tokenization.model_dump_json(by_alias=True),
-        "glosses_json": glosses.model_dump_json(by_alias=True),
+        "tokenization_json": content_json(tokenization),
+        "glosses_json": content_json(glosses),
         "candidate_glosses_json": json.dumps(
             [entry.model_dump(by_alias=True) for entry in prompt_candidates],
             ensure_ascii=False,

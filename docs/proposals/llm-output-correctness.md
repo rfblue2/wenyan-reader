@@ -63,6 +63,6 @@ Today `AnthropicLLMClient` re-sends the identical prompt on `LLMParseError`; wit
 | 1 | Gloss wire model + assembler; code mints ids | implemented |
 | 2 | Forced tool use in both clients; remove JSON-extraction on enforced paths | implemented |
 | 3 | Bounded feedback-retry loop; stop blind parse retries | proposed |
-| 4 | Wire models for remaining LLM jobs; strip echo fields from prompts | proposed |
+| 4 | Wire models for remaining LLM jobs; strip echo fields from prompts | segment jobs implemented; paragraph jobs proposed |
 
 Risks: Anthropic schema size limits (slim wire models); MiniMax tool strictness is weaker (keep Layer 3 validators); on-disk artifact shapes are unchanged, so existing preprocess artifacts stay valid.

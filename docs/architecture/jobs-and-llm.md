@@ -62,7 +62,7 @@ Request: raw httpx, `max_tokens: 8192`, timeout 120 s (connect 30 s), no tempera
 
 Forced tool use, one path for both providers: the request carries one `submit` tool whose `input_schema` is the response model's JSON Schema, with `tool_choice` forcing it. `parse_tool_input` validates the tool input with Pydantic (`extra="forbid"`); a missing call or invalid input raises `LLMParseError`.
 
-A job's response model can differ from its artifact: `tokenize-segment` gets `TokenizationResponse` (surfaces in order) and code computes offsets, mints token ids, and drops punctuation; `gloss-segment` gets `GlossResponse` (per token, `reuseGlossId` or an inline `newGloss`) and code mints gloss ids and builds `GlossesArtifact`, rejecting missing/duplicate token decisions and unknown reuse ids. Other jobs still use the artifact model and echo metadata that the runner overwrites ([LLM output correctness proposal](../proposals/llm-output-correctness.md)).
+A job's response model can differ from its artifact: `tokenize-segment` gets `TokenizationResponse` (surfaces in order) and code computes offsets, mints token ids, and drops punctuation; `gloss-segment` gets `GlossResponse` (per token, `reuseGlossId` or an inline `newGloss`) and code mints gloss ids and builds `GlossesArtifact`, rejecting missing/duplicate token decisions and unknown reuse ids. Grammar gets `GrammarNotesResponse` and every review gets `ReviewVerdict` (`status`, `findings`). Prompts show upstream artifacts without stamped metadata (`segmentId`, `model`, `inputHash`, `attempts`); the runner stamps those. Only the paragraph-level jobs still echo metadata ([LLM output correctness proposal](../proposals/llm-output-correctness.md)).
 
 ### Agent provider
 

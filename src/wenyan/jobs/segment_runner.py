@@ -13,7 +13,14 @@ from wenyan.core.ports.artifact_ref import (
 from wenyan.core.run.segment_pipeline import SegmentStage
 from wenyan.jobs.context import JobContext, JobOptions, complete_or_pending
 from wenyan_models.artifacts.paragraph import ParagraphDraft
-from wenyan_models.artifacts.segment import SegmentArtifact, SegmentReview, TokenizationArtifact
+from wenyan_models.artifacts.segment import (
+    SEGMENT_METADATA_FIELDS,
+    ReviewVerdict,
+    SegmentArtifact,
+    SegmentReview,
+    TokenizationArtifact,
+    unstamped,
+)
 from wenyan_models.domain.enums import ReviewStatus
 from wenyan_models.domain.ids import ContentHash, DocumentId, SegmentId, segment_id
 from wenyan_models.domain.results import AWAITING_AGENT, JobFailure, JobOutcome, Promoted, Skipped
@@ -118,9 +125,17 @@ class SegmentReviewJobSpec:
             if ctx.artifacts.read(ref, self.stage.review_model).status == ReviewStatus.REJECTED:
                 return JobFailure(code="review-rejected", message=self.reject_message)
             return Skipped(reason=self.skip_reason)
-        review = _complete(ctx, self.prompt_name, self.stage.review_model, prepared, segment_id_value)
-        if isinstance(review, JobFailure):
-            return review
+        verdict = complete_or_pending(ctx, ctx.prompts.build_prompt(self.prompt_name, prepared.context), ReviewVerdict)
+        if isinstance(verdict, JobFailure):
+            return verdict
+        review = _stamp(
+            ctx,
+            self.stage.review_model.model_validate(
+                unstamped(segment_id_value) | verdict.model_dump(by_alias=True),
+            ),
+            prepared,
+            segment_id_value,
+        )
         if options.dry_run:
             return Promoted(artifact=review)
         ctx.artifacts.write(ref, review, dry_run=False)
@@ -211,19 +226,6 @@ def _is_current[T: SegmentArtifact](
     return ctx.artifacts.read(ref, model).input_hash == input_hash
 
 
-def _complete[T: SegmentArtifact](
-    ctx: JobContext,
-    prompt_name: str,
-    model: type[T],
-    prepared: Prepared,
-    segment_id_value: SegmentId,
-) -> T | JobFailure:
-    response = complete_or_pending(ctx, ctx.prompts.build_prompt(prompt_name, prepared.context), model)
-    if isinstance(response, JobFailure):
-        return response
-    return _stamp(ctx, response, prepared, segment_id_value)
-
-
 def _stamp[T: SegmentArtifact](ctx: JobContext, artifact: T, prepared: Prepared, segment_id_value: SegmentId) -> T:
     return stamp_segment_metadata(
         artifact,
@@ -248,3 +250,8 @@ def stamp_segment_metadata[T: SegmentArtifact](
             "attempts": 1,
         },
     )
+
+
+def content_json(artifact: SegmentArtifact) -> str:
+    """Artifact JSON for a prompt, without the stamped metadata the model must not echo."""
+    return artifact.model_dump_json(by_alias=True, exclude=set(SEGMENT_METADATA_FIELDS))

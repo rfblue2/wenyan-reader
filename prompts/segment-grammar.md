@@ -14,7 +14,6 @@ Draft grammar notes for the reviewed tokenization below.
 
 Submit one result with the `submit` tool, matching its schema.
 
-- Set `segmentId` and `inputHash` from SEGMENT_ID and INPUT_HASH below.
 - List drafted notes in `grammarNotes`.
 
 Segment text:
@@ -26,5 +25,3 @@ Tokenization:
 Local context:
 {{local_context_json}}
 
-SEGMENT_ID: {{segment_id}}
-INPUT_HASH: {{input_hash}}
