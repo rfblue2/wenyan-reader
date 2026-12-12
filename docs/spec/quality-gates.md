@@ -13,7 +13,7 @@ Two kinds of gate:
 |---|---|---|---|
 | Paragraph spans | `split-paragraphs` | Spans (after sorting) are contiguous, non-overlapping, and cover the chapter. Failure writes nothing. | `paragraph-proposal.validation.json` |
 | Segment reconstruction | `split-segments` | Segments are non-empty and concatenate to the paragraph text (edge whitespace ignored). Failure writes only a failed `validation.json`. | `paragraphs/<id>/validation.json` |
-| Token offsets | `tokenize-segment` | After dropping punctuation tokens: `surface == text[start:end]`, tokens in order and non-overlapping, every non-punctuation character covered. Failure writes nothing. `text` is set from the segment input. | — |
+| Token offsets | `tokenize-segment` | The model returns surfaces only; code places each one in order after the previous token (a surface not found fails). Then: `surface == text[start:end]`, tokens in order and non-overlapping, every non-punctuation character covered. Failure writes nothing. `text` is set from the segment input. | — |
 | Gloss and grammar prerequisites | `gloss-segment`, `annotate-segment-grammar` | Tokenization review is approved, else `blocked-upstream`. | — |
 | Draft cleanup | after each LLM draft | Drop punctuation tokens; rewrite candidate gloss hits to `reuse-existing` and merge duplicate new glosses; drop grammar notes with bad anchors, empty bodies, or duplicate ids. | — |
 | Paragraph assembly | `assemble-paragraph` | See [Reader Package — Validation](reader-package.md#validation). | `jobs/assembly/<id>/validation.json` |

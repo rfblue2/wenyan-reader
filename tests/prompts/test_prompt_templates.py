@@ -18,7 +18,7 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ),
     (
         "segment-tokenization",
-        ("segment_text", "segment_id", "input_hash"),
+        ("segment_text",),
     ),
     (
         "segment-tokenization-review",

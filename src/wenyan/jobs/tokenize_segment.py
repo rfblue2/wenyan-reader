@@ -1,11 +1,13 @@
+import uuid
+
 from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import TOKENIZATION_STAGE
 from wenyan.core.spans import validate_tokens
 from wenyan.jobs.context import JobContext, JobOptions
 from wenyan.jobs.segment_runner import Prepared, SegmentAnnotateJobSpec, run_segment_job
-from wenyan_models.artifacts.segment import SegmentInput, TokenizationArtifact
-from wenyan_models.text.tokenization import drop_punctuation_tokens
+from wenyan_models.artifacts.segment import SegmentInput, TokenItem, TokenizationArtifact, TokenizationResponse
+from wenyan_models.text.tokenization import is_punctuation_only
 from wenyan_models.domain.enums import ValidationStatus
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
@@ -31,29 +33,58 @@ def _prepare_tokenize(
 
 
 def _post_process_tokenize(
-    artifact: TokenizationArtifact,
+    response: TokenizationResponse,
     ctx: JobContext,
     document_id: DocumentId,
     segment_id_value: SegmentId,
 ) -> TokenizationArtifact | JobFailure:
-    segment_input = ctx.artifacts.read(
+    text = ctx.artifacts.read(
         SegmentRef(SegmentArtifactKind.INPUT, document_id, segment_id_value),
         SegmentInput,
-    )
-    tokens = drop_punctuation_tokens(artifact.tokens)
-    validation = validate_tokens(segment_input.segment_text, tokens)
+    ).segment_text
+    tokens = place_surfaces(text, response.surfaces)
+    if isinstance(tokens, str):
+        return JobFailure(code="validation-failed", message=tokens)
+    validation = validate_tokens(text, tokens)
     if validation.status == ValidationStatus.FAILED:
         return JobFailure(
             code="validation-failed",
             message="; ".join(check.message for check in validation.checks),
         )
-    return artifact.model_copy(update={"text": segment_input.segment_text, "tokens": tokens})
+    return TokenizationArtifact.model_validate(
+        {
+            "segmentId": segment_id_value,
+            "model": "pending",
+            "inputHash": "sha256:pending",
+            "attempts": 1,
+            "text": text,
+            "tokens": tokens,
+        },
+    )
+
+
+def place_surfaces(text: str, surfaces: tuple[str, ...]) -> tuple[TokenItem, ...] | str:
+    """Find each surface in order from the previous token's end; punctuation-only surfaces are dropped.
+
+    Returns the tokens with fresh ids, or an error message naming the first surface not found.
+    """
+    tokens: list[TokenItem] = []
+    cursor = 0
+    for surface in surfaces:
+        if not surface or is_punctuation_only(surface):
+            continue
+        start = text.find(surface, cursor)
+        if start == -1:
+            return f"surface {surface!r} not found in text after offset {cursor}"
+        cursor = start + len(surface)
+        tokens.append(TokenItem(id=str(uuid.uuid4()), surface=surface, start=start, end=cursor))
+    return tuple(tokens)
 
 
 _TOKENIZE_SPEC = SegmentAnnotateJobSpec(
     stage=TOKENIZATION_STAGE,
     prompt_name="segment-tokenization",
-    response_model=TokenizationArtifact,
+    response_model=TokenizationResponse,
     output_model=TokenizationArtifact,
     prepare=_prepare_tokenize,
     post_process=_post_process_tokenize,

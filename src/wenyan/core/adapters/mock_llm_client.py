@@ -7,13 +7,12 @@ from pydantic import BaseModel, TypeAdapter
 
 from wenyan.core.ports.llm_client import LLMClient, LLMParseError, StructuredPrompt
 from wenyan_models.artifacts.paragraph import ParagraphDraft, ParagraphDraftSegment
-from wenyan_models.artifacts.segment import TokenizationArtifact
 from wenyan_models.artifacts.structure import ParagraphProposal, ParagraphProposalItem
 from wenyan_models.domain.ids import (
     paragraph_id,
     segment_id,
 )
-from wenyan_models.text.tokenization import drop_punctuation_tokens
+from wenyan_models.text.tokenization import is_punctuation_only
 
 
 class MockLLMClient(LLMClient):
@@ -86,20 +85,12 @@ class MockLLMClient(LLMClient):
     ) -> T:
         fixture_path = self._fixture_dir / fixture_name
         payload = json.loads(fixture_path.read_text(encoding="utf-8"))
-        payload["segmentId"] = prompt.context_value("segment_id")
         text = prompt.context_value("segment_text")
-        if payload["text"] != text:
-            payload["tokens"] = [
-                {"id": f"t{index:02d}", "surface": character, "start": index, "end": index + 1}
-                for index, character in enumerate(text)
-            ]
-        payload["text"] = text
-        artifact = TypeAdapter(model).validate_python(payload)
-        if isinstance(artifact, TokenizationArtifact):
-            return artifact.model_copy(
-                update={"tokens": drop_punctuation_tokens(artifact.tokens)},
-            )
-        return artifact
+        if payload["text"] == text:
+            surfaces = [token["surface"] for token in payload["tokens"]]
+        else:
+            surfaces = [character for character in text if not is_punctuation_only(character)]
+        return TypeAdapter(model).validate_python({"surfaces": surfaces})
 
     def _tokenization_review[T: BaseModel](
         self,

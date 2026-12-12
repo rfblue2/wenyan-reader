@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 
 from wenyan.bootstrap import build_job_context
@@ -128,5 +129,15 @@ def test_agent_provider_waits_for_response_files(tmp_workspace: Path) -> None:
     [request] = pending_requests(root)
     mock = run_tokenize_segment(ctx, doc_id, target, JobOptions(dry_run=True))
     assert isinstance(mock, Promoted)
-    Path(str(request["responsePath"])).write_text(mock.artifact.model_dump_json(by_alias=True), encoding="utf-8")
+    surfaces = [token.surface for token in mock.artifact.tokens]
+    Path(str(request["responsePath"])).write_text(json.dumps({"surfaces": surfaces}), encoding="utf-8")
     assert isinstance(run_tokenize_segment(agent_ctx, doc_id, target, JobOptions()), Promoted)
+
+
+def test_place_surfaces_computes_offsets_and_skips_punctuation() -> None:
+    from wenyan.jobs.tokenize_segment import place_surfaces
+
+    tokens = place_surfaces("兵者，詭道也。", ("兵者", "，", "詭", "道", "也"))
+    assert not isinstance(tokens, str)
+    assert [(t.surface, t.start, t.end) for t in tokens] == [("兵者", 0, 2), ("詭", 3, 4), ("道", 4, 5), ("也", 5, 6)]
+    assert isinstance(place_surfaces("兵者", ("者", "兵")), str)

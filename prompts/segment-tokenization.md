@@ -6,8 +6,7 @@ Tokenize the segment text below for a Classical Chinese reader.
 
 - Tokens identify **glossable** text only. Do not create tokens for punctuation or whitespace.
 - Punctuation (for example `，。、；：？！` and quotation marks) stays in `text` and appears between tokens in the reader; it is never glossed.
-- Tokens must be ordered, non-overlapping, and each `surface` must equal `text[start:end]`.
-- Offsets are 0-based character positions relative to the segment text; `end` is exclusive.
+- List tokens in reading order. Each surface must be copied exactly from the text; together they cover every non-punctuation character once.
 
 ### Prefer single characters
 
@@ -30,12 +29,8 @@ For `孫子曰：兵者，國之大事，死生之地，存亡之道，不可不
 
 Submit one result with the `submit` tool, matching its schema.
 
-- Set `segmentId` and `inputHash` from SEGMENT_ID and INPUT_HASH below.
-- Set `text` to the segment text exactly as given below.
-- Each token needs a unique string `id`, `surface`, `start`, and `end`.
+- `surfaces`: the token surfaces in reading order, nothing else. Offsets and ids are computed by code.
 
 Segment text:
 {{segment_text}}
 
-SEGMENT_ID: {{segment_id}}
-INPUT_HASH: {{input_hash}}

@@ -55,7 +55,7 @@ Repeat until every target segment is complete or blocked:
 
 ### Subagent prompt (requests)
 
-> Read the request file `<requestPath>`. It has `system` (rules), `prompt` (the task), `schema` (JSON Schema of the answer), `responsePath`, and maybe `previousError` (why the last answer was rejected; fix that). Do the task as an expert in Classical Chinese. Write exactly one JSON object that validates against `schema` to `responsePath`, using the schema's camelCase property names, and nothing else to that file. For reviews, judge strictly and independently; approve only if the checklist in the prompt is fully met. Reply with one line saying what you wrote.
+> Read the request file `<requestPath>`. It has `system` (rules), `prompt` (the task), `schema` (JSON Schema of the answer), `responsePath`, and maybe `previousError` (why the last answer was rejected; fix that). Do the task as an expert in Classical Chinese. Write exactly one JSON object that validates against `schema` to `responsePath`, using the schema's camelCase property names, and nothing else to that file. For reviews, judge strictly and independently; approve only if the checklist in the prompt is fully met. Do not run wenyan CLI commands or edit any other file. Reply with one line saying what you wrote.
 
 Do not tell review subagents what a draft subagent "intended"; each review is a fresh judgment.
 

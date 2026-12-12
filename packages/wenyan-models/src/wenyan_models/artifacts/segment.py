@@ -93,6 +93,14 @@ class TokenizationArtifact(SegmentArtifact):
     tokens: tuple[TokenItem, ...]
 
 
+class TokenizationResponse(BaseModel):
+    """LLM response for `tokenize-segment`: token surfaces in reading order; code computes offsets and ids."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    surfaces: tuple[str, ...]
+
+
 class GlossEntry(BaseModel):
     model_config = DEFAULT_ARTIFACT_CONFIG
 
