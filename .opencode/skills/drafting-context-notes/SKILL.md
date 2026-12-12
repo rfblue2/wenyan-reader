@@ -129,6 +129,10 @@ shasum -a 256 preprocess/documents/<documentId>/jobs/segments/<segmentId>/tokeni
 uv run wenyan preprocess validate-artifacts <slug>
 ```
 
+## Revising after a rejection
+
+When `context-review.json` is rejected: fix every finding in `context-notes.json` (re-verify quotes against the cited page), then delete `context-review.json`. Context staleness is not tracked, so a leftover review would still apply to the revised notes.
+
 ## Does not write
 
 `context-review.json` — use [reviewing-context-notes](../reviewing-context-notes/SKILL.md).

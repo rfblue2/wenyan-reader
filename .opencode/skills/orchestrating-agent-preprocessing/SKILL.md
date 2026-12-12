@@ -64,6 +64,7 @@ Do not tell review subagents what a draft subagent "intended"; each review is a 
 | Message | Action |
 |---|---|
 | Context stage not implemented (`run` stops at `annotate-segment-context`) | Dispatch one subagent: "Follow `.opencode/skills/drafting-context-notes/SKILL.md` for `<slug>` segment `<segment-id>`." When it finishes, dispatch a **different** subagent: "Follow `.opencode/skills/reviewing-context-notes/SKILL.md` for …". Then rerun `run --paragraph`. |
+| Context review rejected (`run` stops at `review-segment-context` with a rejected `context-review.json`) | Dispatch a subagent to revise per the drafting skill's "Revising after a rejection" (fixes findings, deletes the review), then a fresh reviewer. |
 | `review-rejected` | Read the `*-review.json` findings. Drop the cached draft answer, `agent-requests --forget <segment-id> --template <draft template>` (e.g. `segment-tokenization`), then rerun the draft with `--force` (e.g. `tokenize-segment --segment <id> --force`) and add the findings to that subagent's prompt. Then continue the loop. After two rejections of the same component, stop and report it to the user. |
 | `validation-failed` | The answer broke a deterministic check (bad offsets, gloss coverage). `--forget` it as above, rerun the command, and give the subagent the message. |
 | `blocked-upstream` | Fix the upstream component first. |
