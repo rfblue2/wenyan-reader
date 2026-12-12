@@ -7,7 +7,7 @@ The content is made ahead of time. A preprocessing CLI, with LLM and agent help,
 | Part | State |
 |---|---|
 | Preprocessing CLI (`wenyan preprocess`) | Works end to end: ingest → paragraphs → segments → tokens/glosses/grammar → assembly → package. Context notes are written with agent skills. |
-| Reader web app | First version: `web/index.html`. Run `python3 -m http.server` from the repo root and open http://localhost:8000/web/. |
+| Reader web app | First version: `web/index.html`. Run `uv run wenyan serve` from the repo root and open http://localhost:8000/web/; each document has a live preprocessing status page. |
 
 Example document: [孫子兵法](sources/documents/sunzi-bingfa/) (`sunzi-bingfa`), partially processed in `preprocess/` and `content/`.
 

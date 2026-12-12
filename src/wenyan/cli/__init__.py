@@ -11,3 +11,4 @@ preprocess_app = typer.Typer(
 app.add_typer(preprocess_app, name="preprocess")
 
 from wenyan.cli import preprocess as _preprocess  # noqa: E402, F401
+from wenyan.cli import serve as _serve  # noqa: E402, F401

@@ -49,6 +49,25 @@ main{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;
 .lib a{display:block;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font:500 26px/1.3 var(--han)}
 .lib a:hover{color:var(--seal)}
 .lib p{color:var(--mute)}
+.lib .row{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
+.lib .row a{border:0}.lib .row a:first-child{flex:1}
+.lib .row .st{font:600 14px/1 var(--ui);color:var(--mute)}
+.stat{width:min(100%,48em)}
+.stat nav{font-size:14px;color:var(--mute);margin-bottom:8px}.stat nav a{color:inherit}
+.stat h1{font:700 clamp(26px,4vw,36px)/1.2 var(--han);margin:0 0 6px}
+.stat .sum{color:var(--mute);margin:0 0 20px}
+.stat table{width:100%;border-collapse:collapse}
+.stat td,.stat th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.stat th{font:600 13px/1 var(--ui);color:var(--mute)}
+.stat td.han{font:500 20px/1.4 var(--han)}
+.stat td a{color:inherit}.stat td a:hover{color:var(--seal)}
+.stat .seg{font:500 clamp(24px,4vw,34px)/1.8 var(--han);margin:0 0 20px}
+.stat ul{margin:4px 0 0;padding-left:18px;font-size:14px}
+.pill{display:inline-block;font:600 12px/1 var(--ui);padding:5px 8px;border-radius:99px;background:var(--card);color:var(--mute);white-space:nowrap}
+.pill.complete{color:light-dark(#1d7a3a,#5fd38a)}.pill.in-progress{color:light-dark(#9a6200,#f0b547)}
+.pill.blocked,.pill.failed{color:var(--seal)}.pill.stale{color:light-dark(#7a3db8,#c197ff)}
+.bar{display:inline-block;width:6em;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink)}
 @media(max-width:600px){footer .pos{order:-1;width:100%;text-align:center}.w{grid-template-columns:4em minmax(0,1fr)}.w span{grid-column:2}}
 @media(prefers-reduced-motion:reduce){.tok{transition:none}}
 </style>
@@ -77,7 +96,7 @@ async function library() {
   $('bar').hidden = true; $('chap').hidden = true;
   const lib = await json(base + 'index.json');
   $('main').innerHTML = `<div class="lib"><h1>文言 Reader</h1>${lib.documents.map(d =>
-    `<a href="#r-${esc(d.id)}">${esc(d.title)}</a>`).join('') || '<p>No packaged documents yet.</p>'}</div>`;
+    `<div class="row"><a href="#r-${esc(d.id)}">${esc(d.title)}</a><a class="st" href="#s-${esc(d.id)}">Status</a></div>`).join('') || '<p>No packaged documents yet.</p>'}</div>`;
 }
 
 async function openDoc(id) {
@@ -167,8 +186,50 @@ function step(d) {
   if (S.pi + d >= 0 && S.pi + d < S.paras.length) return show(S.pi + d, d > 0 ? 0 : -1);
 }
 
+const pill = st => `<span class="pill ${esc(st)}">${esc(st)}</span>`;
+const bar = (n, d) => `<span class="bar"><i style="width:${d ? 100 * n / d : 0}%"></i></span>${n}/${d}`;
+const sum = c => ['complete', 'inProgress', 'blocked', 'failed', 'pending'].filter(k => c[k]).map(k => `${c[k]} ${k.replace('inProgress', 'in progress')}`).join(' · ');
+
+async function statusPage(ids) {
+  $('bar').hidden = true; $('chap').hidden = true;
+  const [doc, ch, para, seg] = ids;
+  const api = (q = {}) => fetch(`/api/status/${doc}?${new URLSearchParams(q)}`).then(async r => {
+    const body = await r.json().catch(() => { throw new Error('status needs the dev server: uv run wenyan serve'); });
+    if (!r.ok) throw new Error(body.error);
+    return body;
+  });
+  const q = Object.fromEntries([['chapter', ch], ['paragraph', para], ['segment', seg]].filter(([, v]) => v));
+  const [d, p] = await Promise.all([api(), ch ? api(q) : null]);
+  const link = (n, text) => `<a href="#s-${ids.slice(0, n).join('-')}">${text}</a>`;
+  const chTitle = ch && d.chapters.find(c => c.chapterId === ch)?.title;
+  const crumbs = [link(1, esc(d.title)), ch && link(2, esc(chTitle)), para && link(3, `¶${esc(p.handles.paragraph)}`)].filter(Boolean).slice(0, ids.length - 1);
+  let title, body;
+  if (!ch) {
+    title = esc(d.title);
+    body = `<p class="sum">${d.counts.chapters} chapters · ${sum(d.counts)}</p><table><tr><th>#</th><th>Chapter</th><th>Status</th><th>Paragraphs</th></tr>${d.chapters.map((c, i) =>
+      `<tr><td>${i + 1}</td><td class="han"><a href="#s-${doc}-${c.chapterId}">${esc(c.title)}</a></td><td>${pill(c.status)}</td><td>${bar(c.progress.paragraphsComplete, c.progress.paragraphsTotal)}</td></tr>`).join('')}</table>`;
+  } else if (!para) {
+    title = esc(chTitle);
+    body = `<p class="sum">${p.counts.paragraphs ?? 0} paragraphs · ${sum(p.counts)}</p><table><tr><th>¶</th><th>Status</th><th>Segments</th></tr>${p.paragraphs.map(x =>
+      `<tr><td><a href="#s-${doc}-${ch}-${x.paragraphId}">¶${x.ordinal}</a></td><td>${pill(x.status)}</td><td>${bar(x.progress.segmentsComplete, x.progress.segmentsTotal)}</td></tr>`).join('')}</table>`;
+  } else if (!seg) {
+    title = `${esc(chTitle)} ¶${esc(p.handles.paragraph)}`;
+    const a = p.assembly;
+    body = `<p class="sum">Structure ${pill(p.structure.status)}${a ? ` · Assembly ${pill(a.status)}` : ''}${p.counts.segments ? ' · ' + sum(p.counts) : ''}</p><table><tr><th>#</th><th>Text</th><th>Status</th><th>Components</th></tr>${p.segments.map(x =>
+      `<tr><td>${x.ordinal}</td><td class="han"><a href="#s-${doc}-${ch}-${para}-${x.segmentId}">${esc(x.textPreview)}</a></td><td>${pill(x.status)}${x.blockedComponent ? `<br><small>${esc(x.blockedComponent)}</small>` : ''}</td><td>${bar(x.progress.componentsComplete, x.progress.componentsTotal)}</td></tr>`).join('')}</table>`;
+  } else {
+    title = `${esc(chTitle)} ¶${esc(p.handles.paragraph)} · segment ${esc(p.handles.segment)}`;
+    body = `<p class="seg" lang="zh-Hant">${esc(p.text)}</p><table><tr><th>Component</th><th>Status</th><th>Detail</th></tr>${p.components.map(c =>
+      `<tr><td>${esc(c.kind)}</td><td>${pill(c.status)}</td><td>${c.blockedReason ? esc(c.blockedReason) : ''}${c.requiredFixes.length ? `<ul>${c.requiredFixes.map(f => `<li>${f.surface ? `<b lang="zh-Hant">${esc(f.surface)}</b> ` : ''}${esc(f.message || f.problem || f.finding || f.reason || f.detail || '')}</li>`).join('')}</ul>` : ''}</td></tr>`).join('')}</table>`;
+  }
+  $('main').innerHTML = `<div class="stat"><nav>${['<a href="#">Library</a>', ...crumbs].join(' › ')}</nav><h1>${title}</h1>${body}</div>`;
+  document.title = `Status · ${d.title}`;
+}
+
 async function route() {
   try {
+    const st = location.hash.match(/^#s-((?:[0-9a-f-]{36}-?){1,4})$/i);
+    if (st) return await statusPage(st[1].match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/gi));
     const m = location.hash.match(/^#r-([0-9a-f-]{36})(?:-([0-9a-f-]{36})-(\d+))?$/i);
     if (!m) return library();
     await openDoc(m[1]);

@@ -14,8 +14,8 @@ from wenyan.cli.scope_options import (
     RequiredParagraphOption,
     SegmentOption,
 )
-from wenyan.cli.status_output import StatusDisplayContext, StatusDisplayPayload, render_status
-from wenyan.cli.status_scope import build_display_context, resolve_status_scope
+from wenyan.cli.status_output import render_status
+from wenyan.cli.status_scope import build_status_payload, resolve_status_scope
 from wenyan.cli.unit_refs import (
     chapter_id_from_ref,
     emit_job_outcome,
@@ -27,8 +27,6 @@ from wenyan.cli.unit_refs import (
     segment_or_paragraph_batch_target,
 )
 from wenyan.core.adapters.filesystem_graph_validator import FilesystemGraphValidator
-from wenyan.core.adapters.filesystem_status_reader import FilesystemStatusReader
-from wenyan.core.show.segment_view import build_segment_show_view
 from wenyan.jobs.assemble_paragraph import run_assemble_paragraph
 from wenyan.jobs.package_document import run_package_document
 from wenyan.jobs.annotate_segment_context import run_annotate_segment_context
@@ -391,46 +389,14 @@ def status_cmd(
 ) -> None:
     """Report preprocessing progress; segment scope includes source text and artifacts."""
     ctx, doc_id, document_ref = resolve_document_context_with_ref(document)
-    reader = FilesystemStatusReader(ctx.artifacts)
-    payload: StatusDisplayPayload
     try:
-        scope = resolve_status_scope(
+        payload, display = build_status_payload(
             ctx.artifacts,
             doc_id,
             document_ref,
             chapter=chapter,
             paragraph=paragraph,
             segment=segment,
-        )
-        chapter_handle, paragraph_handle, segment_handle = build_display_context(
-            ctx.artifacts,
-            doc_id,
-            scope,
-        )
-        match scope.level:
-            case "segment":
-                assert scope.segment_id is not None
-                payload = build_segment_show_view(
-                    ctx.artifacts,
-                    document_id=doc_id,
-                    document_ref=document_ref,
-                    segment_id=scope.segment_id,
-                    chapter_handle=chapter_handle,
-                    paragraph_handle=paragraph_handle,
-                    segment_handle=segment_handle,
-                )
-            case "paragraph":
-                assert scope.paragraph_id is not None
-                payload = reader.paragraph_status(doc_id, scope.paragraph_id)
-            case "chapter":
-                assert scope.chapter_id is not None
-                payload = reader.chapter_status(doc_id, scope.chapter_id)
-            case "document":
-                payload = reader.document_status(doc_id)
-        display = StatusDisplayContext(
-            chapter_handle=chapter_handle,
-            paragraph_handle=paragraph_handle,
-            segment_handle=segment_handle,
         )
     except ValueError as exc:
         typer.echo(str(exc), err=True)

@@ -12,7 +12,10 @@ from wenyan.core.ports.artifact_ref import (
     ParagraphArtifactKind,
     ParagraphRef,
 )
+from wenyan.cli.status_output import StatusDisplayContext, StatusDisplayPayload
+from wenyan.core.adapters.filesystem_status_reader import FilesystemStatusReader
 from wenyan.core.ports.artifact_store import ArtifactStore
+from wenyan.core.show.segment_view import build_segment_show_view
 from wenyan.core.status.derivation import find_paragraph_chapter, find_segment_location
 from wenyan_models.artifacts.paragraph import ParagraphDraft
 from wenyan_models.artifacts.structure import ChapterProposal, ParagraphProposal
@@ -92,6 +95,55 @@ def resolve_status_scope(
             segment_handle=segment_handle,
         )
     return scope
+
+
+def build_status_payload(
+    artifacts: ArtifactStore,
+    document_id: DocumentId,
+    document_ref: str,
+    *,
+    chapter: str | None,
+    paragraph: str | None,
+    segment: str | None,
+) -> tuple[StatusDisplayPayload, StatusDisplayContext]:
+    """Resolve refs and derive the status payload for `status` and `serve`. Raises ValueError on bad refs."""
+    scope = resolve_status_scope(
+        artifacts,
+        document_id,
+        document_ref,
+        chapter=chapter,
+        paragraph=paragraph,
+        segment=segment,
+    )
+    chapter_handle, paragraph_handle, segment_handle = build_display_context(artifacts, document_id, scope)
+    reader = FilesystemStatusReader(artifacts)
+    payload: StatusDisplayPayload
+    match scope.level:
+        case "segment":
+            assert scope.segment_id is not None
+            payload = build_segment_show_view(
+                artifacts,
+                document_id=document_id,
+                document_ref=document_ref,
+                segment_id=scope.segment_id,
+                chapter_handle=chapter_handle,
+                paragraph_handle=paragraph_handle,
+                segment_handle=segment_handle,
+            )
+        case "paragraph":
+            assert scope.paragraph_id is not None
+            payload = reader.paragraph_status(document_id, scope.paragraph_id)
+        case "chapter":
+            assert scope.chapter_id is not None
+            payload = reader.chapter_status(document_id, scope.chapter_id)
+        case "document":
+            payload = reader.document_status(document_id)
+    display = StatusDisplayContext(
+        chapter_handle=chapter_handle,
+        paragraph_handle=paragraph_handle,
+        segment_handle=segment_handle,
+    )
+    return payload, display
 
 
 def build_display_context(
@@ -240,7 +292,9 @@ def _resolve_segment_ref(
     paragraph_id: ParagraphId | None,
 ) -> tuple[SegmentId, str]:
     if _is_uuid(ref):
-        return segment_id(ref), ref
+        if paragraph_id is None:
+            return segment_id(ref), ref
+        return segment_id(ref), segment_handle_for_id(artifacts, document_id, paragraph_id, segment_id(ref))
     segment_number = _parse_ordinal(ref)
     if segment_number is None:
         raise ValueError(f"segment {ref!r} must be a UUID or a number when --paragraph is set")
