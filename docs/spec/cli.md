@@ -103,7 +103,7 @@ Order within a segment: tokenize → review tokenization → gloss and grammar (
 
 ### `assemble-paragraph`
 
-Requires `draft.json` and all eight components complete for every segment. Compiles the reader paragraph shape, validates it, and writes `package.json` + `validation.json`. On failure writes only a failed `validation.json`. Not run by `run`.
+Requires `draft.json` and all eight components complete for every segment. Compiles the reader paragraph shape, validates it, and writes `package.json` + `validation.json`. On failure writes only a failed `validation.json`. Also run by `run --paragraph`.
 
 ### `package-document`
 
@@ -114,10 +114,11 @@ Promotes every paragraph whose assembly validation passed and is current to `con
 | Form | Behavior |
 |---|---|
 | `run <doc>` / `--next-segment` | Pick the first incomplete segment (running `split-segments` first if the next paragraph has no draft) and run its eight components in order. A component waiting on the `agent` provider does not stop the run: its review is skipped and later components still run; the run then exits 3. |
+| `run <doc> --paragraph <ref>` | Run `split-segments` if the paragraph has no draft, then every segment's pending components; segments do not stop each other. Assembles the paragraph once every segment is complete. Exits 3 if any segment waits on the `agent` provider; messages are `<segment-id>: <message>` lines. |
 | `--segment <ref>` | Same, for one segment. |
 | `--next-paragraph` | Run `split-segments` for the first paragraph without a draft. |
 
-Stops at the first failure. Because context jobs are stubs, a segment without hand-written context artifacts always stops at `annotate-segment-context`. Never runs `split-paragraphs`, `assemble-paragraph`, or `package-document`.
+Stops at the first failure. Because context jobs are stubs, a segment without hand-written context artifacts always stops at `annotate-segment-context`. Never runs `split-paragraphs` or `package-document`; only `--paragraph` assembles.
 
 ### `status`
 

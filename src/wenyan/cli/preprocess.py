@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, NoReturn
 
 import typer
 
@@ -36,7 +36,7 @@ from wenyan.jobs.annotate_segment_grammar import run_annotate_segment_grammar
 from wenyan.jobs.context import JobOptions
 from wenyan.jobs.ingest_document import run_ingest_document
 from wenyan.jobs.prune_orphan_segments import run_prune_orphan_segments
-from wenyan.jobs.run_preprocess import run_preprocess
+from wenyan.jobs.run_preprocess import RunPlan, run_paragraph, run_preprocess
 from wenyan.jobs.gloss_segment import run_gloss_segment
 from wenyan.jobs.review_segment_context import run_review_segment_context
 from wenyan.jobs.review_segment_gloss import run_review_segment_gloss
@@ -46,7 +46,7 @@ from wenyan.jobs.segment_runner import SegmentJob
 from wenyan.jobs.split_paragraphs import run_split_paragraphs
 from wenyan.jobs.split_segments import run_split_segments
 from wenyan.jobs.tokenize_segment import run_tokenize_segment
-from wenyan_models.domain.results import JobFailure, Promoted, Skipped, outcome_exit_code
+from wenyan_models.domain.results import JobFailure, JobOutcome, Promoted, Skipped, outcome_exit_code
 
 
 def _repo_root() -> Path:
@@ -342,8 +342,11 @@ def run_cmd(
     dry_run: bool = dry_run_option,
     as_json: bool = json_option,
 ) -> None:
-    """Run preprocessing for the next segment, a named segment, or the next paragraph."""
+    """Run preprocessing for the next segment, a named segment or paragraph, or the next paragraph."""
     ctx, doc_id = resolve_document_context(document)
+    if paragraph and not segment and not next_paragraph:
+        outcome = run_paragraph(ctx, doc_id, paragraph_id_from_ref(ctx, doc_id, paragraph, chapter=chapter), job_options(force, dry_run))
+        _emit_run(outcome, doc_id, as_json=as_json)
     use_next_segment = next_segment or (not next_paragraph and segment is None)
     segment_id_value = (
         segment_id_from_ref(ctx, doc_id, segment, chapter=chapter, paragraph=paragraph)
@@ -358,6 +361,10 @@ def run_cmd(
         next_paragraph=next_paragraph,
         options=job_options(force, dry_run),
     )
+    _emit_run(outcome, doc_id, as_json=as_json)
+
+
+def _emit_run(outcome: JobOutcome[RunPlan], doc_id: str, *, as_json: bool) -> NoReturn:
     if as_json:
         typer.echo(json.dumps({"outcome": outcome.model_dump(by_alias=True)}))
     else:

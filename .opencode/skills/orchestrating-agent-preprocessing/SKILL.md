@@ -31,7 +31,7 @@ export WENYAN_MODEL_PROVIDER=agent    # prefix every wenyan command with this if
 uv run wenyan preprocess status <slug> --chapter <n>
 ```
 
-Pick the paragraphs to process (the user's ask, else the next incomplete ones in document order, a few at a time). Paragraphs need `draft.json`; for those without one, run `split-segments --paragraph <id>` in the loop below like any segment command.
+Pick the paragraphs to process (the user's ask, else the next incomplete ones in document order, a few at a time). `run --paragraph` splits paragraphs that have no `draft.json` yet.
 
 ## The loop
 
@@ -41,11 +41,11 @@ Repeat until every target segment is complete or blocked:
    ```shell
    uv run wenyan preprocess agent-requests --clear
    ```
-2. **Advance every target segment**, in document order:
+2. **Advance every target paragraph**, in document order:
    ```shell
-   uv run wenyan preprocess run <slug> --segment <segment-id>
+   uv run wenyan preprocess run <slug> --paragraph <paragraph-id>
    ```
-   Exit 0: complete. Exit 3: waiting on a request. Exit 1: read the message (rejected review, context stub, validation failure) and handle it below.
+   This splits the paragraph if needed, runs every segment as far as it can, and assembles the paragraph once all segments are complete. Exit 0: paragraph assembled. Exit 3: requests are waiting. Exit 1: read the `<segment-id>: <message>` lines (rejected review, context stub, validation failure) and handle them below.
 3. **List the work:**
    ```shell
    uv run wenyan preprocess agent-requests --json
@@ -63,20 +63,14 @@ Do not tell review subagents what a draft subagent "intended"; each review is a 
 
 | Message | Action |
 |---|---|
-| Context stage not implemented (`run` stops at `annotate-segment-context`) | Dispatch one subagent: "Follow `.opencode/skills/drafting-context-notes/SKILL.md` for `<slug>` segment `<segment-id>`." When it finishes, dispatch a **different** subagent: "Follow `.opencode/skills/reviewing-context-notes/SKILL.md` for …". Then rerun `run --segment`. |
+| Context stage not implemented (`run` stops at `annotate-segment-context`) | Dispatch one subagent: "Follow `.opencode/skills/drafting-context-notes/SKILL.md` for `<slug>` segment `<segment-id>`." When it finishes, dispatch a **different** subagent: "Follow `.opencode/skills/reviewing-context-notes/SKILL.md` for …". Then rerun `run --paragraph`. |
 | `review-rejected` | Read the `*-review.json` findings. Drop the cached draft answer, `agent-requests --forget <segment-id> --template <draft template>` (e.g. `segment-tokenization`), then rerun the draft with `--force` (e.g. `tokenize-segment --segment <id> --force`) and add the findings to that subagent's prompt. Then continue the loop. After two rejections of the same component, stop and report it to the user. |
 | `validation-failed` | The answer broke a deterministic check (bad offsets, gloss coverage). `--forget` it as above, rerun the command, and give the subagent the message. |
 | `blocked-upstream` | Fix the upstream component first. |
 
 ## Finishing
 
-When every segment of a paragraph is complete:
-
-```shell
-uv run wenyan preprocess assemble-paragraph <slug> --paragraph <paragraph-id>
-```
-
-After the batch:
+`run --paragraph` assembles each paragraph once its segments are complete. After the batch:
 
 ```shell
 uv run wenyan preprocess package-document <slug>

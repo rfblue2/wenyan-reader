@@ -2,6 +2,7 @@ from typing import Any
 
 from pydantic import BaseModel
 
+from wenyan.core.ports.artifact_ref import ParagraphArtifactKind, ParagraphRef
 from wenyan.core.run.segment_pipeline import SEGMENT_STAGES, pending_segment_subjobs
 from wenyan.core.run.work_queue import (
     find_next_paragraph_needing_split_segments,
@@ -9,6 +10,7 @@ from wenyan.core.run.work_queue import (
 )
 from wenyan.jobs.context import JobContext, JobOptions
 from wenyan.jobs.annotate_segment_context import run_annotate_segment_context
+from wenyan.jobs.assemble_paragraph import run_assemble_paragraph
 from wenyan.jobs.annotate_segment_grammar import run_annotate_segment_grammar
 from wenyan.jobs.gloss_segment import run_gloss_segment
 from wenyan.jobs.review_segment_context import run_review_segment_context
@@ -18,6 +20,7 @@ from wenyan.jobs.review_segment_tokenization import run_review_segment_tokenizat
 from wenyan.jobs.segment_runner import SegmentJob
 from wenyan.jobs.split_segments import run_split_segments
 from wenyan.jobs.tokenize_segment import run_tokenize_segment
+from wenyan_models.artifacts.paragraph import ParagraphDraft
 from wenyan_models.base import DEFAULT_ARTIFACT_CONFIG
 from wenyan_models.domain.enums import ComponentKind
 from wenyan_models.domain.ids import DocumentId, ParagraphId, SegmentId
@@ -71,6 +74,41 @@ def run_preprocess(
             )
         return _run_segment(ctx, document_id, segment_id_value, options)
     return _run_next_segment(ctx, document_id, options)
+
+
+def run_paragraph(
+    ctx: JobContext,
+    document_id: DocumentId,
+    paragraph_id_value: ParagraphId,
+    options: JobOptions,
+) -> JobOutcome[RunPlan]:
+    """Split if needed, advance every segment, and assemble once all are complete.
+
+    Segments are independent, so a failure in one does not stop the others. Fails with
+    `awaiting-agent` if any segment is waiting on the agent; messages are `<segment-id>: <message>` lines.
+    """
+    draft_ref = ParagraphRef(ParagraphArtifactKind.DRAFT, document_id, paragraph_id_value)
+    if not ctx.artifacts.exists(draft_ref):
+        split = run_split_segments(ctx, document_id, paragraph_id_value, options)
+        if isinstance(split, JobFailure):
+            return split
+    draft = ctx.artifacts.read(draft_ref, ParagraphDraft)
+    failures: list[JobFailure] = []
+    lines: list[str] = []
+    for segment in draft.segments:
+        outcome = _run_segment(ctx, document_id, segment.id, options)
+        if isinstance(outcome, JobFailure):
+            failures.append(outcome)
+            lines.extend(f"{segment.id}: {line}" for line in outcome.message.splitlines())
+    if failures:
+        code = AWAITING_AGENT if any(f.code == AWAITING_AGENT for f in failures) else failures[0].code
+        return JobFailure(code=code, message="\n".join(lines))
+    assembled = run_assemble_paragraph(ctx, document_id, paragraph_id_value, options)
+    if isinstance(assembled, JobFailure):
+        return assembled
+    return Promoted(
+        artifact=RunPlan(document_id=document_id, stages_run=("assemble-paragraph",), paragraph_id=paragraph_id_value),
+    )
 
 
 def _run_next_paragraph(

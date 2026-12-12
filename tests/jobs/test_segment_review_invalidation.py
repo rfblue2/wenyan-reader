@@ -14,7 +14,7 @@ from wenyan.jobs.split_paragraphs import run_split_paragraphs
 from wenyan.jobs.split_segments import run_split_segments
 from wenyan.jobs.tokenize_segment import run_tokenize_segment
 from wenyan.core.run.segment_pipeline import component_unit_status
-from wenyan_models.artifacts.segment import SegmentReview, TokenizationArtifact
+from wenyan_models.artifacts.segment import SegmentInput, SegmentReview, TokenizationArtifact
 from wenyan_models.domain.enums import ComponentKind, ReviewStatus, UnitStatus
 from wenyan_models.domain.results import JobFailure, Promoted
 from wenyan_models.domain.targets import SingleSegment
@@ -158,3 +158,22 @@ def test_run_continues_past_waiting_components(tmp_workspace: Path) -> None:
     outcome = run_preprocess(agent_ctx, doc_id, segment_id_value=segment_id_value, options=JobOptions())
     assert isinstance(outcome, JobFailure)
     assert sorted(str(r["template"]) for r in pending_requests(root)) == ["segment-gloss", "segment-grammar"]
+
+
+def test_run_paragraph_advances_every_segment(tmp_workspace: Path) -> None:
+    from dataclasses import replace
+
+    from wenyan.core.adapters.agent_llm_client import AgentLLMClient, pending_requests
+    from wenyan.jobs.run_preprocess import run_paragraph
+    from wenyan_models.artifacts.paragraph import ParagraphDraft
+    from wenyan.core.ports.artifact_ref import ParagraphArtifactKind, ParagraphRef
+
+    ctx, doc_id, segment_id_value = _prepare_segment(tmp_workspace)
+    segment_input = ctx.artifacts.read(SegmentRef(SegmentArtifactKind.INPUT, doc_id, segment_id_value), SegmentInput)
+    paragraph_id_value = segment_input.paragraph_id
+    draft = ctx.artifacts.read(ParagraphRef(ParagraphArtifactKind.DRAFT, doc_id, paragraph_id_value), ParagraphDraft)
+    root = tmp_workspace / "agent"
+    outcome = run_paragraph(replace(ctx, llm=AgentLLMClient(root)), doc_id, paragraph_id_value, JobOptions())
+    assert isinstance(outcome, JobFailure)
+    assert outcome.code == "awaiting-agent"
+    assert len(pending_requests(root)) == len(draft.segments)

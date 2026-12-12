@@ -40,7 +40,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 |---|---|---|---|
 | G-V1 | `validate-artifacts` skips `content/` and context | P3 | Add package refs and context-note staleness. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-W1 | `--dry-run` still calls the LLM | P2 | Should report what would run. `run --dry-run` can loop on `split-segments`. [Proposal](proposals/job-execution.md). |
-| G-W2 | `run` gaps | P2 | Stops at the context stub every segment; `--paragraph` without `--segment` is ignored; never runs `split-paragraphs`. |
+| G-W2 | `run` gaps | P2 | Stops at the context stub every segment; never runs `split-paragraphs`. |
 | G-W3 | No concurrency or `--continue-on-blocked` | P3 | `concurrency.default` config is unused; batches stop at the first failure. [Proposal](proposals/job-execution.md). |
 | G-W4 | LLM errors surface as tracebacks | P2 | Catch HTTP/parse errors as `JobFailure`; keep raw responses under `raw-llm/`. Record `attempts` for real. [Proposal](proposals/job-execution.md). |
 | G-W5 | Stub commands | P3 | Decide cut vs build: `review-paragraph-structure`, `review-report`. Context stubs exit 1, others exit 2. |
