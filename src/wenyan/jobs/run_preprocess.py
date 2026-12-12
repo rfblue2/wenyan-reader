@@ -2,7 +2,7 @@ from typing import Any
 
 from pydantic import BaseModel
 
-from wenyan.core.run.segment_pipeline import pending_segment_subjobs
+from wenyan.core.run.segment_pipeline import SEGMENT_STAGES, pending_segment_subjobs
 from wenyan.core.run.work_queue import (
     find_next_paragraph_needing_split_segments,
     find_next_segment_work,
@@ -21,7 +21,7 @@ from wenyan.jobs.tokenize_segment import run_tokenize_segment
 from wenyan_models.base import DEFAULT_ARTIFACT_CONFIG
 from wenyan_models.domain.enums import ComponentKind
 from wenyan_models.domain.ids import DocumentId, ParagraphId, SegmentId
-from wenyan_models.domain.results import JobFailure, JobOutcome, Promoted, Skipped, outcome_exit_code
+from wenyan_models.domain.results import AWAITING_AGENT, JobFailure, JobOutcome, Promoted, Skipped, outcome_exit_code
 from wenyan_models.domain.targets import SingleSegment
 
 
@@ -126,12 +126,25 @@ def _run_segment(
     text_preview: str = "",
 ) -> JobOutcome[RunPlan]:
     stages_run: list[str] = []
+    awaiting: list[str] = []
+    waiting_reviews: set[ComponentKind] = set()
     for component in pending_segment_subjobs(ctx.artifacts, document_id, segment_id_value):
+        if component in waiting_reviews:
+            continue
         target = SingleSegment(segment_id=segment_id_value)
         outcome = _SEGMENT_JOBS[component](ctx, document_id, target, options)
         stages_run.append(component.value)
+        if isinstance(outcome, JobFailure) and outcome.code == AWAITING_AGENT:
+            # Keep going: later stages may not depend on this one (grammar does not need glosses).
+            awaiting.append(outcome.message)
+            waiting_reviews.update(stage.review for stage in SEGMENT_STAGES if stage.draft == component)
+            continue
         if outcome_exit_code(outcome) != 0:
+            if awaiting:
+                break
             return _failure_from_outcome(stages_run, outcome)
+    if awaiting:
+        return JobFailure(code=AWAITING_AGENT, message="\n".join(awaiting))
     if not stages_run:
         return Skipped(reason="segment is already complete")
     return Promoted(

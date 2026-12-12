@@ -113,7 +113,7 @@ Promotes every paragraph whose assembly validation passed and is current to `con
 
 | Form | Behavior |
 |---|---|
-| `run <doc>` / `--next-segment` | Pick the first incomplete segment (running `split-segments` first if the next paragraph has no draft) and run its eight components in order. |
+| `run <doc>` / `--next-segment` | Pick the first incomplete segment (running `split-segments` first if the next paragraph has no draft) and run its eight components in order. A component waiting on the `agent` provider does not stop the run: its review is skipped and later components still run; the run then exits 3. |
 | `--segment <ref>` | Same, for one segment. |
 | `--next-paragraph` | Run `split-segments` for the first paragraph without a draft. |
 

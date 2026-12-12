@@ -141,3 +141,20 @@ def test_place_surfaces_computes_offsets_and_skips_punctuation() -> None:
     assert not isinstance(tokens, str)
     assert [(t.surface, t.start, t.end) for t in tokens] == [("兵者", 0, 2), ("詭", 3, 4), ("道", 4, 5), ("也", 5, 6)]
     assert isinstance(place_surfaces("兵者", ("者", "兵")), str)
+
+
+def test_run_continues_past_waiting_components(tmp_workspace: Path) -> None:
+    from dataclasses import replace
+
+    from wenyan.core.adapters.agent_llm_client import AgentLLMClient, pending_requests
+    from wenyan.jobs.run_preprocess import run_preprocess
+
+    ctx, doc_id, segment_id_value = _prepare_segment(tmp_workspace)
+    target = SingleSegment(segment_id=segment_id_value)
+    run_tokenize_segment(ctx, doc_id, target, JobOptions())
+    run_review_segment_tokenization(ctx, doc_id, target, JobOptions())
+    root = tmp_workspace / "agent"
+    agent_ctx = replace(ctx, llm=AgentLLMClient(root))
+    outcome = run_preprocess(agent_ctx, doc_id, segment_id_value=segment_id_value, options=JobOptions())
+    assert isinstance(outcome, JobFailure)
+    assert sorted(str(r["template"]) for r in pending_requests(root)) == ["segment-gloss", "segment-grammar"]
