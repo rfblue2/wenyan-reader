@@ -102,3 +102,10 @@ def test_local_override_merges_yaml(tmp_path, monkeypatch: pytest.MonkeyPatch) -
     assert config.models.anthropic.model == "claude-from-yaml"
     assert config.models.active_model == "mock"
     assert config.concurrency.default == 8
+
+
+def test_wenyan_model_does_not_relabel_agent_provider(tmp_workspace, monkeypatch) -> None:
+    monkeypatch.setenv("WENYAN_MODEL_PROVIDER", "agent")
+    monkeypatch.setenv("WENYAN_MODEL", "MiniMax-from-env")
+    config = load_preprocessing_config(tmp_workspace)
+    assert config.models.active_model == "claude-opus-5-5"

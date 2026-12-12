@@ -65,8 +65,10 @@ def _env_overrides(merged: dict[str, Any]) -> dict[str, Any]:
     models: dict[str, Any] = {}
     if provider := os.environ.get("WENYAN_MODEL_PROVIDER"):
         models["provider"] = provider
-    if model := os.environ.get("WENYAN_MODEL"):
-        effective_provider = models.get("provider") or merged.get("models", {}).get("provider", "mock")
+    effective_provider = models.get("provider") or merged.get("models", {}).get("provider", "mock")
+    # WENYAN_MODEL names an API model; the agent provider's model is fixed in config so a .env meant
+    # for another provider cannot mislabel agent-written artifacts.
+    if (model := os.environ.get("WENYAN_MODEL")) and effective_provider != "agent":
         models.setdefault(effective_provider, {})["model"] = model
     if models:
         overrides["models"] = models

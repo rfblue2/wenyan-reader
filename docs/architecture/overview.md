@@ -85,7 +85,7 @@ cli/preprocess.py ─ parse args, resolve unit refs (cli/unit_refs, cli/status_s
 4. `config/preprocessing.yaml`
 5. Model defaults (`provider: mock`)
 
-Environment variables read: `WENYAN_MODEL_PROVIDER` (`mock` | `anthropic` | `minimax`), `WENYAN_MODEL` (model id for the active provider), `ANTHROPIC_API_KEY`, `MINIMAX_API_KEY`, `WENYAN_CONFIG`.
+Environment variables read: `WENYAN_MODEL_PROVIDER` (`mock` | `anthropic` | `minimax` | `agent`), `WENYAN_MODEL` (model id for the active provider; ignored for `agent`), `ANTHROPIC_API_KEY`, `MINIMAX_API_KEY`, `WENYAN_CONFIG`.
 
 `config.concurrency` is loaded but unused; see the [Job execution proposal](../proposals/job-execution.md#concurrency-and-rate-limits).
 
