@@ -18,7 +18,7 @@ Two kinds of gate:
 | Draft cleanup | after each LLM draft | Drop punctuation tokens; rewrite candidate gloss hits to `reuse-existing` and merge duplicate new glosses; drop grammar notes with bad anchors, empty bodies, or duplicate ids. | — |
 | Paragraph assembly | `assemble-paragraph` | See [Reader Package — Validation](reader-package.md#validation). | `jobs/assembly/<id>/validation.json` |
 | Document package | `package-document` | See [Reader Package — Validation](reader-package.md#validation). | `jobs/package/validation.json` |
-| Normalized document | `validate-artifacts` | Manifest and sidecar exist; sidecar hash matches. | stdout |
+| Artifact graph | `validate-artifacts` | See [CLI — validate-artifacts](cli.md#validate-artifacts). | stdout |
 
 The chapter proposal validation file is written by the editor + agent, not code.
 
