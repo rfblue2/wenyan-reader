@@ -103,6 +103,19 @@ class FilesystemGraphValidator(GraphValidator):
             if not self._artifacts.exists(input_ref):
                 issues.append(ValidationIssue(code="dangling-ref", message="draft segment has no input", ref=input_ref))
                 continue
+            segment_input = self._read(input_ref, SegmentInput)
+            if isinstance(segment_input, ValidationIssue):
+                issues.append(segment_input)
+                continue
+            if segment_input.paragraph_id != paragraph.id:
+                issues.append(
+                    ValidationIssue(
+                        code="duplicate-id",
+                        message=f"segment id is also used by paragraph {segment_input.paragraph_id}",
+                        ref=input_ref,
+                    ),
+                )
+                continue
             issues += self._segment_issues(document_id, segment.id)
         return issues
 

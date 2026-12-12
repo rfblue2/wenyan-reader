@@ -58,7 +58,7 @@ The model splits one paragraph into reader segments:
 - Combine consecutive very short sentences; split very long sentences (~48+ characters) at clause boundaries.
 - Do not split on commas alone.
 
-It may also emit paragraph-level context notes anchored to segment ids. No reconstruction check runs at this stage; segment text is checked against the draft only at assembly.
+It may also emit paragraph-level context notes anchored to segment ids. Code replaces the model's segment ids with fresh UUIDs (remapping note anchors) and rejects segments that do not reconstruct the paragraph.
 
 Once segments exist, each becomes the resumable container for eight components:
 

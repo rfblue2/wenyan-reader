@@ -1,3 +1,5 @@
+import uuid
+
 from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import (
     ChapterArtifactKind,
@@ -70,6 +72,7 @@ def run_split_segments(
         return draft
     draft = draft.model_copy(
         update={
+            **_minted_ids(draft),
             "paragraph_id": paragraph_id_value,
             "input_hash": input_hash,
             "model": ctx.config.models.active_model,
@@ -128,3 +131,19 @@ def _find_paragraph_proposal(
         if any(item.id == paragraph_id_value for item in proposal.paragraphs):
             return proposal
     return None
+
+
+def _minted_ids(draft: ParagraphDraft) -> dict[str, object]:
+    """Replace model-chosen segment ids with fresh UUIDs; models reuse placeholder ids across paragraphs."""
+    new_ids = {str(segment.id): str(uuid.uuid4()) for segment in draft.segments}
+    return {
+        "segments": tuple(
+            segment.model_copy(update={"id": segment_id(new_ids[str(segment.id)])}) for segment in draft.segments
+        ),
+        "paragraph_context_notes": tuple(
+            note.model_copy(
+                update={"anchor_segment_ids": tuple(new_ids.get(a, a) for a in note.anchor_segment_ids)},
+            )
+            for note in draft.paragraph_context_notes
+        ),
+    }

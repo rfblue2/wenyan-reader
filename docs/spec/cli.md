@@ -148,7 +148,7 @@ Document and chapter payloads have the same `counts` shape and list `chapters[]`
 
 ### `validate-artifacts`
 
-Generates nothing. At every scope checks that `normalized-document.json` and its text sidecar exist and the sidecar hash matches; then, for each paragraph draft and segment in scope: every present artifact parses, segments reconstruct the paragraph, every draft segment has `input.json`, no component is `stale`, and token offsets are valid. Document scope also reports leftover `.tmp` files. Does not check `content/`. Prints `ok`/`invalid`, or `{"issues": [{code, message, ref}]}` with `--json`.
+Generates nothing. At every scope checks that `normalized-document.json` and its text sidecar exist and the sidecar hash matches; then, for each paragraph draft and segment in scope: every present artifact parses, segments reconstruct the paragraph, every draft segment has `input.json` belonging to that paragraph (`duplicate-id` otherwise), no component is `stale`, and token offsets are valid. Document scope also reports leftover `.tmp` files. Does not check `content/`. Prints `ok`/`invalid`, or `{"issues": [{code, message, ref}]}` with `--json`.
 
 ### `agent-requests`
 
