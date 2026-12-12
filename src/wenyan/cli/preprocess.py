@@ -435,6 +435,37 @@ def status_cmd(
     raise typer.Exit(0)
 
 
+@preprocess_app.command("agent-requests")
+def agent_requests_cmd(
+    clear: Annotated[bool, typer.Option("--clear", help="Delete unanswered requests")] = False,
+    forget: Annotated[str | None, typer.Option("--forget", help="Segment id whose responses to delete")] = None,
+    template: Annotated[str | None, typer.Option("--template", help="Prompt template for --forget")] = None,
+    as_json: bool = json_option,
+) -> None:
+    """List agent-provider requests that still need a response file."""
+    from wenyan.bootstrap import agent_requests_dir
+    from wenyan.core.adapters.agent_llm_client import clear_pending, forget_responses, pending_requests
+
+    root = agent_requests_dir(_repo_root())
+    if forget is not None:
+        if template is None:
+            raise typer.BadParameter("--forget needs --template")
+        typer.echo(f"deleted {forget_responses(root, forget, template)} responses")
+        return
+    if clear:
+        typer.echo(f"deleted {clear_pending(root)} unanswered requests")
+        return
+    pending = pending_requests(root)
+    if as_json:
+        typer.echo(json.dumps({"pending": pending}, ensure_ascii=False))
+        return
+    for request in pending:
+        error = " (previous response rejected)" if request["previousError"] else ""
+        typer.echo(f"{request['template']}  {request['segmentId'] or request['paragraphId'] or ''}  {request['requestPath']}{error}")
+    if not pending:
+        typer.echo("no pending agent requests")
+
+
 @preprocess_app.command("prune")
 def prune_cmd(
     document: Annotated[str, typer.Argument(help="Document UUID or slug")],

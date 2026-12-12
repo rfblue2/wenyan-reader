@@ -1,5 +1,6 @@
 from pathlib import Path
 
+from wenyan.core.adapters.agent_llm_client import AgentLLMClient
 from wenyan.core.adapters.anthropic_llm_client import AnthropicLLMClient
 from wenyan.core.adapters.filesystem_artifact_store import FilesystemArtifactStore
 from wenyan.core.adapters.filesystem_normalized_text_store import FilesystemNormalizedTextStore
@@ -38,4 +39,10 @@ def _build_llm_client(config: PreprocessingConfig, repo_root: Path) -> LLMClient
         if not config.minimax_api_key:
             raise ValueError("MINIMAX_API_KEY is required when models.provider is minimax")
         return MiniMaxLLMClient(config.minimax_api_key, model, retry=config.retry)
+    if provider == "agent":
+        return AgentLLMClient(agent_requests_dir(repo_root))
     return MockLLMClient(repo_root / config.models.mock.fixture_dir)
+
+
+def agent_requests_dir(repo_root: Path) -> Path:
+    return repo_root / ".wenyan" / "agent-requests"

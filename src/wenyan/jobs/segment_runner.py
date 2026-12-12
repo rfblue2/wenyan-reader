@@ -11,12 +11,12 @@ from wenyan.core.ports.artifact_ref import (
     SegmentRef,
 )
 from wenyan.core.run.segment_pipeline import SegmentStage
-from wenyan.jobs.context import JobContext, JobOptions
+from wenyan.jobs.context import JobContext, JobOptions, complete_or_pending
 from wenyan_models.artifacts.paragraph import ParagraphDraft
 from wenyan_models.artifacts.segment import SegmentArtifact, SegmentReview, TokenizationArtifact
 from wenyan_models.domain.enums import ReviewStatus
 from wenyan_models.domain.ids import ContentHash, DocumentId, SegmentId, segment_id
-from wenyan_models.domain.results import JobFailure, JobOutcome, Promoted, Skipped
+from wenyan_models.domain.results import AWAITING_AGENT, JobFailure, JobOutcome, Promoted, Skipped
 from wenyan_models.domain.targets import ParagraphBatch, SegmentTarget, SingleSegment
 
 type SegmentJob[T] = Callable[[JobContext, DocumentId, SegmentTarget, JobOptions], JobOutcome[T]]
@@ -73,10 +73,13 @@ class SegmentAnnotateJobSpec[R: BaseModel, T: SegmentArtifact]:
         ref = SegmentRef(self.stage.draft_kind, document_id, segment_id_value)
         if _is_current(ctx, ref, self.output_model, prepared.input_hash, options):
             return Skipped(reason=self.skip_reason)
-        response = ctx.llm.complete_model(
+        response = complete_or_pending(
+            ctx,
             ctx.prompts.build_prompt(self.prompt_name, prepared.context),
             self.response_model,
         )
+        if isinstance(response, JobFailure):
+            return response
         processed = self.post_process(response, ctx, document_id, segment_id_value)
         if isinstance(processed, JobFailure):
             return processed
@@ -116,6 +119,8 @@ class SegmentReviewJobSpec:
                 return JobFailure(code="review-rejected", message=self.reject_message)
             return Skipped(reason=self.skip_reason)
         review = _complete(ctx, self.prompt_name, self.stage.review_model, prepared, segment_id_value)
+        if isinstance(review, JobFailure):
+            return review
         if options.dry_run:
             return Promoted(artifact=review)
         ctx.artifacts.write(ref, review, dry_run=False)
@@ -137,15 +142,21 @@ def run_segment_job[T](
     if not segment_ids:
         return JobFailure(code="missing-segment", message=spec.empty_message)
     last: T | None = None
+    awaiting: list[str] = []
     for segment_id_value in segment_ids:
         outcome = spec.run_one(ctx, document_id, segment_id_value, options)
         match outcome:
+            case JobFailure(code=code, message=message) if code == AWAITING_AGENT:
+                awaiting.append(message)
             case JobFailure():
                 return outcome
             case Skipped():
                 continue
             case Promoted(artifact=artifact):
                 last = artifact
+    if awaiting:
+        # Keep going past waiting segments so one batch emits every request it can.
+        return JobFailure(code=AWAITING_AGENT, message="\n".join(awaiting))
     if last is None:
         return Skipped(reason=spec.skip_reason)
     return Promoted(artifact=last)
@@ -206,9 +217,11 @@ def _complete[T: SegmentArtifact](
     model: type[T],
     prepared: Prepared,
     segment_id_value: SegmentId,
-) -> T:
-    prompt = ctx.prompts.build_prompt(prompt_name, prepared.context)
-    return _stamp(ctx, ctx.llm.complete_model(prompt, model), prepared, segment_id_value)
+) -> T | JobFailure:
+    response = complete_or_pending(ctx, ctx.prompts.build_prompt(prompt_name, prepared.context), model)
+    if isinstance(response, JobFailure):
+        return response
+    return _stamp(ctx, response, prepared, segment_id_value)
 
 
 def _stamp[T: SegmentArtifact](ctx: JobContext, artifact: T, prepared: Prepared, segment_id_value: SegmentId) -> T:

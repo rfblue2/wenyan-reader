@@ -21,6 +21,9 @@ Wenyan Reader is a local Classical Chinese reader. A preprocessing CLI (`uv run 
 | Run and resume segment preprocessing | [preprocessing-segments](.opencode/skills/preprocessing-segments/SKILL.md) |
 | Draft segment context notes | [drafting-context-notes](.opencode/skills/drafting-context-notes/SKILL.md) |
 | Review segment context notes | [reviewing-context-notes](.opencode/skills/reviewing-context-notes/SKILL.md) |
+| Preprocess with subagents instead of API calls (resumable) | [orchestrating-agent-preprocessing](.opencode/skills/orchestrating-agent-preprocessing/SKILL.md) |
+
+Skills are also linked under `.claude/skills/` for Claude Code.
 
 Editors address segments by slug plus ordinals, e.g. "sunzi-bingfa ch1 p1 seg1" (same as `status --chapter 1 --paragraph 1 --segment 1`). The context CLI commands are stubs; use the skills.
 

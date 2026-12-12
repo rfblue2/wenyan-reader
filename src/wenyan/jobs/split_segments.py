@@ -12,7 +12,7 @@ from wenyan.core.ports.artifact_ref import (
 from wenyan.core.ports.artifact_store import ArtifactWrite
 from wenyan.core.ports.prompt_context import PromptTextSlice
 from wenyan.core.spans import validate_segment_texts
-from wenyan.jobs.context import JobContext, JobOptions
+from wenyan.jobs.context import JobContext, JobOptions, complete_or_pending
 from wenyan_models.artifacts.paragraph import ParagraphDraft
 from wenyan_models.artifacts.segment import SegmentInput
 from wenyan_models.artifacts.structure import ChapterProposal, ParagraphProposal
@@ -65,10 +65,9 @@ def run_split_segments(
         context,
         normalized_text=ctx.normalized_text,
     )
-    draft = ctx.llm.complete_model(
-        prompt,
-        ParagraphDraft,
-    )
+    draft = complete_or_pending(ctx, prompt, ParagraphDraft)
+    if isinstance(draft, JobFailure):
+        return draft
     draft = draft.model_copy(
         update={
             "paragraph_id": paragraph_id_value,

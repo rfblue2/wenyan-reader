@@ -109,3 +109,24 @@ def test_rerun_of_current_rejected_review_fails(tmp_workspace: Path) -> None:
     outcome = run_review_segment_tokenization(ctx, doc_id, target, JobOptions())
     assert isinstance(outcome, JobFailure)
     assert outcome.code == "review-rejected"
+
+
+def test_agent_provider_waits_for_response_files(tmp_workspace: Path) -> None:
+    from dataclasses import replace
+
+    from wenyan.core.adapters.agent_llm_client import AgentLLMClient, pending_requests
+    from wenyan_models.domain.results import outcome_exit_code
+
+    ctx, doc_id, segment_id_value = _prepare_segment(tmp_workspace)
+    root = tmp_workspace / "agent"
+    agent_ctx = replace(ctx, llm=AgentLLMClient(root))
+    target = SingleSegment(segment_id=segment_id_value)
+    outcome = run_tokenize_segment(agent_ctx, doc_id, target, JobOptions())
+    assert isinstance(outcome, JobFailure)
+    assert outcome_exit_code(outcome) == 3
+
+    [request] = pending_requests(root)
+    mock = run_tokenize_segment(ctx, doc_id, target, JobOptions(dry_run=True))
+    assert isinstance(mock, Promoted)
+    Path(str(request["responsePath"])).write_text(mock.artifact.model_dump_json(by_alias=True), encoding="utf-8")
+    assert isinstance(run_tokenize_segment(agent_ctx, doc_id, target, JobOptions()), Promoted)

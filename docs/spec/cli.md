@@ -30,6 +30,7 @@ uv run wenyan preprocess <command> [args]
 | `status` | any | — | no | implemented |
 | `validate-artifacts` | any | — | no | partial |
 | `prune` | document | deletes orphaned dirs | no | implemented |
+| `agent-requests [--clear] [--forget <segment> --template <name>]` | — | lists or deletes files under `.wenyan/agent-requests/` | — | implemented |
 | `review-report --segment` | segment | — | — | stub (exit 2); use `status --segment` |
 
 Preprocess paths are relative to `preprocess/documents/<document-id>/`. Chapter structure has no command; it is written interactively with the [preparing-source-structure](../../.opencode/skills/preparing-source-structure/SKILL.md) skill.
@@ -78,6 +79,7 @@ Job commands print `complete`, the skip reason, or the failure message. With `--
 | 0 | Promoted or skipped. |
 | 1 | Job failure: review rejected, validation failed, `blocked-upstream`, `nothing-to-package`, context stubs; also `validate-artifacts` issues and unresolved refs in `status`/`validate-artifacts`. |
 | 2 | Usage error: bad unit ref on job commands; `review-paragraph-structure` and `review-report` stubs. |
+| 3 | `awaiting-agent`: the `agent` provider wrote request files (paths in the message); rerun once responses exist. Batch commands (`--paragraph`) keep going past waiting segments. |
 
 Uncaught LLM HTTP or parse errors (after client retries) exit with a traceback.
 
@@ -146,6 +148,10 @@ Document and chapter payloads have the same `counts` shape and list `chapters[]`
 ### `validate-artifacts`
 
 Generates nothing. At every scope checks that `normalized-document.json` and its text sidecar exist and the sidecar hash matches; then, for each paragraph draft and segment in scope: every present artifact parses, segments reconstruct the paragraph, every draft segment has `input.json`, no component is `stale`, and token offsets are valid. Document scope also reports leftover `.tmp` files. Does not check `content/`. Prints `ok`/`invalid`, or `{"issues": [{code, message, ref}]}` with `--json`.
+
+### `agent-requests`
+
+For the `agent` provider ([Jobs and LLM](../architecture/jobs-and-llm.md#agent-provider)). Lists requests with no response file: template, segment or paragraph id, request path, and whether a previous response was rejected (`--json`: `{"pending": [{key, template, segmentId, paragraphId, chapterId, responsePath, previousError, requestPath}]}`). `--clear` deletes unanswered requests. `--forget <segment-id> --template <name>` deletes that segment's responses for one template so a `--force` rerun asks again.
 
 ### `prune`
 

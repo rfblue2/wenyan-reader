@@ -8,7 +8,7 @@ from wenyan.core.ports.artifact_ref import (
 from wenyan.core.ports.artifact_store import ArtifactWrite
 from wenyan.core.ports.prompt_context import PromptTextSlice
 from wenyan.core.spans import validate_spans
-from wenyan.jobs.context import JobContext, JobOptions
+from wenyan.jobs.context import JobContext, JobOptions, complete_or_pending
 from wenyan_models.artifacts.structure import ChapterProposal, ParagraphProposal
 from wenyan_models.domain.enums import ValidationStatus
 from wenyan_models.domain.ids import ChapterId, DocumentId, paragraph_id
@@ -49,10 +49,9 @@ def run_split_paragraphs(
         context,
         normalized_text=ctx.normalized_text,
     )
-    proposal = ctx.llm.complete_model(
-        prompt,
-        ParagraphProposal,
-    )
+    proposal = complete_or_pending(ctx, prompt, ParagraphProposal)
+    if isinstance(proposal, JobFailure):
+        return proposal
     proposal = proposal.model_copy(
         update={
             "document_id": document_id,

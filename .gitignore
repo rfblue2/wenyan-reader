@@ -1,6 +1,8 @@
 .venv/
 .env
 .wenyan/
+.claude/worktrees/
+.claude/settings.local.json
 __pycache__/
 *.pyc
 .ruff_cache/

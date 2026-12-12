@@ -30,9 +30,13 @@ class JobFailure(BaseModel):
 type JobOutcome[T] = Promoted[T] | Skipped | JobFailure
 
 
+AWAITING_AGENT = "awaiting-agent"
+"""Failure code for jobs waiting on an orchestrating agent's response file; exit code 3."""
+
+
 def outcome_exit_code[T](outcome: JobOutcome[T]) -> int:
     match outcome:
         case Promoted() | Skipped():
             return 0
-        case JobFailure():
-            return 1
+        case JobFailure(code=code):
+            return 3 if code == AWAITING_AGENT else 1

@@ -4,6 +4,10 @@ models:
     model: claude-opus-4-8
   minimax:
     model: MiniMax-M2.5-highspeed
+  # Orchestrating agent answers request files under .wenyan/agent-requests/ (see the
+  # orchestrating-agent-preprocessing skill). The model name is stamped into artifacts.
+  agent:
+    model: claude-opus-5-5
 retry:
   maxAttempts: 3
   backoffSeconds: 2

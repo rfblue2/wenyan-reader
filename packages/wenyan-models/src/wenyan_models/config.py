@@ -4,7 +4,7 @@ from pydantic import BaseModel, Field
 
 from wenyan_models.base import DEFAULT_ARTIFACT_CONFIG
 
-ModelProvider = Literal["mock", "anthropic", "minimax"]
+ModelProvider = Literal["mock", "anthropic", "minimax", "agent"]
 
 
 class ProviderModelConfig(BaseModel):
@@ -25,6 +25,7 @@ class ModelsConfig(BaseModel):
     anthropic: ProviderModelConfig
     minimax: ProviderModelConfig
     mock: MockModelConfig = Field(default_factory=MockModelConfig)
+    agent: ProviderModelConfig = Field(default_factory=lambda: ProviderModelConfig(model="agent"))
 
     @property
     def active_model(self) -> str:
@@ -32,6 +33,8 @@ class ModelsConfig(BaseModel):
             return self.anthropic.model
         if self.provider == "minimax":
             return self.minimax.model
+        if self.provider == "agent":
+            return self.agent.model
         return self.mock.model
 
 

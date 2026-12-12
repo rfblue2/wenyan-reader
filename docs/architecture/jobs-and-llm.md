@@ -52,6 +52,7 @@ Templates live in `prompts/<name>.md` with `{{placeholder}}` slots filled from t
 | `mock` (default) | `MockLLMClient` | fixtures in `tests/fixtures/llm/`, dispatched by template name | — |
 | `anthropic` | `AnthropicLLMClient` | `https://api.anthropic.com/v1/messages` | `claude-opus-4-8` |
 | `minimax` | `MiniMaxLLMClient` (subclass) | `https://api.minimax.io/anthropic` | `MiniMax-M2.5-highspeed` |
+| `agent` | `AgentLLMClient` | request/response files in `.wenyan/agent-requests/` | `claude-opus-5-5` (stamped only) |
 
 One provider and model serve every job, drafts and reviews alike ([Model routing proposal](../proposals/model-routing.md)). `.env.example` suggests MiniMax for development and Anthropic for higher-quality runs.
 
@@ -62,6 +63,10 @@ Request: raw httpx, `max_tokens: 8192`, timeout 120 s (connect 30 s), no tempera
 Forced tool use, one path for both providers: the request carries one `submit` tool whose `input_schema` is the response model's JSON Schema, with `tool_choice` forcing it. `parse_tool_input` validates the tool input with Pydantic (`extra="forbid"`); a missing call or invalid input raises `LLMParseError`.
 
 A job's response model can differ from its artifact: `gloss-segment` gets `GlossResponse` (per token, `reuseGlossId` or an inline `newGloss`) and code mints gloss ids and builds `GlossesArtifact`, rejecting missing/duplicate token decisions and unknown reuse ids. Other jobs still use the artifact model and echo metadata that the runner overwrites ([LLM output correctness proposal](../proposals/llm-output-correctness.md)).
+
+### Agent provider
+
+For running the pipeline from an orchestrating agent instead of an API ([orchestrating-agent-preprocessing](../../.opencode/skills/orchestrating-agent-preprocessing/SKILL.md)). Each call is keyed by the first 16 hex of sha256 over template, rendered prompt, and schema. If `<key>.response.json` exists and validates, it is returned. Otherwise the client writes `<key>.request.json` (`template`, `segmentId`/`paragraphId`/`chapterId` when in the prompt context, `responsePath`, `previousError`, `system`, `prompt`, `schema`) and raises `LLMResponsePending`; jobs turn that into an `awaiting-agent` failure (exit 3). An invalid response is renamed `<key>.rejected.json` and its error goes into the new request. Unchanged inputs give the same key, so answered work survives restarts.
 
 ### Retries
 
