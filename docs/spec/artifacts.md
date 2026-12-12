@@ -69,9 +69,10 @@ Status is derived from files on disk at read time; there is no status database. 
 
 | Unit | Rule |
 |---|---|
-| Draft component (tokenize, gloss, grammar, context) | `complete` if the file exists, else `pending`. |
-| Review component | `pending` if the draft or review is missing; `complete` if `approved`; `blocked` if `rejected`. |
-| Segment | `blocked` if any component is blocked; `complete` if all 8 are complete; `pending` if none; else `in-progress`. |
+| Draft component (tokenize, gloss, grammar) | `pending` if missing; `stale` if its `inputHash` differs from the recomputed one (or the input is missing); else `complete`. |
+| Review component (tokenization, gloss, grammar) | `pending` if the draft or review is missing; `stale` if its `inputHash` differs from the draft's hash; `complete` if `approved`; `blocked` if `rejected`. |
+| Context notes and context review | Existence only, as for other components but never `stale` (skills hash raw file bytes). |
+| Segment | `blocked` if any component is blocked; `complete` if all 8 are complete; `pending` if none; else `in-progress`. `run` reruns stale components. |
 | Paragraph structure | `complete` if `draft.json` exists. |
 | Paragraph assembly | `pending` until all segments complete; then `stale` when the stored `inputHash` differs from the recomputed one; `pending` while validation is missing or failed or the package is missing; else `complete`. |
 | Paragraph | `complete` only when assembly is complete; rolls up segments otherwise. |
@@ -79,9 +80,9 @@ Status is derived from files on disk at read time; there is no status database. 
 
 Limits of the current rules:
 
-- Only assembly detects staleness. Segment drafts and reviews are never `stale`, even if their inputs changed.
+- Context notes and context reviews are never `stale`.
 - `failed` is defined but never produced.
-- Rerunning a draft job deletes its paired review, but does not cascade further (re-tokenizing leaves glosses and grammar `complete`).
+- Rerunning a draft job deletes its paired review. Gloss and grammar go `stale` when the tokenization review changes or disappears; context notes do not.
 
 ## Writes
 

@@ -1,6 +1,6 @@
 # Proposal: Artifact Graph Integrity
 
-**Status:** proposed. Current rules: [Artifacts — Effective status](../spec/artifacts.md#effective-status), [CLI — validate-artifacts](../spec/cli.md#validate-artifacts). Backlog: G-C3, G-C4, G-C5, G-V1, G-W9.
+**Status:** proposed. Current rules: [Artifacts — Effective status](../spec/artifacts.md#effective-status), [CLI — validate-artifacts](../spec/cli.md#validate-artifacts). Backlog: G-C4, G-C5, G-V1, G-W9.
 
 Make status trustworthy: every artifact knows its inputs, stale outputs never count as complete, and `validate-artifacts` catches anything that would make progress misleading.
 

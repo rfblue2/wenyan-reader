@@ -97,7 +97,7 @@ Sends one paragraph to the model, which proposes segment texts and optional para
 
 ### Segment jobs
 
-Order within a segment: tokenize → review tokenization → gloss and grammar (each requires an approved tokenization review) → their reviews → context notes → context review. A rejected review writes the review artifact and exits 1; the component shows `blocked`.
+Order within a segment: tokenize → review tokenization → gloss and grammar (each requires an approved tokenization review) → their reviews → context notes → context review. A rejected review writes the review artifact and exits 1; the component shows `blocked`. Rerunning a review whose input is unchanged and whose verdict is `rejected` exits 1 again.
 
 ### `assemble-paragraph`
 

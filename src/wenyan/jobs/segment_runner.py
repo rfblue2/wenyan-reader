@@ -105,6 +105,8 @@ class SegmentReviewJobSpec:
             return prepared
         ref = SegmentRef(self.stage.review_kind, document_id, segment_id_value)
         if _is_current(ctx, ref, self.stage.review_model, prepared.input_hash, options):
+            if ctx.artifacts.read(ref, self.stage.review_model).status == ReviewStatus.REJECTED:
+                return JobFailure(code="review-rejected", message=self.reject_message)
             return Skipped(reason=self.skip_reason)
         review = _complete(ctx, self.prompt_name, self.stage.review_model, prepared, segment_id_value)
         if options.dry_run:

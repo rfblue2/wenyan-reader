@@ -12,7 +12,10 @@ from wenyan.jobs.review_segment_tokenization import run_review_segment_tokenizat
 from wenyan.jobs.split_paragraphs import run_split_paragraphs
 from wenyan.jobs.split_segments import run_split_segments
 from wenyan.jobs.tokenize_segment import run_tokenize_segment
-from wenyan_models.domain.results import Promoted
+from wenyan.core.run.segment_pipeline import component_unit_status
+from wenyan_models.artifacts.segment import SegmentReview, TokenizationArtifact
+from wenyan_models.domain.enums import ComponentKind, ReviewStatus, UnitStatus
+from wenyan_models.domain.results import JobFailure, Promoted
 from wenyan_models.domain.targets import SingleSegment
 from conftest import install_sunzi_chapter_proposal
 
@@ -74,3 +77,35 @@ def test_annotate_segment_grammar_deletes_grammar_review_on_rerun(tmp_workspace:
     assert ctx.artifacts.exists(
         SegmentRef(SegmentArtifactKind.GRAMMAR_NOTES, doc_id, segment_id_value)
     )
+
+
+def test_hand_edited_tokenization_makes_status_stale(tmp_workspace: Path) -> None:
+    ctx, doc_id, segment_id_value = _prepare_segment(tmp_workspace)
+    target = SingleSegment(segment_id=segment_id_value)
+    run_tokenize_segment(ctx, doc_id, target, JobOptions())
+    run_review_segment_tokenization(ctx, doc_id, target, JobOptions())
+    review = ComponentKind.REVIEW_SEGMENT_TOKENIZATION
+    assert component_unit_status(ctx.artifacts, doc_id, segment_id_value, review) == UnitStatus.COMPLETE
+
+    ref = SegmentRef(SegmentArtifactKind.TOKENIZATION, doc_id, segment_id_value)
+    tokenization = ctx.artifacts.read(ref, TokenizationArtifact)
+    ctx.artifacts.write(ref, tokenization.model_copy(update={"tokens": tokenization.tokens[:-1]}), dry_run=False)
+    assert component_unit_status(ctx.artifacts, doc_id, segment_id_value, review) == UnitStatus.STALE
+
+    ctx.artifacts.write(ref, tokenization.model_copy(update={"input_hash": "sha256:old"}), dry_run=False)
+    tokenize = ComponentKind.TOKENIZE_SEGMENT
+    assert component_unit_status(ctx.artifacts, doc_id, segment_id_value, tokenize) == UnitStatus.STALE
+
+
+def test_rerun_of_current_rejected_review_fails(tmp_workspace: Path) -> None:
+    ctx, doc_id, segment_id_value = _prepare_segment(tmp_workspace)
+    target = SingleSegment(segment_id=segment_id_value)
+    run_tokenize_segment(ctx, doc_id, target, JobOptions())
+    run_review_segment_tokenization(ctx, doc_id, target, JobOptions())
+    ref = SegmentRef(SegmentArtifactKind.TOKENIZATION_REVIEW, doc_id, segment_id_value)
+    review = ctx.artifacts.read(ref, SegmentReview)
+    ctx.artifacts.write(ref, review.model_copy(update={"status": ReviewStatus.REJECTED}), dry_run=False)
+
+    outcome = run_review_segment_tokenization(ctx, doc_id, target, JobOptions())
+    assert isinstance(outcome, JobFailure)
+    assert outcome.code == "review-rejected"

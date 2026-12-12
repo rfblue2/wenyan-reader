@@ -24,7 +24,6 @@ When asked what to work on next, start here and cross-check against the tree (`s
 
 | # | Gap | P | Notes |
 |---|---|---|---|
-| G-C3 | No staleness for segment drafts and reviews | P1 | Status ignores `inputHash` except for assembly. Hand-edited drafts leave approved reviews "complete". Rejected review with unchanged input skips with exit 0. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-C4 | No downstream invalidation | P2 | Re-tokenizing leaves glosses and grammar complete; deleting a draft shows its review `pending`, not stale. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-C5 | Prompt changes invalidate nothing | P2 | Add a prompt template hash to each job's `inputHash`. [Proposal](proposals/artifact-graph-integrity.md). |
 | G-C6 | LLM-minted ids | P2 | Segment ids collide across paragraphs (on disk: `a1b2c3d4-…` in two drafts; `a8c3d5e7-…4d5e6` is not a UUID). Mint ids in code; keep ids stable for unchanged spans. |
