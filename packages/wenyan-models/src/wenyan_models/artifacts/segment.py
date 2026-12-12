@@ -1,6 +1,6 @@
-from typing import Literal
+from typing import Literal, Self
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 
 from wenyan_models.base import DEFAULT_ARTIFACT_CONFIG
 from wenyan_models.domain.enums import ReviewStatus
@@ -114,6 +114,37 @@ class GlossesArtifact(SegmentArtifact):
     gloss_decisions: tuple[GlossDecision, ...] = Field(default=(), alias="glossDecisions")
     new_gloss_ids: tuple[str, ...] = Field(default=(), alias="newGlossIds")
     new_glosses: tuple[GlossEntry, ...] = Field(default=(), alias="newGlosses")
+
+
+class NewGloss(BaseModel):
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    pinyin: str
+    gloss: str
+
+
+class GlossResponseDecision(BaseModel):
+    """One token's gloss choice as the model returns it: reuse a candidate id or describe a new sense."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    token_id: str = Field(alias="tokenId")
+    reuse_gloss_id: str | None = Field(default=None, alias="reuseGlossId")
+    new_gloss: NewGloss | None = Field(default=None, alias="newGloss")
+
+    @model_validator(mode="after")
+    def check_one_choice(self) -> Self:
+        if (self.reuse_gloss_id is None) == (self.new_gloss is None):
+            raise ValueError("set exactly one of reuseGlossId and newGloss")
+        return self
+
+
+class GlossResponse(BaseModel):
+    """LLM response for `gloss-segment`; code mints gloss ids and builds `GlossesArtifact`."""
+
+    model_config = DEFAULT_ARTIFACT_CONFIG
+
+    decisions: tuple[GlossResponseDecision, ...]
 
 
 class GrammarNotesArtifact(SegmentArtifact):

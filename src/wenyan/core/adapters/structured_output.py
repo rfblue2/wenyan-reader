@@ -1,24 +1,18 @@
-import json
-import re
+from typing import Any
 
-from pydantic import BaseModel, TypeAdapter
+from pydantic import BaseModel, TypeAdapter, ValidationError
 
 from wenyan.core.ports.llm_client import LLMParseError
 
+SUBMIT_TOOL_NAME = "submit"
 
-def build_structured_system_prompt(model: type[BaseModel]) -> str:
-    schema = model.model_json_schema(mode="serialization")
-    schema_json = json.dumps(schema, indent=2, ensure_ascii=False)
-    return f"""You are a preprocessing assistant for Classical Chinese texts.
+SYSTEM_PROMPT = """You are a preprocessing assistant for Classical Chinese texts.
 
-Respond with a single JSON object only. No markdown fences, no commentary, and no prose before or after the JSON.
-
-The JSON must validate against this schema:
-{schema_json}
+Answer only by calling the `submit` tool once. Its input schema is the required output shape.
 
 Rules:
 - Use camelCase property names exactly as in the schema.
-- Echo identifier and hash fields from the user message (PARAGRAPH_ID, INPUT_HASH, SEGMENT_ID, DOCUMENT_ID, CHAPTER_ID, and similar labels) into the matching JSON properties.
+- Echo identifier and hash fields from the user message (PARAGRAPH_ID, INPUT_HASH, SEGMENT_ID, DOCUMENT_ID, CHAPTER_ID, and similar labels) into the matching properties.
 - Set model to "pending" and attempts to 1 unless the user message specifies otherwise.
 - Generate new UUID v4 strings for id fields you must create.
 - Text spans must be exact substrings of the source text; do not normalize or rewrite characters.
@@ -28,20 +22,21 @@ Rules:
 """
 
 
-def extract_json_text(raw: str) -> str:
-    text = raw.strip()
-    fence_match = re.search(r"```(?:json)?\s*\n?(.*?)\n?```", text, re.DOTALL | re.IGNORECASE)
-    if fence_match:
-        return fence_match.group(1).strip()
-    start = text.find("{")
-    end = text.rfind("}")
-    if start != -1 and end != -1 and end > start:
-        return text[start : end + 1]
-    return text
+def submit_tool(model: type[BaseModel]) -> dict[str, Any]:
+    """Forced-tool definition whose input schema is `model` (camelCase aliases)."""
+    return {
+        "name": SUBMIT_TOOL_NAME,
+        "description": "Submit the result.",
+        "input_schema": model.model_json_schema(by_alias=True, mode="validation"),
+    }
 
 
-def parse_model_json[T: BaseModel](raw: str, model: type[T]) -> T:
-    try:
-        return TypeAdapter(model).validate_json(extract_json_text(raw))
-    except Exception as exc:  # noqa: BLE001
-        raise LLMParseError(str(exc)) from exc
+def parse_tool_input[T: BaseModel](content: list[Any], model: type[T]) -> T:
+    """Validate the `submit` tool_use block from an Anthropic-style response `content`."""
+    for block in content:
+        if isinstance(block, dict) and block.get("type") == "tool_use" and block.get("name") == SUBMIT_TOOL_NAME:
+            try:
+                return TypeAdapter(model).validate_python(block.get("input"))
+            except ValidationError as exc:
+                raise LLMParseError(str(exc)) from exc
+    raise LLMParseError("response has no submit tool call")

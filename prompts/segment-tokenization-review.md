@@ -13,7 +13,7 @@ Review the tokenization artifact below for a Classical Chinese reader.
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `segmentId` from SEGMENT_ID below.
 - Set `inputHash` from REVIEW_INPUT_HASH below. This hashes the tokenization artifact you are reviewing. Do not compare it to `inputHash` inside the tokenization JSON — that field hashes the original segment text and is expected to differ.

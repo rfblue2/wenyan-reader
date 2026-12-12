@@ -15,7 +15,7 @@ def test_minimax_client_uses_anthropic_compatible_endpoint(monkeypatch) -> None:
             return None
 
         def json(self) -> dict[str, object]:
-            return {"content": [{"type": "text", "text": '{"answer": "ok"}'}]}
+            return {"content": [{"type": "tool_use", "name": "submit", "input": {"answer": "ok"}}]}
 
     def fake_post(self, url: str, **kwargs: object) -> FakeResponse:
         captured["url"] = url
@@ -31,7 +31,8 @@ def test_minimax_client_uses_anthropic_compatible_endpoint(monkeypatch) -> None:
     request_json = captured["json"]
     assert isinstance(request_json, dict)
     assert "system" in request_json
-    assert "JSON object only" in str(request_json["system"])
+    assert request_json["tool_choice"] == {"type": "tool", "name": "submit"}
+    assert request_json["tools"][0]["input_schema"]["required"] == ["answer"]
     assert result.answer == "ok"
 
 

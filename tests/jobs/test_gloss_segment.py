@@ -8,7 +8,7 @@ from wenyan.core.ports.artifact_ref import (
     SegmentRef,
 )
 from wenyan.jobs.context import JobOptions
-from wenyan.jobs.gloss_segment import run_gloss_segment
+from wenyan.jobs.gloss_segment import build_glosses, run_gloss_segment
 from wenyan.jobs.ingest_document import run_ingest_document
 from wenyan.jobs.review_segment_gloss import run_review_segment_gloss
 from wenyan.jobs.review_segment_tokenization import run_review_segment_tokenization
@@ -16,7 +16,10 @@ from wenyan.jobs.split_paragraphs import run_split_paragraphs
 from wenyan.jobs.split_segments import run_split_segments
 from wenyan.jobs.tokenize_segment import run_tokenize_segment
 from wenyan_models.artifacts.glossary import GlossaryDraft
+from wenyan_models.domain.ids import segment_id
 from wenyan_models.artifacts.segment import (
+    GlossEntry,
+    GlossResponse,
     GlossesArtifact,
     SegmentReview,
     TokenizationArtifact,
@@ -150,3 +153,37 @@ def test_review_segment_gloss_updates_glossary_draft(tmp_workspace: Path) -> Non
     )
     assert len(draft.glosses) == len(glosses.new_glosses)
     assert {entry.id for entry in draft.glosses} == set(glosses.new_gloss_ids)
+
+
+def test_build_glosses_mints_linked_ids_and_rejects_bad_responses() -> None:
+    tokenization = TokenizationArtifact.model_validate(
+        {
+            "segmentId": "s1", "model": "m", "inputHash": "sha256:x", "attempts": 1, "text": "將將",
+            "tokens": [
+                {"id": "t1", "surface": "將", "start": 0, "end": 1},
+                {"id": "t2", "surface": "將", "start": 1, "end": 2},
+            ],
+        },
+    )
+    candidates = (GlossEntry(id="g-old", surface="將", pinyin="jiāng", gloss="will"),)
+    response = GlossResponse.model_validate(
+        {
+            "decisions": [
+                {"tokenId": "t1", "reuseGlossId": "g-old"},
+                {"tokenId": "t2", "newGloss": {"pinyin": "jiàng", "gloss": "general"}},
+            ],
+        },
+    )
+    built = build_glosses(response, tokenization, candidates, segment_id("s1"))
+    assert isinstance(built, GlossesArtifact)
+    assert built.gloss_decisions[0].gloss_id == "g-old"
+    new_id = built.gloss_decisions[1].gloss_id
+    assert built.new_gloss_ids == (new_id,)
+    assert built.new_glosses[0].id == new_id
+
+    missing = GlossResponse.model_validate({"decisions": [{"tokenId": "t1", "reuseGlossId": "g-old"}]})
+    assert isinstance(build_glosses(missing, tokenization, candidates, segment_id("s1")), JobFailure)
+    unknown = GlossResponse.model_validate(
+        {"decisions": [{"tokenId": "t1", "reuseGlossId": "nope"}, {"tokenId": "t2", "reuseGlossId": "g-old"}]},
+    )
+    assert isinstance(build_glosses(unknown, tokenization, candidates, segment_id("s1")), JobFailure)

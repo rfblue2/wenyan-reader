@@ -59,13 +59,9 @@ Request: raw httpx, `max_tokens: 8192`, timeout 120 s (connect 30 s), no tempera
 
 ### Structured output
 
-Prompt-only:
+Forced tool use, one path for both providers: the request carries one `submit` tool whose `input_schema` is the response model's JSON Schema, with `tool_choice` forcing it. `parse_tool_input` validates the tool input with Pydantic (`extra="forbid"`); a missing call or invalid input raises `LLMParseError`.
 
-1. `build_structured_system_prompt` embeds the output model's JSON Schema and asks for one JSON object.
-2. `extract_json_text` strips code fences or slices from the first `{` to the last `}`.
-3. `parse_model_json` validates with Pydantic (`extra="forbid"`); failure raises `LLMParseError`.
-
-No provider JSON mode or tool use ([LLM output correctness proposal](../proposals/llm-output-correctness.md)).
+A job's response model can differ from its artifact: `gloss-segment` gets `GlossResponse` (per token, `reuseGlossId` or an inline `newGloss`) and code mints gloss ids and builds `GlossesArtifact`, rejecting missing/duplicate token decisions and unknown reuse ids. Other jobs still use the artifact model and echo metadata that the runner overwrites ([LLM output correctness proposal](../proposals/llm-output-correctness.md)).
 
 ### Retries
 

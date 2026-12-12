@@ -2,6 +2,8 @@ from collections.abc import Callable
 from dataclasses import dataclass
 from typing import Protocol
 
+from pydantic import BaseModel
+
 from wenyan.core.ports.artifact_ref import (
     ParagraphArtifactKind,
     ParagraphRef,
@@ -46,12 +48,15 @@ class SegmentJobSpec[T](Protocol):
 
 
 @dataclass(frozen=True, kw_only=True)
-class SegmentAnnotateJobSpec[T: SegmentArtifact]:
+class SegmentAnnotateJobSpec[R: BaseModel, T: SegmentArtifact]:
+    """`response_model` is what the LLM returns; `post_process` turns it into the artifact (then stamped)."""
+
     stage: SegmentStage
     prompt_name: str
+    response_model: type[R]
     output_model: type[T]
     prepare: Prepare
-    post_process: Callable[[T, JobContext, DocumentId, SegmentId], T | JobFailure] | None = None
+    post_process: Callable[[R, JobContext, DocumentId, SegmentId], T | JobFailure]
     empty_message: str
     skip_reason: str
 
@@ -68,12 +73,14 @@ class SegmentAnnotateJobSpec[T: SegmentArtifact]:
         ref = SegmentRef(self.stage.draft_kind, document_id, segment_id_value)
         if _is_current(ctx, ref, self.output_model, prepared.input_hash, options):
             return Skipped(reason=self.skip_reason)
-        artifact = _complete(ctx, self.prompt_name, self.output_model, prepared, segment_id_value)
-        if self.post_process is not None:
-            processed = self.post_process(artifact, ctx, document_id, segment_id_value)
-            if isinstance(processed, JobFailure):
-                return processed
-            artifact = processed
+        response = ctx.llm.complete_model(
+            ctx.prompts.build_prompt(self.prompt_name, prepared.context),
+            self.response_model,
+        )
+        processed = self.post_process(response, ctx, document_id, segment_id_value)
+        if isinstance(processed, JobFailure):
+            return processed
+        artifact = _stamp(ctx, processed, prepared, segment_id_value)
         if options.dry_run:
             return Promoted(artifact=artifact)
         review_ref = SegmentRef(self.stage.review_kind, document_id, segment_id_value)
@@ -201,8 +208,12 @@ def _complete[T: SegmentArtifact](
     segment_id_value: SegmentId,
 ) -> T:
     prompt = ctx.prompts.build_prompt(prompt_name, prepared.context)
+    return _stamp(ctx, ctx.llm.complete_model(prompt, model), prepared, segment_id_value)
+
+
+def _stamp[T: SegmentArtifact](ctx: JobContext, artifact: T, prepared: Prepared, segment_id_value: SegmentId) -> T:
     return stamp_segment_metadata(
-        ctx.llm.complete_model(prompt, model),
+        artifact,
         segment_id_value=segment_id_value,
         input_hash=prepared.input_hash,
         model=ctx.config.models.active_model,

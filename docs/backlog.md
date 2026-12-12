@@ -15,7 +15,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | F3 | **Preprocessor CI** | P2 | Run `validate-artifacts` and package checks on committed `preprocess/` and `content/`. Depends on G-V1. |
 | F4 | **Document / PDF export** | P3 | Export curated documents from packaged content. |
 | F5 | **Per-role model routing** | P2 | Draft / review / structure roles with dev and prod profiles, so reviews are not self-review by the drafting model. Optional long-context model for chapter-scale work. [Proposal](proposals/model-routing.md). |
-| F6 | **Structured output enforcement** | P1 | [LLM output correctness](proposals/llm-output-correctness.md) phases 1–4. Fixes gloss id linking. |
+| F6 | **Structured output enforcement** | P2 | [LLM output correctness](proposals/llm-output-correctness.md) phases 3–4: feedback retries, wire models for remaining jobs. |
 | F7 | **Bounded job context** | P3 | Chapter `summary.json`, entity/term indexes, neighbor-paragraph window, populated `localContext` in segment input. [Proposal](proposals/job-execution.md). |
 | F8 | **Lexicon lookup** | P3 | Use deterministic dictionaries before LLM gloss calls. [Proposal](proposals/model-routing.md). |
 | F9 | **Document consistency review** | P3 | Check recurring names, gloss duplication, and first-occurrence order across the document at package time. |

@@ -114,65 +114,16 @@ class MockLLMClient(LLMClient):
         return TypeAdapter(model).validate_python(payload)
 
     def _glosses[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
-        segment_id_value = prompt.context_value("segment_id")
-        input_hash = prompt.context_value("input_hash")
         tokenization = json.loads(prompt.context_value("tokenization_json"))
         candidate_glosses = json.loads(prompt.context_value("candidate_glosses_json"))
-        candidates_by_key = {
-            (
-                entry["surface"],
-                entry["pinyin"].strip().lower(),
-                " ".join(entry["gloss"].strip().lower().split()),
-            ): entry["id"]
-            for entry in candidate_glosses
-        }
-        gloss_decisions: list[dict[str, str]] = []
-        new_glosses: list[dict[str, str]] = []
-        new_gloss_ids: list[str] = []
-        for token in tokenization["tokens"]:
-            surface = token["surface"]
-            gloss_id = str(uuid.uuid4())
-            entry = {
-                "id": gloss_id,
-                "surface": surface,
-                "pinyin": surface.lower(),
-                "gloss": f"gloss for {surface}",
-            }
-            key = (
-                surface,
-                entry["pinyin"].strip().lower(),
-                " ".join(entry["gloss"].strip().lower().split()),
-            )
-            existing_id = candidates_by_key.get(key)
-            if existing_id is not None:
-                gloss_decisions.append(
-                    {
-                        "tokenId": token["id"],
-                        "glossId": existing_id,
-                        "decision": "reuse-existing",
-                    },
-                )
-                continue
-            gloss_decisions.append(
-                {
-                    "tokenId": token["id"],
-                    "glossId": gloss_id,
-                    "decision": "create-new",
-                },
-            )
-            new_gloss_ids.append(gloss_id)
-            new_glosses.append(entry)
-            candidates_by_key[key] = gloss_id
-        payload = {
-            "segmentId": segment_id_value,
-            "model": "mock",
-            "inputHash": input_hash,
-            "attempts": 1,
-            "glossDecisions": gloss_decisions,
-            "newGlossIds": new_gloss_ids,
-            "newGlosses": new_glosses,
-        }
-        return TypeAdapter(model).validate_python(payload)
+        candidate_by_surface = {entry["surface"]: entry["id"] for entry in candidate_glosses}
+        decisions = [
+            {"tokenId": token["id"], "reuseGlossId": candidate_by_surface[token["surface"]]}
+            if token["surface"] in candidate_by_surface
+            else {"tokenId": token["id"], "newGloss": {"pinyin": token["surface"], "gloss": f"gloss for {token['surface']}"}}
+            for token in tokenization["tokens"]
+        ]
+        return TypeAdapter(model).validate_python({"decisions": decisions})
 
     def _gloss_review[T: BaseModel](self, prompt: StructuredPrompt, model: type[T]) -> T:
         fixture_path = self._fixture_dir / "segment-gloss-review.json"

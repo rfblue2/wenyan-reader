@@ -4,7 +4,7 @@ import httpx
 from pydantic import BaseModel
 
 from wenyan.core.ports.llm_client import LLMParseError
-from wenyan.core.adapters.structured_output import build_structured_system_prompt, parse_model_json
+from wenyan.core.adapters.structured_output import SUBMIT_TOOL_NAME, SYSTEM_PROMPT, parse_tool_input, submit_tool
 from wenyan.core.ports.llm_client import LLMClient, StructuredPrompt
 from wenyan_models.config import RetryConfig
 
@@ -41,7 +41,9 @@ class AnthropicLLMClient(LLMClient):
         request_json = {
             "model": self._model,
             "max_tokens": 8192,
-            "system": build_structured_system_prompt(model),
+            "system": SYSTEM_PROMPT,
+            "tools": [submit_tool(model)],
+            "tool_choice": {"type": "tool", "name": SUBMIT_TOOL_NAME},
             "messages": [{"role": "user", "content": prompt.render()}],
         }
         headers = {
@@ -64,15 +66,7 @@ class AnthropicLLMClient(LLMClient):
                         json=request_json,
                     )
                 response.raise_for_status()
-                payload = response.json()
-                text_blocks = [
-                    block["text"]
-                    for block in payload.get("content", [])
-                    if isinstance(block, dict) and block.get("type") == "text"
-                ]
-                if not text_blocks:
-                    raise LLMParseError("anthropic response missing text content")
-                return parse_model_json(text_blocks[0], model)
+                return parse_tool_input(response.json().get("content", []), model)
             except httpx.HTTPStatusError as exc:
                 last_error = exc
                 if (

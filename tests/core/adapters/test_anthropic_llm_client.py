@@ -25,7 +25,7 @@ def test_retries_transient_remote_protocol_error(monkeypatch) -> None:
             return None
 
         def json(self) -> dict[str, object]:
-            return {"content": [{"type": "text", "text": '{"answer": "ok"}'}]}
+            return {"content": [{"type": "tool_use", "name": "submit", "input": {"answer": "ok"}}]}
 
     def fake_post(self, *_args: object, **_kwargs: object) -> FakeResponse:
         calls["count"] += 1
@@ -53,7 +53,7 @@ def test_does_not_retry_parse_errors(monkeypatch) -> None:
             return None
 
         def json(self) -> dict[str, object]:
-            return {"content": [{"type": "text", "text": "not json"}]}
+            return {"content": [{"type": "tool_use", "name": "submit", "input": {"wrong": 1}}]}
 
     monkeypatch.setattr("httpx.Client.post", lambda *_a, **_k: FakeResponse())
 

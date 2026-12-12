@@ -28,7 +28,7 @@ For `孫子曰：兵者，國之大事，死生之地，存亡之道，不可不
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `segmentId` and `inputHash` from SEGMENT_ID and INPUT_HASH below.
 - Set `text` to the segment text exactly as given below.

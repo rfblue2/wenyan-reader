@@ -1,4 +1,5 @@
 import json
+import uuid
 
 from wenyan.core.gloss.filter_candidates import filter_candidates_by_token_surfaces
 from wenyan.core.gloss.glossary_draft import (
@@ -15,7 +16,13 @@ from wenyan.jobs.segment_runner import (
     load_approved_tokenization_review,
     run_segment_job,
 )
-from wenyan_models.artifacts.segment import GlossesArtifact, TokenizationArtifact
+from wenyan_models.artifacts.segment import (
+    GlossDecision,
+    GlossEntry,
+    GlossesArtifact,
+    GlossResponse,
+    TokenizationArtifact,
+)
 from wenyan_models.domain.ids import DocumentId, SegmentId
 from wenyan_models.domain.results import JobFailure, JobOutcome
 from wenyan_models.domain.targets import SegmentTarget
@@ -56,22 +63,67 @@ def _prepare_gloss(
 
 
 def _post_process_gloss(
-    glosses: GlossesArtifact,
+    response: GlossResponse,
     ctx: JobContext,
     document_id: DocumentId,
     segment_id_value: SegmentId,
-) -> GlossesArtifact:
+) -> GlossesArtifact | JobFailure:
     tokenization = ctx.artifacts.read(
         SegmentRef(SegmentArtifactKind.TOKENIZATION, document_id, segment_id_value),
         TokenizationArtifact,
     )
     all_candidates = load_candidate_glosses(ctx.artifacts, document_id, segment_id_value)
-    return normalize_gloss_reuse(glosses, tokenization, all_candidates)
+    built = build_glosses(response, tokenization, all_candidates, segment_id_value)
+    if isinstance(built, JobFailure):
+        return built
+    return normalize_gloss_reuse(built, tokenization, all_candidates)
+
+
+def build_glosses(
+    response: GlossResponse,
+    tokenization: TokenizationArtifact,
+    candidates: tuple[GlossEntry, ...],
+    segment_id_value: SegmentId,
+) -> GlossesArtifact | JobFailure:
+    """Check one decision per token and known reuse ids; mint ids for new glosses. Metadata is stamped later."""
+    by_token = {decision.token_id: decision for decision in response.decisions}
+    token_ids = [token.id for token in tokenization.tokens]
+    if len(by_token) != len(response.decisions) or set(by_token) != set(token_ids):
+        return JobFailure(code="validation-failed", message="gloss response must have exactly one decision per token")
+    candidate_ids = {entry.id for entry in candidates}
+    unknown = [d.reuse_gloss_id for d in response.decisions if d.reuse_gloss_id and d.reuse_gloss_id not in candidate_ids]
+    if unknown:
+        return JobFailure(code="validation-failed", message=f"unknown reuse gloss ids: {', '.join(unknown)}")
+    decisions: list[GlossDecision] = []
+    new_glosses: list[GlossEntry] = []
+    for token in tokenization.tokens:
+        decision = by_token[token.id]
+        if decision.reuse_gloss_id is not None:
+            decisions.append(GlossDecision(tokenId=token.id, glossId=decision.reuse_gloss_id, decision="reuse-existing"))
+            continue
+        assert decision.new_gloss is not None
+        gloss_id = str(uuid.uuid4())
+        new_glosses.append(
+            GlossEntry(id=gloss_id, surface=token.surface, pinyin=decision.new_gloss.pinyin, gloss=decision.new_gloss.gloss)
+        )
+        decisions.append(GlossDecision(tokenId=token.id, glossId=gloss_id, decision="create-new"))
+    return GlossesArtifact.model_validate(
+        {
+            "segmentId": segment_id_value,
+            "model": "pending",
+            "inputHash": "sha256:pending",
+            "attempts": 1,
+            "glossDecisions": decisions,
+            "newGlossIds": [entry.id for entry in new_glosses],
+            "newGlosses": new_glosses,
+        },
+    )
 
 
 _GLOSS_SPEC = SegmentAnnotateJobSpec(
     stage=GLOSS_STAGE,
     prompt_name="segment-gloss",
+    response_model=GlossResponse,
     output_model=GlossesArtifact,
     prepare=_prepare_gloss,
     post_process=_post_process_gloss,

@@ -17,7 +17,7 @@ Split the paragraph text below into reader segments—contiguous units sized for
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `paragraphId` and `inputHash` from PARAGRAPH_ID and INPUT_HASH below.
 - Each segment needs a new UUID v4 `id` and `text` that is an exact substring of the paragraph text.

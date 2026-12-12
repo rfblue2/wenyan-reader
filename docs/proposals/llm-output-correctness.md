@@ -1,6 +1,6 @@
 # Proposal: LLM Output Correctness
 
-**Status:** proposed. Phase 0 (surface-filtered gloss candidates) is implemented; phases 1–4 are not.
+**Status:** phases 0–2 implemented; phases 3–4 proposed.
 
 Prevent LLM output from breaking the pipeline (malformed JSON, schema violations, broken cross-references) **at the call site**, instead of adding post-hoc normalization.
 
@@ -60,8 +60,8 @@ Today `AnthropicLLMClient` re-sends the identical prompt on `LLMParseError`; wit
 | Phase | Change | Status |
 |---|---|---|
 | 0 | Filter gloss prompt candidates to surfaces present in the segment | implemented |
-| 1 | Gloss wire model + assembler; code mints ids | proposed |
-| 2 | Forced tool use in both clients; remove JSON-extraction on enforced paths | proposed |
+| 1 | Gloss wire model + assembler; code mints ids | implemented |
+| 2 | Forced tool use in both clients; remove JSON-extraction on enforced paths | implemented |
 | 3 | Bounded feedback-retry loop; stop blind parse retries | proposed |
 | 4 | Wire models for remaining LLM jobs; strip echo fields from prompts | proposed |
 

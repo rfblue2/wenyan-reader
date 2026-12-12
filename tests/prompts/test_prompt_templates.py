@@ -28,8 +28,6 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
         "segment-gloss",
         (
             "segment_text",
-            "segment_id",
-            "input_hash",
             "tokenization_json",
             "candidate_glosses_json",
         ),
@@ -71,8 +69,7 @@ def test_llm_prompt_requests_structured_output(
 
     assert "## Task" in body
     assert "## Output" in body
-    assert "JSON object only" in body
-    assert "schema from the system instructions" in body
+    assert "`submit` tool" in body
     assert "promptVersion" not in body
 
     for key in context_keys:

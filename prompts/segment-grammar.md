@@ -12,7 +12,7 @@ Draft grammar notes for the reviewed tokenization below.
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `segmentId` and `inputHash` from SEGMENT_ID and INPUT_HASH below.
 - List drafted notes in `grammarNotes`.

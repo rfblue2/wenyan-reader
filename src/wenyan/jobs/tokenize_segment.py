@@ -53,6 +53,7 @@ def _post_process_tokenize(
 _TOKENIZE_SPEC = SegmentAnnotateJobSpec(
     stage=TOKENIZATION_STAGE,
     prompt_name="segment-tokenization",
+    response_model=TokenizationArtifact,
     output_model=TokenizationArtifact,
     prepare=_prepare_tokenize,
     post_process=_post_process_tokenize,

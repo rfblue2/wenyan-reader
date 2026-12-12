@@ -13,7 +13,7 @@ Review the grammar notes below for a Classical Chinese reader.
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `segmentId` from SEGMENT_ID below.
 - Set `inputHash` from REVIEW_INPUT_HASH below. This hashes the grammar artifact you are reviewing.

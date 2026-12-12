@@ -1,12 +1,8 @@
 import pytest
 from pydantic import BaseModel
 
+from wenyan.core.adapters.structured_output import parse_tool_input, submit_tool
 from wenyan.core.ports.llm_client import LLMParseError
-from wenyan.core.adapters.structured_output import (
-    build_structured_system_prompt,
-    extract_json_text,
-    parse_model_json,
-)
 from wenyan_models.artifacts.paragraph import ParagraphDraft
 
 
@@ -14,33 +10,21 @@ class _SampleModel(BaseModel):
     answer: str
 
 
-def test_build_structured_system_prompt_includes_schema() -> None:
-    prompt = build_structured_system_prompt(_SampleModel)
-    assert "JSON object only" in prompt
-    assert '"answer"' in prompt
+def test_submit_tool_schema_uses_aliases() -> None:
+    schema = submit_tool(ParagraphDraft)["input_schema"]
+    assert "paragraphId" in schema["properties"]
+    assert "paragraph_id" not in schema["properties"]
 
 
-def test_extract_json_text_from_fence() -> None:
-    raw = 'Here is the result:\n```json\n{"answer": "ok"}\n```'
-    assert extract_json_text(raw) == '{"answer": "ok"}'
+def test_parse_tool_input_validates_payload() -> None:
+    content = [{"type": "text", "text": "hi"}, {"type": "tool_use", "name": "submit", "input": {"answer": "ok"}}]
+    assert parse_tool_input(content, _SampleModel).answer == "ok"
 
 
-def test_extract_json_text_from_embedded_object() -> None:
-    raw = 'Sure! {"answer": "ok"} thanks'
-    assert extract_json_text(raw) == '{"answer": "ok"}'
-
-
-def test_parse_model_json_validates_payload() -> None:
-    result = parse_model_json('{"answer": "ok"}', _SampleModel)
-    assert result.answer == "ok"
-
-
-def test_parse_model_json_raises_on_invalid_payload() -> None:
+@pytest.mark.parametrize(
+    "content",
+    [[{"type": "text", "text": '{"answer": "ok"}'}], [{"type": "tool_use", "name": "submit", "input": {}}]],
+)
+def test_parse_tool_input_rejects_missing_or_invalid_call(content: list[object]) -> None:
     with pytest.raises(LLMParseError):
-        parse_model_json("not json", _SampleModel)
-
-
-def test_build_structured_system_prompt_uses_serialization_aliases() -> None:
-    prompt = build_structured_system_prompt(ParagraphDraft)
-    assert "paragraphId" in prompt
-    assert "paragraph_id" not in prompt
+        parse_tool_input(content, _SampleModel)

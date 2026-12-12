@@ -4,7 +4,7 @@ Identify paragraph boundaries within the chapter text below.
 
 ## Output
 
-Return one JSON object only, matching the schema from the system instructions.
+Submit one result with the `submit` tool, matching its schema.
 
 - Set `documentId`, `chapterId`, `inputHash`, and `chapterTextHash` from the labeled fields below.
 - Each paragraph needs a new UUID v4 `id`, `start`, `end`, and `rationale`.

@@ -68,6 +68,7 @@ def _post_process_grammar(
 _GRAMMAR_SPEC = SegmentAnnotateJobSpec(
     stage=GRAMMAR_STAGE,
     prompt_name="segment-grammar",
+    response_model=GrammarNotesArtifact,
     output_model=GrammarNotesArtifact,
     prepare=_prepare_grammar,
     post_process=_post_process_grammar,
