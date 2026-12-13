@@ -40,6 +40,11 @@ def status_json(repo_root: Path, document: str, query: dict[str, list[str]]) -> 
 
 
 class _Handler(SimpleHTTPRequestHandler):
+    def end_headers(self) -> None:
+        # Revalidate every file so newly packaged content shows up on a normal reload.
+        self.send_header("Cache-Control", "no-cache")
+        super().end_headers()
+
     def do_GET(self) -> None:
         url = urlsplit(self.path)
         if not url.path.startswith(STATUS_PREFIX):
@@ -55,7 +60,6 @@ class _Handler(SimpleHTTPRequestHandler):
         self.send_response(code)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(data)))
-        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(data)
 
