@@ -1,0 +1,21 @@
+{
+  "segmentId": "c361b4ed-c31f-4647-a818-11e72bf98ee9",
+  "model": "editor",
+  "inputHash": "sha256:b889d13017a2cdb5a599b80fea72c24864459824112f371674bade2d76565848",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1dd0d41e-f84c-4e0a-82ca-3180f30a6c8c",
+      "anchorTokenIds": ["5a892f20-4d75-4698-944b-94c4fbae521d", "2f2f2260-31ab-47ea-8891-89b9d3db76db"],
+      "body": "The *Sunzi jizhu* commentators also differ on what 去之 'leave' means. Cao Cao (曹操) says only that if the plans cannot be settled, one withdraws and leaves. Du Mu (杜牧) reads it as a military retreat: if the enemy is well guarded and does not fall in with our plans, so that neither side has the advantage, fighting will end in defeat, and the army should be led away. He cites the *Chunqiu* commentary (春秋傳): 'when it is fitting, go home' (允當則歸). Zhang Yu (張預), who reads the line as Sunzi speaking to the king of Wu, takes it as Sunzi leaving for another state (去之他國), and says the words were meant to provoke the king into employing him.",
+      "sources": [
+        {
+          "label": "孫子集註, 始計 (Wikisource)",
+          "excerpt": "曹操曰：不能定計則退而去也。○杜牧曰：若彼自備護，不從我計，形勢均等，無以相加，用戰必敗，引而去之。故《春秋傳》曰：“允當則歸”也。……○張預曰：……將不聽吾所陳之計而用兵則必敗，我乃去之他國矣。以此辭激吳王而求用。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

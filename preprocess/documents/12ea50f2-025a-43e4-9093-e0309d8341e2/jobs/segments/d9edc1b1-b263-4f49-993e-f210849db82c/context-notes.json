@@ -1,0 +1,21 @@
+{
+  "segmentId": "d9edc1b1-b263-4f49-993e-f210849db82c",
+  "model": "editor",
+  "inputHash": "sha256:0a60d9e107703a66229c6808130c7273ff503036100a12b2013bb332e5d2d004",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "803569ad-e706-4f8b-b21b-86e43691522b",
+      "anchorTokenIds": ["d945b772-99c5-4ddc-a2a0-673867ab7892", "13f0f33c-2796-485d-bcf7-e241d81fb964"],
+      "body": "The *Sunzi jizhu* commentators split on who 將 and 留 refer to. Chen Hao (陳皥), Mei Yaochen (梅堯臣) and Zhang Yu (張預) read the line as Sunzi addressing King Helü of Wu (闔閭) when he presented his thirteen chapters: if the king heeds my plans, I will stay; if not, I will leave. Zhang Yu glosses 將 as a particle (辭), and Chen Hao explains that the text says 將 rather than 主 'ruler' because Helü often led his armies himself. Meng shi (孟氏) instead takes 將 as a subordinate general (禆將), to be kept if he follows the plans and wins, and removed if he disobeys and loses.",
+      "sources": [
+        {
+          "label": "孫子集註, 始計 (Wikisource)",
+          "excerpt": "陳皥曰：孫武以書干闔閭曰，聽用吾計策，必能勝敵，我當留之不去。……其時闔閭行軍用師，多自爲將，故不言主而言將也。○孟氏曰：將，禆將也，聽吾計畫而勝則留之，違吾計畫而敗則除去之。○梅堯臣曰：武以十三篇干吳王闔閭，故首篇以此辭動之……○張預曰：將，辭也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}
