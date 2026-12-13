@@ -1,3 +1,4 @@
+from wenyan.core.gloss.common_words import common_gloss_ids, common_senses, load_common_words
 from wenyan.core.gloss.glossary_draft import load_glossary_draft
 from wenyan.core.package.build import build_document_package
 from wenyan.core.package.collect import collect_ready_paragraphs
@@ -32,12 +33,14 @@ def run_package_document(
         )
 
     glossary = load_glossary_draft(ctx.artifacts, document_id)
+    common_words = load_common_words(ctx.repo_root)
     input_hash = package_input_hash(
         normalized_hash=normalized.normalized_hash,
         glossary=glossary,
         paragraph_assembly_hashes={
             item.paragraph_id: item.assembly_input_hash for item in ready_paragraphs
         },
+        common_words=common_words,
     )
 
     validation_ref = DocumentRef(DocumentArtifactKind.PACKAGE_VALIDATION, document_id)
@@ -46,11 +49,15 @@ def run_package_document(
         if existing.input_hash == input_hash and existing.status == ValidationStatus.PASSED:
             return Skipped(reason="document package is current")
 
-    gloss_index = GlossIndex(glosses=glossary.glosses)
+    glosses = {entry.id: entry for entry in glossary.glosses}
+    for sense in common_senses(common_words):
+        glosses.setdefault(sense.id, sense)
+    gloss_index = GlossIndex(glosses=tuple(glosses.values()))
     manifest, chapter_packages, paragraph_packages = build_document_package(
         document_id,
         normalized.title,
         ready_paragraphs,
+        common_gloss_ids(common_words, gloss_index.glosses),
     )
     validation = validate_document_package(
         manifest=manifest,
@@ -78,6 +85,7 @@ def run_package_document(
         gloss_index,
         chapter_packages,
         paragraph_packages,
+        common_words,
     )
     promote_content_writes(content_writes, dry_run=False)
     ctx.artifacts.write(validation_ref, validation, dry_run=False)

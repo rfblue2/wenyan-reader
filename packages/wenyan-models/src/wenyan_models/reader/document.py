@@ -58,3 +58,4 @@ class LibraryIndex(BaseModel):
     model_config = DEFAULT_ARTIFACT_CONFIG
 
     documents: tuple[LibraryItem, ...] = ()
+    common_words_path: str = Field(default="common-words.json", alias="commonWordsPath")

@@ -7,7 +7,8 @@ The reader loads validated local files from `content/documents/<document-id>/`, 
 ## Layout
 
 ```text
-content/index.json                  {documents: [{id, title, path}]}, rebuilt by every package-document
+content/index.json                  {documents: [{id, title, path}], commonWordsPath}, rebuilt by every package-document
+content/common-words.json           the global common word list, copied from sources/common-words.json
 content/documents/<document-id>/
   document.json
   glosses/index.json
@@ -70,7 +71,7 @@ The reading content: ordered segments with tokens and notes.
 - `text` is the display string, punctuation included.
 - `tokens` are the clickable spans; `start`/`end` index into `text`. Punctuation is not tokenized.
 - `glossId` picks the sense for this occurrence. The same surface can map to different glosses.
-- `newGlossIds` lists glosses this segment introduces in reading order: those its tokens use that no earlier packaged segment used. `package-document` computes it, so processing order does not matter (content-defined, not per-user).
+- `newGlossIds` lists glosses this segment introduces in reading order: those its tokens use that no earlier packaged segment used and that are not common-word readings. `package-document` computes it, so processing order does not matter (content-defined, not per-user).
 - `notes` defaults to `[]`.
 
 ## `glosses/index.json`
@@ -86,7 +87,17 @@ Document glossary. One entry per sense; a surface may have several.
 }
 ```
 
-Copied from the preprocessing glossary draft, so it may include entries no packaged token uses.
+Copied from the preprocessing glossary draft plus every common-word sense, so it may include entries no packaged token uses.
+
+## `common-words.json`
+
+The global common word list: characters a learner studies before reading any text, each with the senses that cover most of its uses. Shared by all documents.
+
+```json
+{"words": [{"surface": "之", "rank": 1, "senses": [{"id": "…", "surface": "之", "pinyin": "zhī", "gloss": "it; them; him (object pronoun)"}]}]}
+```
+
+A token whose gloss has the same surface and toned pinyin as a common-word sense is never listed in `newGlossIds`.
 
 ## Notes
 

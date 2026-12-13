@@ -205,6 +205,10 @@ Grammar notes are normalized after the model call: notes with unknown anchors, e
 
 There is no separate blocked-report file: a rejected review is the blocked state, and status copies its findings into `requiredFixes`.
 
+### `sources/common-words.json`
+
+The global common word list (shape in [Reader Package](reader-package.md#common-wordsjson)), edited by hand and shared by every document. Its senses are gloss candidates for every segment; `package-document` copies it to `content/common-words.json`. Ranking comes from `scripts/common_words/`: character frequency across six classics, each weighted equally, keeping characters above 0.1% in at least five of them, cut at the knee of the coverage curve (at most 100).
+
 ### `indexes/glossary-draft.json`
 
 ```json

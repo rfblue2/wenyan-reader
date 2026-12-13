@@ -1,6 +1,7 @@
 import json
 import uuid
 
+from wenyan.core.gloss.common_words import common_senses, load_common_words
 from wenyan.core.gloss.filter_candidates import filter_candidates_by_token_surfaces
 from wenyan.core.gloss.glossary_draft import (
     load_candidate_glosses,
@@ -47,7 +48,7 @@ def _prepare_gloss(
     if not ctx.artifacts.exists(input_ref):
         return JobFailure(code="missing-input", message="segment input is missing")
     input_hash = sha256_text(tokenization_review.model_dump_json(by_alias=True))
-    all_candidates = load_candidate_glosses(ctx.artifacts, document_id, segment_id_value)
+    all_candidates = candidate_glosses(ctx, document_id, segment_id_value)
     prompt_candidates = filter_candidates_by_token_surfaces(all_candidates, tokenization)
     context = {
         "segment_id": str(segment_id_value),
@@ -72,7 +73,7 @@ def _post_process_gloss(
         SegmentRef(SegmentArtifactKind.TOKENIZATION, document_id, segment_id_value),
         TokenizationArtifact,
     )
-    all_candidates = load_candidate_glosses(ctx.artifacts, document_id, segment_id_value)
+    all_candidates = candidate_glosses(ctx, document_id, segment_id_value)
     built = build_glosses(response, tokenization, all_candidates, segment_id_value)
     if isinstance(built, JobFailure):
         return built
@@ -102,6 +103,11 @@ def build_glosses(
             decisions.append(GlossDecision(tokenId=token.id, glossId=decision.reuse_gloss_id, decision="reuse-existing"))
             continue
         assert decision.new_gloss is not None
+        if _is_fragment(decision.new_gloss.gloss):
+            return JobFailure(
+                code="validation-failed",
+                message=f"gloss for {token.surface} is a sentence fragment: {decision.new_gloss.gloss!r}",
+            )
         gloss_id = str(uuid.uuid4())
         new_glosses.append(
             GlossEntry(id=gloss_id, surface=token.surface, pinyin=decision.new_gloss.pinyin, gloss=decision.new_gloss.gloss)
@@ -139,3 +145,16 @@ def run_gloss_segment(
     options: JobOptions,
 ) -> JobOutcome[GlossesArtifact]:
     return run_segment_job(ctx, document_id, target, options, _GLOSS_SPEC)
+
+
+def candidate_glosses(ctx: JobContext, document_id: DocumentId, segment_id_value: SegmentId) -> tuple[GlossEntry, ...]:
+    """Common-word senses, then this document's glosses approved before the segment."""
+    by_id = {entry.id: entry for entry in common_senses(load_common_words(ctx.repo_root))}
+    for entry in load_candidate_glosses(ctx.artifacts, document_id, segment_id_value):
+        by_id.setdefault(entry.id, entry)
+    return tuple(by_id.values())
+
+
+def _is_fragment(gloss: str) -> bool:
+    """A gloss that trails off ("… is…") reads as a truncated definition."""
+    return gloss.rstrip().endswith(("…", "...", "..."))

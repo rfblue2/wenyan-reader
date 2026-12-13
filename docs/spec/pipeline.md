@@ -84,7 +84,7 @@ Rules are enforced by the prompt; code only drops punctuation tokens. Offsets ar
 
 For each token, the model either reuses a document gloss (`reuse-existing`) or proposes a new sense (`create-new`) with surface, pinyin, and English gloss. Distinct senses of one surface get distinct entries.
 
-Candidates are the glossary draft plus glosses from earlier approved segments, filtered to surfaces present in the segment. After the call, code rewrites candidate hits to `reuse-existing` and merges duplicate new entries.
+Candidates are the common-word senses, the glossary draft, and glosses from earlier approved segments, filtered to surfaces present in the segment. After the call, code rewrites candidate hits to `reuse-existing` and merges duplicate new entries.
 
 On approved gloss review, new glosses are merged into `indexes/glossary-draft.json`, which becomes the reader gloss index.
 

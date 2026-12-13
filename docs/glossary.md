@@ -14,6 +14,7 @@ Canonical terms. Other docs link here rather than redefine them.
 | **surface** | The written characters of a token or gloss entry. |
 | **gloss** | One sense of a surface: `surface`, `pinyin`, English `gloss`, and an id. A surface can have several glosses. |
 | **new gloss** | A gloss first used, in reading order, by a segment, listed in `newGlossIds`. Content-defined, not per-reader. |
+| **common word** | A character on the global common word list (`sources/common-words.json`), studied before reading; its senses are never new glosses. |
 | **grammar note** | Explanation of a Classical Chinese construction, anchored to tokens. No sources. |
 | **context note** | Historical, literary, or interpretive background anchored to tokens, with citations for claims. |
 | **paragraph context note** | A context note drafted with the paragraph and anchored to segments; attached to a token at assembly. |

@@ -187,3 +187,12 @@ def test_build_glosses_mints_linked_ids_and_rejects_bad_responses() -> None:
         {"decisions": [{"tokenId": "t1", "reuseGlossId": "nope"}, {"tokenId": "t2", "reuseGlossId": "g-old"}]},
     )
     assert isinstance(build_glosses(unknown, tokenization, candidates, segment_id("s1")), JobFailure)
+    fragment = GlossResponse.model_validate(
+        {
+            "decisions": [
+                {"tokenId": "t1", "reuseGlossId": "g-old"},
+                {"tokenId": "t2", "newGloss": {"pinyin": "jiàng", "gloss": "the general is…"}},
+            ],
+        },
+    )
+    assert isinstance(build_glosses(fragment, tokenization, candidates, segment_id("s1")), JobFailure)

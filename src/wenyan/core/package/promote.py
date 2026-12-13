@@ -6,6 +6,7 @@ from pathlib import Path
 from pydantic import BaseModel
 
 from wenyan_models.domain.ids import ChapterId, DocumentId, ParagraphId
+from wenyan_models.artifacts.common_words import CommonWordList
 from wenyan_models.reader.document import ChapterPackage, DocumentManifest, GlossIndex, LibraryIndex, LibraryItem
 from wenyan_models.reader.paragraph import ParagraphPackage
 
@@ -23,11 +24,13 @@ def plan_content_writes(
     gloss_index: GlossIndex,
     chapter_packages: Mapping[ChapterId, ChapterPackage],
     paragraph_packages: Mapping[ParagraphId, ParagraphPackage],
+    common_words: CommonWordList,
 ) -> tuple[ContentWrite, ...]:
     """Writes each file at the path the manifest and chapter packages reference."""
     root = repo_root / "content" / "documents" / str(document_id)
     writes = [
         ContentWrite(repo_root / "content" / "index.json", _library_index(repo_root, manifest)),
+        ContentWrite(repo_root / "content" / "common-words.json", common_words),
         ContentWrite(root / "document.json", manifest),
         ContentWrite(root / manifest.gloss_index_path, gloss_index),
     ]

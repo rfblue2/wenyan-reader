@@ -2,7 +2,6 @@ import json
 
 from wenyan.core.gloss.filter_candidates import filter_candidates_by_token_surfaces
 from wenyan.core.gloss.glossary_draft import (
-    load_candidate_glosses,
     load_glossary_draft,
     merge_approved_glosses,
     save_glossary_draft,
@@ -11,6 +10,7 @@ from wenyan.core.hashing import sha256_text
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import GLOSS_STAGE
 from wenyan.jobs.context import JobContext, JobOptions
+from wenyan.jobs.gloss_segment import candidate_glosses
 from wenyan.jobs.segment_runner import content_json, Prepared, SegmentReviewJobSpec, run_segment_job
 from wenyan_models.artifacts.segment import GlossesArtifact, SegmentInput, SegmentReview, TokenizationArtifact
 from wenyan_models.domain.ids import DocumentId, SegmentId
@@ -37,7 +37,7 @@ def _prepare_gloss_review(
     segment_input = ctx.artifacts.read(input_ref, SegmentInput)
     tokenization = ctx.artifacts.read(tokenization_ref, TokenizationArtifact)
     input_hash = sha256_text(glosses.model_dump_json(by_alias=True))
-    all_candidates = load_candidate_glosses(ctx.artifacts, document_id, segment_id_value)
+    all_candidates = candidate_glosses(ctx, document_id, segment_id_value)
     prompt_candidates = filter_candidates_by_token_surfaces(all_candidates, tokenization)
     context = {
         "segment_text": segment_input.segment_text,

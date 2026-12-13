@@ -1,0 +1,526 @@
+{
+  "words": [
+    {
+      "surface": "之",
+      "rank": 1,
+      "senses": [
+        {
+          "id": "3968cc21-44ea-4fa8-8b65-76968f9d2012",
+          "surface": "之",
+          "pinyin": "zhī",
+          "gloss": "it; them; him (object pronoun)"
+        },
+        {
+          "id": "a24c2045-068d-4c2e-99cf-d7ba3621af82",
+          "surface": "之",
+          "pinyin": "zhī",
+          "gloss": "of; 's (possessive or attributive particle)"
+        },
+        {
+          "id": "16356ff1-5b3f-4ea1-996d-1141263868da",
+          "surface": "之",
+          "pinyin": "zhī",
+          "gloss": "go; go to (verb)"
+        }
+      ]
+    },
+    {
+      "surface": "不",
+      "rank": 2,
+      "senses": [
+        {
+          "id": "f0f444a2-0326-4072-8d21-656a0ccf1f98",
+          "surface": "不",
+          "pinyin": "bù",
+          "gloss": "not (negation)"
+        }
+      ]
+    },
+    {
+      "surface": "子",
+      "rank": 3,
+      "senses": [
+        {
+          "id": "fecc8c87-8d50-47bc-8154-c0e467f62443",
+          "surface": "子",
+          "pinyin": "zǐ",
+          "gloss": "son; child"
+        },
+        {
+          "id": "0752eb0f-0170-4796-94b4-74f7ee32b1bf",
+          "surface": "子",
+          "pinyin": "zǐ",
+          "gloss": "master; sir; you (honorific)"
+        }
+      ]
+    },
+    {
+      "surface": "也",
+      "rank": 4,
+      "senses": [
+        {
+          "id": "8f19d448-9ef0-4c36-879a-4367f6540bc2",
+          "surface": "也",
+          "pinyin": "yě",
+          "gloss": "is; indeed (final particle of judgment)"
+        },
+        {
+          "id": "c8988a7f-2850-4740-9376-e8f770a6912b",
+          "surface": "也",
+          "pinyin": "yě",
+          "gloss": "as for (pause particle after a topic)"
+        }
+      ]
+    },
+    {
+      "surface": "而",
+      "rank": 5,
+      "senses": [
+        {
+          "id": "a901f303-6390-40f3-8c40-e311ddbb4192",
+          "surface": "而",
+          "pinyin": "ér",
+          "gloss": "and; and then (connective)"
+        },
+        {
+          "id": "6f9dad92-90fa-430b-96cb-d9e1f432dc89",
+          "surface": "而",
+          "pinyin": "ér",
+          "gloss": "but; yet (contrastive connective)"
+        }
+      ]
+    },
+    {
+      "surface": "曰",
+      "rank": 6,
+      "senses": [
+        {
+          "id": "b0a09b8c-8dac-45b5-97ce-c2dd9c4112b8",
+          "surface": "曰",
+          "pinyin": "yuē",
+          "gloss": "say; said"
+        },
+        {
+          "id": "87a3f5bd-7ff9-4b4b-ab09-9ff57233644f",
+          "surface": "曰",
+          "pinyin": "yuē",
+          "gloss": "called; named"
+        }
+      ]
+    },
+    {
+      "surface": "以",
+      "rank": 7,
+      "senses": [
+        {
+          "id": "efcd24cf-abdb-4532-98cb-617df9406e91",
+          "surface": "以",
+          "pinyin": "yǐ",
+          "gloss": "with; by means of (instrumental)"
+        },
+        {
+          "id": "51cef096-44a2-4473-9e1f-865ccce071e7",
+          "surface": "以",
+          "pinyin": "yǐ",
+          "gloss": "in order to; so as to (purpose)"
+        },
+        {
+          "id": "8f5a658c-e217-463d-bb4e-10bb2851ac80",
+          "surface": "以",
+          "pinyin": "yǐ",
+          "gloss": "because; since (cause)"
+        },
+        {
+          "id": "69581933-2b35-4b9e-a785-2fac44eecfdb",
+          "surface": "以",
+          "pinyin": "yǐ",
+          "gloss": "take; use; regard as (verb)"
+        }
+      ]
+    },
+    {
+      "surface": "其",
+      "rank": 8,
+      "senses": [
+        {
+          "id": "1b0b146e-53d3-4278-90d1-91e58ff39b6e",
+          "surface": "其",
+          "pinyin": "qí",
+          "gloss": "his; its; their; he; they (third-person pronoun)"
+        },
+        {
+          "id": "f2eaabdf-c5c9-4e84-84d7-fc979f57cd2d",
+          "surface": "其",
+          "pinyin": "qí",
+          "gloss": "perhaps; surely (modal particle)"
+        }
+      ]
+    },
+    {
+      "surface": "人",
+      "rank": 9,
+      "senses": [
+        {
+          "id": "2eee6b47-ed33-48ae-8d9f-180d31e12cef",
+          "surface": "人",
+          "pinyin": "rén",
+          "gloss": "person; people; others"
+        }
+      ]
+    },
+    {
+      "surface": "者",
+      "rank": 10,
+      "senses": [
+        {
+          "id": "46b3292a-c2a6-4535-be9c-1fb681d22168",
+          "surface": "者",
+          "pinyin": "zhě",
+          "gloss": "one who; that which (nominalizer)"
+        },
+        {
+          "id": "6bacc4ae-3900-4408-ab66-14441aff1a68",
+          "surface": "者",
+          "pinyin": "zhě",
+          "gloss": "as for (topic marker)"
+        }
+      ]
+    },
+    {
+      "surface": "為",
+      "rank": 11,
+      "senses": [
+        {
+          "id": "c12dc3a9-c89b-43a5-b168-32739169c0bf",
+          "surface": "為",
+          "pinyin": "wéi",
+          "gloss": "do; make; act as"
+        },
+        {
+          "id": "1549695c-aec2-4476-a230-b53a19800932",
+          "surface": "為",
+          "pinyin": "wéi",
+          "gloss": "be; become; be regarded as"
+        },
+        {
+          "id": "a26c58de-76dd-44f6-83fa-78ce61cf528c",
+          "surface": "為",
+          "pinyin": "wéi",
+          "gloss": "by (passive marker)"
+        },
+        {
+          "id": "49d86735-da55-4761-baab-a4f18fa6a3b3",
+          "surface": "為",
+          "pinyin": "wèi",
+          "gloss": "for; for the sake of; because of"
+        }
+      ]
+    },
+    {
+      "surface": "於",
+      "rank": 12,
+      "senses": [
+        {
+          "id": "b0ae0953-694d-4e66-9854-f7ac0a09b622",
+          "surface": "於",
+          "pinyin": "yú",
+          "gloss": "at; in; to; from (locative preposition)"
+        },
+        {
+          "id": "a7672f39-214e-499a-96ef-83e4eb6fca4f",
+          "surface": "於",
+          "pinyin": "yú",
+          "gloss": "than (comparative)"
+        },
+        {
+          "id": "9fb1126f-4fba-49b5-9894-16ce2cc52dc7",
+          "surface": "於",
+          "pinyin": "yú",
+          "gloss": "by (passive agent)"
+        }
+      ]
+    },
+    {
+      "surface": "有",
+      "rank": 13,
+      "senses": [
+        {
+          "id": "7da48aab-f914-4f5c-95bb-a2ebe3042ac3",
+          "surface": "有",
+          "pinyin": "yǒu",
+          "gloss": "have; possess"
+        },
+        {
+          "id": "a7060ff6-7a76-490b-b00c-ebfee6c6ce36",
+          "surface": "有",
+          "pinyin": "yǒu",
+          "gloss": "there is; there are (existential)"
+        },
+        {
+          "id": "b2b85f89-38e0-4711-8c7e-5db05aed42d3",
+          "surface": "有",
+          "pinyin": "yòu",
+          "gloss": "and; plus (between numbers)"
+        }
+      ]
+    },
+    {
+      "surface": "王",
+      "rank": 14,
+      "senses": [
+        {
+          "id": "5ab1959f-55a4-46e3-9c43-2ae8fa934243",
+          "surface": "王",
+          "pinyin": "wáng",
+          "gloss": "king; ruler"
+        },
+        {
+          "id": "141693b3-62b2-4699-91ff-4f015522cf16",
+          "surface": "王",
+          "pinyin": "wàng",
+          "gloss": "rule as king; become king (verb)"
+        }
+      ]
+    },
+    {
+      "surface": "則",
+      "rank": 15,
+      "senses": [
+        {
+          "id": "a2c1bca0-656f-40e4-a3a9-26f2953d9289",
+          "surface": "則",
+          "pinyin": "zé",
+          "gloss": "then; in that case (consequence)"
+        },
+        {
+          "id": "c0885ef1-dc67-4eff-b8a4-97885699c2c3",
+          "surface": "則",
+          "pinyin": "zé",
+          "gloss": "rule; law; model (noun)"
+        }
+      ]
+    },
+    {
+      "surface": "公",
+      "rank": 16,
+      "senses": [
+        {
+          "id": "68e9c46f-6d46-46c1-ae20-4818ba9e52d3",
+          "surface": "公",
+          "pinyin": "gōng",
+          "gloss": "duke; lord (title)"
+        },
+        {
+          "id": "05af8977-4f8f-431a-a079-9b8f46754d64",
+          "surface": "公",
+          "pinyin": "gōng",
+          "gloss": "public; impartial"
+        }
+      ]
+    },
+    {
+      "surface": "無",
+      "rank": 17,
+      "senses": [
+        {
+          "id": "f8bed9ab-9959-4a03-a68b-bb524e4019de",
+          "surface": "無",
+          "pinyin": "wú",
+          "gloss": "not have; there is no"
+        },
+        {
+          "id": "65cfe70c-2d02-443e-a898-1e0ebbf47e8f",
+          "surface": "無",
+          "pinyin": "wú",
+          "gloss": "do not (prohibitive)"
+        }
+      ]
+    },
+    {
+      "surface": "十",
+      "rank": 18,
+      "senses": [
+        {
+          "id": "c335f390-e8d2-4cd3-a1dd-d84c95806598",
+          "surface": "十",
+          "pinyin": "shí",
+          "gloss": "ten"
+        }
+      ]
+    },
+    {
+      "surface": "君",
+      "rank": 19,
+      "senses": [
+        {
+          "id": "96e1e6fb-f98c-472c-94f2-988860d944a3",
+          "surface": "君",
+          "pinyin": "jūn",
+          "gloss": "ruler; lord; sovereign"
+        },
+        {
+          "id": "4dc6a334-f58d-42b1-8cae-179d0abd6cc9",
+          "surface": "君",
+          "pinyin": "jūn",
+          "gloss": "you; sir (respectful address)"
+        }
+      ]
+    },
+    {
+      "surface": "矣",
+      "rank": 20,
+      "senses": [
+        {
+          "id": "88222e8a-ecab-4b9f-b066-b6a421a2559f",
+          "surface": "矣",
+          "pinyin": "yǐ",
+          "gloss": "already; now (final particle of change)"
+        }
+      ]
+    },
+    {
+      "surface": "與",
+      "rank": 21,
+      "senses": [
+        {
+          "id": "86bb2bce-1d8b-425e-87fc-f6d2829c3261",
+          "surface": "與",
+          "pinyin": "yǔ",
+          "gloss": "and; with (connective)"
+        },
+        {
+          "id": "9894dcd5-a622-47f0-83a7-b945a91dd2c8",
+          "surface": "與",
+          "pinyin": "yǔ",
+          "gloss": "give; grant; side with (verb)"
+        },
+        {
+          "id": "7633e9c3-4191-4ee0-8915-1b9159457953",
+          "surface": "與",
+          "pinyin": "yù",
+          "gloss": "take part in; be involved in"
+        },
+        {
+          "id": "da587736-b445-4fa8-aa61-62097141dc37",
+          "surface": "與",
+          "pinyin": "yú",
+          "gloss": "is it; isn't it (final question particle)"
+        }
+      ]
+    },
+    {
+      "surface": "乎",
+      "rank": 22,
+      "senses": [
+        {
+          "id": "45f7ae4f-a59a-405a-b732-b6abde44abdd",
+          "surface": "乎",
+          "pinyin": "hū",
+          "gloss": "is it; ah (final question or exclamation particle)"
+        },
+        {
+          "id": "095de107-9c0f-4e34-b717-2c7f7eda082c",
+          "surface": "乎",
+          "pinyin": "hū",
+          "gloss": "at; in; than (preposition)"
+        }
+      ]
+    },
+    {
+      "surface": "所",
+      "rank": 23,
+      "senses": [
+        {
+          "id": "b4942a48-a35e-455e-9f55-26c065c15afd",
+          "surface": "所",
+          "pinyin": "suǒ",
+          "gloss": "that which; what (nominalizer before a verb)"
+        },
+        {
+          "id": "8da0a491-1d45-4a25-9103-ca5d48c6d5f4",
+          "surface": "所",
+          "pinyin": "suǒ",
+          "gloss": "place"
+        }
+      ]
+    },
+    {
+      "surface": "是",
+      "rank": 24,
+      "senses": [
+        {
+          "id": "64b0ffda-628e-4c12-8dee-66b679f99675",
+          "surface": "是",
+          "pinyin": "shì",
+          "gloss": "this; that (demonstrative)"
+        },
+        {
+          "id": "38b40c90-bf30-4739-a944-d8c5277f0594",
+          "surface": "是",
+          "pinyin": "shì",
+          "gloss": "be; is (copula)"
+        },
+        {
+          "id": "14e3d828-12ac-4a50-a288-d0d056f3522b",
+          "surface": "是",
+          "pinyin": "shì",
+          "gloss": "right; correct"
+        }
+      ]
+    },
+    {
+      "surface": "可",
+      "rank": 25,
+      "senses": [
+        {
+          "id": "cb0ecb99-4639-44be-9aff-caa6ec1aa0e9",
+          "surface": "可",
+          "pinyin": "kě",
+          "gloss": "can; may; can be (modal)"
+        },
+        {
+          "id": "91733585-0794-40a9-ba87-484983e603eb",
+          "surface": "可",
+          "pinyin": "kě",
+          "gloss": "acceptable; all right"
+        }
+      ]
+    },
+    {
+      "surface": "一",
+      "rank": 26,
+      "senses": [
+        {
+          "id": "2925706c-bc43-43e5-801f-468bae937f07",
+          "surface": "一",
+          "pinyin": "yī",
+          "gloss": "one"
+        },
+        {
+          "id": "8d4f8481-63fe-4922-8c81-78e3cdddaeef",
+          "surface": "一",
+          "pinyin": "yī",
+          "gloss": "unify; uniform; the same"
+        }
+      ]
+    },
+    {
+      "surface": "天",
+      "rank": 27,
+      "senses": [
+        {
+          "id": "2219fe4d-4c37-44a2-90db-b84c999ebcb4",
+          "surface": "天",
+          "pinyin": "tiān",
+          "gloss": "sky; heaven"
+        },
+        {
+          "id": "dcebd5f7-98f5-410e-a0ff-e66a68b25f89",
+          "surface": "天",
+          "pinyin": "tiān",
+          "gloss": "Heaven (cosmic order); nature"
+        }
+      ]
+    }
+  ]
+}

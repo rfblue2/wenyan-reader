@@ -24,6 +24,7 @@ def build_document_package(
     document_id: DocumentId,
     title: str,
     ready_paragraphs: tuple[ReadyParagraph, ...],
+    known_gloss_ids: frozenset[str] = frozenset(),
 ) -> tuple[DocumentManifest, dict[ChapterId, ChapterPackage], dict[ParagraphId, ParagraphPackage]]:
     chapters: OrderedDict[ChapterId, list[ReadyParagraph]] = OrderedDict()
     for item in ready_paragraphs:
@@ -54,7 +55,7 @@ def build_document_package(
         for item in paragraph_items:
             paragraph_packages[item.paragraph_id] = item.package
 
-    _mark_new_glosses_in_reading_order(paragraph_packages)
+    _mark_new_glosses_in_reading_order(paragraph_packages, known_gloss_ids)
 
     manifest = DocumentManifest(
         id=document_id,
@@ -64,9 +65,10 @@ def build_document_package(
     return manifest, chapter_packages, paragraph_packages
 
 
-def _mark_new_glosses_in_reading_order(packages: dict[ParagraphId, ParagraphPackage]) -> None:
-    """A gloss is new in the first segment, in reading order, whose tokens use it; processing order does not matter."""
-    seen: set[str] = set()
+def _mark_new_glosses_in_reading_order(packages: dict[ParagraphId, ParagraphPackage], known: frozenset[str]) -> None:
+    """A gloss is new in the first segment, in reading order, whose tokens use it, unless the reader already
+    knows it (common words); processing order does not matter."""
+    seen: set[str] = set(known)
     for paragraph_id, package in packages.items():
         segments = []
         for segment in package.segments:

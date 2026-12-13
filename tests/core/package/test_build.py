@@ -1,7 +1,10 @@
 import uuid
 
+from wenyan.core.gloss.common_words import common_gloss_ids
 from wenyan.core.package.build import build_document_package
 from wenyan.core.package.collect import ReadyParagraph
+from wenyan_models.artifacts.common_words import CommonWordList
+from wenyan_models.artifacts.segment import GlossEntry
 from wenyan_models.reader.paragraph import ParagraphPackage
 
 
@@ -38,3 +41,20 @@ def test_new_glosses_follow_reading_order_not_processing_order() -> None:
     _, _, packages = build_document_package(str(uuid.uuid4()), "doc", (first, second))  # type: ignore[arg-type]
     assert packages[first.paragraph_id].segments[0].new_gloss_ids == ("a", "b")
     assert packages[second.paragraph_id].segments[0].new_gloss_ids == ("c", "d")
+
+
+def test_common_word_readings_are_never_new() -> None:
+    words = CommonWordList.model_validate(
+        {"words": [{"surface": "之", "rank": 1, "senses": [{"id": "c1", "surface": "之", "pinyin": "zhī", "gloss": "of"}]}]},
+    )
+    glosses = (
+        GlossEntry(id="d1", surface="之", pinyin="Zhī", gloss="possessive particle"),
+        GlossEntry(id="d2", surface="將", pinyin="jiàng", gloss="general"),
+    )
+    known = common_gloss_ids(words, glosses)
+    assert known == {"d1"}
+
+    chapter_id = str(uuid.uuid4())
+    paragraph = _paragraph(chapter_id, ["d1", "d2"], stale_new=[])
+    _, _, packages = build_document_package(str(uuid.uuid4()), "doc", (paragraph,), known)  # type: ignore[arg-type]
+    assert packages[paragraph.paragraph_id].segments[0].new_gloss_ids == ("d2",)
