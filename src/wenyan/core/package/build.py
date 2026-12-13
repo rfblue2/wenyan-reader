@@ -54,9 +54,23 @@ def build_document_package(
         for item in paragraph_items:
             paragraph_packages[item.paragraph_id] = item.package
 
+    _mark_new_glosses_in_reading_order(paragraph_packages)
+
     manifest = DocumentManifest(
         id=document_id,
         title=title,
         chapters=tuple(chapter_nav),
     )
     return manifest, chapter_packages, paragraph_packages
+
+
+def _mark_new_glosses_in_reading_order(packages: dict[ParagraphId, ParagraphPackage]) -> None:
+    """A gloss is new in the first segment, in reading order, whose tokens use it; processing order does not matter."""
+    seen: set[str] = set()
+    for paragraph_id, package in packages.items():
+        segments = []
+        for segment in package.segments:
+            new_ids = tuple(dict.fromkeys(t.gloss_id for t in segment.tokens if t.gloss_id not in seen))
+            seen.update(new_ids)
+            segments.append(segment.model_copy(update={"new_gloss_ids": new_ids}))
+        packages[paragraph_id] = package.model_copy(update={"segments": tuple(segments)})

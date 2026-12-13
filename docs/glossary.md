@@ -13,7 +13,7 @@ Canonical terms. Other docs link here rather than redefine them.
 | **token** | A glossable span of a segment with `start`/`end` offsets. Punctuation is never a token. |
 | **surface** | The written characters of a token or gloss entry. |
 | **gloss** | One sense of a surface: `surface`, `pinyin`, English `gloss`, and an id. A surface can have several glosses. |
-| **new gloss** | A gloss first introduced by a segment, listed in `newGlossIds`. Content-defined, not per-reader. |
+| **new gloss** | A gloss first used, in reading order, by a segment, listed in `newGlossIds`. Content-defined, not per-reader. |
 | **grammar note** | Explanation of a Classical Chinese construction, anchored to tokens. No sources. |
 | **context note** | Historical, literary, or interpretive background anchored to tokens, with citations for claims. |
 | **paragraph context note** | A context note drafted with the paragraph and anchored to segments; attached to a token at assembly. |

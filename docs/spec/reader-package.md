@@ -70,7 +70,7 @@ The reading content: ordered segments with tokens and notes.
 - `text` is the display string, punctuation included.
 - `tokens` are the clickable spans; `start`/`end` index into `text`. Punctuation is not tokenized.
 - `glossId` picks the sense for this occurrence. The same surface can map to different glosses.
-- `newGlossIds` lists glosses this segment introduces (content-defined, not per-user).
+- `newGlossIds` lists glosses this segment introduces in reading order: those its tokens use that no earlier packaged segment used. `package-document` computes it, so processing order does not matter (content-defined, not per-user).
 - `notes` defaults to `[]`.
 
 ## `glosses/index.json`
