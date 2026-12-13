@@ -1,85 +1,153 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hant" data-flow="v">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenyan reader</title>
-<meta name="claude:search" content="A quiet reader for Classical Chinese texts that shows one segment at a time in large type. Tap a word to see its pinyin and English gloss, reveal the new words a segment introduces, or show grammar and context notes. Works like an e-reader with previous and next buttons and arrow-key navigation.">
+<meta name="claude:search" content="A quiet reader for Classical Chinese texts that shows one segment at a time, set in vertical ruled columns like a printed classical book. Tap a word to see its pinyin and English gloss, reveal the new words a segment introduces, or show grammar and context notes. Works like an e-reader with previous and next buttons and arrow-key navigation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Inter:wght@400;600&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111214);--ink:light-dark(#16181b,#ecebe6);--mute:light-dark(#6b6f76,#9a9ca1);--line:light-dark(#e6e4df,#2a2c30);--card:light-dark(#f6f5f2,#1b1c1f);--seal:light-dark(#c3271b,#ff6b5a);--ui:Inter,system-ui,sans-serif;--han:"Noto Serif TC","Songti TC","Noto Serif CJK TC",serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{
+  color-scheme:light dark;
+  /* 竹紙 paper, 松煙 ink, 界欄 rules, 石青 commentary blue, 朱 seal */
+  --paper:light-dark(#eceee4,#1d2125);
+  --leaf:light-dark(#f4f5ee,#24292e);
+  --ink:light-dark(#25292c,#e2e4da);
+  --mute:light-dark(#646b62,#9aa196);
+  --rule:light-dark(#c5cab9,#3a4046);
+  --qing:light-dark(#2c5a86,#8fb6dc);
+  --wash:light-dark(#dbe4ea,#2c3a47);
+  --seal:#b8321f;
+  --print:"Noto Serif TC","Songti TC","Noto Serif CJK TC",serif;
+  --hand:"LXGW WenKai TC","Kaiti TC","STKaiti",var(--print);
+}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--ui);display:flex;flex-direction:column;overflow-x:clip}
-header,footer{display:flex;align-items:center;gap:12px;padding:12px max(16px,4vw);border-color:var(--line)}
-header{border-bottom:1px solid var(--line)}
-footer{border-top:1px solid var(--line);justify-content:space-between;flex-wrap:wrap}
-header a{color:inherit;text-decoration:none;font:700 20px/1.2 var(--han)}
-header .sp{flex:1}
-select,button{font:inherit;font-size:16px;color:inherit;background:none;border:1px solid var(--line);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
-select{max-width:14em;font-family:var(--han)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--print);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);overflow-x:clip}
+a{color:inherit}
+button,select{font:inherit;font-size:15px;color:inherit;background:none;border:1px solid var(--rule);border-radius:3px;min-height:44px;padding:0 14px;cursor:pointer}
 button:hover,select:hover{border-color:var(--mute)}
-button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
-button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-button:disabled{opacity:.35;cursor:default}
-.mid{display:flex;gap:8px}
-main{flex:1;overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(24px,8vh,96px) max(16px,6vw) 32px}
-#text{position:relative;max-width:20em;font:500 clamp(30px,5.2vw,48px)/1.9 var(--han);letter-spacing:.06em}
-.tok{all:unset;cursor:pointer;border-radius:4px;transition:background .15s}
-.tok:hover,.tok.on{background:var(--card)}
-.tok:focus-visible{outline:2px solid var(--seal)}
-.notes .anc{text-decoration:underline dotted var(--seal) 2px;text-underline-offset:.3em}
-.mark{all:unset;cursor:pointer;font:600 13px/1 var(--ui);color:var(--seal);vertical-align:super;padding:2px 3px;margin-inline-start:1px}
-.mark:focus-visible{outline:2px solid var(--seal)}
-#pop{position:absolute;z-index:2;background:var(--bg);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgb(0 0 0/.12);padding:10px 14px;letter-spacing:0;min-width:10em;max-width:18em}
-#pop b{display:block;font:700 22px/1.3 var(--han)}
-#pop i{display:block;font:400 15px/1.4 var(--ui);color:var(--seal);font-style:normal}
-#pop span{display:block;font:400 15px/1.45 var(--ui)}
-#panel{width:min(100%,40em);margin-top:clamp(24px,5vh,48px)}
-#panel h2{font:600 13px/1 var(--ui);color:var(--mute);margin:0 0 12px;border-bottom:1px solid var(--line);padding-bottom:8px}
-.w{display:grid;grid-template-columns:5em 7em minmax(0,1fr);gap:12px;padding:6px 0;align-items:baseline}
-.w b{font:700 22px/1.3 var(--han)}.w i{color:var(--seal);font-style:normal}
-.note{padding:10px 0}.note p{margin:0}.note small{display:block;color:var(--mute);margin-top:6px;font-size:13px}
-.note .k{font:600 13px/1 var(--ui);color:var(--seal);margin-right:8px}
-.pos{color:var(--mute);font-size:14px}
-.lib{width:min(100%,40em)}
-.lib h1{font:700 clamp(32px,5vw,48px)/1.05 var(--han);margin:0 0 24px}
-.lib a{display:block;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;font:500 26px/1.3 var(--han)}
-.lib a:hover{color:var(--seal)}
-.lib p{color:var(--mute)}
-.lib .row{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
-.lib .row a{border:0}.lib .row a:first-child{flex:1}
-.lib .row .st{font:600 14px/1 var(--ui);color:var(--mute)}
+button[aria-pressed=true]{background:var(--qing);border-color:var(--qing);color:var(--paper)}
+button:disabled{opacity:.3;cursor:default}
+:focus-visible{outline:2px solid var(--qing);outline-offset:2px}
+
+header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);border-bottom:1px solid var(--rule)}
+.seal{display:grid;place-items:center;width:44px;height:44px;background:var(--seal);color:#f6efe6;border-radius:4px;text-decoration:none;font:700 15px/1.05 var(--print);writing-mode:vertical-rl;letter-spacing:.05em}
+#title{font:600 18px/1.3 var(--print);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+select{max-width:12em;font-family:var(--print);background:var(--paper)}
+header button{flex:none}
+
+main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
+main>*{flex:none}
+
+/* Reader: the page and the commentary pane sit side by side and never overlap */
+main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(16px,4vh,44px) max(16px,4vw);gap:clamp(20px,3vw,48px);
+  grid-template-columns:minmax(17em,24em) minmax(0,1fr);grid-template-rows:minmax(0,1fr);grid-template-areas:"side page"}
+:root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr) minmax(17em,24em);grid-template-areas:"page side"}
+
+/* The page: ruled columns, read top-to-bottom, right-to-left */
+.page{grid-area:page;min-height:0;overflow:auto;direction:rtl;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0}
+.g{white-space:nowrap}
+#text{writing-mode:vertical-rl;direction:ltr;flex:none;--size:clamp(28px,4vw,44px);font:400 var(--size)/2.1 var(--print);letter-spacing:.14em;line-break:strict;
+  height:min(11.5em,100%);min-height:6em;padding-inline:.4em;
+  border-block:1px solid var(--rule);border-inline:3px double var(--rule);
+  background:repeating-linear-gradient(to left,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh);background-origin:content-box;background-clip:padding-box}
+:root[data-flow=h] .page{direction:ltr}
+:root[data-flow=h] #text{writing-mode:horizontal-tb;height:auto;min-height:0;width:min(14em,100%);background:repeating-linear-gradient(to bottom,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh)}
+#text.turn{animation:turn .32s ease-out}
+@keyframes turn{from{opacity:0}to{opacity:1}}
+
+.tok{all:unset;cursor:pointer;border-radius:2px;transition:background-color .15s}
+.tok:hover,.tok.on,.tok.hl{background:var(--wash)}
+.tok.on,.tok[aria-pressed=true]{background:var(--wash);color:inherit;box-shadow:inset 0 0 0 1px var(--qing)}
+.tok:focus-visible{outline:2px solid var(--qing)}
+.notes .tok.anc{text-emphasis:filled dot var(--qing);text-emphasis-position:under right}
+.mark{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:1.25em;height:1.25em;margin:.15em;border:1px solid var(--qing);border-radius:50%;color:var(--qing);font:400 calc(var(--size) * .4)/1 var(--hand);letter-spacing:0;vertical-align:middle}
+.mark:hover,.mark:focus-visible,.mark.sel{background:var(--qing);color:var(--paper)}
+
+/* Commentary pane: everything added to the text is in the hand face and blue ink */
+#side{grid-area:side;min-height:0;overflow:auto;padding-inline-end:clamp(16px,2vw,28px);border-inline-end:1px solid var(--rule)}
+:root[data-flow=h] #side{padding-inline:clamp(16px,2vw,28px) 0;border-inline-end:0;border-inline-start:1px solid var(--rule)}
+.hint{color:var(--mute);margin:0 0 20px}
+.card{background:var(--leaf);border-inline-start:3px solid var(--qing);padding:10px 16px 12px;margin-bottom:24px}
+.card b{display:block;font:400 30px/1.3 var(--hand)}
+.card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
+.card span{display:block;margin-top:2px}
+#panel h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
+.w{display:grid;grid-template-columns:3.6em 6em minmax(0,1fr);gap:10px;padding:8px 0;align-items:baseline;border-top:1px solid var(--rule)}
+.w b{font:400 24px/1.3 var(--hand)}.w i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
+.note{padding:12px 8px;margin:0 -8px;border-top:1px solid var(--rule);cursor:pointer}.note p{margin:0}
+.note.sel{background:var(--wash);border-top-color:var(--qing)}
+.note .k{font:400 17px/1 var(--hand);color:var(--qing);margin-inline-end:10px}
+.note small{display:block;color:var(--mute);margin-top:6px;font-size:14px}
+.empty{color:var(--mute);margin:0;padding-top:8px;border-top:1px solid var(--rule)}
+
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px max(16px,4vw);border-top:1px solid var(--rule)}
+footer .mid{display:flex;gap:8px}
+:root[data-flow=v] #next{order:-1}:root[data-flow=v] #prev{order:9}
+#pos{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px}
+.pips{display:flex;gap:4px}.pips i{width:6px;height:6px;border-radius:50%;border:1px solid var(--mute)}.pips i.on{background:var(--ink);border-color:var(--ink)}
+
+/* Library: each text as a 題簽 title slip */
+.lib{width:min(100%,44em)}
+.lib h1{font:600 22px/1.2 var(--print);margin:0 0 28px}
+.shelf{display:flex;flex-wrap:wrap;gap:28px}
+.book{display:flex;flex-direction:column;align-items:center;gap:12px}
+.slip{display:block;writing-mode:vertical-rl;text-decoration:none;background:var(--leaf);border:1px solid var(--rule);outline:3px double var(--rule);outline-offset:-7px;padding:22px 14px;min-inline-size:7em;font:600 26px/1.2 var(--print);letter-spacing:.2em}
+.slip:hover{border-color:var(--qing);color:var(--qing)}
+.book .st{font-size:14px;color:var(--mute)}
+.msg{color:var(--mute);max-width:36em}
+.msg code{font-size:14px;background:var(--leaf);padding:1px 5px;border-radius:3px}
+
+/* Status */
 .stat{width:min(100%,48em)}
-.stat nav{font-size:14px;color:var(--mute);margin-bottom:8px}.stat nav a{color:inherit}
-.stat h1{font:700 clamp(26px,4vw,36px)/1.2 var(--han);margin:0 0 6px}
+.stat nav{font-size:14px;color:var(--mute);margin-bottom:10px}
+.stat h1{font:600 clamp(24px,3.6vw,32px)/1.25 var(--print);margin:0 0 6px}
 .stat .sum{color:var(--mute);margin:0 0 20px}
 .stat table{width:100%;border-collapse:collapse}
-.stat td,.stat th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-.stat th{font:600 13px/1 var(--ui);color:var(--mute)}
-.stat td.han{font:500 20px/1.4 var(--han)}
-.stat td a{color:inherit}.stat td a:hover{color:var(--seal)}
-.stat .seg{font:500 clamp(24px,4vw,34px)/1.8 var(--han);margin:0 0 20px}
+.stat td,.stat th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+.stat th{font-size:14px;font-weight:600;color:var(--mute)}
+.stat td.han{font-size:20px}
+.stat td a{text-decoration:none}.stat td a:hover{color:var(--qing)}
+.stat .seg{font:400 clamp(24px,4vw,34px)/1.8 var(--print);margin:0 0 20px}
 .stat ul{margin:4px 0 0;padding-left:18px;font-size:14px}
-.pill{display:inline-block;font:600 12px/1 var(--ui);padding:5px 8px;border-radius:99px;background:var(--card);color:var(--mute);white-space:nowrap}
-.pill.complete{color:light-dark(#1d7a3a,#5fd38a)}.pill.in-progress{color:light-dark(#9a6200,#f0b547)}
-.pill.blocked,.pill.failed{color:var(--seal)}.pill.stale{color:light-dark(#7a3db8,#c197ff)}
-.bar{display:inline-block;width:6em;height:6px;border-radius:3px;background:var(--line);vertical-align:middle;margin-right:8px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--ink)}
-@media(max-width:600px){footer .pos{order:-1;width:100%;text-align:center}.w{grid-template-columns:4em minmax(0,1fr)}.w span{grid-column:2}}
-@media(prefers-reduced-motion:reduce){.tok{transition:none}}
+.pill{display:inline-block;font-size:13px;line-height:1;padding:5px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--mute);white-space:nowrap}
+.pill.complete{color:var(--qing);border-color:var(--qing)}.pill.in-progress{color:var(--ink);border-color:var(--ink)}
+.pill.blocked,.pill.failed{color:var(--seal);border-color:var(--seal)}.pill.stale{border-style:dashed}
+.bar{display:inline-block;width:6em;height:5px;background:var(--rule);vertical-align:middle;margin-right:8px}
+.bar i{display:block;height:100%;background:var(--qing)}
+
+@media(max-width:900px){
+  main.reader,:root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"page" "side";gap:16px}
+  #side,:root[data-flow=h] #side{max-height:42dvh;padding:14px 0 0;border:0;border-top:1px solid var(--rule)}
+  #side:not(:has(.card,.w,.note,.empty)){display:none}
+  .hint{display:none}
+}
+@media(max-width:600px){
+  header{gap:10px}#title{display:none}select{flex:1;max-width:none}
+  footer #pos{order:-2;width:100%;justify-content:center}
+  .lbl{display:none}#prev,#next{font-size:20px;padding:0 16px}
+}
+@media(prefers-reduced-motion:reduce){.tok{transition:none}#text.turn{animation:none}}
+@media(min-width:901px) and (max-width:1100px){.w{grid-template-columns:3.6em minmax(0,1fr)}.w span{grid-column:2}}
 </style>
 </head>
 <body>
-<header><a href="#" id="home">文言</a><span class="sp"></span><select id="chap" aria-label="Chapter" hidden></select></header>
-<main id="main"><p class="pos">Loading…</p></main>
+<header>
+  <a href="#" class="seal" aria-label="Library">文言</a>
+  <span id="title"></span>
+  <select id="chap" aria-label="Chapter" hidden></select>
+  <button id="flow" type="button" aria-pressed="false" hidden>Horizontal</button>
+</header>
+<main id="main"><p class="msg">Loading…</p></main>
 <footer id="bar" hidden>
-  <button id="prev" type="button">‹ Previous</button>
+  <button id="prev" type="button" aria-label="Previous"></button>
   <span class="mid"><button id="words" type="button" aria-pressed="false">New words</button><button id="notes" type="button" aria-pressed="false">Notes</button></span>
-  <span class="pos" id="pos"></span>
-  <button id="next" type="button">Next ›</button>
+  <span id="pos"></span>
+  <button id="next" type="button" aria-label="Next"></button>
 </footer>
 <script>
 {
@@ -88,15 +156,24 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const cache = new Map();
 const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
 let base = 'content/';
-const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false};
+const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null};
+const vertical = () => document.documentElement.dataset.flow === 'v';
 
 const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' : '../content/', () => '../content/');
 
+function chrome(reading, title = '') {
+  $('main').className = reading ? 'reader' : '';
+  $('bar').hidden = !reading; $('chap').hidden = !reading; $('flow').hidden = !reading;
+  $('title').textContent = title;
+}
+
 async function library() {
-  $('bar').hidden = true; $('chap').hidden = true;
+  chrome(false);
+  document.title = 'Wenyan reader';
   const lib = await json(base + 'index.json');
-  $('main').innerHTML = `<div class="lib"><h1>文言 Reader</h1>${lib.documents.map(d =>
-    `<div class="row"><a href="#r-${esc(d.id)}">${esc(d.title)}</a><a class="st" href="#s-${esc(d.id)}">Status</a></div>`).join('') || '<p>No packaged documents yet.</p>'}</div>`;
+  $('main').innerHTML = `<div class="lib"><h1>Texts</h1>${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
+    `<div class="book"><a class="slip" href="#r-${esc(d.id)}" lang="zh-Hant">${esc(d.title)}</a><a class="st" href="#s-${esc(d.id)}">Progress</a></div>`).join('')}</div>`
+    : '<p class="msg">No texts are packaged yet. Run <code>uv run wenyan preprocess package-document &lt;slug&gt;</code> to add one.</p>'}</div>`;
 }
 
 async function openDoc(id) {
@@ -111,73 +188,72 @@ async function openDoc(id) {
   S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
   S.paras = chapters.flatMap(ch => ch.paragraphs.map(p => ({id: p.id, url: ch.dir + p.path, chapter: ch})));
   $('chap').innerHTML = chapters.map(ch => `<option value="${esc(ch.id)}">${esc(ch.title)}</option>`).join('');
-  document.title = doc.title;
 }
 
 async function show(pi, si) {
   S.pi = pi; S.para = await json(S.paras[pi].url);
   S.si = si < 0 ? S.para.segments.length - 1 : Math.min(si, S.para.segments.length - 1);
+  S.tok = null; S.note = null;
   const hash = `#r-${S.doc.id}-${S.paras[pi].id}-${S.si + 1}`;
   if (location.hash !== hash) history.replaceState(null, '', hash);
-  render();
+  render(true);
 }
 
-function render() {
+function render(turned = false) {
   const seg = S.para.segments[S.si];
-  const anchors = new Map();
-  seg.notes.forEach((n, i) => n.anchorTokenIds.forEach(t => anchors.set(t, [...(anchors.get(t) || []), i])));
-  let html = '', at = 0;
-  [...seg.tokens].sort((a, b) => a.start - b.start).forEach(t => {
-    html += esc(seg.text.slice(at, t.start));
-    html += `<button class="tok${anchors.has(t.id) ? ' anc' : ''}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>`;
-    seg.notes.forEach((n, ni) => { if (n.anchorTokenIds.at(-1) === t.id && S.notes) html += `<button class="mark" data-n="${ni}" type="button" aria-label="${n.type} note">${n.type === 'grammar' ? '文' : '注'}</button>`; });
-    at = t.end;
+  const anchors = new Set(seg.notes.flatMap(n => n.anchorTokenIds));
+  const lit = new Set(S.note === null ? [] : seg.notes[S.note]?.anchorTokenIds);
+  // Each token travels with its marks, the punctuation after it, and any opening bracket before it,
+  // so no column starts with 、，。 (buttons are atomic boxes, so line-break rules don't apply around them).
+  const toks = [...seg.tokens].sort((a, b) => a.start - b.start);
+  let html = '', open = seg.text.slice(0, toks[0]?.start ?? seg.text.length);
+  toks.forEach((t, i) => {
+    const gap = seg.text.slice(t.end, toks[i + 1]?.start ?? seg.text.length);
+    const [, close, next] = gap.match(/^(.*?)([「『（《〈“‘]*)$/s);
+    let marks = '';
+    if (S.notes) seg.notes.forEach((n, ni) => { if (n.anchorTokenIds.at(-1) === t.id) marks += `<button class="mark${ni === S.note ? ' sel' : ''}" data-n="${ni}" type="button" aria-label="${n.type === 'grammar' ? 'Grammar' : 'Context'} note">${n.type === 'grammar' ? '文' : '注'}</button>`; });
+    html += `<span class="g">${esc(open)}<button class="tok${anchors.has(t.id) ? ' anc' : ''}${lit.has(t.id) ? ' hl' : ''}${t.id === S.tok ? ' on' : ''}" aria-pressed="${t.id === S.tok}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>${marks}${esc(close)}</span>`;
+    open = next;
   });
-  html += esc(seg.text.slice(at));
-  $('main').innerHTML = `<div id="text" class="${S.notes ? 'notes' : ''}" lang="zh-Hant">${html}</div><section id="panel" aria-live="polite"></section>`;
+  html += esc(open);
+  chrome(true, S.doc.title);
+  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>
+    <aside id="side" aria-label="Glosses and notes"><div id="gloss" aria-live="polite">${glossCard(seg)}</div><section id="panel"></section></aside>`;
   if (S.words) wordsPanel(seg);
-  else if (S.notes) notesPanel(seg, null);
-  const total = S.paras.length;
-  $('pos').textContent = `${S.paras[S.pi].chapter.title} · ¶${S.pi + 1}/${total} · ${S.si + 1}/${S.para.segments.length}`;
+  else if (S.notes) notesPanel(seg);
+
+  const total = S.paras.length, n = S.para.segments.length;
+  $('pos').innerHTML = `<span>Paragraph ${S.pi + 1} of ${total}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
   $('chap').value = S.paras[S.pi].chapter.id;
   $('prev').disabled = S.pi === 0 && S.si === 0;
-  $('next').disabled = S.pi === total - 1 && S.si === S.para.segments.length - 1;
+  $('next').disabled = S.pi === total - 1 && S.si === n - 1;
+  $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
+  $('next').innerHTML = vertical() ? '‹<span class="lbl"> Next</span>' : '<span class="lbl">Next </span>›';
+  $('flow').setAttribute('aria-pressed', !vertical());
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
-  $('bar').hidden = false; $('chap').hidden = false;
+  document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
 }
 
 const entry = id => S.gloss.get(id);
 
 function wordsPanel(seg) {
   const rows = seg.newGlossIds.map(entry).filter(Boolean);
-  $('panel').innerHTML = `<h2>New words in this segment</h2>${rows.map(g =>
-    `<div class="w"><b>${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`).join('') || '<p class="pos">None — every word here appeared earlier.</p>'}`;
+  $('panel').innerHTML = `<h2>New words</h2>${rows.map(g =>
+    `<div class="w"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`).join('') || '<p class="empty">Every word here has appeared earlier.</p>'}`;
 }
 
-function notesPanel(seg, only) {
-  const list = seg.notes.map((n, i) => [n, i]).filter(([, i]) => only === null || i === only);
-  $('panel').innerHTML = `<h2>${only === null ? 'Notes' : (list[0][0].type === 'grammar' ? 'Grammar note' : 'Context note')}</h2>${list.map(([n]) =>
-    `<div class="note"><p><span class="k">${n.type === 'grammar' ? 'Grammar' : 'Context'}</span>${esc(n.body)}</p>${(n.sources || []).map(s =>
-      `<small>${esc(s.label)}${s.detail ? ' — ' + esc(s.detail) : ''}</small>`).join('')}</div>`).join('') || '<p class="pos">No notes for this segment.</p>'}`;
+function notesPanel(seg) {
+  $('panel').innerHTML = `<h2>Notes</h2>${seg.notes.map((n, i) =>
+    `<div class="note${i === S.note ? ' sel' : ''}" data-n="${i}"><p><span class="k" lang="zh-Hant">${n.type === 'grammar' ? '文法' : '注'}</span>${esc(n.body)}</p>${(n.sources || []).map(s =>
+      `<small>${esc(s.label)}${s.detail ? ', ' + esc(s.detail) : ''}</small>`).join('')}</div>`).join('') || '<p class="empty">This segment has no notes.</p>'}`;
+  document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
 }
 
-function popover(btn) {
-  document.querySelector('#pop')?.remove();
-  document.querySelectorAll('.tok.on').forEach(b => b.classList.remove('on'));
-  const seg = S.para.segments[S.si];
-  const tok = seg.tokens.find(t => t.id === btn.dataset.t);
-  const g = tok && entry(tok.glossId);
-  if (!g) return;
-  btn.classList.add('on');
-  const pop = document.createElement('div');
-  pop.id = 'pop'; pop.setAttribute('role', 'dialog');
-  pop.innerHTML = `<b>${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span>`;
-  const box = $('text');
-  box.append(pop);
-  const r = btn.getBoundingClientRect(), b = box.getBoundingClientRect();
-  pop.style.top = `${r.bottom - b.top + 6}px`;
-  pop.style.left = `${Math.max(0, Math.min(r.left - b.left, b.width - pop.offsetWidth))}px`;
+function glossCard(seg) {
+  const g = entry(seg.tokens.find(t => t.id === S.tok)?.glossId);
+  return g ? `<div class="card"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`
+    : '<p class="hint">Select a word to see its reading and meaning here.</p>';
 }
 
 function step(d) {
@@ -186,15 +262,15 @@ function step(d) {
   if (S.pi + d >= 0 && S.pi + d < S.paras.length) return show(S.pi + d, d > 0 ? 0 : -1);
 }
 
-const pill = st => `<span class="pill ${esc(st)}">${esc(st)}</span>`;
-const bar = (n, d) => `<span class="bar"><i style="width:${d ? 100 * n / d : 0}%"></i></span>${n}/${d}`;
-const sum = c => ['complete', 'inProgress', 'blocked', 'failed', 'pending'].filter(k => c[k]).map(k => `${c[k]} ${k.replace('inProgress', 'in progress')}`).join(' · ');
+const pill = st => `<span class="pill ${esc(st)}">${esc(st.replace('-', ' '))}</span>`;
+const bar = (n, d) => `<span class="bar"><i style="width:${d ? 100 * n / d : 0}%"></i></span>${n} of ${d}`;
+const sum = c => ['complete', 'inProgress', 'blocked', 'failed', 'pending'].filter(k => c[k]).map(k => `${c[k]} ${k.replace('inProgress', 'in progress')}`).join(', ');
 
 async function statusPage(ids) {
-  $('bar').hidden = true; $('chap').hidden = true;
+  chrome(false);
   const [doc, ch, para, seg] = ids;
   const api = (q = {}) => fetch(`/api/status/${doc}?${new URLSearchParams(q)}`).then(async r => {
-    const body = await r.json().catch(() => { throw new Error('status needs the dev server: uv run wenyan serve'); });
+    const body = await r.json().catch(() => { throw new Error('progress needs the dev server. Run uv run wenyan serve and open the page it prints'); });
     if (!r.ok) throw new Error(body.error);
     return body;
   });
@@ -202,28 +278,28 @@ async function statusPage(ids) {
   const [d, p] = await Promise.all([api(), ch ? api(q) : null]);
   const link = (n, text) => `<a href="#s-${ids.slice(0, n).join('-')}">${text}</a>`;
   const chTitle = ch && d.chapters.find(c => c.chapterId === ch)?.title;
-  const crumbs = [link(1, esc(d.title)), ch && link(2, esc(chTitle)), para && link(3, `¶${esc(p.handles.paragraph)}`)].filter(Boolean).slice(0, ids.length - 1);
+  const crumbs = [link(1, esc(d.title)), ch && link(2, esc(chTitle)), para && link(3, `Paragraph ${esc(p.handles.paragraph)}`)].filter(Boolean).slice(0, ids.length - 1);
   let title, body;
   if (!ch) {
     title = esc(d.title);
-    body = `<p class="sum">${d.counts.chapters} chapters · ${sum(d.counts)}</p><table><tr><th>#</th><th>Chapter</th><th>Status</th><th>Paragraphs</th></tr>${d.chapters.map((c, i) =>
-      `<tr><td>${i + 1}</td><td class="han"><a href="#s-${doc}-${c.chapterId}">${esc(c.title)}</a></td><td>${pill(c.status)}</td><td>${bar(c.progress.paragraphsComplete, c.progress.paragraphsTotal)}</td></tr>`).join('')}</table>`;
+    body = `<p class="sum">${d.counts.chapters} chapters: ${sum(d.counts)}</p><table><tr><th>Chapter</th><th>Status</th><th>Paragraphs done</th></tr>${d.chapters.map(c =>
+      `<tr><td class="han"><a href="#s-${doc}-${c.chapterId}">${esc(c.title)}</a></td><td>${pill(c.status)}</td><td>${bar(c.progress.paragraphsComplete, c.progress.paragraphsTotal)}</td></tr>`).join('')}</table>`;
   } else if (!para) {
     title = esc(chTitle);
-    body = `<p class="sum">${p.counts.paragraphs ?? 0} paragraphs · ${sum(p.counts)}</p><table><tr><th>¶</th><th>Status</th><th>Segments</th></tr>${p.paragraphs.map(x =>
-      `<tr><td><a href="#s-${doc}-${ch}-${x.paragraphId}">¶${x.ordinal}</a></td><td>${pill(x.status)}</td><td>${bar(x.progress.segmentsComplete, x.progress.segmentsTotal)}</td></tr>`).join('')}</table>`;
+    body = `<p class="sum">${p.counts.paragraphs ?? 0} paragraphs: ${sum(p.counts) || 'not split yet'}</p><table><tr><th>Paragraph</th><th>Status</th><th>Segments done</th></tr>${p.paragraphs.map(x =>
+      `<tr><td><a href="#s-${doc}-${ch}-${x.paragraphId}">${x.ordinal}</a></td><td>${pill(x.status)}</td><td>${bar(x.progress.segmentsComplete, x.progress.segmentsTotal)}</td></tr>`).join('')}</table>`;
   } else if (!seg) {
-    title = `${esc(chTitle)} ¶${esc(p.handles.paragraph)}`;
+    title = `${esc(chTitle)}, paragraph ${esc(p.handles.paragraph)}`;
     const a = p.assembly;
-    body = `<p class="sum">Structure ${pill(p.structure.status)}${a ? ` · Assembly ${pill(a.status)}` : ''}${p.counts.segments ? ' · ' + sum(p.counts) : ''}</p><table><tr><th>#</th><th>Text</th><th>Status</th><th>Components</th></tr>${p.segments.map(x =>
-      `<tr><td>${x.ordinal}</td><td class="han"><a href="#s-${doc}-${ch}-${para}-${x.segmentId}">${esc(x.textPreview)}</a></td><td>${pill(x.status)}${x.blockedComponent ? `<br><small>${esc(x.blockedComponent)}</small>` : ''}</td><td>${bar(x.progress.componentsComplete, x.progress.componentsTotal)}</td></tr>`).join('')}</table>`;
+    body = `<p class="sum">Split ${pill(p.structure.status)}${a ? ` Assembly ${pill(a.status)}` : ''}</p><table><tr><th>Segment</th><th>Status</th><th>Steps done</th></tr>${p.segments.map(x =>
+      `<tr><td class="han"><a href="#s-${doc}-${ch}-${para}-${x.segmentId}">${esc(x.textPreview)}</a></td><td>${pill(x.status)}${x.blockedComponent ? `<br><small>at ${esc(x.blockedComponent)}</small>` : ''}</td><td>${bar(x.progress.componentsComplete, x.progress.componentsTotal)}</td></tr>`).join('')}</table>`;
   } else {
-    title = `${esc(chTitle)} ¶${esc(p.handles.paragraph)} · segment ${esc(p.handles.segment)}`;
-    body = `<p class="seg" lang="zh-Hant">${esc(p.text)}</p><table><tr><th>Component</th><th>Status</th><th>Detail</th></tr>${p.components.map(c =>
+    title = `${esc(chTitle)}, paragraph ${esc(p.handles.paragraph)}, segment ${esc(p.handles.segment)}`;
+    body = `<p class="seg" lang="zh-Hant">${esc(p.text)}</p><table><tr><th>Step</th><th>Status</th><th>Detail</th></tr>${p.components.map(c =>
       `<tr><td>${esc(c.kind)}</td><td>${pill(c.status)}</td><td>${c.blockedReason ? esc(c.blockedReason) : ''}${c.requiredFixes.length ? `<ul>${c.requiredFixes.map(f => `<li>${f.surface ? `<b lang="zh-Hant">${esc(f.surface)}</b> ` : ''}${esc(f.message || f.problem || f.finding || f.reason || f.detail || '')}</li>`).join('')}</ul>` : ''}</td></tr>`).join('')}</table>`;
   }
-  $('main').innerHTML = `<div class="stat"><nav>${['<a href="#">Library</a>', ...crumbs].join(' › ')}</nav><h1>${title}</h1>${body}</div>`;
-  document.title = `Status · ${d.title}`;
+  $('main').innerHTML = `<div class="stat"><nav>${['<a href="#">Texts</a>', ...crumbs].join(' › ')}</nav><h1>${title}</h1>${body}</div>`;
+  document.title = `Progress: ${d.title}`;
 }
 
 async function route() {
@@ -231,31 +307,34 @@ async function route() {
     const st = location.hash.match(/^#s-((?:[0-9a-f-]{36}-?){1,4})$/i);
     if (st) return await statusPage(st[1].match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/gi));
     const m = location.hash.match(/^#r-([0-9a-f-]{36})(?:-([0-9a-f-]{36})-(\d+))?$/i);
-    if (!m) return library();
+    if (!m) return await library();
     await openDoc(m[1]);
     const pi = Math.max(0, S.paras.findIndex(p => p.id === m[2]));
     await show(pi, m[3] ? +m[3] - 1 : 0);
   } catch (e) {
-    $('main').innerHTML = `<p class="pos">Could not load content (${esc(e.message)}).</p>`;
+    chrome(false);
+    $('main').innerHTML = `<p class="msg">Couldn't load this page: ${esc(e.message)}.</p>`;
   }
 }
 
 $('main').addEventListener('click', e => {
-  const t = e.target.closest('.tok'), mk = e.target.closest('.mark');
-  if (mk) { notesPanel(S.para.segments[S.si], +mk.dataset.n); return; }
-  if (t) { popover(t); return; }
-  if (!e.target.closest('#pop')) document.querySelector('#pop')?.remove();
+  if (!S.para || $('bar').hidden) return;
+  const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note');
+  if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; S.notes = true; S.words = false; render(); }
+  else if (t) { S.tok = t.dataset.t === S.tok ? null : t.dataset.t; render(); }
 });
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
 $('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
 $('notes').onclick = () => { S.notes = !S.notes; if (S.notes) S.words = false; render(); };
+$('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
 $('chap').onchange = e => show(S.paras.findIndex(p => p.chapter.id === e.target.value), 0);
 document.addEventListener('keydown', e => {
   if (!S.para || e.target.matches('select') || $('bar').hidden) return;
-  if (e.key === 'ArrowRight') step(1);
-  else if (e.key === 'ArrowLeft') step(-1);
-  else if (e.key === 'Escape') document.querySelector('#pop')?.remove();
+  const fwd = vertical() ? 'ArrowLeft' : 'ArrowRight', back = vertical() ? 'ArrowRight' : 'ArrowLeft';
+  if (e.key === 'Escape' && (S.tok || S.note !== null)) { S.tok = null; S.note = null; render(); }
+  else if (e.key === fwd) step(1);
+  else if (e.key === back) step(-1);
 });
 addEventListener('hashchange', route);
 findBase().then(b => { base = b; route(); });

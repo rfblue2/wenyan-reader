@@ -10,6 +10,7 @@ Prioritize uninterrupted reading. Glosses and notes support comprehension but ne
 - Keep the main reading surface visually quiet.
 - Let the reader request help only when needed.
 - Preserve access to all glosses and notes wherever they appear.
+- Never cover the text with help; show it alongside.
 - Avoid turning the reader into an interlinear translation or study worksheet.
 
 ## Primary Views
@@ -78,26 +79,7 @@ The gloss comes from the occurrence's `glossId`, not a lookup by surface, becaus
 
 **New Words** reveals the segment's `newGlossIds`: glosses whose first occurrence in document order is this segment (content-defined, not per-user).
 
-Single-token gloss popover:
-
-```text
-+------------------------------------------------------+
-| 三國志                                      卷一      |
-+------------------------------------------------------+
-|                                                      |
-|          [孟子]見梁惠王。                            |
-|             |                                        |
-|             v                                        |
-|          +----------------------+                    |
-|          | 孟子                 |                    |
-|          | Mengzi               |                    |
-|          | Mencius              |                    |
-|          +----------------------+                    |
-|                                                      |
-+------------------------------------------------------+
-|  < Previous        New Words   Notes        Next >    |
-+------------------------------------------------------+
-```
+The selected gloss, new words, and notes appear in a commentary pane beside the text (below it on narrow screens), never over it, so the reader can look at both at once. Selecting a note highlights the tokens it anchors.
 
 New glosses for current segment:
 
