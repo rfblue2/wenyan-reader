@@ -79,7 +79,7 @@ The gloss comes from the occurrence's `glossId`, not a lookup by surface, becaus
 
 **New Words** reveals the segment's `newGlossIds`: glosses whose first occurrence in document order is this segment (content-defined, not per-user).
 
-The selected gloss, new words, and notes appear in a commentary pane beside the text (below it on narrow screens), never over it, so the reader can look at both at once. Selecting a note highlights the tokens it anchors.
+The selected gloss appears in a small box next to its token. New words and notes appear in a commentary pane beside the text (below it on narrow screens), never over it, so the reader can look at both at once; the pane is hidden when neither is on. Selecting a note highlights the tokens it anchors.
 
 New glosses for current segment:
 

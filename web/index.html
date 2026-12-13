@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-flow="v">
+<html lang="zh-Hant" data-flow="h">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -47,6 +47,7 @@ main>*{flex:none}
 main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(16px,4vh,44px) max(16px,4vw);gap:clamp(20px,3vw,48px);
   grid-template-columns:minmax(17em,24em) minmax(0,1fr);grid-template-rows:minmax(0,1fr);grid-template-areas:"side page"}
 :root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr) minmax(17em,24em);grid-template-areas:"page side"}
+main.reader:not(:has(#side)){grid-template-columns:minmax(0,1fr);grid-template-areas:"page"}
 
 /* The page: ruled columns, read top-to-bottom, right-to-left */
 .page{grid-area:page;min-height:0;overflow:auto;direction:rtl;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0}
@@ -56,7 +57,7 @@ main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(16px,
   border-block:1px solid var(--rule);border-inline:3px double var(--rule);
   background:repeating-linear-gradient(to left,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh);background-origin:content-box;background-clip:padding-box}
 :root[data-flow=h] .page{direction:ltr}
-:root[data-flow=h] #text{writing-mode:horizontal-tb;height:auto;min-height:0;width:min(14em,100%);background:repeating-linear-gradient(to bottom,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh)}
+:root[data-flow=h] #text{writing-mode:horizontal-tb;height:auto;min-height:0;width:min(16em,100%);background:repeating-linear-gradient(to bottom,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh)}
 #text.turn{animation:turn .32s ease-out}
 @keyframes turn{from{opacity:0}to{opacity:1}}
 
@@ -71,9 +72,8 @@ main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(16px,
 /* Commentary pane: everything added to the text is in the hand face and blue ink */
 #side{grid-area:side;min-height:0;overflow:auto;padding-inline-end:clamp(16px,2vw,28px);border-inline-end:1px solid var(--rule)}
 :root[data-flow=h] #side{padding-inline:clamp(16px,2vw,28px) 0;border-inline-end:0;border-inline-start:1px solid var(--rule)}
-.hint{color:var(--mute);margin:0 0 20px}
-.card{background:var(--leaf);border-inline-start:3px solid var(--qing);padding:10px 16px 12px;margin-bottom:24px}
-.card b{display:block;font:400 30px/1.3 var(--hand)}
+.card{position:fixed;z-index:3;background:var(--leaf);border:1px solid var(--rule);border-inline-start:3px solid var(--qing);padding:8px 14px 10px;min-width:8em;max-width:min(22em,90vw)}
+.card b{display:block;font:400 26px/1.3 var(--hand)}
 .card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
 .card span{display:block;margin-top:2px}
 #panel h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
@@ -100,6 +100,20 @@ footer .mid{display:flex;gap:8px}
 .slip:hover{border-color:var(--qing);color:var(--qing)}
 .book .st{font-size:14px;color:var(--mute)}
 .msg{color:var(--mute);max-width:36em}
+.start{max-width:36em;margin:0 0 32px;padding:12px 16px;background:var(--leaf);border-inline-start:3px solid var(--qing)}
+.start a{color:var(--qing)}
+.tok.common{color:var(--mute)}
+.card small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+/* Common words */
+.cw{width:min(100%,44em)}
+.cw h1{font:600 22px/1.2 var(--print);margin:0 0 6px}
+.cw>p{color:var(--mute);margin:0 0 24px;max-width:40em}
+.cw nav{font-size:14px;color:var(--mute);margin-bottom:10px}
+.cw section{display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+.cw section>b{font:400 36px/1.1 var(--hand)}
+.cw ul{list-style:none;margin:0;padding:0}
+.cw li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;padding:3px 0}
+.cw li i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
 .msg code{font-size:14px;background:var(--leaf);padding:1px 5px;border-radius:3px}
 
 /* Status */
@@ -123,8 +137,7 @@ footer .mid{display:flex;gap:8px}
 @media(max-width:900px){
   main.reader,:root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"page" "side";gap:16px}
   #side,:root[data-flow=h] #side{max-height:42dvh;padding:14px 0 0;border:0;border-top:1px solid var(--rule)}
-  #side:not(:has(.card,.w,.note,.empty)){display:none}
-  .hint{display:none}
+  main.reader:not(:has(#side)){grid-template-rows:minmax(0,1fr)}
 }
 @media(max-width:600px){
   header{gap:10px}#title{display:none}select{flex:1;max-width:none}
@@ -140,7 +153,7 @@ footer .mid{display:flex;gap:8px}
   <a href="#" class="seal" aria-label="Library">文言</a>
   <span id="title"></span>
   <select id="chap" aria-label="Chapter" hidden></select>
-  <button id="flow" type="button" aria-pressed="false" hidden>Horizontal</button>
+  <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
 </header>
 <main id="main"><p class="msg">Loading…</p></main>
 <footer id="bar" hidden>
@@ -156,7 +169,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const cache = new Map();
 const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
 let base = 'content/';
-const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null};
+const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null, common: new Set()};
+const commonKey = g => `${g.surface}|${g.pinyin}`;
 const vertical = () => document.documentElement.dataset.flow === 'v';
 
 const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' : '../content/', () => '../content/');
@@ -171,9 +185,25 @@ async function library() {
   chrome(false);
   document.title = 'Wenyan reader';
   const lib = await json(base + 'index.json');
-  $('main').innerHTML = `<div class="lib"><h1>Texts</h1>${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
+  const start = lib.commonWordsPath ? '<p class="start">New to Classical Chinese? Learn the <a href="#w">common words</a> first. They appear on almost every page, and the reader marks them in lighter ink.</p>' : '';
+  $('main').innerHTML = `<div class="lib"><h1>Texts</h1>${start}${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
     `<div class="book"><a class="slip" href="#r-${esc(d.id)}" lang="zh-Hant">${esc(d.title)}</a><a class="st" href="#s-${esc(d.id)}">Progress</a></div>`).join('')}</div>`
     : '<p class="msg">No texts are packaged yet. Run <code>uv run wenyan preprocess package-document &lt;slug&gt;</code> to add one.</p>'}</div>`;
+}
+
+async function commonWords() {
+  const lib = await json(base + 'index.json');
+  if (!lib.commonWordsPath) return [];
+  const {words} = await json(base + lib.commonWordsPath);
+  return words;
+}
+
+async function commonPage() {
+  chrome(false);
+  document.title = 'Common words';
+  const words = await commonWords();
+  $('main').innerHTML = `<div class="cw"><nav><a href="#">Texts</a></nav><h1>Common words</h1><p>The ${words.length} words that appear most across classical texts, most frequent first. Many have several senses; the reader shows which one applies in each passage.</p>${words.map(w =>
+    `<section><b lang="zh-Hant">${esc(w.surface)}</b><ul>${w.senses.map(x => `<li><i>${esc(x.pinyin)}</i><span>${esc(x.gloss)}</span></li>`).join('')}</ul></section>`).join('') || '<p class="msg">The common word list hasn\'t been packaged yet.</p>'}</div>`;
 }
 
 async function openDoc(id) {
@@ -185,6 +215,7 @@ async function openDoc(id) {
     Promise.all(doc.chapters.map(c => json(root + c.path).then(ch => ({...ch, dir: root + c.path.replace(/[^/]+$/, '')})))),
   ]);
   S.doc = doc;
+  S.common = new Set((await commonWords()).flatMap(w => w.senses.map(commonKey)));
   S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
   S.paras = chapters.flatMap(ch => ch.paragraphs.map(p => ({id: p.id, url: ch.dir + p.path, chapter: ch})));
   $('chap').innerHTML = chapters.map(ch => `<option value="${esc(ch.id)}">${esc(ch.title)}</option>`).join('');
@@ -212,15 +243,15 @@ function render(turned = false) {
     const [, close, next] = gap.match(/^(.*?)([「『（《〈“‘]*)$/s);
     let marks = '';
     if (S.notes) seg.notes.forEach((n, ni) => { if (n.anchorTokenIds.at(-1) === t.id) marks += `<button class="mark${ni === S.note ? ' sel' : ''}" data-n="${ni}" type="button" aria-label="${n.type === 'grammar' ? 'Grammar' : 'Context'} note">${n.type === 'grammar' ? '文' : '注'}</button>`; });
-    html += `<span class="g">${esc(open)}<button class="tok${anchors.has(t.id) ? ' anc' : ''}${lit.has(t.id) ? ' hl' : ''}${t.id === S.tok ? ' on' : ''}" aria-pressed="${t.id === S.tok}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>${marks}${esc(close)}</span>`;
+    html += `<span class="g">${esc(open)}<button class="tok${anchors.has(t.id) ? ' anc' : ''}${isCommon(t) ? ' common' : ''}${lit.has(t.id) ? ' hl' : ''}${t.id === S.tok ? ' on' : ''}" aria-pressed="${t.id === S.tok}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>${marks}${esc(close)}</span>`;
     open = next;
   });
   html += esc(open);
   chrome(true, S.doc.title);
-  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>
-    <aside id="side" aria-label="Glosses and notes"><div id="gloss" aria-live="polite">${glossCard(seg)}</div><section id="panel"></section></aside>`;
+  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>${S.words || S.notes ? '<aside id="side" aria-label="New words and notes"><section id="panel"></section></aside>' : ''}${glossCard(seg)}`;
   if (S.words) wordsPanel(seg);
   else if (S.notes) notesPanel(seg);
+  placeCard();
 
   const total = S.paras.length, n = S.para.segments.length;
   $('pos').innerHTML = `<span>Paragraph ${S.pi + 1} of ${total}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
@@ -229,7 +260,7 @@ function render(turned = false) {
   $('next').disabled = S.pi === total - 1 && S.si === n - 1;
   $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
   $('next').innerHTML = vertical() ? '‹<span class="lbl"> Next</span>' : '<span class="lbl">Next </span>›';
-  $('flow').setAttribute('aria-pressed', !vertical());
+  $('flow').setAttribute('aria-pressed', vertical());
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
   document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
@@ -250,10 +281,31 @@ function notesPanel(seg) {
   document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
 }
 
+function isCommon(t) {
+  const g = entry(t.glossId);
+  return !!g && S.common.has(commonKey(g));
+}
+
 function glossCard(seg) {
   const g = entry(seg.tokens.find(t => t.id === S.tok)?.glossId);
-  return g ? `<div class="card"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`
-    : '<p class="hint">Select a word to see its reading and meaning here.</p>';
+  return g ? `<div class="card" role="dialog" aria-label="${esc(g.surface)}"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span>${S.common.has(commonKey(g)) ? '<small>Common word</small>' : ''}</div>` : '';
+}
+
+// The word box sits next to its token, on the side away from the text still to be read where it fits.
+function placeCard() {
+  const card = document.querySelector('.card'), btn = document.querySelector('.tok.on');
+  if (!card || !btn) return;
+  const r = btn.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight, gap = 8;
+  let x, y;
+  if (vertical()) {
+    x = r.right + gap + w <= innerWidth ? r.right + gap : r.left - gap - w;
+    y = r.top;
+  } else {
+    x = r.left; y = r.bottom + gap;
+    if (y + h > innerHeight - 70) y = r.top - gap - h;
+  }
+  card.style.left = `${Math.max(8, Math.min(x, innerWidth - w - 8))}px`;
+  card.style.top = `${Math.max(8, Math.min(y, innerHeight - h - 8))}px`;
 }
 
 function step(d) {
@@ -304,6 +356,7 @@ async function statusPage(ids) {
 
 async function route() {
   try {
+    if (location.hash === '#w') return await commonPage();
     const st = location.hash.match(/^#s-((?:[0-9a-f-]{36}-?){1,4})$/i);
     if (st) return await statusPage(st[1].match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/gi));
     const m = location.hash.match(/^#r-([0-9a-f-]{36})(?:-([0-9a-f-]{36})-(\d+))?$/i);
@@ -322,7 +375,10 @@ $('main').addEventListener('click', e => {
   const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note');
   if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; S.notes = true; S.words = false; render(); }
   else if (t) { S.tok = t.dataset.t === S.tok ? null : t.dataset.t; render(); }
+  else if (S.tok && !e.target.closest('.card')) { S.tok = null; render(); }
 });
+$('main').addEventListener('scroll', placeCard, true);
+addEventListener('resize', placeCard);
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
 $('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
