@@ -3,3 +3,7 @@ documents:
   title: 孙子兵法
   status: active
   documentId: 12ea50f2-025a-43e4-9093-e0309d8341e2
+- slug: sanguo-yanyi
+  title: 三國演義
+  status: active
+  documentId: 331916c0-925c-4e51-8f6c-188472332098

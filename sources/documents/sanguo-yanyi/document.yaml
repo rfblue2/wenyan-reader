@@ -1,0 +1,18 @@
+title: 三國演義
+language: zh-Hant
+script: traditional
+provenance: >-
+  Project Gutenberg eBook #23950 (三國志演義, 毛宗崗 120-chapter recension,
+  public domain). Gutenberg header/footer removed; hard-wrapped lines joined
+  into one line per paragraph; leading full-width indent removed; chapter 90
+  heading split off the end of chapter 89, where the eBook had joined them.
+normalization:
+  encoding: utf-8
+  punctuationPolicy: preserve-source
+  notes:
+    - Source keeps eBook gaps and stray full-width spaces as-is (e.g. ch89 "釋其　").
+sourceHeadings:
+  pattern: chapter-title
+  examples:
+    - 第一回：宴桃園豪傑三結義，斬黃巾英雄首立功
+    - 第一○○回：漢兵劫寨破曹真，武侯鬥陣辱仲達
