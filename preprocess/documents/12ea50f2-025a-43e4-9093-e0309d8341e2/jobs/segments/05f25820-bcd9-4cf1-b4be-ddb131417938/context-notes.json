@@ -1,0 +1,54 @@
+{
+  "segmentId": "05f25820-bcd9-4cf1-b4be-ddb131417938",
+  "model": "editor",
+  "inputHash": "sha256:ff54bd475a05320196a7d356a9af1a8c2c4ed4c68ff2a13f368e8c4c99529c52",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ecd8a75d-5569-4d1a-b2f1-db92a4ba2b98",
+      "anchorTokenIds": [
+        "3bc40b8a-a6f5-4a3a-81d3-1028d95651fe"
+      ],
+      "body": "奇正 is the key pair of this chapter, and commentators define it differently. Cao Cao (曹操) says the force that goes out first to engage is 正 and the one sent out later is 奇; Li Quan (李筌) says the force facing the enemy is 正 and the one striking from the flank is 奇. Zhang Yu (張預) notes these views treat the two as fixed, and prefers Tang Taizong's (唐太宗) view that each can turn into the other so the enemy cannot tell which is which.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：先出合戰爲正，後出爲奇。○李筌曰：當敵爲正，傍出爲奇。……此皆以正爲正，以奇爲奇，曾不說相變循環之義，唯唐太宗曰：“以奇爲正，使敵視以爲正，則吾以奇擊之。以正爲奇，使敵視以爲奇，則吾以正擊之。”",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "a58c2bfb-8db6-474d-a6fb-b9eefbdde425",
+      "anchorTokenIds": [
+        "adb31b78-e599-4683-a816-a2973e1ec39e"
+      ],
+      "body": "Wang Xi (王晳) says 必 is a copying error for 畢 'all', giving 'can make the whole host meet the enemy without defeat'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "王晳曰：必當作畢，字誤也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "011bb114-7547-4dc8-9d3d-3d340f8668aa",
+      "anchorTokenIds": [
+        "8332268b-b008-45af-bf8c-d70cb032c919",
+        "3975e444-a462-4dfb-b1e0-c9d86f0fbb00"
+      ],
+      "body": "The *Sunzi jizhu* text writes this character as 碬, and Mei Yaochen (梅堯臣) glosses it as 'stone'. Cao Cao (曹操) explains 虛實 here as striking utter emptiness with utter solidity. Zhang Yu (張預) points ahead to the next chapter, 虛實, and reads the four terms of this passage as a sequence: set 分數 first, then train 形名, then distinguish 奇正, and only then can 虛實 be seen.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "兵之所加，如以碬投卵者，虚實是也。……曹操曰：以至實擊至虚。……梅堯臣曰：碬，石也，音遐。……夫合軍聚衆，先定分數。分數明，然後習形名。形名正，然後分奇正。奇正審，然後虚實可見矣。四事所以次序也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "segmentId": "bdbff279-f689-471f-85aa-1a3e761d2dd7",
+  "model": "editor",
+  "inputHash": "sha256:5e5fe286ff40f135800f8afcbaa2ddd87d25f02200d6238d35c31df40f50b54d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4943cfa8-f4c3-4bde-be8b-d57880a1a2d6",
+      "anchorTokenIds": [
+        "98b0817a-d259-497d-a29d-da04dcaba68e",
+        "4043e108-1733-44f7-9ebf-9f5a47211b06"
+      ],
+      "body": "Du You (杜佑) and Zhang Yu (張預) read these images as the cycling of 奇 and 正: the sun and moon set and rise again, the seasons flourish and decline in turn. Zhang Yu says this illustrates 奇 and 正 changing into each other 'endlessly, from end to beginning'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：日月運行，入而復出。四時更互，盛而復衰。喻奇正相變，紛紜渾沌，終始無窮也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

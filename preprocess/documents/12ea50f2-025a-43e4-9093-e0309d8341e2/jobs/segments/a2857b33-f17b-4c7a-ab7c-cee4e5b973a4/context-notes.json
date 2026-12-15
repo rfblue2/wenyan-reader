@@ -1,0 +1,38 @@
+{
+  "segmentId": "a2857b33-f17b-4c7a-ab7c-cee4e5b973a4",
+  "model": "editor",
+  "inputHash": "sha256:0a3f568d6582aa05b52811aa0d8a2ba8501f54440eec4e62c8f4551769873aaf",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2d65b8ce-4b55-4d39-844a-c57d92502f57",
+      "anchorTokenIds": [
+        "2fd7117d-39fd-42ee-a329-81422835d7af"
+      ],
+      "body": "Li Quan (李筌) lists the five notes as 宮, 商, 角, 徵 and 羽, the pentatonic scale of early Chinese music.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "李筌曰：宫商角徴羽也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "583f8033-3032-43de-869a-f11fb056a3b5",
+      "anchorTokenIds": [
+        "5ad39ca5-230a-4570-a839-77f1859b4a8b"
+      ],
+      "body": "Li Quan (李筌) lists the five colours as blue-green (青), yellow, red, white and black.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "李筌曰：靑黃赤白黒也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"segmentId":"e1a92662-7e16-4c14-8ec6-9381207dac65","model":"claude-opus-5-5","inputHash":"sha256:cc8c5c6df2dc2e84433f8257783df603302f9b99430d99eabf1f3abd714dfffd","attempts":1,"text":"謀攻第三","tokens":[{"id":"1a4cd5d7-bc99-47b9-a1ad-03d9087d773d","surface":"謀攻","start":0,"end":2},{"id":"011ddef8-bfd9-4532-867a-8c85b942dab1","surface":"第三","start":2,"end":4}]}

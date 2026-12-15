@@ -1,0 +1,39 @@
+{
+  "segmentId": "fbbfa0ff-9eac-437c-951c-5677cdd2156f",
+  "model": "editor",
+  "inputHash": "sha256:7203d0df18d73ed8260202346667c2f6e65a3ffce8f3825e1465459ff5a4e0b9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b3fb961e-ba51-413d-91a3-ab98bcc782a0",
+      "anchorTokenIds": [
+        "9067861b-5294-456c-ba7a-bddd3f331db3",
+        "4a2f4332-6f6f-4f9b-b3aa-f36ab8b23f87",
+        "cb22ce75-7153-4cd7-a721-a2e66857f94c",
+        "8ac1cc1e-e84e-4ed9-bb03-2bc94d5d0ac0",
+        "0acd29e6-43f0-4139-a602-a0abb7223196"
+      ],
+      "body": "Commentators disagree on what 是 'this' points back to. Du Mu takes it as the lure of profit: if even an enemy spy can be turned with gifts, generous rewards will also secure local and inside spies. Chen Hao calls this reading careless (疏), and Du You, Mei Yaochen and Zhang Yu all read 是 as the converted spy (反間) just described: by questioning him, one learns which of the enemy's townspeople are greedy and which officials are disaffected, and so can recruit them.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "杜牧曰︰若敵間，以利導之，尚可使爲我反間，因此乃知，厚利亦可使鄉間、內間也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "陳皥曰︰此說踈也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "張預曰︰因是反間，知彼鄉人之貪利者，官人之有隙者，誘而使之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

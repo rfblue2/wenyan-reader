@@ -1,0 +1,24 @@
+{
+  "segmentId": "1cc9ae1d-6226-4410-ba6a-f2205dd99b9f",
+  "model": "editor",
+  "inputHash": "sha256:3a153567e77b2950d396a9f694ab4ec34de8ffc8667db41bc62af7c7a1745cef",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7cd14127-64ea-4cde-870d-615d6a8bff50",
+      "anchorTokenIds": [
+        "10408acd-ca4d-464e-a4a1-f9cadcb252e4",
+        "d8bb7603-4419-4d2f-a161-0d6a989ddb2f"
+      ],
+      "body": "Chen Hao and Zhang Yu cite the Qin general Wang Jian's conquest of Chu. Wang Jian refused Chu's challenges to battle, stayed behind his walls and looked after his men. Only when he heard they were passing the time throwing stones, a sign they were eager to fight, did he attack, and he destroyed Chu in one stroke.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "王翦伐楚，楚人挑戰，翦不出，勤於撫御，并兵一力。聞士卒投石爲戲，知其養勇思戰，然後用之，一舉遂滅楚。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

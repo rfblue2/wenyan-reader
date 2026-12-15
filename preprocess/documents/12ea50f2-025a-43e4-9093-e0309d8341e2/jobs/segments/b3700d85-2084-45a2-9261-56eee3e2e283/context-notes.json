@@ -1,0 +1,63 @@
+{
+  "segmentId": "b3700d85-2084-45a2-9261-56eee3e2e283",
+  "model": "editor",
+  "inputHash": "sha256:4c9f40f82af13848d2ad0627560552c779a3df7da63ad6859fac054163e98994",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2e8d575f-ceb3-4a20-ab87-9e499507b6c7",
+      "anchorTokenIds": [
+        "df8ec6d6-49df-4df4-b656-18098c6abac0",
+        "b8f6fee5-d178-4047-ba1c-05d89ade30e0",
+        "74efc676-a090-46c1-aff8-c9a7a9088256"
+      ],
+      "body": "The commentators explain each target: 火人 is burning the enemy camp and its soldiers, and 火積 is burning stores of grain and fodder. Du Mu gives examples, such as Lu Xun burning Liu Bei's chain of camps at Yiling (222 CE) and Liu Jia burning Xiang Yu's stores to starve the Chu army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 火攻篇 (Wikisource)",
+          "excerpt": "李筌曰︰焚其營，殺其士卒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰積者，積蓄也，糧食薪蒭是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "d29f600f-d0e0-4098-859b-c976003905d5",
+      "anchorTokenIds": [
+        "d2008806-fc54-417f-a65c-b0b818b8b034",
+        "6ba4a393-befa-4953-92e8-56273f0acfa8"
+      ],
+      "body": "Du Mu explains the difference between 輜 and 庫: both hold weapons, goods and clothing, but 輜 is loaded on carts on the move, while 庫 is stored in a city or fortified camp. His example of 火輜 is Cao Cao's raid on Yuan Shao's supply train, which decided the Guandu campaign (200 CE).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰器械、財貨及軍士衣裝，在車中上道未止曰輜，在城營壘已有止舍曰庫，其所藏二者皆同。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "108a82f5-e7fd-4e3f-8744-3de3ac661bbb",
+      "anchorTokenIds": [
+        "e972ec26-c898-4520-922d-96a23faeee03",
+        "5459d305-c782-44d7-a216-c4a4b41d9f63"
+      ],
+      "body": "火隊 is disputed. Li Quan and Mei Yaochen read 隊 as the enemy's units and their equipment, and Du Mu as its ranks, thrown into confusion and then attacked. Mei notes a variant 隧, which Jia Lin and He shi read as \"road\": burning the enemy's supply routes and transport.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 火攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰焚其隊仗，以奪兵具。「隊」一作「隧」。○賈林曰︰隧，道也。燒絶糧道及轉運也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

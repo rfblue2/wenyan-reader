@@ -1,0 +1,23 @@
+{
+  "segmentId": "b2b6423e-9901-4999-b1a9-1e82e8dcf7e5",
+  "model": "editor",
+  "inputHash": "sha256:e3c3ca3497806e636259badbef6de27fff33a6e952694aa8aefa9f1f1c4b974b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d02bd5c7-e578-4073-aa5b-69bfe9b02ca6",
+      "anchorTokenIds": [
+        "f86f863b-9aa1-4979-b832-1bdd0ec4124b"
+      ],
+      "body": "The *Sunzi jizhu* text reads 不竭如江河 'unending as the rivers'. Du You (杜佑) and Zhang Yu (張預) explain both similes the same way: adapting to circumstances and producing surprise moves without ever running out.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "不竭如江河。……張預曰：言應變出奇，無有窮竭。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

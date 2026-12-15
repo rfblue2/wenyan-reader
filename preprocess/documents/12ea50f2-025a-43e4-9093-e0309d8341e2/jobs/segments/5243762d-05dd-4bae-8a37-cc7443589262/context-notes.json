@@ -1,0 +1,26 @@
+{
+  "segmentId": "5243762d-05dd-4bae-8a37-cc7443589262",
+  "model": "editor",
+  "inputHash": "sha256:2fa2550874402b491583f6ad529d2b9e9217acb021e9d3832d6b1bae76330e31",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6977d400-d114-40ee-a547-c557a6025b9d",
+      "anchorTokenIds": [
+        "e9e2f0eb-a2d9-4131-b6e6-d763d79f48ac",
+        "68d76440-364a-4ad2-a38f-bc48f46e82c1",
+        "36eeab07-ef7d-4476-af2e-4729c8d45866",
+        "580b1ba7-cf48-44ce-9f63-3de47f1d8b09"
+      ],
+      "body": "Commentators take 無法 and 無政 as rewards and orders not fixed in advance but set on the spot as the battle requires. Mei Yaochen and Zhang Yu both support this with a line from the military classic *Sima fa* (司馬法): swear the oath when the enemy is in sight, and give rewards after seeing who earned them.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰法不先施，政不預告，皆臨事立制，以勵士心。《司馬法》曰︰「見敵作誓，瞻功行賞。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

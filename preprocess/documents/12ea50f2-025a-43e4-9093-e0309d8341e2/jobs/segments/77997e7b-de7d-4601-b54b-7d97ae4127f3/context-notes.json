@@ -1,0 +1,26 @@
+{
+  "segmentId": "77997e7b-de7d-4601-b54b-7d97ae4127f3",
+  "model": "editor",
+  "inputHash": "sha256:b33fa07d44cdb07fe8c4e6d5db1389e6d279548274fc78099a1ed574613cc2ad",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6e75abe4-2021-4e0b-be97-fc8a4169bae5",
+      "anchorTokenIds": [
+        "f21e61eb-46e1-4b90-ae6a-971747452c7b",
+        "86165176-0fc3-492d-a13d-5d679974a15c",
+        "aa33810c-e873-446e-b9d7-2a7398cffdf4",
+        "489f8213-5300-4fb8-94e6-a40267bf4a26"
+      ],
+      "body": "Zhang Yu supports this with a passage from the Weiliaozi, another early military text: when one bandit runs through a market swinging a sword, ten thousand people get out of his way, not because he alone is brave but because a man set on dying and men set on living are no match.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "《尉繚子》曰︰「一賊仗劒擊於市，萬人無不避之者，非一人之獨勇，萬人皆不肖也，必死與必生不侔也。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

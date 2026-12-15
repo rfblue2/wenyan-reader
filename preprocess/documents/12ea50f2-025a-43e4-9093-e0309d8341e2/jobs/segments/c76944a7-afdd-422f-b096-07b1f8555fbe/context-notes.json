@@ -1,0 +1,24 @@
+{
+  "segmentId": "c76944a7-afdd-422f-b096-07b1f8555fbe",
+  "model": "editor",
+  "inputHash": "sha256:47345c227fd3dca5faf77f574b171713e918d6619f6d9a5d1b4eb6797fd892ed",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b49e8653-0956-45e2-8925-92397c94d0f7",
+      "anchorTokenIds": [
+        "d156faa7-627b-4b4e-a696-b33d17b9826e",
+        "abe8c5a6-41b9-460e-b1a5-0a2bc44e6ede"
+      ],
+      "body": "Zhang Yu (張預) describes the sequence: when two armies face each other, first engage with the regular force, then slowly send out the surprise force to strike the flank or rear. He of the *Sunzi jizhu* (何氏) cites the battle of Changping, where Qin feigned retreat before Zhao Kuo (趙括), then used surprise forces to cut off the Zhao army from behind and from its camp, and Zhao Kuo was defeated.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：兩軍相臨，先以正兵與之合戰，徐發奇兵，或擣其旁，或擊其後，以勝之。……秦軍佯敗而走，張二奇兵以劫之。趙軍逐勝追造秦壁，壁堅，拒不得入。而秦奇兵二萬五千絶趙軍後，又五千騎絶趙壁間。趙兵分爲二，糧道絶，括卒敗。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

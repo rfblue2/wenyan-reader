@@ -1,0 +1,23 @@
+{
+  "segmentId": "e6cbf2e8-1da8-4c61-a180-ab295b2422a7",
+  "model": "editor",
+  "inputHash": "sha256:f12da32065782953e2e474ee3db0e4f3d80ac99cc4ba463ac075ca46f9cbe5ba",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0625f67b-539e-4da4-88c2-a0c6473fdb93",
+      "anchorTokenIds": [
+        "593b1c49-d050-437c-a7f6-0051bea5d02a"
+      ],
+      "body": "This is the line Han Xin cited to justify his famous \"back to the river\" (背水) formation at the Battle of Jingxing (204 BCE). He drew up his troops with a river behind them, so they could not run and fought to the death, and he defeated Zhao. When his officers asked why he had broken the rule against fighting with water behind you, Han Xin quoted this passage. The battle is the source of the idiom 背水一戰 \"fight with one's back to the river.\"",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "信曰︰「此在《兵法》，顧諸君不察耳。《兵法》不曰︰『陷之死地而後生，置之亡地而後存』乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

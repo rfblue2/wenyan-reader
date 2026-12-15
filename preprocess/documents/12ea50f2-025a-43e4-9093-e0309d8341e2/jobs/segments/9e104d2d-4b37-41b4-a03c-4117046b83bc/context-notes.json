@@ -1,0 +1,59 @@
+{
+  "segmentId": "9e104d2d-4b37-41b4-a03c-4117046b83bc",
+  "model": "editor",
+  "inputHash": "sha256:649739b708c5815d2291c869f6287d92df66748a2d78c8a73a03b6ee9bb9501a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6297d1f8-b583-417a-bcae-46f3d0393959",
+      "anchorTokenIds": [
+        "ae0bd442-1c8d-4a34-a8ef-4531e7ba3334",
+        "2095917d-5f9d-43a8-96cd-56922a5d46bc",
+        "5c90b182-491b-4339-b39d-2f2448ffd1fe"
+      ],
+      "body": "Cao Cao glosses each terrain word: 險 is ground that rises and falls, 阻 is ground with much water, 潢 is a pond, 井 is low-lying ground, and 蘙薈 is any place that offers cover. He adds that this line ends Sunzi's discussion of terrain, and what follows is about reading the enemy's situation.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰險者，一高一下之地；阻者，多水也；潢者，池也；井者，下也；葭葦者，衆草所聚；山林者，衆木所居也；蘙薈者，可屏蔽之處也。此以上論地形也，以下相敵情也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "c6cc619d-5731-41b3-8c26-856e77736a50",
+      "anchorTokenIds": [
+        "9184b4fa-2c42-4aaf-911b-de9070adf4f5",
+        "5ed48e7b-c4a2-416c-a601-a05f6d35d4cd"
+      ],
+      "body": "Zhang Yu says 伏 and 姦 are two separate dangers: troops lying in ambush, and spies hiding to observe the army's strengths and weaknesses and to overhear its orders.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "必降索之，恐兵伏其中，又慮姦細潛隱，覘我虛實，聽我號令。「伏」、「姦」，當爲兩事。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "314f5e77-2b32-419d-833c-a7cd9fc4d757",
+      "anchorTokenIds": [
+        "324b9bfe-03f0-4f5d-8f5e-1eeb0fbdea28",
+        "b57cb7c8-464c-4361-8d30-6cff6d630e4b",
+        "0c7f4d78-bc94-46ba-9738-5f9f05221b7b",
+        "301a854c-d168-4b1c-8579-cb358a57294b"
+      ],
+      "body": "The text in the *Eleven Commentaries* (十一家注孫子) edition differs slightly here: it reads 軍行 'where the army marches' instead of 軍旁 'beside the army', and 葭葦、山林 'reeds, mountain forest' instead of 蒹葭、小林 'reeds, small woods'.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "軍行有險阻、潢井、葭葦、山林、蘙薈者，必謹覆索之，此伏姦之所處也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

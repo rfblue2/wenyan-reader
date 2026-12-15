@@ -1,0 +1,57 @@
+{
+  "segmentId": "f421f923-4578-4512-b005-0b99ef16a0d1",
+  "model": "editor",
+  "inputHash": "sha256:06e6142932afb5b7c679999269f51fb54644e24b1dd7fb4422f03ee3898e1f3f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5a42c307-ce21-4a33-9739-d13fc0c904c6",
+      "anchorTokenIds": [
+        "62a5b1e6-12a6-47f2-8040-21c3c513f078",
+        "4d08ef60-e564-4b2c-b42f-12a846bbda2a",
+        "24ba39e5-8f16-4e1e-8d61-13863ed0662c",
+        "2228aca5-451d-4d30-a439-66571fc006ac",
+        "073ff0cb-e1ae-49a0-8ffd-3c5940bf372d"
+      ],
+      "body": "The *Eleven Commentaries* base text reads 粟馬肉食，軍無懸缻 'feeding grain to the horses and eating meat, the army has no hanging pots', and records this segment's wording only as a variant (一云). Du Mu, on the base text, reads it as an army spending its grain on the horses, slaughtering livestock to feast the men, and smashing its cooking pots to show it will not cook again.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "粟馬肉食，軍無懸缻，不返其舍者，窮宼也。{{*|一云「殺馬肉食者，軍無糧也；軍無懸缻，不返其舍者，窮宼也」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰粟馬，言以糧穀秣馬也。肉食者，殺牛馬饗士也。軍無懸缻者，悉破之，示不復炊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2d64f7a0-07ec-45c4-a509-d4fcc4dacc80",
+      "anchorTokenIds": [
+        "d22f8827-2f62-4add-bf12-6efbd2741b8c",
+        "24d612d4-33ae-4d1f-a929-aad83a8245f8",
+        "37f05ac5-377d-499c-b896-7bdb97a5c64f",
+        "6a02b508-db0a-4530-ae55-526f1e818fac"
+      ],
+      "body": "Commentators take 窮寇 as an enemy with no way back that is ready to fight to the death. Wang Xi advises holding firm and waiting for it to wear itself out. Zhang Yu compares Meng Ming (孟明) of Qin burning his boats and the Chu army breaking its cauldrons.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "皆謂以死決戰耳。敵如此者，當堅守以待其弊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "孟明焚舟，楚軍破釜之類是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "segmentId": "a65ca613-ff3f-449e-b95d-33fb86b2d7c0",
+  "model": "editor",
+  "inputHash": "sha256:cc7a4fea08abf710d2d908fd34d99a8ef735d7b84ae70081a09783a7a9e01094",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "323582d0-3202-4a34-ad67-d843c678eeee",
+      "anchorTokenIds": [
+        "4d21c45a-0541-4ed5-97fd-c79d6fd3eb1d",
+        "6997ac55-33d2-4c57-9b0f-88248c65b02e",
+        "8d433faa-ff4a-40dd-b0a9-809a99a6c3b3"
+      ],
+      "body": "符 were tallies: split tokens whose halves had to match to verify a traveller or envoy. Closing the passes and breaking the tallies seals the state once war is decided. Du Mu says the aim was to keep enemy spies from slipping in under false names or with stolen tallies, and to refuse visiting envoys who might be able to read one's real strength.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "夷關折符者，不令國人出入，蓋恐敵人有間使潛來，或藏形隱跡，由危歷險，或竊符盜信，假託姓名，而來窺我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "52878214-a3c5-4343-a64b-ddb12f8e09e6",
+      "anchorTokenIds": [
+        "8e29bc93-3056-4399-973b-41e84410ff8f",
+        "bac135f1-7013-4651-bae0-a2ee8124dc41"
+      ],
+      "body": "廊廟 is the court and ancestral temple, where the ruler and his ministers decided on war. This picks up the temple calculations (廟算) of chapter 1. Cao Cao glosses 誅 as 治 \"to manage, settle,\" not \"to punish.\" Du Mu notes a variant 以謀其事 \"to plan the matter,\" and Zhang Yu stresses that these deliberations were kept secret.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰誅，治也。○杜牧曰︰厲，揣厲也。言廊廟之上，誅治其事。成敗先定，然後興師。一本作「以謀其事」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "segmentId": "732b039b-b2fd-4dc8-ba77-3405880aa064",
+  "model": "editor",
+  "inputHash": "sha256:26c257530ccbcb7ab43da548cff153bd63aebade980b3473933aeaa5e6844f61",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "eca99857-fc36-42b7-8474-5082e42cddfc",
+      "anchorTokenIds": [
+        "d47a8278-34b7-4163-9812-1597af051010",
+        "a25a7311-cd5e-4fd3-9688-03ac884e54bd",
+        "33ea4835-c00b-4de2-9267-108807f9d531"
+      ],
+      "body": "Commentators say the tears come from swearing to die together. Du Mu gives the kind of order read out before battle: 'Today's business rests on this one stroke! Whoever does not give his life will feed the grass of the wilds and be eaten by birds and beasts!' Zhang Yu compares the farewell to Jing Ke at the Yi River, where the men wept and then grew fierce with rage.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰士皆以死爲約。未戰之日，先令曰︰「今日之事，在此一舉！若不用命，身膏草野，爲禽獸所食也！」……若荊軻於易水，士皆垂淚涕泣，及復爲羽聲忼慷，則皆瞋目，髮上指冠是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "dd92838e-3e32-47e2-a6a6-97bf383b290b",
+      "anchorTokenIds": [
+        "0a583cfd-4d26-4caa-87ca-021f54a6eec1",
+        "4a72243b-1762-4f59-9df0-cf4fd04606d2"
+      ],
+      "body": "諸 is Zhuan Zhu, the assassin whom Prince Guang of Wu sent to kill King Liao of Wu. Zhang Yu says 劌 should be 沫: Cao Mo of Lu, famous for his strength, who seized Duke Huan of Qi with a dagger to force the return of Lu's lost land. Some modern scholars think Cao Mo and Cao Gui were the same man.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "專諸，吳公子光使刺殺吳王僚者。劌當爲沫。曹沫以勇力事魯莊公，嘗執匕首刼齊桓公。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "segmentId": "82faafaa-ebf0-4b25-a714-20e905a736b8",
+  "model": "editor",
+  "inputHash": "sha256:68ed62d4ae086b92c29ca1d7dd07cfaeb9b969a89aa738dc146fa7a16c1c6fcf",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b2e15d35-448e-4add-bd67-b47ec3b9edeb",
+      "anchorTokenIds": [
+        "ba7031d1-5577-4f18-afe6-c7da4758b9b1"
+      ],
+      "body": "Cao Cao glosses 拘 as 'bound'. Du Mu explains: deep in enemy territory there is no road home to flee by, so the men's resolve holds firm as if they were tied in place.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰拘，縛也。……言深入敵境，走無生路，則人心堅固，如拘縛者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

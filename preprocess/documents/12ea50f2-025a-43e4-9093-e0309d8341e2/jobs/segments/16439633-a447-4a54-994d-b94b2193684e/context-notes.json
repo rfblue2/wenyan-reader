@@ -1,0 +1,54 @@
+{
+  "segmentId": "16439633-a447-4a54-994d-b94b2193684e",
+  "model": "editor",
+  "inputHash": "sha256:8c1040cecc8152feaa146f3c2b617ba1c907743cb36561c2f3f913496ec8506f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e6a12466-62b0-44e1-938f-37b7c53ef026",
+      "anchorTokenIds": [
+        "1c5137cb-2aa0-494d-854a-3f0fd080e5e6",
+        "74cc2534-49e0-4814-a7a2-ce04f5444f9b",
+        "bba5e6ff-690d-47df-bcc7-e0809e769217"
+      ],
+      "body": "This is the last sentence of the *Sunzi*. Du Mu explains the logic: without knowing the enemy's situation the army cannot move, and that knowledge cannot be had without spies. Jia Lin puts it more vividly: an army without the five kinds of spies is like a man without ears and eyes.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "杜牧曰︰不知敵情，軍不可動；知敵之情，非間不可。故曰「三軍所恃而動」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "賈林曰︰軍無五間，如人之無耳目也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "3e58858d-8418-422b-8da0-5cfa93eb98d9",
+      "anchorTokenIds": [
+        "b8dde1e3-78c2-47d1-b3d2-a1dcb6683da1",
+        "3ea0c671-cce4-4392-b2cb-d97e1068bdb0",
+        "1c5137cb-2aa0-494d-854a-3f0fd080e5e6"
+      ],
+      "body": "Commentators read meaning into this chapter closing the book. Li Quan notes that Sunzi's treatise opens with calculation (計, chapter 1) and ends with spies, showing that he does not make attack the main thing. Zhang Yu offers a different reason for the placement: fire attack and spies are not the ordinary means of war, which are used whenever troops move, but are employed only at particular times.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "李筌曰︰孫子論兵，始於計而終於間者，蓋不以攻爲主，爲將者可不慎之哉？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "然處十三篇之末者，蓋用非兵之常也。若計、戰、攻、形、勢、虛實之類，兵動則用之；至於火攻與間，則有時而爲耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

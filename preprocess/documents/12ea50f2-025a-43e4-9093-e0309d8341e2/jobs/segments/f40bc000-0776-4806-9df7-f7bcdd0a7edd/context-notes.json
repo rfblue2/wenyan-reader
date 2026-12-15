@@ -1,0 +1,26 @@
+{
+  "segmentId": "f40bc000-0776-4806-9df7-f7bcdd0a7edd",
+  "model": "editor",
+  "inputHash": "sha256:ac47b6a44374c5d091aea407f604756ba8c7317ce111fcffb46359dc6f60f663",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5d52c8fa-db8e-4aa4-a820-63623039b46b",
+      "anchorTokenIds": [
+        "d6ab5d39-baa4-4928-aaa2-e0cd6cc8647b",
+        "f1f5149d-c2e0-468e-80ae-741212d95c66",
+        "a6f8c821-a31e-4c90-92d4-05e8c59da9dc",
+        "7111d4c4-3a99-4368-bee1-aefc77e4c15e"
+      ],
+      "body": "Li Quan (李筌) and Zhang Yu (張預) give the 鎰 as 20 liang (兩), and Zhang Yu gives the liang as 24 銖, so one 鎰 is 480 銖. The modern collator of the Wikisource edition adds Qin-period values of about 316 g for the 鎰 and 0.69 g for the 銖. Wang Xi (王晳) says the two units were chosen 'to show the utmost contrast of light and heavy'. Zhang Yu reads the line as a disciplined army facing an undisciplined one: the two are not of comparable weight.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之四 形篇 (Wikisource)",
+          "excerpt": "李筌曰：二十兩爲鎰，銖之於鎰，輕重異位，勝敗之數亦復如之。……王晳曰：言銖鎰者，以明輕重之至也。○張預曰：二十兩爲鎰，二十四銖爲兩。此言有制之兵對無制之兵，輕重不侔也。○點校者案，秦制，316g為鎰，0.69g為銖。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

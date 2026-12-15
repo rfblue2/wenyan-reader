@@ -1,0 +1,37 @@
+{
+  "segmentId": "207af78f-1faa-447d-8c59-bacf6755d588",
+  "model": "editor",
+  "inputHash": "sha256:9cc84238357417577ea62bc6ae56d5055f1e5e54938cc3211d33abffeb2403a2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6f229251-e93d-44ad-90f7-57b5a9ee2a80",
+      "anchorTokenIds": [
+        "3e49396e-4c7c-4aba-9877-5033bc57c76f",
+        "7ac3a0c3-a2a4-4099-b95f-c4c1213fb076",
+        "cdb14238-92c5-4314-b13b-1505a06098eb"
+      ],
+      "body": "The Song-era *Eleven Commentaries* edition reads 故惟明君賢將 'therefore only an enlightened ruler or worthy general', with an added 惟 that sharpens the claim. Chen Hao ties 上智 back to the chapter's earlier lines that only sage wisdom can use spies and only humanity and righteousness can employ them: a suspicious, unjust ruler will never attract men of the highest wisdom, while Tang and King Wu could employ Yi Yin and Lü Shang.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "故惟明君賢將，能以上智爲間者，必成大功。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "故上文云「非聖智莫能用間」者。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "然則湯、武之聖，伊、呂宜用；伊、呂獲用，事宜必濟。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

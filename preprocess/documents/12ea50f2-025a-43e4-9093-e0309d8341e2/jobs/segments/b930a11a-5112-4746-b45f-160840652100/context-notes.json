@@ -1,0 +1,45 @@
+{
+  "segmentId": "b930a11a-5112-4746-b45f-160840652100",
+  "model": "editor",
+  "inputHash": "sha256:113abcdbebfcb5adb0b86d600d95ae97930980db8602e17a4f11a501b72aa8be",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c597998c-53a0-4601-be70-9e82eec2c344",
+      "anchorTokenIds": [
+        "01d16613-c2cc-406e-85fc-fde2d10e0a27"
+      ],
+      "body": "Cao Cao's commentary glosses 佯 as 愚 \"to fool,\" so his text evidently read 順佯 \"go along with the enemy and deceive him\" rather than 順詳. Du Mu explains the tactic: while no opening has appeared, yield to what the enemy wants (look weak to a strong enemy, let a retreating one go), then strike once he grows careless.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰佯，愚也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "假如強以陵我，我則示怯而伏，且順其強，以驕其意，候其懈怠而攻之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "9f4dffca-8f2b-46c3-97ec-14c3a71a1452",
+      "anchorTokenIds": [
+        "f0f2eb7c-64fb-49cb-8e6e-db5d2c31fc93",
+        "5b568a0e-979a-488f-be0c-ba1437cf474e"
+      ],
+      "body": "Du Mu reads 並敵一向 as the second stage after 順詳敵之意: once the enemy shows an opening, concentrate all forces in one direction, and the general can be killed even a thousand li away. Zhang Yu's example is Modu Chanyu of the Xiongnu, who gave the Donghu the horse and consort they demanded, then destroyed them once they grew arrogant.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "若已見其隙，有可攻之勢，則須并兵專力，以向敵人，雖千里之遠，亦可以殺其將也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "segmentId": "fe21fd3b-add6-4a17-974b-0f9fbda743e8",
+  "model": "editor",
+  "inputHash": "sha256:07d7936ca90dea3de954ae43cfad3e3d4e03f770a3342901af00e1ccb5d47f7e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8e79eb80-3902-4f8a-bfa0-fe5132cbd1df",
+      "anchorTokenIds": [
+        "453cc168-2d84-42ae-bd2a-7d76e18cda35",
+        "69e73595-9e0b-40c1-befa-ebcdb6844164"
+      ],
+      "body": "Zhang Yu glosses 率 as 'swift': the snake responds instantly wherever it is struck. He takes it as an image of battle formation and quotes the Eight Formations Diagram: 'the rear becomes the front, the front the rear… if the enemy charges the middle, head and tail both come to the rescue.' The following lines of the text describe how the snake responds.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰率，猶速也。擊之則速然相應，此喻陳法也。……以後爲前，以前爲後，四頭八尾，觸處爲首，敵衝其中，首尾俱救。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "cd81cacd-f8dc-4c2e-93c6-aa7ad06af97f",
+      "anchorTokenIds": [
+        "4ba4217c-ab6a-4864-8883-a5bc45f5c73a"
+      ],
+      "body": "常山 is Mount Heng (恒山), the Northern Sacred Peak. It was renamed 常山 to avoid the personal name of Emperor Wen of Han (Liu Heng), so the received text here reflects Han-dynasty editing.",
+      "sources": [
+        {
+          "label": "恒山 (Chinese Wikipedia)",
+          "excerpt": "如[[汉文帝|汉文帝刘恒]]，[[唐穆宗|唐穆宗李恒]]，为避讳，恒山多次改名“常山”。",
+          "url": "https://zh.wikipedia.org/wiki/恒山",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

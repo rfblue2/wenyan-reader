@@ -1,0 +1,23 @@
+{
+  "segmentId": "c76c496e-edbb-493d-a20e-ccb99f562aed",
+  "model": "editor",
+  "inputHash": "sha256:41a9c38186f68b3c9e800720125d404add76151a2513b5604836350e2468a8f7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "02c5d12e-4d19-4aa8-98ec-f43c8de6601d",
+      "anchorTokenIds": [
+        "e530bdcf-63cc-4957-b65c-b98686e81a61"
+      ],
+      "body": "The *Sunzi jizhu* titles this chapter simply 勢篇. Cao Cao (曹操) glosses its theme as 'using troops by relying on momentum' (用兵任勢). Zhang Yu (張預) explains why it follows the chapter on 形 (disposition): only once the army's disposition is set can momentum be used to win.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "勢篇……曹操曰：用兵任勢也。……張預曰：兵勢一成，然後任勢以取勝，故次形。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

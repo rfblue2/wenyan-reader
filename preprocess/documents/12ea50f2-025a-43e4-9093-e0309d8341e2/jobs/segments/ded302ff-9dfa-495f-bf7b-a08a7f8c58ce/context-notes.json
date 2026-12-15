@@ -1,0 +1,83 @@
+{
+  "segmentId": "ded302ff-9dfa-495f-bf7b-a08a7f8c58ce",
+  "model": "editor",
+  "inputHash": "sha256:b0b6f075adfc0d4119c2d58df4dbad6ea89f3dd2c422adf5a66878480b246300",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "270aa81f-5538-4668-9168-712395cbf21c",
+      "anchorTokenIds": [
+        "6cc4328d-30b3-4d43-b968-eb616ce8d953",
+        "227cf32e-21e0-4160-b037-ea2553fa5ca2",
+        "341432d2-0014-43bc-b8fa-a2842e5c0380"
+      ],
+      "body": "The commentators read this as an army that has slipped away and left its tents standing as a decoy, so the birds settle on the empty camp. Zhang Yu cites two *Zuozhuan* episodes: a spy reports 'there are crows on the Chu tents', and the Jin officer Shuxiang (叔向) says 'there are crows on the walls; the Qi army must have fled.'",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "凡敵潛退，必存營幕；禽鳥見空，鳴集其上。楚伐鄭，鄭人將奔，諜告曰︰「楚幕有烏。」乃止。又，晉伐齊，叔向曰︰「城上有烏，齊師其遁。」此乃設留形而遁也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "1e922523-b4e0-4cc4-bad6-f26cf878a2f0",
+      "anchorTokenIds": [
+        "201621fb-3640-4e4d-bfcd-8548364cacf3",
+        "403dc0c8-27ed-44c6-93b6-2118038192b3",
+        "badba517-1998-46bd-a73d-44c2c4c96447"
+      ],
+      "body": "Cao Cao blames the general: if soldiers shout in the night, their general is not brave. Chen Hao agrees, arguing that even if nine men in ten are timid, they can take heart from one brave man.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰軍士夜呼，將不勇也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "陳皥曰︰十人中一人有勇，雖九人怯懦，恃一人之勇亦可自安；今軍士夜呼，蓋是將無勇。曹說是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "1a219f46-d321-4021-9041-97880ef09eb0",
+      "anchorTokenIds": [
+        "8bf70b39-c5ad-445e-a00a-634c14d4512c",
+        "68076cec-74ec-4407-ab9d-2dcd6f974de7",
+        "77f4fec9-de56-4ec1-9c67-376df86fafd6",
+        "88691198-3ea7-4b88-bd0f-44d95fcd0afa"
+      ],
+      "body": "Zhang Yu's example of a general who does have gravity is Zhang Liao (張遼): when his camp at Changshe fell into sudden uproar one night, he told those around him not to move, ordered the troops to sit still, and stood in the middle of the lines until calm returned.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張遼屯長社，夜，軍中忽亂，一軍盡擾。遼謂左右勿動，是必有造變者，欲以動亂人耳。乃令軍士安坐，遼中陳而立，有頃卽定。此則能持重也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "e67d25a2-ea64-493d-b0a2-565df34ecaaa",
+      "anchorTokenIds": [
+        "5fc5d76a-855d-4ad2-a033-b0a92214da95",
+        "d57923e7-0997-4a69-8f26-209e30c80f2f",
+        "114fa7ba-9ffe-4fd5-accd-d5dcc195cd2e"
+      ],
+      "body": "Du Mu cites the battle of Changshao (長勺), where Lu defeated Qi: Cao Gui (曹劌) advised pursuit only after he saw that the Qi chariot tracks were tangled and their banners drooping.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "魯莊公敗齊於長勺，曹劌請逐之。公曰︰「若何？」對曰︰「視其轍亂而旗靡，故逐之。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

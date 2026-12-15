@@ -1,0 +1,58 @@
+{
+  "segmentId": "cc85b598-30de-4693-9fee-673121551318",
+  "model": "editor",
+  "inputHash": "sha256:958b729cba8c80c236f77350fa96e3cc4989cb47417396c72512bbe593369029",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7f1a6095-1f31-47ec-96e2-dd4ea82a29f3",
+      "anchorTokenIds": [
+        "d371041c-746c-42bd-af9f-59845f0d9b2a",
+        "78ef1930-09b0-4127-8ed5-4ffdb3c0ea71"
+      ],
+      "body": "Yi Zhi is Yi Yin, minister to Tang, founder of the Shang (Yin) dynasty; Lü Ya is the Grand Duke (太公, Lü Shang or Jiang Ziya), adviser to King Wu of Zhou. Each first lived under the dynasty his new master overthrew: Yi Yin was a Xia subject before going over to Yin, and Lü Wang a Yin subject before going over to Zhou. Their knowledge of the old regime from the inside is what makes them Sunzi's examples.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "曹操曰︰伊摯，伊尹也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "曹操曰︰呂牙，太公也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "張預曰︰伊尹，夏臣也，後歸于殷；呂望，殷臣也，後歸于周。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "bfb2454d-8068-4da0-8029-0932ce24a854",
+      "anchorTokenIds": [
+        "d371041c-746c-42bd-af9f-59845f0d9b2a",
+        "78ef1930-09b0-4127-8ed5-4ffdb3c0ea71"
+      ],
+      "body": "Later commentators were uneasy with venerated sages appearing as examples of spies. Mei Yaochen insists Yi Yin and Lü Ya did not betray their states: Xia and Yin failed to employ them, and they served the new dynasties for the people's sake. He Shi asks how such sages could be anyone's spies, and reads the citation as emphasis: using spies requires men of their wisdom and ability.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰伊尹、呂牙，非叛於國也，夏不能任而殷任之，殷不能用而周用之，其成大功者，爲民也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "何氏曰︰伊、呂，聖人之耦，豈爲人間哉？今孫子引之者，言五間之用，須上智之人如伊、呂之才智者，可以用間，蓋重之之辭耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

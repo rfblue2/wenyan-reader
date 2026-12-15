@@ -1,0 +1,53 @@
+{
+  "segmentId": "62eb548c-c7c9-4eb0-8ba5-3c08474d8f20",
+  "model": "editor",
+  "inputHash": "sha256:db997270dbefd37b03c37af54bcdd307d847501fb0cb019fba1fbd3b7210c242",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6613f9a1-558a-4ed1-9203-4f9a7f153c4d",
+      "anchorTokenIds": [
+        "631e50b4-4b2c-4091-9f43-6c60c24385b4",
+        "5d7d2708-f508-4372-830d-078ac8988144"
+      ],
+      "body": "Chen Hao reads the distant challenge as bait: the enemy wants to draw us forward, then strike when it has the advantage. Zhang Yu links both clauses to the *Weiliaozi* (尉繚子), which says an enemy that has taken strong ground 'has no mind to fight', and one that offers battle from afar 'lacks full strength'.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "若遠而挑戰者，欲誘我使進，然後乘利而奮擊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "《尉繚子》曰︰「分險者，無戰心。」言敵人先分得險地，則我勿與之戰也。又曰︰「挑戰者，無全氣。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "b2a41d90-2253-486f-85a3-760803bc3a10",
+      "anchorTokenIds": [
+        "94d94f42-422f-4f5d-9368-7bc8e2520a4e",
+        "01e0c9b0-8f79-48aa-b80c-9f76a27e1e62",
+        "a3f69189-68ad-4250-b7ea-49cd48e9b80e"
+      ],
+      "body": "Zhang Yu says an enemy that leaves strong ground to camp on level ground must see some advantage in it; another view he records is that the level camp is itself a display of advantage meant to lure us in. Du Mu notes a variant text: 士爭其所居者，易利也.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "敵人捨險而居易者，必有利也。或曰︰敵欲人之進，故處於平易，以示利而誘我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "一本云「士爭其所居者，易利也」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

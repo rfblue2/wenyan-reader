@@ -1,0 +1,1 @@
+{"segmentId":"f56eec49-4028-4b87-b980-0644dd0363cc","model":"claude-opus-5-5","inputHash":"sha256:8205b96f73b9bdba020b6147a80eaf31dae5506ab85d9c0b4981f7275dc309a4","attempts":1,"text":"作戰第二","tokens":[{"id":"efb89609-e975-410d-b7d6-e33d235d8394","surface":"作戰","start":0,"end":2},{"id":"6d38ef29-63ff-43cc-9111-a0b6d8ecb838","surface":"第二","start":2,"end":4}]}

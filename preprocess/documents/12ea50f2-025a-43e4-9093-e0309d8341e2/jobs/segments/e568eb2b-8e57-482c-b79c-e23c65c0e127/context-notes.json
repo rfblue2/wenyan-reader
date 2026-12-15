@@ -1,0 +1,24 @@
+{
+  "segmentId": "e568eb2b-8e57-482c-b79c-e23c65c0e127",
+  "model": "editor",
+  "inputHash": "sha256:036db030ada03e88f9adccf28cc60b7f4f840cd93d2044a435672cd4ad2bde9d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "124b0f9a-0b02-4b70-bdca-cd1a3bef3c08",
+      "anchorTokenIds": [
+        "d1f72b57-6978-4831-bf7e-3a37bca1c79e",
+        "da836f91-55aa-48ac-9b8a-e9d3b22e7d95"
+      ],
+      "body": "客 'guest' and 主人 'host' are the standard military terms for the invading army and the army defending its own territory. Zhang Yu links this line to the chapter's grounds: the invader is on 'heavy ground' deep in enemy territory, while the defender fights on 'light ground' near home, where his men can easily scatter.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "深涉敵境，士卒心專，則爲主者不能勝也，客在重地，主在輕地故耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

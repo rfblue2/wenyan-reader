@@ -1,0 +1,46 @@
+{
+  "segmentId": "6105e12b-3aa3-4ea1-829f-7f96facf1d14",
+  "model": "editor",
+  "inputHash": "sha256:697c935d0ec3ad6ef3c7a5e89105c6c02e68fa8bf60b662eecd6d8d524e77fc7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "28183a67-96e5-404d-8ba7-bf6211597d4b",
+      "anchorTokenIds": [
+        "b2a4eceb-af3f-49d1-b737-dc344a23b585",
+        "be03ba96-9303-4201-bf15-bd75aea5ca51"
+      ],
+      "body": "The received *Eleven Commentaries* (十一家注) text reverses the second pair: 犯之以利，勿告以害, \"employ them with the advantage; do not tell them of the danger.\" The commentators explain that reading: once soldiers know the danger, they hold back. This edition's 犯之以害，勿告以利 instead means sending troops into danger without promising them gain.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "犯之以利，勿告以害。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰人情見利則進，知害則避，故勿告以害也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "9208fcf9-bab8-45ed-866c-6922cb9dacdd",
+      "anchorTokenIds": [
+        "c23e1cb3-a27c-4505-abb3-d2853417434a",
+        "cfd00a0c-d99d-4b72-8af3-ff2be5f5ff63"
+      ],
+      "body": "Commentators read 勿告以言 as keeping the plan from the troops: use them in battle but do not explain the strategy, because word of the plan can leak out and soldiers who know it start to doubt. This continues the chapter's earlier advice that a general keeps his soldiers ignorant of his plans.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰但用以戰，不告以謀。○王晳曰︰情泄則謀乖。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

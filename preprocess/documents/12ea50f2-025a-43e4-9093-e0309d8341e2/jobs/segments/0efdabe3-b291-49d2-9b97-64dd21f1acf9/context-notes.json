@@ -1,0 +1,88 @@
+{
+  "segmentId": "0efdabe3-b291-49d2-9b97-64dd21f1acf9",
+  "model": "editor",
+  "inputHash": "sha256:53974d772ee6e611975f80421eeed32dd5bda0318065618996b5f009b7d55e51",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3d04848b-2ad8-49fc-9351-eff8f82886c1",
+      "anchorTokenIds": [
+        "21146127-74b9-46cd-a2b1-3202bdea3488",
+        "506d67b7-59b1-4335-a467-059292cdbdcd",
+        "a4adec92-9e8b-4e09-b0d0-4917225b0078",
+        "080ec2c7-0aaf-4831-98a8-a64affbfec02",
+        "3d1020af-fc09-41a6-8247-aaccdde4beb5"
+      ],
+      "body": "Li Quan reads 無約 as 'without a sworn covenant or hostages'. Du Mu gives a Tang example: in 787 (貞元三年) the Tibetan leader Shang Jiezan (尚結贊), his army weakened by plague, asked for a peace covenant. At the covenant altar near Pingliang the Tibetans, with armour hidden under their robes, ambushed the Tang party.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "李筌曰︰無質盟之約請和者，必有謀於人。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "貞元三年，吐蕃首領尚結贊因侵掠河曲，遇疫厲，人馬死者太半，恐不得回",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "吐蕃果衷甲劫盟焉。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "60f46dd0-465e-482c-b657-2a48daff148d",
+      "anchorTokenIds": [
+        "850cce08-ccb4-4585-aa5a-54459195d1a2",
+        "3bc3765f-a24c-4ca8-b31e-1cb498ac042f",
+        "0170980d-ff1f-4643-982f-ec96fc4aec5c",
+        "14beb8f3-2bfc-4878-b2c0-320573e7c32e"
+      ],
+      "body": "The *Eleven Commentaries* text reads 陳兵車 'deploy troops and chariots'. Du Mu links this line to the light chariots above: they mark out the battlefield and set up flags as markers, and the troops run to take their places at them. He quotes the *Zhouli* (周禮): 'chariots gallop, foot soldiers hurry, and stop when they reach the markers.'",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "奔走而陳兵車者，期也；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "蓋先出車定戰場界，立旗爲表，奔走赴表，以爲陳也。旗者，期也，與民期於下也。《周禮》大蒐曰「車驟徒趨，及表乃止」是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "ffdc06b0-8c8e-45af-8bbd-fafe5bebac69",
+      "anchorTokenIds": [
+        "437aa1d8-d2cd-421f-955f-98170908dc4d",
+        "0b848df9-5f6e-4097-ad84-15477df61798",
+        "7f5e17d4-3ac6-4b80-81b5-f04c05e94db8",
+        "234f7ef5-db87-46a3-9f11-4743c44045c0",
+        "6fc5b060-0c2d-48d2-8b34-61555effafff"
+      ],
+      "body": "Du Mu says the enemy fakes a confused, disorderly look to draw us forward. Zhang Yu compares the ruse at the battle of Jifu, where Wu sent out convicts in ragged order to lure the Chu army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰僞爲雜亂不整之狀，誘我使進也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "若吳子以囚徒示不整，以誘楚師之類也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

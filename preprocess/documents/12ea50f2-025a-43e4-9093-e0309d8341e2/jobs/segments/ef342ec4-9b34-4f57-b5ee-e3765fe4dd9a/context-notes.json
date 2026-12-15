@@ -1,0 +1,41 @@
+{
+  "segmentId": "ef342ec4-9b34-4f57-b5ee-e3765fe4dd9a",
+  "model": "editor",
+  "inputHash": "sha256:dc63797d6cec6cd04cb9f943644ce4cf01be85a0e8f254542b06cde6ff3044ed",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4b6ef214-a2c6-437b-a3c8-ce63d3944197",
+      "anchorTokenIds": [
+        "88a7f9a6-f834-4d41-82f1-8f737d958de3",
+        "490788d6-431d-4f9b-8f5c-7d632fe6c039"
+      ],
+      "body": "The question is Sunzi's own device, not a real interlocutor: Cao Cao calls it simply 'someone asks', and Mei Yaochen says Sunzi 'poses a doubt in order to question himself'. Li Quan adds that Sunzi stages the question because the answer is a key secret.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰或問也。○梅堯臣曰︰此設疑以自問。……李筌曰︰孫子故立此問者，以此爲祕要也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "2130e702-9b44-465e-b07b-80c1da019ad6",
+      "anchorTokenIds": [
+        "a4df68a2-66db-4276-a7bf-1da017e33e40",
+        "b4833113-178e-4b1a-8498-ddc3ba3e63f0",
+        "a6ee617f-0ab7-4a3b-96bf-27597f30302c"
+      ],
+      "body": "Commentators disagree on what 所愛 'what they value' covers. Cao Cao takes it as the advantages the enemy relies on, above all favourable ground. Du Mu lists three things: the ground suited to them, their farmland, and their supply routes. Li Quan reads it more literally as their goods and their families, and Chen Hao widens it to anything the enemy cares about.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰奪其所恃之利。若先據利地，則我所欲必得也。……所愛，謂敵所便愛也，或財帛子女……杜牧曰︰據我便地，略我田野，利其糧道，斯三者，敵人之所愛惜倚恃者也……陳皥曰︰愛者，不止所恃利，但敵人所顧之事，皆可奪也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

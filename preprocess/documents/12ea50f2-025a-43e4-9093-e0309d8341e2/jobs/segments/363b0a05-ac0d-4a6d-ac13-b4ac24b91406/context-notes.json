@@ -1,0 +1,49 @@
+{
+  "segmentId": "363b0a05-ac0d-4a6d-ac13-b4ac24b91406",
+  "model": "editor",
+  "inputHash": "sha256:f4334d7d8abf010d60f1d3165d85f49274821cebdbb99a3548adbb6048f7787e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "42c4ba84-7469-44bd-9a06-132b71b36f59",
+      "anchorTokenIds": [
+        "57c07a7d-9601-4389-8c6b-0e125f1ef889",
+        "3772506d-b5ae-4c11-beb8-b79674cc2b7b",
+        "cb90881f-2c66-4dad-bd0b-e38f417c6cd8"
+      ],
+      "body": "Du You and Zhang Yu take 杖 as soldiers leaning on their spears and halberds; Du Mu notes that one version writes it 仗 'weapon'. Zhang Yu points out that the whole army eats at the same time, so if one man is hungry, the whole army is.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "一本從此「仗」字。○杜佑曰︰倚仗矛戟而立者，飢之意。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "三軍飲食，上下同時，故一人飢，則三軍皆然。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "49f111d9-00c8-4e7c-9ab0-179c62092880",
+      "anchorTokenIds": [
+        "89431a95-8413-4803-aae9-3c09a65dedeb",
+        "bed6fe66-fec0-47d8-ae9f-64ce4abf44e5",
+        "ce147fda-caef-40a3-bb9e-20a6fa3ba7b9",
+        "ac7a83d1-af09-4779-87e7-c4080d880bf7"
+      ],
+      "body": "Du Mu reads 汲 as men sent to draw water who drink before bringing it back, and draws the same lesson: 'see one man, and you know the whole army.'",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰命之汲水，未及而先取者，渴也。覩一人，三軍可知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

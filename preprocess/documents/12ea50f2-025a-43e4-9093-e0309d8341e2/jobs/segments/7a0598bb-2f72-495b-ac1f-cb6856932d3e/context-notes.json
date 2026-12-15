@@ -1,0 +1,30 @@
+{
+  "segmentId": "7a0598bb-2f72-495b-ac1f-cb6856932d3e",
+  "model": "editor",
+  "inputHash": "sha256:8968da84d8873b05383f37bb6150cdf35a7e111897908d4c3ab009452cf8832e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c7f5826e-40f2-4f78-87f2-35031f734a64",
+      "anchorTokenIds": [
+        "7954125a-8f9a-4994-a9e6-d896d3a14946",
+        "62dc173f-9ecf-4ad4-890d-133e2854a8ed"
+      ],
+      "body": "Cao Cao and Li Quan read the maiden as showing weakness and the escaping hare as speed. Wang Xi and Zhang Yu cite Tian Dan of Qi, who held out in the besieged city of Jimo while making the Yan army complacent, then broke out with the famous \"fire oxen\" attack. Zhang Yu notes that Sima Qian applied this very saying to Tian Dan. The image later became the idiom 靜如處子，動如脫兔 \"still as a maiden, swift as a hare.\"",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "王晳曰︰處女，隨敵也；開戶，不虞也；脫兔，疾也。若田單守卽墨破燕軍是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "太史公謂田單守卽墨攻騎刼，正如此語，不其然乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "c15bc8b1-5222-4b9f-a74e-f9e9043e518d",
+  "model": "editor",
+  "inputHash": "sha256:fb237d79d193f0bb0d5476bc6f24cbcd7e4586894c8b68ee3d0107d96e09e70a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a84e47ea-e408-4f38-9a53-278dbf14e252",
+      "anchorTokenIds": [
+        "d545186f-3625-4e8e-a40c-8353aaab0e1b"
+      ],
+      "body": "Cao Cao (曹操) glosses 分 as the larger units (部曲) and 數 as the squads of ten and five (什伍). Zhang Yu (張預) illustrates with a ladder of units that doubles at each step, from the five-man 伍 and 列 up through 隊, 曲, 部 and 校 to the 軍, so that even a million men can be managed 'like a few'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：部曲爲分什伍爲數。……雖治百萬之衆，如治寡也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "29fff3f8-fc12-42f6-b429-a8117025d0e6",
+      "anchorTokenIds": [
+        "fa4a88e5-c1d1-47bd-bfeb-721fdaf0a8ed"
+      ],
+      "body": "Cao Cao (曹操) glosses 形 as banners and flags and 名 as gongs and drums: signals that are seen and heard. Zhang Yu (張預) explains that in a large army men are too far apart to see or hear one another, so they advance and halt by flags and drums, and 'the brave cannot advance alone, the timid cannot retreat alone'. Du Mu (杜牧) instead takes 形 as the formation and 名 as the flags and names identifying each unit.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：旌旗曰形。金鼓曰名。……夫形者，陳形也，名者，旌旗也。……故令士卒望旌旗之形而前却，聽金鼓之號而行止，則勇者不得獨進，怯者不得獨退",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

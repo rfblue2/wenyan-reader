@@ -1,0 +1,58 @@
+{
+  "segmentId": "bc49998c-3683-45b7-9e3e-9b19f3ea4c70",
+  "model": "editor",
+  "inputHash": "sha256:1c4c4051b92de5390400f27ebf40f8f6fce204c12559b4af76a5e03c3aaf50dc",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a11467e4-5d60-4099-a39b-59f0be9758b7",
+      "anchorTokenIds": [
+        "9ceadf55-0b57-466a-a91d-6c173c7178e1",
+        "1972d7c0-079c-4391-8a70-14b973027d7e",
+        "193ab387-86ea-46a7-96ad-0293091f2231",
+        "05079db5-62b8-40a9-9fef-73d2aae46816"
+      ],
+      "body": "Commentators disagree on who is talking. Zhang Yu takes it as soldiers gathering to talk in low voices and criticize their superiors, a sign the general has lost their hearts. Mei Yaochen takes it as the general himself speaking earnestly and gently, trying to calm men he fears will desert.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張預曰︰諄諄，語也；翕翕，聚也；徐，緩也。言士卒相聚私語，低緩而言，以非其上，是不得衆心也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰諄諄，吐誠懇也；翕翕，曠職事也。緩言彊安，恐衆離也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "6b4e32a4-78c4-467a-b848-dc1db6ce0cf1",
+      "anchorTokenIds": [
+        "8c855666-15ce-41ba-9b76-1b00c9c9c0d3",
+        "fe72eb8c-b949-45f9-a140-ded0fffa665b",
+        "004f939f-28a7-499b-9e56-8aa3a5ddb7fb",
+        "7fcacb62-5e9a-4212-85d7-654c5a690170",
+        "90c68185-1525-4695-84d8-de92ef6bce54",
+        "09a1b6c7-3ccd-43f8-b79c-780e5f2f316d"
+      ],
+      "body": "Du Mu explains both cases: when the army is hard pressed, the general fears his men will rebel and keeps rewarding them to please them; when they are exhausted they no longer fear punishment, so he keeps punishing them to frighten them.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰勢力窮窘，恐衆爲叛，數賞以悅之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰人力困弊，不畏刑罰，故數罰以懼之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

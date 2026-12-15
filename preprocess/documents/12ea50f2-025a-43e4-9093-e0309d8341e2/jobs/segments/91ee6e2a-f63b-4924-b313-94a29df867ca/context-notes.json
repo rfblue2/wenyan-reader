@@ -1,0 +1,86 @@
+{
+  "segmentId": "91ee6e2a-f63b-4924-b313-94a29df867ca",
+  "model": "editor",
+  "inputHash": "sha256:0cf92abad856286d9b5f4810837da97d6a8552c8e75b06b0a2bae908aa8e81f1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "042f88cf-57da-4412-ba96-cdc09283ba25",
+      "anchorTokenIds": [
+        "2a7364c1-a879-42d3-981e-aff6a977676a",
+        "90884c2c-d6fe-4037-9919-7ed352adea76",
+        "61d78ad2-73a0-46b1-8985-bee5b1fc6a04",
+        "7fd65d5b-2e5e-4239-9563-6b336eb364df",
+        "f203a83b-e132-4c69-b738-f99c4502b9dd"
+      ],
+      "body": "Du Mu explains the two dust shapes: chariots and horses move fast but must travel in single file, so their dust rises high and pointed; foot soldiers walk slowly and can march abreast, so their dust is low and broad. Zhang Yu adds that scouts ahead of the army must ride back to report any enemy dust to the general.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰車馬行疾，仍須魚貫，故塵高而尖。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰步人行遲，可以並列，故塵低而闊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "凡軍行，須有探候之人在前，若見敵塵，必馳報主將。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "eb578f8b-95d0-47e8-a6d9-b6d16aad9f6a",
+      "anchorTokenIds": [
+        "8adaa90a-7dc8-4a93-bd71-c3a1aeff167a",
+        "a0396999-8de2-4fde-bdb9-0403d7c37b38",
+        "4577159e-29a7-48d6-98a0-467cdd276ff2"
+      ],
+      "body": "Du Mu says wood-gatherers each go their own way, so their dust is scattered; he reads 條達 as dust in criss-crossing, broken streaks. Li Quan reads 樵採 as 薪來 'firewood coming' and cites the Jin army that dragged brushwood behind it against Qi, so that the Qi troops, seeing the dust from a hilltop, feared a huge host and fled by night.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰樵採者，各隨所向，故塵埃散衍。條達，縱橫斷絶貌也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "晉師伐齊，曳柴從之；齊人登山，望而畏其衆，乃夜遁。薪來卽其義也。此筌以「樵採」二字爲「薪來」字。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "670bff1d-2d96-4bb8-a626-8bcf6d70ae22",
+      "anchorTokenIds": [
+        "2d0a8222-67d9-4224-a783-cb0b67940ff7",
+        "ee722df5-f127-4f9e-b909-775d71582cb1",
+        "bc537cac-9f9d-4dce-bd83-712a1efe5b9f",
+        "11bac69f-bf75-40f4-9be7-a395d15d17fc"
+      ],
+      "body": "Du Mu explains that an army about to build a camp sends light troops back and forth as scouts, so there is only a little dust. Zhang Yu says light cavalry ride round the site to learn its terrain.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰欲立營壘，以輕兵往來爲斥候，故塵少也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "凡分栅營者，必遣輕騎四面近視其地，欲周知險易廣狹之形，故塵微而來。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

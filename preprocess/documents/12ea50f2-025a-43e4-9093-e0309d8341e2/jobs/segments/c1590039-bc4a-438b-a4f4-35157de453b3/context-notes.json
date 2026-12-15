@@ -1,0 +1,41 @@
+{
+  "segmentId": "c1590039-bc4a-438b-a4f4-35157de453b3",
+  "model": "editor",
+  "inputHash": "sha256:09ddb10f6f17e7b0a85deaa1e257ab7d4cc7be14a40aa36e98e2498d689d265c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4f6656cc-a216-4ded-bea2-5281e22be0df",
+      "anchorTokenIds": [
+        "d960973f-b1bb-4fc2-95c1-efe4fb9be8f3",
+        "9c6f27cc-e028-4166-a111-a4d22d247734"
+      ],
+      "body": "祥 here means omens, good or bad. Cao Cao reads 禁祥 as banning talk of portents, and Du Mu cites the Huang Shigong rule that diviners may not tell officers and men whether the campaign will go well, for fear of unsettling them. Zhang Yu notes the reverse tactic: Tian Dan, defending Jimo against Yan, had a soldier pose as a spirit and invoked it for every order, and so defeated Yan.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰禁妖祥之言，去疑惑之計。……黃石公曰︰「禁巫祝不得爲吏士卜問軍之吉凶，恐亂軍士之心。」……田單守卽墨，命一卒爲神，每出入約束，必稱神，遂破燕是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "4ec339e1-561e-47d5-bda7-5e9849e9b217",
+      "anchorTokenIds": [
+        "35c7ff42-5edf-41ba-87ef-43c3af5a425a",
+        "8f13653e-3b2d-4cd0-b531-e1afc0a8ce98",
+        "cf805abf-a546-4a0d-bcee-27fe0aadf982"
+      ],
+      "body": "Cao Cao records a variant reading 至死無所災 'until death, no calamity', and Li Quan's commentary follows it.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "一本作「至死無所災」。……李筌曰︰妖祥之言，疑惑之事而禁之，故無所災。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

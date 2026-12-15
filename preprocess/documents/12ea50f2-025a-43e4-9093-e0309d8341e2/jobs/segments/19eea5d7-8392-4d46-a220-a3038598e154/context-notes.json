@@ -1,0 +1,30 @@
+{
+  "segmentId": "19eea5d7-8392-4d46-a220-a3038598e154",
+  "model": "editor",
+  "inputHash": "sha256:e4085b3af9084244d80fb2d46c30bc9136b85022c4b7d577e4f5821ee317591a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6c2cafed-42b7-44a1-b8e4-8ded1493b14a",
+      "anchorTokenIds": [
+        "69d284b1-e632-4e15-ab6f-79f865e5e1ff",
+        "1a9ddcbf-73ef-49aa-8e4c-46a963e33e9d"
+      ],
+      "body": "Commentators split over whether this line praises or warns. Cao Cao and Mei Yaochen read it as describing the hegemon's army: an enemy cut off from allies cannot combine, so one need not court other states and can rely on one's own strength. Zhang Yu instead reads it as a warning: a state that neglects alliances and indulges its private grudges ends in ruin, and Du Mu illustrates this with King Fuchai of Wu, who overawed the other states and was then destroyed by Yue.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰霸者，不結成天下諸侯之權也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰不爭交援，則勢孤而助寡；不養權力，則人離而國弱；伸一己之私忿，暴兵威於敵國，則終取敗亡也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

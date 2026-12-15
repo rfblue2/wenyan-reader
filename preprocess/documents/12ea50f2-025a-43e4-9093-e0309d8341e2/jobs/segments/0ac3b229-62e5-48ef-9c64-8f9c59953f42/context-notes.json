@@ -1,0 +1,70 @@
+{
+  "segmentId": "0ac3b229-62e5-48ef-9c64-8f9c59953f42",
+  "model": "editor",
+  "inputHash": "sha256:07f73f526824febb1163da2508161c26db12a4b6916b8aeb3bd4d27b6e6cab16",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9ddc198b-153a-48cb-9862-71ef80d9b8d6",
+      "anchorTokenIds": [
+        "44bc7865-ebcc-43a2-8a3a-8a37e8cb6a2f",
+        "69237d1f-e4ae-4c9b-8551-295b1691c820",
+        "fa453100-13b8-412c-b46c-05766776e13b"
+      ],
+      "body": "Cao Cao explains that the trees move because the enemy is cutting them down to clear a road for its advance. Zhang Yu adds that an army should always post sharp-eyed lookouts on high ground to watch for such signs.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰斬伐樹木，除道進來，故動。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "凡軍，必遣善視者登高覘敵，若見林木動搖者，是斬木除道而來也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "b6a840be-54c8-4680-98fb-89ec9bd0e005",
+      "anchorTokenIds": [
+        "5ef97382-119e-4af8-80af-a22c21705b11",
+        "1b57edfb-eb09-498f-8c27-712734a047ec"
+      ],
+      "body": "Du Mu says the enemy ties grass into screens that look like men in hiding, either because its camp is not finished or because it is slipping away and fears pursuit. The aim is to make us suspicious so that we dare not advance.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "言敵人或營壘未成，或拔軍潛去，恐我來追，或爲掩襲，故結草使往往相聚，如有人伏藏之狀，使我疑而不敢進也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "76047ad6-8c0e-4f6a-ba9a-cb3350230992",
+      "anchorTokenIds": [
+        "82e9b23f-f594-4672-b08a-630e7e489b36",
+        "a54774df-c21b-43f3-ba43-ca4769e073a9",
+        "8cf7753f-670c-4afb-8534-d765546d21b9"
+      ],
+      "body": "Du Mu explains that an enemy planning a surprise attack must come by side routes through rough and wooded ground, so it startles the animals hiding there. Cao Cao reads 覆 as the enemy spreading its wings wide to envelop us.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "凡敵欲覆我，必由他道險阻林木之中，故驅起伏獸駭逸也。覆者，來襲我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰敵廣陳張翼，來覆我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "segmentId": "ee180a54-9988-4070-bae6-368865cac05a",
+  "model": "editor",
+  "inputHash": "sha256:968511b014e8e41d49652f79a3b261b7a94fba626223d284818e0afc5fb53fae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "de99adcb-d80b-4e42-b243-6cb8ffb32ea9",
+      "anchorTokenIds": [
+        "b0cfe1dd-1282-4a44-900b-3b176c5f2629"
+      ],
+      "body": "Cao Cao (曹操) and Li Quan (李筌) define the 仞 as eight 尺, so 'a thousand ren' is a deliberately vast height. Cao Cao says the point is that water released from such a height falls with great speed.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之四 形篇 (Wikisource)",
+          "excerpt": "曹操曰：八尺曰仞。決水千仞，其高勢疾也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "8f67e00a-8830-414a-802a-a13d9a83db06",
+      "anchorTokenIds": [
+        "e4a04e0d-59cf-4be0-9fed-3a5e511f3db9",
+        "edf43244-42f7-49ba-8ab5-46c1d7689a61",
+        "7c09cfac-2385-434d-8bc1-ebc5a978f015"
+      ],
+      "body": "This simile closes the chapter on 形 (disposition). Du Mu (杜牧) reads it in two stages: water pooled in a deep ravine cannot be gauged, like a defence that shows no form; once released it rushes down, like an attack that cannot be resisted. Zhang Yu (張預) adds that water by nature avoids the high and runs to the low, as an army avoids strength and strikes weakness. The next chapter, 勢 (momentum), opens with a matching image of rushing water.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之四 形篇 (Wikisource)",
+          "excerpt": "杜牧曰：夫積水在千仞之谿，不可測量，如我之守，不見形也。及決水下，湍涆奔注，如我之攻不可禦也。……張預曰：水之性，避高而趨下，決之赴深谿，固湍浚而莫之禦也。兵之形若水，乗敵之不備，掩敵之不意，避實而擊虚，亦莫之制也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "8c704c5f-6a51-4adb-a583-db3fc0c2087c",
+      "anchorTokenIds": [
+        "d6051eed-e31d-4b79-bcac-d3f49e6363bc"
+      ],
+      "body": "The *Sunzi jizhu* text reads 勝者之戰，民也 here, with an extra 民也 'it is the people' after 戰, a wording this edition does not have.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之四 形篇 (Wikisource)",
+          "excerpt": "勝者之戰，民也。若決積水於千仞之谿者，形也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

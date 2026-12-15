@@ -1,0 +1,39 @@
+{
+  "segmentId": "a167028f-1136-46f3-938a-bb4d5d5f852a",
+  "model": "editor",
+  "inputHash": "sha256:156b75c4827c69fd2f0ed69475ebc5fe7084f09eeee569781fc51b6f36456ba1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "90fdebd7-37e8-427b-80c2-c28be420027b",
+      "anchorTokenIds": [
+        "ad88673d-ca31-42bd-843e-8118f5921a38"
+      ],
+      "body": "Li Quan (李筌) lists the five flavours as sour, pungent, salty, sweet and bitter. Cao Cao (曹操) says that everything from 'inexhaustible as heaven and earth' to this point is a figure for the endlessness of 奇正.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "李筌曰：酸辛醎甘苦也。……曹操曰：自無窮如天地巳下，皆以喻奇正之無窮也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "4413956a-c467-41a1-9ac2-ff640fe8a247",
+      "anchorTokenIds": [
+        "173f1f06-9a52-4896-8820-e381247ce55f",
+        "c2aa31ef-9b7e-4081-8327-29eba1bc675c"
+      ],
+      "body": "Zhang Yu (張預) says that the forms of battle come down to the single matter of 奇正, but in use they branch into ten thousand paths. Since each turns into the other, they are like a ring without end, which no one can trace to its limit.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：戰陳之勢，止於奇正一事而巳。及其變而用之，則萬途千轍，烏可窮盡也。奇正相生，如循環之無端，孰能窮之。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

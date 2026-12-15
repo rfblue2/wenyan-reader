@@ -1,0 +1,1 @@
+{"segmentId":"c76c496e-edbb-493d-a20e-ccb99f562aed","model":"claude-opus-5-5","inputHash":"sha256:d52e60f77db413866a75876236d794d55a765915871bfaced75b8d884e2f07bb","attempts":1,"text":"兵勢第五","tokens":[{"id":"e530bdcf-63cc-4957-b65c-b98686e81a61","surface":"兵勢","start":0,"end":2},{"id":"e12f2844-39d7-4296-a5e5-01cac3eb2a8c","surface":"第五","start":2,"end":4}]}

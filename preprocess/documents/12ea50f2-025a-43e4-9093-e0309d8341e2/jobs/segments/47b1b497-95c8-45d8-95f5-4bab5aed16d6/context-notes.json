@@ -1,0 +1,79 @@
+{
+  "segmentId": "47b1b497-95c8-45d8-95f5-4bab5aed16d6",
+  "model": "editor",
+  "inputHash": "sha256:b868514c2127e47fdd51ac4b784c3bd4d6af09f149ef59fe56c63378fee80efd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "880f292f-c4b7-4343-bee6-ae17f1d4694e",
+      "anchorTokenIds": [
+        "ac13d006-04ad-4d08-a8e2-478e09a493e3",
+        "6dfd96e6-9a55-49d4-8c77-1771642af6f8",
+        "5d518974-da5f-4f43-905a-2e8b1912c2f9"
+      ],
+      "body": "The *Eleven Commentaries* text reads 辭卑而益備, 'humble words but increasing preparations'. Du Mu's example is Zhao She (趙奢), who went to relieve Yuyu (閼與) but halted thirty li from Handan and kept strengthening his ramparts. He fed a Qin spy well and sent him back; the Qin general concluded Zhao would not fight, and Zhao She then marched at double speed and crushed the unprepared Qin army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "辭卑而益備者，進也；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "趙奢救閼與，去邯鄲三十里，增壘不進。秦間來，必善食遣之。間以報秦將。秦將果大喜，曰︰「閼與非趙所有矣。」奢旣遣秦間，乃倍道兼行，掩秦不備，擊之，遂大破秦軍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "9c64f4a1-6d89-443f-932a-5c154327aabd",
+      "anchorTokenIds": [
+        "07bc4fa8-02bd-4893-b9f6-de2edfbe1466",
+        "caaed95a-cd87-4352-b265-bd26388a6ac7",
+        "aecb138e-a9ac-421f-9535-78869645bb77",
+        "a7b2568c-7598-4fbd-b735-351fccd593bd",
+        "de0fe80a-4f3c-4ff5-abfe-13ebe2fefe37"
+      ],
+      "body": "Cao Cao calls this simply deception (詭詐). Zhang Yu's example is from the *Zuozhuan*: a Qin envoy came by night to challenge the Jin army to battle the next day, but the Jin officer Yu Pian (臾駢) saw that the envoy's eyes darted and his words were wild, and judged that Qin was afraid. Qin did slip away that night.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰詭詐也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "秦行人夜戒晉師曰︰「兩軍之士，皆未憗也。來日請相見。」晉臾駢曰︰「使者目動而言肆，懼我也。」秦果宵遁。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "3f302796-459b-488a-b0c6-19253c1189a4",
+      "anchorTokenIds": [
+        "e6280de2-4e35-484b-9b1c-4ac613b42b03",
+        "2359f7f5-4cd3-41ba-a340-aad693e94ace",
+        "5ac7d6bc-9978-4860-b2c3-5c6818e11834"
+      ],
+      "body": "Du Mu says the light chariots go out first to mark the bounds of the battlefield. Zhang Yu takes 輕車 as war chariots and points to the 'fish-scale' (魚麗) formation, in which chariots go in front and infantry follow.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰出輕車，先定戰陳疆界也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張預曰︰輕車，戰車也。出軍其旁，陳兵欲戰也。按︰魚麗之陳，先偏後伍，言以車居前，以伍次之",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

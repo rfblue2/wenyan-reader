@@ -1,0 +1,45 @@
+{
+  "segmentId": "219aa095-6995-4aee-bf1c-7e566dda54ab",
+  "model": "editor",
+  "inputHash": "sha256:da3a94dc4ab911ae3ed84cc3a510ad3ed7e06c7a270d419f8994e83c57b43d95",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b8e9fb75-776b-41d4-a0f6-6daad3de5f6b",
+      "anchorTokenIds": [
+        "549915c6-e5f3-49c4-8ca0-37365b7f5947"
+      ],
+      "body": "開闔 has two traditional readings. Cao Cao takes it as an opening in the enemy's defenses to be exploited at once. Meng shi and Zhang Yu take it as the enemy's spies or envoys, who should be let in quickly. This links back to the previous sentence about refusing envoys.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰敵有間隙，當急入之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰開闔，謂間使也。敵有間來，當急受之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "4ac4f4ba-323b-4758-af29-4984eceb55cc",
+      "anchorTokenIds": [
+        "5f383716-6787-451f-a248-6d1c96efd6ca",
+        "1315225d-367a-4925-889c-b876fac8ab3f"
+      ],
+      "body": "墨 is the carpenter's ink line, so 踐墨 means keeping to fixed rules while adapting to the enemy. Some editions read 剗墨 instead, and Jia Lin takes that to mean the opposite: erase the line, and do not let rules bind you when following the enemy.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "○「踐墨」一作「剗墨」。○賈林曰︰剗，除也；墨，繩墨也。隨敵計以決戰事，惟勝是利，不可守以繩墨而爲。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "segmentId": "d9cf94db-7ba0-4f6f-9cda-32e128849d6c",
+  "model": "editor",
+  "inputHash": "sha256:05d3649835d218a9833ede9aacbf237f518af0fc1b39326fe130575acfcc460c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d1a342a9-c07c-4eb3-ba87-d570292b959e",
+      "anchorTokenIds": [
+        "e4bb7433-c07f-4222-aa6d-e6dd941f44f8",
+        "468fc47b-5490-4dd7-b335-aee7c7156dc1",
+        "e6724783-898a-41d5-b724-bda24a2041f8"
+      ],
+      "body": "Cao Cao takes this as a practice: the soldiers burn their goods and property. Du Mu explains why: men who still have wealth look back to it and want to survive, rather than resolving to die.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰皆燒焚財物，非惡貨之多也；……杜牧曰︰若有財貨，恐士卒顧戀，有苟生之意，無必死之心也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}

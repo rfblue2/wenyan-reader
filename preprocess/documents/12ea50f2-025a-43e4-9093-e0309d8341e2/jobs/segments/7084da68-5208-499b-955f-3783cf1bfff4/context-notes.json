@@ -1,0 +1,27 @@
+{
+  "segmentId": "7084da68-5208-499b-955f-3783cf1bfff4",
+  "model": "editor",
+  "inputHash": "sha256:4cc2e33fd618ac3ad89e33736624c419e117e82ed78a488240a34f3c8dea482f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "94559222-de7a-4779-aab0-64816dfaec02",
+      "anchorTokenIds": [
+        "dfd812bf-91fb-4f7e-bd8a-3fcb6643a3f8",
+        "5d84b97f-8eb8-4963-82b9-e0bcc4c7aec9",
+        "bfda5e2f-52c4-4576-92c7-0ab1a777d535",
+        "f989de75-25c1-4624-9568-2b2af635c410",
+        "922e3ef7-06d2-47e0-b99b-9cd75c594526"
+      ],
+      "body": "The commentator He Yanxi illustrates this with Sima Yi's campaign against the defector Meng Da in 227 CE. Meng Da expected a month's warning before any attack; Sima Yi marched at double speed and reached his city in eight days, and Meng Da wrote in dismay, 'how divinely fast!' The Tang general Li Jing later used the phrase 兵貴神速 'in war, divine speed is prized', which became proverbial.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "乃倍道兼行，八日到其城下。……聞吾舉事，當表上天子，比相反覆，一月間也……吾舉事八日，而兵至城下，何其神速也！……靖曰︰「兵貴神速，機不可失。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        }
+      ]
+    }
+  ]
+}
