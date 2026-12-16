@@ -1,0 +1,27 @@
+{
+  "segmentId": "a5185a57-4991-4513-8d88-801961352e93",
+  "model": "editor",
+  "inputHash": "sha256:0f25a67309dcd9d154965fa20f5887977117d31998d13cd5a53ab874126e49e1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b1d38ad2-971e-4a21-abc6-ef820a476b9d",
+      "anchorTokenIds": ["4eb89e2e-0792-474b-9545-6232bc18c9a7", "d0843ef9-0e89-47ce-aecb-66f45118f71c"],
+      "body": "漁樵 'fishermen and woodcutters' is a stock image in Chinese poetry for men who have withdrawn from public life to live simply. Du Fu already wrote of 'living out this life among fishermen and woodcutters' (渔樵寄此生) in a time of war. The Song lyric poet Zhang Sheng 張昇 used the image as this stanza does: the rise and fall of whole dynasties ends up as the idle talk of fishermen and woodcutters (盡入漁樵閒話). Here the old men treat 'all the affairs of past and present' as material for laughing talk (笑談), which recasts the heroes of the first stanza from a distance.",
+      "sources": [
+        {
+          "label": "張昇〈離亭燕〉(Wikisource)",
+          "excerpt": "多少六朝興廢事，盡入漁樵閒話。",
+          "url": "https://zh.wikisource.org/wiki/離亭燕_(張昇)",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "陳剛〈從《漁父》看隱逸〉, 中國社會科學報",
+          "excerpt": "杜甫在《村夜》中感慨：“胡羯何多难，渔樵寄此生”，渔父并非不知世患，只是暂时充当了文人忘却世事的精神依归。",
+          "url": "https://www.cssn.cn/skgz/bwyc/202611/t20261113_6078115.shtml",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

@@ -5,14 +5,16 @@
   "attempts": 1,
   "contextNotes": [
     {
-      "id": "41df4712-a25a-4601-8eff-28c1949d2ada",
-      "anchorTokenIds": ["da58bd4d-ab46-4a5c-ae5e-fda311a0fdc4"],
-      "body": "This opening lyric, to the tune 臨江仙 (Immortal by the River), is not by the novel's attributed author Luo Guanzhong. It was written by the Ming scholar Yang Shen (楊慎, 1488–1559) as the opening lyric of the Qin–Han section (說秦漢) of his verse history 歷代史略十段錦詞話. The 1522 Jiajing edition of the novel has no such lyric; Mao Lun and Mao Zonggang added it as a prologue in their early-Qing revised edition, the version most readers know today.",
+      "id": "263b8ef8-029c-4180-9683-70c52811d4b3",
+      "anchorTokenIds": [
+        "da58bd4d-ab46-4a5c-ae5e-fda311a0fdc4"
+      ],
+      "body": "This lyric, to the tune 臨江仙 (\"Immortal by the River\"), is not by Luo Guanzhong. The Ming scholar Yang Shen (楊慎) wrote it as the opening lyric of the third section, 說秦漢, of his 歷代史略十段錦詞話 (also called 二十一史彈詞). Mao Lun and Mao Zonggang (毛綸、毛宗崗) used it in their annotated edition of the novel. That made it widely known, and led some readers to credit it to Luo Guanzhong.",
       "sources": [
         {
-          "label": "看中國：三國英雄如煙雲 成敗轉頭空",
-          "excerpt": "嘉靖本《三國誌通俗演義》卷一為《祭天地桃園結義》，開篇尚無這首引詞。……即為毛氏父子所增的「楔子」。……據查它的著作權應屬於明代大名鼎鼎的學者楊慎。……系書中第三段《說秦漢》的開場詞。",
-          "url": "https://www.secretchina.com/news/b5/2011/03/27/397310.html",
+          "label": "維基百科：二十一史彈詞",
+          "excerpt": "《二十一史彈詞》，原名《歷代史略十段錦詞話》，凡兩卷，明代楊慎所作彈詞。……第三章《說秦漢》開場詞《臨江仙》有“滾滾長江東逝水，浪花淘盡英雄。是非成敗轉頭空。青山依舊在，幾度夕陽紅。”之句，乃千古絕唱。之后毛綸、毛宗崗父子批注《三国演义》引用这段词，使之广为传颂的同时，被一些人误认为是罗贯中所作。",
+          "url": "https://zh.wikipedia.org/wiki/廿一史彈詞",
           "accessedAt": "2026-12-15"
         },
         {

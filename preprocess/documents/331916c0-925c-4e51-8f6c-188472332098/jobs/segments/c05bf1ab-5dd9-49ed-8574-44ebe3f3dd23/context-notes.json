@@ -5,14 +5,16 @@
   "attempts": 1,
   "contextNotes": [
     {
-      "id": "dfba961a-2ecc-47f6-9e8e-3f943c9756a3",
-      "anchorTokenIds": ["592246f6-4489-4b67-983b-4eac40fd43e5"],
-      "body": "The lyric that follows, to the tune 臨江仙 (\"Immortal by the River\"), opens 滾滾長江東逝水. Luo Guanzhong did not write it. Its author is the Ming scholar Yang Shen (楊慎), and it first appeared as the opening lyric of the third section of his 歷代史略十段錦詞話. The earliest surviving edition of the novel, the Jiajing edition (嘉靖本), has no opening lyric. Mao Lun and Mao Zonggang (毛綸、毛宗崗) moved it to the head of the novel when they revised the text in the early Qing. That is why it appears in the standard Mao edition.",
+      "id": "68d99cbe-9efd-4773-839c-066221556ccf",
+      "anchorTokenIds": [
+        "592246f6-4489-4b67-983b-4eac40fd43e5"
+      ],
+      "body": "詞 (ci) announces that a ci lyric follows. A ci is a form of Classical Chinese lyric poetry written to a tune pattern (詞牌, cipai). The pattern's title fixes the number of characters in each line and the arrangement of tones, so the title need not relate to the poem's content. The form is most closely associated with the Song dynasty.",
       "sources": [
         {
-          "label": "看中國：三國英雄如煙雲 成敗轉頭空",
-          "excerpt": "據查它的著作權應屬於明代大名鼎鼎的學者楊慎。……《三國演義》的卷首詞就出自這部《歷代史略十段錦詞話》，系書中第三段《說秦漢》的開場詞，後被毛宗崗父子移置於《三國演義》卷首。……嘉靖本《三國誌通俗演義》卷一為《祭天地桃園結義》，開篇尚無這首引詞。",
-          "url": "https://www.secretchina.com/news/b5/2011/03/27/397310.html",
+          "label": "Wikipedia: Ci (poetry)",
+          "excerpt": "Typically, the number of characters in each line and the arrangement of tones were determined by one of around 800 set patterns, each associated with a particular title, called cípái (詞牌). Originally, they were written to be sung to a tune of that title, with a set rhythm, rhyme, and tempo. Therefore, the title may have nothing to do with its content. …… However, the cí form of Classical Chinese poetry is especially associated with the poetry of the Song dynasty, during which it was indeed a popular poetic form.",
+          "url": "https://en.wikipedia.org/wiki/Ci_(poetry)",
           "accessedAt": "2026-12-15"
         }
       ]

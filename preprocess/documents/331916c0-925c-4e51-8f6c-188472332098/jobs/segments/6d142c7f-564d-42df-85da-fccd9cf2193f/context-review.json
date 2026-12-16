@@ -1,13 +1,13 @@
 {
   "segmentId": "6d142c7f-564d-42df-85da-fccd9cf2193f",
   "model": "editor",
-  "inputHash": "sha256:79ef6073ecff3e06dd0ead916665addd96bf9febf0645ab98ba5231d3861afaa",
+  "inputHash": "sha256:7ec48a17ae9d7eb61d3fb70da0f89fa7e4fb4c1f7a29328180a6540453525176",
   "attempts": 1,
   "status": "rejected",
   "findings": [
     {
-      "noteId": "41df4712-a25a-4601-8eff-28c1949d2ada",
-      "reason": "Most of the claims rest on one source that is not reliable: an unsigned 2011 commentary on 看中國 (secretchina.com, a Falun Gong-affiliated outlet), not scholarship or a reference work. That source alone supports these claims: the Jiajing edition lacks the lyric, Mao Lun and Mao Zonggang added it, it opens the 說秦漢 section, and Yang Shen's book is titled 歷代史略十段錦詞話. Its excerpt does say these things, but the source is too weak for them. The Wikipedia Yang Shen excerpt supports only the tune 臨江仙 and Yang Shen's authorship; it names neither 說秦漢 nor the book title (the book is also widely known as 廿一史彈詞). Two details appear in no source excerpt: the year 1522 for the Jiajing edition and the 'early-Qing' dating of the Mao edition. Fix: replace the 看中國 source with a reliable one, such as zh.wikipedia 臨江仙·滾滾長江東逝水 / 廿一史彈詞, a reference encyclopedia, or an academic or press source. Its quoted excerpt should cover the Jiajing-edition absence, the Mao addition, and the 說秦漢 origin. Otherwise, cut the claims down to what reliable sources support. The anchor on 滾滾, the stanza's first token, is fine, and the note does not conflict with the glosses."
+      "noteId": "263b8ef8-029c-4180-9683-70c52811d4b3",
+      "reason": "Both excerpts match their pages word for word, and the anchor and content are fine. But neither source is reliable support for the claims. The zh.wikipedia 廿一史彈詞 article has carried an {{unreferenced}} tag since 2015, and it is the only support for the section (第三章《說秦漢》) and for the claim that the Mao Lun and Mao Zonggang edition spread the lyric and caused it to be credited to Luo Guanzhong. In the en.wikipedia Yang Shen sentence, the 臨江仙 clause cites no reference; the sentence's <ref>s support the Diancang essay, and the only link on the poem goes to a personal site (vincentpoon.com). Replace them with a reliable source, such as the 楊慎 text of 歷代史略十段錦詞話/廿一史彈詞 (Wikisource or ctext) showing 說秦漢 opening with this 臨江仙, and a scholarly or edition note (for example, a published 三國演義 edition's annotation or a journal article) for the Mao-edition transmission and misattribution. Or cut the note back to only what a reliable source supports."
     }
   ]
 }
