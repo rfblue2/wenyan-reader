@@ -1,0 +1,1 @@
+{"segmentId":"c05bf1ab-5dd9-49ed-8574-44ebe3f3dd23","model":"claude-opus-5-5","inputHash":"sha256:940738de493bd2b4c975f47ee73675f3c19503f43b2db33a59a975f8b3df2096","attempts":1,"text":"詞曰：","tokens":[{"id":"592246f6-4489-4b67-983b-4eac40fd43e5","surface":"詞","start":0,"end":1},{"id":"9575d23c-0a6d-4348-9e61-0c9627c3e304","surface":"曰","start":1,"end":2}]}

@@ -1,0 +1,27 @@
+{
+  "segmentId": "6d142c7f-564d-42df-85da-fccd9cf2193f",
+  "model": "editor",
+  "inputHash": "sha256:e7732e4b8d1084306ae6e9e3cf97c9cfdac751cfbe8231629a408c889e0e9509",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "41df4712-a25a-4601-8eff-28c1949d2ada",
+      "anchorTokenIds": ["da58bd4d-ab46-4a5c-ae5e-fda311a0fdc4"],
+      "body": "This opening lyric, to the tune 臨江仙 (Immortal by the River), is not by the novel's attributed author Luo Guanzhong. It was written by the Ming scholar Yang Shen (楊慎, 1488–1559) as the opening lyric of the Qin–Han section (說秦漢) of his verse history 歷代史略十段錦詞話. The 1522 Jiajing edition of the novel has no such lyric; Mao Lun and Mao Zonggang added it as a prologue in their early-Qing revised edition, the version most readers know today.",
+      "sources": [
+        {
+          "label": "看中國：三國英雄如煙雲 成敗轉頭空",
+          "excerpt": "嘉靖本《三國誌通俗演義》卷一為《祭天地桃園結義》，開篇尚無這首引詞。……即為毛氏父子所增的「楔子」。……據查它的著作權應屬於明代大名鼎鼎的學者楊慎。……系書中第三段《說秦漢》的開場詞。",
+          "url": "https://www.secretchina.com/news/b5/2011/03/27/397310.html",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "Wikipedia: Yang Shen",
+          "excerpt": "Particularly well known are the Linjiangxian or The Immortals by the River (臨江仙) (later known as the introductory poem to the Romance of the Three Kingdoms and was employed as the lyrics of the opening theme of the namesake TV series).",
+          "url": "https://en.wikipedia.org/wiki/Yang_Shen",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

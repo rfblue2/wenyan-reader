@@ -1,0 +1,57 @@
+{
+  "segmentId": "a3f00ec3-5168-4d89-8910-18a274951e69",
+  "model": "editor",
+  "inputHash": "sha256:152e374e530a4531f9370ca030bc26755686facd05403eb74f2f960ab6527179",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0a1a4226-37a5-4a85-9709-27e270b4c52c",
+      "anchorTokenIds": [
+        "279ded8c-a9f7-49f1-bdc9-9318427a46cf",
+        "f0bebf9a-bffd-4be3-907f-3303a1abdd64"
+      ],
+      "body": "The Peach Garden oath of Liu Bei, Guan Yu and Zhang Fei is fiction, not history. Chen Shou's Records of the Three Kingdoms (三國志) never says they swore brotherhood. It only says that when Liu Bei gathered followers in his home district, Guan Yu and Zhang Fei protected him, and that he shared a bed with them and treated them like brothers. The sworn-brother story already appears in Yuan-dynasty drama and in the Yuan storyteller's text Records of the Three Kingdoms in Plain Language (三國志平話).",
+      "sources": [
+        {
+          "label": "三國志 卷36 關羽傳 (Wikisource)",
+          "excerpt": "先主於鄉里合徒眾，而羽與張飛為之禦侮。……先主與二人寢則同床，恩若兄弟。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "Oath of the Peach Garden (Wikipedia)",
+          "excerpt": "There is no mention of the three men becoming sworn brothers in Chen Shou's Records of the Three Kingdoms",
+          "url": "https://en.wikipedia.org/wiki/Oath_of_the_Peach_Garden",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "Oath of the Peach Garden (Wikipedia)",
+          "excerpt": "An opera titled Liu, Guan, Zhang's Oath of the Peach Garden and a novella titled Records of the Three Kingdoms in Plain Language, both written during the Yuan dynasty, provided different accounts of the three men becoming sworn brothers.",
+          "url": "https://en.wikipedia.org/wiki/Oath_of_the_Peach_Garden",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "7d31c874-7881-4359-a0ea-d8a9ad298444",
+      "anchorTokenIds": [
+        "984e1c6a-5305-4be6-a597-d5cff07ca663"
+      ],
+      "body": "The Yellow Turbans (黃巾) were the rebels in a large uprising against the Eastern Han that broke out in 184 CE, under Emperor Ling. Zhang Jue (張角) led it, and the rebels were named for the yellow headwear they wore.",
+      "sources": [
+        {
+          "label": "Yellow Turban Rebellion (Wikipedia)",
+          "excerpt": "broke out in 184 AD, during the reign of Emperor Ling. … The rebellion was led by Zhang Jue.",
+          "url": "https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "Yellow Turban Rebellion (Wikipedia)",
+          "excerpt": "The rebellion, which took its name from the colour of the rebels' headwear (巾 jīn, defined as more of a scarf than a turban)",
+          "url": "https://en.wikipedia.org/wiki/Yellow_Turban_Rebellion",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "segmentId": "c05bf1ab-5dd9-49ed-8574-44ebe3f3dd23",
+  "model": "editor",
+  "inputHash": "sha256:fb8ee158083e306ff6125bda7d61c87bb18b4a85eb054c24e21aecbf8aa1e113",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "dfba961a-2ecc-47f6-9e8e-3f943c9756a3",
+      "reason": "Anchor, usefulness, and content are fine. The claims (Yang Shen wrote the 臨江仙; it opens the 說秦漢 section of his 歷代史略十段錦詞話; the Jiajing edition has no opening lyric; the Mao edition moved it to the front) match mainstream scholarship, and the excerpt is quoted verbatim. But the only source is weak. It is an unsigned 2011 essay on secretchina.com (看中國), a partisan news outlet. It backs the Yang Shen attribution only with 據查 and cites no study or edition. Replace it with, or add, a reliable source: a scholarly article, an encyclopedia entry such as zh.wikipedia 臨江仙·滾滾長江東逝水 or 中國大百科, or a critical edition's front matter that states the attribution and the Jiajing/Mao edition facts."
+    }
+  ]
+}
