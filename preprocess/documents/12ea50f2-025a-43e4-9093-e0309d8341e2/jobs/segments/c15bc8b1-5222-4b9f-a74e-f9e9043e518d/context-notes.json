@@ -9,13 +9,19 @@
       "anchorTokenIds": [
         "d545186f-3625-4e8e-a40c-8353aaab0e1b"
       ],
-      "body": "Cao Cao (曹操) glosses 分 as the larger units (部曲) and 數 as the squads of ten and five (什伍). Zhang Yu (張預) illustrates with a ladder of units that doubles at each step, from the five-man 伍 and 列 up through 隊, 曲, 部 and 校 to the 軍, so that even a million men can be managed 'like a few'.",
+      "body": "Cao Cao (曹操) glosses 分 as the larger units (部曲) and 數 as the squads of ten and five (什伍). Zhang Yu (張預) illustrates with a ladder of units, each built from the one below: for example, two 列 make a 火, five 火 a 隊, and so on up through 官, 曲, 部, 校 and 禆 to the 軍. With each level commanding the next, even a million men can be managed 'like a few'.",
       "sources": [
         {
           "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
-          "excerpt": "曹操曰：部曲爲分什伍爲數。……雖治百萬之衆，如治寡也。",
+          "excerpt": "曹操曰：部曲爲分什伍爲數。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：統衆旣多，必先分偏禆之任，定行伍之數，使不相亂，然後可用。故治兵之法，一人曰獨，二人曰比，三人曰參，比參爲伍，五人爲列，二列爲火，五火爲隊，二隊爲官，二官爲曲，二曲爲部，二部爲校，二校爲禆，二禆爲軍，遞相統屬，各加訓練。雖治百萬之衆，如治寡也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         }
       ]
     },

@@ -9,13 +9,19 @@
       "anchorTokenIds": [
         "3bc40b8a-a6f5-4a3a-81d3-1028d95651fe"
       ],
-      "body": "奇正 is the key pair of this chapter, and commentators define it differently. Cao Cao (曹操) says the force that goes out first to engage is 正 and the one sent out later is 奇; Li Quan (李筌) says the force facing the enemy is 正 and the one striking from the flank is 奇. Zhang Yu (張預) notes these views treat the two as fixed, and prefers Tang Taizong's (唐太宗) view that each can turn into the other so the enemy cannot tell which is which.",
+      "body": "Commentators define 奇正 differently. Cao Cao (曹操) says the force that goes out first to engage is 正 and the one sent out later is 奇; Li Quan (李筌) says the force facing the enemy is 正 and the one going out from the flank is 奇. Zhang Yu (張預) cites definitions from the Weiliaozi (尉繚子), Cao Cao and Li Jing (李衞公) and objects that they treat the two as fixed. He finds Tang Taizong's (唐太宗) account the most thorough: each can be used as the other, so that the enemy cannot tell which is which.",
       "sources": [
         {
           "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
-          "excerpt": "曹操曰：先出合戰爲正，後出爲奇。○李筌曰：當敵爲正，傍出爲奇。……此皆以正爲正，以奇爲奇，曾不說相變循環之義，唯唐太宗曰：“以奇爲正，使敵視以爲正，則吾以奇擊之。以正爲奇，使敵視以爲奇，則吾以正擊之。”",
+          "excerpt": "曹操曰：先出合戰爲正，後出爲奇。○李筌曰：當敵爲正，傍出爲奇。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：三軍雖衆，使人人皆受敵而不敗者，在乎奇正也。奇正之說，諸家不同。《尉繚子》則曰：“正兵貴先，奇兵貴後。”曹公則曰：“先出合戰爲正，後出爲奇。”李衞公則曰：“兵以前向爲正，後却爲奇。”此皆以正爲正，以奇爲奇，曾不說相變循環之義，唯唐太宗曰：“以奇爲正，使敵視以爲正，則吾以奇擊之。以正爲奇，使敵視以爲奇，則吾以正擊之。”混爲一法，使敵莫測，玆最詳矣。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         }
       ]
     },

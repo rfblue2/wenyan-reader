@@ -12,25 +12,31 @@
         "24940f57-2c10-4b82-924a-ad3611b04870",
         "71f09729-2d00-4cf0-968b-a40e3510d7ce"
       ],
-      "body": "Wang Xi spells out what makes a place 'undefended' (虛) and what makes a defense solid (實). Zhang Yu ties the pair to the image in the Dispositions chapter (形篇): attack 'from above the nine heavens' and defend 'below the nine earths'.",
+      "body": "Wang Xi (王晳) spells out what makes a place 'undefended' (虛) and what makes a defense solid (實). Zhang Yu (張預) explains the pair with an image: the skilled attacker moves 'above the nine heavens', so the enemy cannot prepare, and the skilled defender hides 'below the nine earths', so the enemy cannot fathom him.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
           "excerpt": "王晳曰︰攻其虛也，謂將不能、兵不精、壘不堅、備不嚴、救不及、食不足、心不一爾。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
           "excerpt": "王晳曰︰守以實也。謂將能、兵精、壘堅、備嚴、救及、食足、心一爾。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
           "excerpt": "張預曰︰善攻者，動於九天之上，使敵人莫之能備",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰善守者，藏於九地之下，使敵人莫之能測；莫之能測，則吾之所守者，乃敵之所不攻也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

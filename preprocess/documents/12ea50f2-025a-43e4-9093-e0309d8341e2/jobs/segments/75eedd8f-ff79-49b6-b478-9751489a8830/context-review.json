@@ -1,15 +1,10 @@
 {
   "segmentId": "75eedd8f-ff79-49b6-b478-9751489a8830",
   "model": "editor",
-  "inputHash": "sha256:b4f0bec8d4f333232f996055b4231a8005d91f2182e38c3e31eba441c1949fb3",
+  "inputHash": "sha256:c029f4f457680c1808b3254a78e0b37b3632f13a3c4dd714d12d1744b75bfaaa",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "9dd0bef2-4c6d-44b1-a55a-49975483c984",
-      "reason": "Jia Lin's gloss of 數 as \"calculating numbers\" (賈林曰︰算數也) has no cited excerpt. The sources cover only his 度, 量 and 稱."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "351549e6-a19f-450d-a9fd-b4a5ebf1abc1",
@@ -21,7 +16,7 @@
     },
     {
       "noteId": "9dd0bef2-4c6d-44b1-a55a-49975483c984",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1,
@@ -29,7 +24,8 @@
         3,
         4,
         5,
-        6
+        6,
+        7
       ]
     }
   ]

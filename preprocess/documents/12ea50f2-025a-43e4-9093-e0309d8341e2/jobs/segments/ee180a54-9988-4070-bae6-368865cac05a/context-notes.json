@@ -35,21 +35,6 @@
           "accessedAt": "2026-12-13"
         }
       ]
-    },
-    {
-      "id": "8c704c5f-6a51-4adb-a583-db3fc0c2087c",
-      "anchorTokenIds": [
-        "d6051eed-e31d-4b79-bcac-d3f49e6363bc"
-      ],
-      "body": "The *Sunzi jizhu* text reads 勝者之戰，民也 here, with an extra 民也 'it is the people' after 戰, a wording this edition does not have.",
-      "sources": [
-        {
-          "label": "孫子集註, 卷之四 形篇 (Wikisource)",
-          "excerpt": "勝者之戰，民也。若決積水於千仞之谿者，形也。",
-          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-13"
-        }
-      ]
     }
   ]
 }
