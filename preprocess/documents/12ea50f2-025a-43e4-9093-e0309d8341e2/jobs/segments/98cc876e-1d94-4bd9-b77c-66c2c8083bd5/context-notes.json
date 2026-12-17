@@ -1,0 +1,24 @@
+{
+  "segmentId": "98cc876e-1d94-4bd9-b77c-66c2c8083bd5",
+  "model": "editor",
+  "inputHash": "sha256:667d05f7b4975f50708b0c377f39753e8f2e082cb8a8775e35394e0be9cc5544",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "911fdf9f-6d18-4d55-8c60-18132defc241",
+      "anchorTokenIds": [
+        "51e52415-023e-4270-8551-662da8de8beb",
+        "e058b287-a41f-4795-aefe-ef8a7d2dcf6a"
+      ],
+      "body": "This repeats the advice given for flat land, to keep high ground on the right and behind. Du Mu (杜牧) cites a saying attributed to Taigong (太公): an army keeps rivers and marshes on its left and hills on its right. Li Quan (李筌) explains that people find the right side handier, so they keep the high ground there.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "李筌曰：夫人利用皆便於右，是以背之。……杜牧曰：太公曰：“軍必左川澤而右丘陵。”",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

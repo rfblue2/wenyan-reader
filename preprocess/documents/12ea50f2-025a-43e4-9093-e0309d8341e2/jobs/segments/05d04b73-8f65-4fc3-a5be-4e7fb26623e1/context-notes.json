@@ -1,0 +1,110 @@
+{
+  "segmentId": "05d04b73-8f65-4fc3-a5be-4e7fb26623e1",
+  "model": "editor",
+  "inputHash": "sha256:68012b5d86c50298545e7d5d6b5bd52aa80aa79ad4b4f42b0699386a8d4a69dd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "37798d83-80ed-4098-8a44-d82b246423f0",
+      "anchorTokenIds": [
+        "8b65eba1-8072-4fa2-be71-968eb241bdae",
+        "779524e7-f570-4c52-b8da-d681c6b1f009"
+      ],
+      "body": "Cao Cao (曹操) says the ten-to-one rule assumes the two generals are equal in wisdom and courage and the troops equally well armed. He notes that he himself besieged Lü Bu (呂布) at Xiapi with only double the force. Du Mu (杜牧) objects that Lü Bu fell because his own side turned on him, not because of Cao Cao's numbers, so the case is no model.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：以十敵一則圍之，是將智勇等而兵利鈍均也；若主弱客強，不用十也。操所以倍兵圍下邳生擒呂布也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "呂布敗，是上下相疑，侯成執陳宮委布降，所以能擒，非曹公兵力而能取之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e67c5607-1e8d-4a74-b2a4-6f79c6cda9ee",
+      "anchorTokenIds": [
+        "68d35ca7-6c77-4da3-930a-655ac4eb1c68",
+        "42130b67-ecda-45c9-b832-f847f25b00a2",
+        "96b5be51-5c3c-4d02-87be-c502cd6746d1"
+      ],
+      "body": "Cao Cao reads these ratios in terms of 正 'regular' and 奇 'surprise' forces: with five to one, three parts attack directly and two by surprise; with two to one, one part each. Du Mu rejects this for 倍則分之, arguing that every formation has regular and surprise elements regardless of numbers, and that 分 means drawing off part of the enemy's force.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：以五敵一，則三術爲正，二術爲奇。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：以二敵一，則一術爲正，一術爲奇。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：此言非也。此言以二敵一，則當取己之一，或趣敵之要害，或攻敵之必救，使敵一分之中，復須分減相救，因以一分而擊之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "0b69d30f-791f-4d31-9fe3-c93a829d6e58",
+      "anchorTokenIds": [
+        "45df975a-9a90-4ff6-aa3a-5806a5aa831c"
+      ],
+      "body": "Commentators split on 逃. Mei Yaochen (梅堯臣) and Zhang Yu (張預) take it as withdrawing to avoid battle. Jia Lin (賈林), Du You (杜佑), Wang Xi (王晳) and He Shi (何氏) take it as hiding one's forces and holding firm; Wang Xi glosses 逃 as 伏 'lie hidden'. Cao Cao (曹操) reads it as staying behind high walls and refusing battle.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：彼衆我寡，去而勿戰。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：彼衆我寡，宜逃去之，勿與戰",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "賈林曰：彼衆我寡，逃匿兵形，不令敵知",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "則當自逃，守匿其形。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "王晳曰：逃，伏也，謂能倚固逃伏以自守也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "何氏曰：兵少固壁，觀變潛形，見可則進。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：高壁堅壘，勿與戰也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

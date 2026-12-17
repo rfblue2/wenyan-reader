@@ -1,0 +1,39 @@
+{
+  "segmentId": "ace02d66-b3aa-4bf1-9c13-e80002311b69",
+  "model": "editor",
+  "inputHash": "sha256:272afac82fc8192fc0da6f6eea183a23507d408c33373b5feea7c5bf24badbcd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f7c59a5b-4bdf-4dba-9636-584773b9726d",
+      "anchorTokenIds": [
+        "39d32d58-7130-4ad9-ace6-514c54580dbd",
+        "bd50e417-8054-4910-922c-13f36f19c17a",
+        "39bdffc9-4e39-4acd-a280-2fb6c279dd17",
+        "a6098bd5-7365-4da5-ac74-6a880115b480",
+        "25d7d3b6-9370-4da3-81ec-419e1e8aeef7",
+        "f7d0e1ee-68d0-480a-b6d6-0a91c0f50d7e",
+        "8dc1081b-6caf-456f-b141-ad88bd721a35",
+        "c5210174-42c1-48a2-86de-54d497c5c689",
+        "067285a3-6a3f-4d42-847f-c07a517ccf53",
+        "9a6fac59-d2dd-4acc-a99e-014a6fe3b217",
+        "5bbb07f0-4907-4b02-8ed2-33305b519c15"
+      ],
+      "body": "Zhang Yu gives historical examples. Jian Shu predicted that Jin would ambush the Qin army at Xiao (knowing the place); Chen Tang judged that the siege by the Wusun would lift within five days (knowing the day); and Sun Bin calculated that Pang Juan would reach Maling at dusk and ambushed him there.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰凡舉兵伐敵，所戰之地，必先知之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "若蹇叔知晉人禦師必於崤，是知戰地也；陳湯料烏孫圍兵五日必解，是知戰日也。又若孫臏要龐涓於馬陵，度日暮必至是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "segmentId": "d467f8fe-5f72-4097-82d6-848a243b2dbe",
+  "model": "editor",
+  "inputHash": "sha256:c155db0d2e7aedca825776e4544d6c1b6e8c62c918bd9a6f8931b7c3747488b5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ecca54f7-49c2-489d-b600-36430b229367",
+      "anchorTokenIds": [
+        "beda6750-6be4-4dd5-83f7-2f8adc6881f0",
+        "6b01695e-87bf-408f-b06b-35f213b07926",
+        "2f11df0c-e129-4100-bb53-97801aed7e6b",
+        "1ba4b519-8f75-49eb-9805-012d76b02dc9",
+        "c7d1424a-86f0-4db7-bfd5-ee73edbebb4d",
+        "deac3774-a066-4ba5-9a49-f59a71d5ff57",
+        "8350f316-8674-455d-9733-83e83c5be6d8"
+      ],
+      "body": "Commentators read the two halves as the two sides of the previous lines. Because victory depends on your own preparedness, you can foresee it. You cannot manufacture it, because it also depends on the enemy leaving an opening.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "何氏曰︰可知之勝在我，我有備也；不可爲之勝在敵，敵無形也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "張預曰︰己有備，則勝可知；敵有備，則不可爲。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "segmentId": "3f5ab533-e6f2-41e8-894b-ad136fc54657",
+  "model": "editor",
+  "inputHash": "sha256:f203cbc31bae8fb31c759976f693655be666a586cf4c6fe68eed46be91a5c5bb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1228ec4c-1001-4799-a50e-4d6afc3ee008",
+      "anchorTokenIds": [
+        "de5c94ab-7f22-4c17-af57-27709aba4c1a",
+        "c7ae5161-fc86-4e0b-aa9e-66ad01d87012"
+      ],
+      "body": "Du Mu quotes the Guanzi on the cost of hauling grain: at 300 li the state loses a year's reserves, at 500 li the people go hungry. Moving grain takes farmers and oxen away from the fields, so the common people are bound to grow poor.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：《管子》曰：「粟行三百里，則國無一年之積；粟行四百里，則國無二年之積；粟行五百里，則衆有飢色。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6d24f93c-865a-43d6-87ea-b45e0ca92baf",
+      "anchorTokenIds": [
+        "77ae8f96-d552-4139-9cbc-c6b957c5a495"
+      ],
+      "body": "丘 was a unit of land in the well-field reckoning: sixteen 'wells' (井), with four 丘 making a 甸. Zhang Yu also notes a reading that links 丘役 to Duke Cheng of Lu's 'qiu armour' levy (590 BCE, recorded in the Chunqiu), when each 丘 was made to pay what a 甸 normally owed, breaking the usual quotas.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "或曰：丘役，謂如魯成公作丘甲也。國用急迫，乃使丘出甸賦，違常制也。丘，十六井；甸，六十四井。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "segmentId": "8638a14c-1d45-4e68-8d9a-11a57eb910a7",
+  "model": "editor",
+  "inputHash": "sha256:cec3efb79040786ad708d9647de9ec7d6b8132a3b6b2b2166c08bc917a072f59",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "aac24402-ed33-414d-80d5-24fa5d1f0e02",
+      "anchorTokenIds": [
+        "0da18070-ca8a-4501-b052-651ea4fde2dc",
+        "5eac59bd-1739-401a-a672-d9894d5afe04"
+      ],
+      "body": "Cao Cao takes 九地 as natural defenses such as mountains, rivers, and hills, and 九天 as changes in weather and season. Li Quan quotes a divination text, the Tianyi dunjia jing (天一遁甲經), which treats 九天 and 九地 as positions in a divination scheme, and says Cao Cao misunderstood this.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰因山川、丘陵之固者，藏於九地之下；因天時之變者，動於九天之上。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "李筌曰︰《天一遁甲經》云︰「九天之上可以陳兵，九地之下可以伏藏。」常以直符加時干，後一所臨宮爲九天，後二所臨宮爲九地。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "故魏武不明二遁，以九地爲山川，九天爲天時也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "276938be-b8f2-4630-91ce-849cd2ce823c",
+      "anchorTokenIds": [
+        "0da18070-ca8a-4501-b052-651ea4fde2dc",
+        "5eac59bd-1739-401a-a672-d9894d5afe04"
+      ],
+      "body": "Other commentators take 九 as the highest number, used for extremes. Du Mu and Wang Xi say so directly. Mei Yaochen (梅堯臣) explains 九地 as too deep to know and 九天 as too high to gauge: defense is kept secret, and attack is swift.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "九者，高深，數之極。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "九者，極言之耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "九地，言深不可知；九天，言高不可測。蓋守備密，而攻取迅也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "3f6ecb71-3558-465b-8062-91f27990c3a3",
+      "anchorTokenIds": [
+        "05b29f1f-5859-4197-840b-365b3371c956",
+        "8cc8255d-a2b6-41c6-bada-8a216b97361e",
+        "3ee3c523-b841-481e-8394-104ec5f1fb80",
+        "573157c3-2028-4d1e-8506-6764854e5f9c"
+      ],
+      "body": "He shi tells of the Later Han general Huangfu Song (皇甫嵩) when the rebel Wang Guo (王國) besieged Chencang (陳倉). Dong Zhuo (董卓) urged a quick relief, but Huangfu Song quoted this chapter, judged the city's defense firm, and refused. After more than eighty days the city still had not fallen, and the exhausted rebels withdrew. Zhang Yu glosses the line itself: firm defense is 'preserving oneself', and taking by attack is 'complete victory'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "後漢，涼州賊王國圍陳倉，左將軍皇甫嵩督前軍董卓救之。卓欲速進赴陳倉，嵩不聽。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "嵩曰︰「不然。百戰百勝，不如不戰而屈人之兵。是以先爲不可勝，以待敵之可勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "今陳倉雖小，城守固備，非九地之陷也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "王國圍陳倉，自冬迄春，八十餘日，城堅守固，竟不能拔。賊衆疲弊，果自解去。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "張預曰︰藏於九地之下，喻幽而不可知也；動於九天之上，喻來而不可備也。《尉繚子》曰「若祕於地，若邃於天」是也。守則固，是自保也；攻則取，是全勝也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

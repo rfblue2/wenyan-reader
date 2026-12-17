@@ -1,0 +1,76 @@
+{
+  "segmentId": "58c5558b-d04e-4dec-b857-5059410b6c7a",
+  "model": "editor",
+  "inputHash": "sha256:6847c8f4056b857bcb9f15351a6e03058684a138bc9c16439a2094122e644418",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ebaefd41-dc02-4b70-a917-7b553f4739b2",
+      "anchorTokenIds": [
+        "7330b6fe-2b5c-437a-905f-961ffd88e618"
+      ],
+      "body": "Cao Cao (曹操) says open, level ground favours chariots and cavalry. Zhang Yu (張預) adds that the camp should avoid pits and hollows so horses can charge freely.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰車騎之利也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "必擇其坦易無坎陷之處以居軍，所以利於馳突也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "4ec513d2-7402-445a-bbee-ddba60a5bcb1",
+      "anchorTokenIds": [
+        "57b27288-20f2-4218-abf1-a52095bd8a5c",
+        "dfe79add-6215-404b-9373-5faa23f97d42",
+        "546bd218-83c2-44dc-b31a-8be527a1c2b2"
+      ],
+      "body": "Li Quan (李筌) explains the right side: people handle weapons with the right hand, so high ground is kept there. Du Mu (杜牧) cites the military text attributed to Taigong: an army keeps rivers and marshes on its left and hills on its right.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "夫人利用，皆便於右，是以背之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "太公曰︰「軍必左川澤而右丘陵。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "0c0b81fd-700e-40e5-bb2a-aa5fb47377e9",
+      "anchorTokenIds": [
+        "b79701ef-dd3a-4e2b-945c-d6fa8235dcae",
+        "5a895ee6-cbbf-40c6-a059-e3f45710e581",
+        "e93a134f-5823-43b1-9a0a-daccea94929c",
+        "114f1cf2-3ac0-49d3-9124-428f51408d11"
+      ],
+      "body": "Du Mu (杜牧) reads 死 as low ground and 生 as high ground: the low cannot hold off the high. Wang Xi (王晳) finds the phrase odd, since an army should face the sun and has a hill behind it, and suspects the text should read 前生後死.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "死者，下也；生者，高也。下不可以禦高",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "王晳曰︰凡兵皆宜向陽。旣後背山，卽前生後死，疑文誤也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

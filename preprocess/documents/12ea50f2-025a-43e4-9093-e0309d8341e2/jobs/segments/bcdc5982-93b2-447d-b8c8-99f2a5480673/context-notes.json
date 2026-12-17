@@ -1,0 +1,60 @@
+{
+  "segmentId": "bcdc5982-93b2-447d-b8c8-99f2a5480673",
+  "model": "editor",
+  "inputHash": "sha256:8d609a5d86da2861caadefc52b03a49e481f4bdd3a32a84b63e45cd984147d5a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d2c7c49d-a598-4e0b-b383-2967deb2f6e6",
+      "anchorTokenIds": [
+        "0af27ba4-efaf-4c30-bc00-994e4cfd7e7b",
+        "9063070a-5283-46f3-a815-122fe66e734d",
+        "377eaf26-8515-4ecd-87de-1f79c306ff32",
+        "31c96390-5a51-4eaf-a83d-255c64dca2e9"
+      ],
+      "body": "Du Mu explains that victory won before anything has taken shape goes unnoticed, so there is no name for wisdom. Because the enemy state submits without a blade being bloodied, there is no merit for courage. He shi names Zhang Liang (張良, 子房) of Han and Pei Du (裴度) of Tang as examples. Zhang Yu notes that Zhang Liang, the Marquis of Liu (留侯), never had merit in battle.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "勝於未萌，天下不知，故無智名；曾不血刃，敵國已服，故無勇功也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "漢之子房、唐之裴度能之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "若留侯未嘗有戰鬬功是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "03a1caf0-f862-40b4-978d-828d8e6b8a70",
+      "anchorTokenIds": [
+        "f229f0ec-8710-4ca9-82fb-1deeb6f64f13",
+        "fe983ed5-9830-4a86-91d6-5618da96c4fe"
+      ],
+      "body": "Li Quan reads 忒 as 貳 'doubt, wavering': winning every battle, what doubt could there be? Zhang Yu reads it as 'error, deviation': winning a hundred battles out of a hundred without a single slip.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "百戰百勝，有何疑貳也？此筌以「忒」字爲「貳」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "則百戰百勝，而無一差忒矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

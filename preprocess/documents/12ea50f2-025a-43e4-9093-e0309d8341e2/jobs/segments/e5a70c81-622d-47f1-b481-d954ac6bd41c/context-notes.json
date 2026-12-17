@@ -1,0 +1,31 @@
+{
+  "segmentId": "e5a70c81-622d-47f1-b481-d954ac6bd41c",
+  "model": "editor",
+  "inputHash": "sha256:7b512c984da34d68a562cfd9be0ae1630ebd21a843e5b2e1593b9051045cda2b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ada4225f-d577-4945-bbcb-73ef16dab533",
+      "anchorTokenIds": [
+        "88f144c1-3e8b-4cc7-a1da-f587f3274145",
+        "e0eb12c9-8ec1-470a-ad45-b488eabb25fb",
+        "cbcc06e5-a7e6-4322-a14b-daaeb0a1fad6"
+      ],
+      "body": "Zhang Yu glosses this as 'in an advantageous position, think of harm; in a harmful position, think of advantage'. His example of the first is from the Zuo zhuan: when the army of Zheng defeated Cai, everyone in Zheng rejoiced except the statesman Zichan, who feared that a small state with military success but no civil virtue was courting disaster. Chu did later attack Zheng.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "智者慮事，雖處利地，必思所以害；雖處害地，必思所以利。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "鄭師克蔡，國人皆喜，惟子産懼，曰︰「小國無文德而有武功，禍莫大焉。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

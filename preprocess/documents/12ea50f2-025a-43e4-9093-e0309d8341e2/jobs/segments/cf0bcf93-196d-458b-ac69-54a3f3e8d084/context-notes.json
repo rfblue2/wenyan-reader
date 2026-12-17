@@ -1,0 +1,44 @@
+{
+  "segmentId": "cf0bcf93-196d-458b-ac69-54a3f3e8d084",
+  "model": "editor",
+  "inputHash": "sha256:c218caf56cfdd5b92d7e8bd1a23785dd221dea3aa37ee491afa128d5d5979a7c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2109efff-24f2-4a84-ab90-09ccf08ae5e3",
+      "anchorTokenIds": [
+        "db66fed3-332e-4d72-9e60-ef3a9dfe2bc1",
+        "4bbd69b2-a028-40ed-aca0-df670b501330",
+        "b9605268-f0f5-4e47-8d28-b7d523044e2e",
+        "be0e2d76-b1be-4f98-9949-45710d0afabe"
+      ],
+      "body": "Du Mu illustrates 後人發，先人至 with Zhao She (趙奢) relieving Yuyu (閼與) from Qin: he halted thirty li from Handan, kept strengthening his camp for twenty-eight days, and fed and released a Qin spy so Qin thought he would not advance; then he rolled up armor and marched, arriving in two days and a night, and won by seizing the northern hill first.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "趙王令趙奢往救之，去邯鄲三十里而令軍中曰",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "堅壁留二十八日不行，復益增壘，秦間來，奢善食而遣之。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "奢旣遣秦間，乃卷甲而趨，二日一夜至，令善射者去閼與五十里而軍。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "奢使萬人據之，秦人來爭不得，奢因縱擊，大破之，閼與遂得解。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

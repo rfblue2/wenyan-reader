@@ -1,0 +1,24 @@
+{
+  "segmentId": "9374457c-e88f-4925-9f0a-8f47586469e5",
+  "model": "editor",
+  "inputHash": "sha256:e370990a26b555080d15da24c8aa5b69ed3e98f164c1b5e2cd9871cdf47b1ea4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9a82747e-5006-4f9f-a853-648b93fb293a",
+      "anchorTokenIds": [
+        "185c8ea7-ffb3-4852-8b4e-ef5a6cb44035",
+        "27084a94-8940-495b-bcf8-700cce4d0125"
+      ],
+      "body": "Wang Xi (王晳) distinguishes constant principle from constant form: an army always strikes emptiness, but has no fixed posture because it responds to the enemy; water always flows downward, but has no fixed shape because the ground shapes it.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "王晳曰：兵有常理而無常勢，水有常性而無常形。兵有常理者，擊虚是也。無常勢者，因敵以應之也。水有常性者，就下是也。無常形者，因地以制之也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

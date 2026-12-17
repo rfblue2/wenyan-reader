@@ -1,0 +1,81 @@
+{
+  "segmentId": "78a3d4cf-d613-4654-809c-3fb835a91967",
+  "model": "editor",
+  "inputHash": "sha256:8802421de05749f815b98a072bd3be8fb31418b58bda57e56af5dd4d57906267",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5330a6a9-0b99-422e-baf8-54d2e14e2b17",
+      "anchorTokenIds": [
+        "9b68a274-6886-42d5-bc15-2a9acf78bbe7",
+        "26dc631c-c0c9-46b9-859b-441bf1abd62b"
+      ],
+      "body": "Cao Cao (曹操) glosses 櫓 as a large shield. Mei Yaochen (梅堯臣) rejects that reading and tentatively suggests 櫓 is a hide-covered shelter on the siege cart that protects against arrows and stones. Du Mu (杜牧) describes 轒轀 as a four-wheeled cart built of large timbers and covered with raw oxhide, with room for ten men beneath, who moved earth to fill the moat; timbers and stones could not harm it.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：修，治也。櫓，大楯也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "謂櫓爲大循，非也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "櫓是轒牀上革屋，以蔽矢石者歟？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "轒轀，四輪車，排大木爲之，上蒙以生牛皮，下可容十人，往來運土填塹，木石所不能傷，今俗所謂木驢是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "a7ce739e-bd62-417f-8f0d-81b2708cccff",
+      "anchorTokenIds": [
+        "494a87cb-f085-4e9d-8e13-a3b44b4cd31f"
+      ],
+      "body": "距闉 is an earthen ramp heaped up against the city wall so attackers can reach its top.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "距闉者，踴土積高而前，以附其城也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2ffb9375-c064-419f-9146-9f880c28597d",
+      "anchorTokenIds": [
+        "2ebcdcf7-3a20-465f-aafd-0b9f73ecdd38",
+        "bb0881d8-5181-405d-8c00-981878239e35",
+        "7e4d0b55-0f44-4c02-95a7-a2301fce8ad1",
+        "46368ad4-94da-46c0-b7cf-d1f6fab5b6ea"
+      ],
+      "body": "Three months is one season: Du Mu (杜牧) takes it to mean the engines and the ramp each need a full season to be built properly. Zhang Yu (張預) reads it as roughly a season's work, and records a view that Sunzi named the figure only as a caution against a general who angrily rushes the attack, not as an exact schedule.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "三月者，一時也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "三月者，約經時成也。或曰：孫子戒心忿而亟攻之，故權言以三月成器械，三月起距堙，其實不必三月也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

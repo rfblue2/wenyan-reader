@@ -1,0 +1,35 @@
+{
+  "segmentId": "14a99bc2-13e5-4fc7-afa5-157414ce21cd",
+  "model": "editor",
+  "inputHash": "sha256:8eb2e314683ad17ae6ecff72f20dee534486a31474d5c2815d53b146985d235a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4f4dfd53-18eb-4e5d-9576-56e1c7bc2acd",
+      "anchorTokenIds": [
+        "dba95cf6-3c52-414e-8d91-c9db9b5d3da5"
+      ],
+      "body": "Sunzi does not say what the 'five advantages' are, and the commentators differ. Cao Cao says they are the last five items of the nine variations; Zhang Yu takes them to be the five lines from 'some roads are not to be followed' to 'some orders of the ruler are not to be accepted'. Jia Lin instead reads them as five tempting gains: taking the short road, attacking an isolated army, attacking an endangered city, seizing land that can be taken, and accepting orders when the army can be used. A general who knows these gains but not when to refuse them cannot get full use of his men.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "謂下五事也。○「九變」一云「五變」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "自「塗有所不由」至此，爲五利。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "貪五利者︰途近則由，軍勢孤則擊，城勢危則攻，地可取則爭，軍可用則受命。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

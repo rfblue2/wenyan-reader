@@ -1,0 +1,51 @@
+{
+  "segmentId": "d766edd3-e042-4b28-83e5-d373a9aa11b5",
+  "model": "editor",
+  "inputHash": "sha256:403ff6006afd203225d9ecc45c470203002680bd5dd6497433e164f9a0d5b896",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f87b14f4-8c67-4716-8825-d4324955d25a",
+      "anchorTokenIds": [
+        "e776345a-b755-484c-9356-226941e02786",
+        "e81b3dd4-16a8-4733-b99e-e46bbed09d09",
+        "47b9a16a-d0d9-4bcc-a459-5d307042feeb",
+        "250c3521-09d6-4b17-894d-ddd63cc28a8e",
+        "8b5b73ac-19c9-4f54-abd2-aab9cd240f75",
+        "8b87da86-1df8-477e-b97f-2fea916490d3",
+        "4f337d54-9f72-4fe8-a246-feb97e084ed9",
+        "73e3febe-eb0d-464b-b779-45903533fff1",
+        "75c4c56c-ac0e-434e-8f3b-a0862790414d",
+        "ff6787f9-b999-4961-a503-5547ea8a9427",
+        "56d41775-549e-467a-a681-e38c2c9edfdf"
+      ],
+      "body": "Zhang Yu ties the chapter's opening to the end of the previous chapter. Making yourself unbeatable is what Sunzi meant by 'knowing yourself', and waiting for the enemy to become beatable is 'knowing the enemy'.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "先爲不可勝，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "張預曰︰所謂「知己」者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "以待敵之可勝，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "張預曰︰所謂「知彼」者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

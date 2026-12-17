@@ -1,0 +1,29 @@
+{
+  "segmentId": "569a22e0-e922-49cf-b07f-b3b7742d9f0f",
+  "model": "editor",
+  "inputHash": "sha256:60d9a928aef5b5a3c7cf82a1109588c3c79d0381562073a94c67b5afd8885fe6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b92468a3-d58a-4e2f-8e24-89c185574615",
+      "anchorTokenIds": [
+        "827f618c-410d-47a7-9cb3-03e5d89f9b4c"
+      ],
+      "body": "Jia Lin (賈林) draws the practical conclusion: a man with any of these five traits should not be made commander-in-chief. Zhang Yu (張預) ties the warning back to the chapter's theme of 九變 'variations': a general must know how to adapt and not hold to one way.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "賈林曰︰此五種之人，不可任爲大將，用兵必敗也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "張預曰︰言須識權變，不可執一道也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "afa1f034-f215-4c6b-be14-796791371734",
+  "model": "editor",
+  "inputHash": "sha256:b5770b22ec874784695d1597420ed97dce6e11cd81f810f85f63d18172b5f69f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5bed6a6f-5f75-48c8-accc-043650361584",
+      "anchorTokenIds": [
+        "65b01a76-b42e-4cfc-bf6f-6395293ed77b"
+      ],
+      "body": "The received text, as in the *Shiyijia zhu Sunzi* (十一家注孫子), reads 修 here, not 惰: 'win battles and take [cities] but fail to 修 (consolidate, reward) the achievement'. Du Mu (杜牧) glosses 修 as 舉 'raise up', meaning to single out the meritorious and reward them; if this is not done, the troops will not obey orders.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "夫戰勝攻取，而不修其功者凶，命曰「費留」。……杜牧曰︰修者，舉也。夫戰勝攻取，若不藉有功，舉而賞之，則三軍之士必不用命也",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "dc08ec1c-f0d8-422a-a28f-20d4bab56d9f",
+      "anchorTokenIds": [
+        "d2e292f2-2489-4daa-b62f-a8da83222b70"
+      ],
+      "body": "費留 is read in several ways. Cao Cao (曹操) compares it to water that flows away and does not return, and cites another view that it means rewards not given on time. Jia Lin (賈林) takes it as 'begrudging expense'. Zhang Yu (張預) reads it as resources exhausted and the army worn out without being able to return home.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "曹操曰︰若水之留，不復還也。或曰︰賞不以時，但費留也，賞善不踰日也。……賈林曰︰費留，惜費也。……財竭師老而不得歸，費留之謂也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

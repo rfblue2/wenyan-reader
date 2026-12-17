@@ -1,0 +1,39 @@
+{
+  "segmentId": "02227f2f-0955-4bc1-8dc9-cc58ed8d42e8",
+  "model": "editor",
+  "inputHash": "sha256:38f8210d945bd7f66c439d1220f23f310bb28e4d11a97c7a495047994375fe30",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "165b35b0-18e6-4be4-b69e-b9ecdbff01ed",
+      "anchorTokenIds": [
+        "45ed95c1-ac1e-409c-8623-a6ffe7ec0741"
+      ],
+      "body": "The *Shiyi jia zhu* text reads 火鼓 'fires and drums' for night fighting, where this text has 金鼓; Li Quan (李筌) explains fires and drums as what is seen and heard at night.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "故夜戰多火鼓，晝戰多旌旗，所以變人之耳目也。……李筌曰︰火鼓，夜之所視聽；旌旗，晝之所指揮。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c2ded0b3-7e4f-4db1-a8c3-c3cbc7224129",
+      "anchorTokenIds": [
+        "1d9eebfc-e4e8-43e2-b938-259b89f218c2",
+        "cd0e679a-a595-4b5e-95e5-fd881776cfd8"
+      ],
+      "body": "Commentators differ on whose ears and eyes are meant. Du Mu (杜牧) takes them as one's own soldiers, who follow the signals; Mei Yaochen (梅堯臣) and Zhang Yu (張預) take them as the enemy's, confused by the many fires and flags.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰︰令軍士耳目，皆隨旌旗火鼓而變也。……梅堯臣曰︰多者，欲以變惑敵人耳目。……張預曰︰凡與敵戰，夜則火鼓不息，晝則旌旗相續，所以變亂敵人之耳目，使不知其所以備我之計。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

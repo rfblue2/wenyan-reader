@@ -1,0 +1,46 @@
+{
+  "segmentId": "450f72f1-e111-4bb1-b6b2-4a958de0e5c9",
+  "model": "editor",
+  "inputHash": "sha256:36a51b924bb4ca757eae630fd9dee41697fff303a9a173b4310d1303062c3d1a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e3159b3b-d774-438d-ad3d-64eee5d2d606",
+      "anchorTokenIds": [
+        "6318bfbf-0179-48a5-97bd-4a8c6a0c3096"
+      ],
+      "body": "Zhang Yu explains 秋毫 as a hare's fur, which grows fine and stiff in autumn: something extremely light. He says the three images stand for ordinary people seeing a victory that anyone could see.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "秋毫，謂兔毛至秋而勁細，言至輕也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "引此以喻衆人之見勝也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "477c73dd-25bc-47ce-ba36-cb48f224dfe1",
+      "anchorTokenIds": [
+        "150f7e7c-eae4-45ad-ad58-b04b5bd38339",
+        "e15b114e-1dde-4568-92b5-04ec7ef4e6d3",
+        "eb816778-9e7b-4789-afa0-4303105593b6"
+      ],
+      "body": "He shi names the figures who set the real standard for each faculty. Wu Huo (烏獲) showed strength by lifting a cauldron of a thousand jun. Li Zhu (離朱) showed sharp sight by seeing a mustard seed at a hundred paces. Shi Kuang (師曠) showed keen hearing by hearing mosquitoes and ants move. Seeing a battle formation once it has already formed is something anyone can do.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "昔烏獲舉千鈞之鼎爲力，離朱百步覩繊芥之物爲明，師曠聽蚊行螘步爲聰也。兵之成形而見之，誰不能也？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

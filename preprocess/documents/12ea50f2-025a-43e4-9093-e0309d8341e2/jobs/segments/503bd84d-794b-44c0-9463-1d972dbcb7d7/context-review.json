@@ -1,0 +1,32 @@
+{
+  "segmentId": "503bd84d-794b-44c0-9463-1d972dbcb7d7",
+  "model": "editor",
+  "inputHash": "sha256:df90cc64d62b8e6f55153de933787e3155b0a031f35a07bcada225fdd8b151d4",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "81c3d2e9-1f39-4997-9020-9f73042dff69",
+      "reason": "\"a ruler giving orders from far away cannot react to battlefield conditions\" is not supported by the cited excerpts (it is Wang Xi's 安可遙制之乎 / He Shi's argument, not cited); \"commentators\" generalizes from two excerpts."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "be9136de-0c02-43cd-8193-a7c0bc2706da",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "81c3d2e9-1f39-4997-9020-9f73042dff69",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

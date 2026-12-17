@@ -1,0 +1,54 @@
+{
+  "segmentId": "0f9f70f2-3b18-4919-90f8-d5445f465595",
+  "model": "editor",
+  "inputHash": "sha256:8ca2dcc8456044045f276100876ea7654c14d0c03d63c96d1496577360efd5ae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ec727427-a206-4d08-aba6-0e5ff69b01dc",
+      "anchorTokenIds": [
+        "0e360831-d2e0-4f7d-9103-5bcc11fa75d3",
+        "42add7b6-4188-4afe-946b-ebcf763e8979",
+        "63ec30af-af9d-424a-a4cf-316726782896"
+      ],
+      "body": "Du Mu illustrates 'the hot-tempered can be provoked' with the Sixteen Kingdoms general Yao Xiang. When Former Qin sent Fu Huangmei and Deng Qiang against him, Deng Qiang judged that Yao Xiang was stubborn and easily roused, so they provoked him into battle; he came out and was killed. Zhang Yu adds the Zuo zhuan example of Ziyu of Chu, whom Jin angered by seizing his envoy, drawing him into the defeat at Chengpu.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "十六國姚襄攻黃落，前秦苻生遣苻黃眉、鄧羌討之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "襄性剛很，易以剛動；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "楚子玉剛忿，晉人執其使以怒之，果從晉師，遂爲所敗是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d809f733-5ebd-4303-a6f7-207631866c32",
+      "anchorTokenIds": [
+        "99018bb9-e436-4091-a6ed-d11f17010ff7",
+        "90311249-8d50-4066-8973-364e6ac4f54b",
+        "5473211e-01f7-422d-a3b9-7aa11327ab9f"
+      ],
+      "body": "Chen Hao explains that a general who loves his people can be worn down by rushing to rescue everyone under threat. Some cases call for rescue and some do not: Xiang Yu had to relieve Zhao, while Zhou Yafu rightly left Liang to hold out alone.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "兵有須救、不必救者，項羽救趙，此須救也；亞夫委梁，不必救也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

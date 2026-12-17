@@ -1,0 +1,29 @@
+{
+  "segmentId": "7c5e5ea0-4c83-4b8a-bc9c-736fa9109002",
+  "model": "editor",
+  "inputHash": "sha256:20d5c5e0362395f1425ae8f23c04ce6f535928e643fef429b75bfc0aca706a07",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fd05d2eb-ba73-4ec0-87f7-2605bea5be66",
+      "anchorTokenIds": [
+        "853e6912-9e09-46dc-a93f-a078753d8b39"
+      ],
+      "body": "虛實 'empty and full' means weak and strong points, one's own and the enemy's. Commentators read the chapter as teaching how to avoid the enemy's strength and strike where he is weak. Zhang Yu explains why it follows 形 (attack and defense) and 勢 (the orthodox and unorthodox, 奇正): 奇正 grows out of attack and defense, and 虛實 shows itself through 奇正.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "杜牧曰︰夫兵者，避實擊虛，先須識彼我之虛實也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "蓋奇正自攻守而用，虛實由奇正而見，故次《勢》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

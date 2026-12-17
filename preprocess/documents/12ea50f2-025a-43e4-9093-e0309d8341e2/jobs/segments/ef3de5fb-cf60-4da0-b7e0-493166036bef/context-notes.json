@@ -1,0 +1,58 @@
+{
+  "segmentId": "ef3de5fb-cf60-4da0-b7e0-493166036bef",
+  "model": "editor",
+  "inputHash": "sha256:147c9806845a718a04656cd68405bb8d266abeaeed836cf5a0fb0113e5769f22",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "50c30ab6-1fe4-4e2d-9020-862b302d0a1c",
+      "anchorTokenIds": [
+        "106c212a-8de5-487c-9416-caf0b2996a30",
+        "bd980357-e4dc-418d-8640-d5a75b10f189",
+        "a8482861-04aa-431a-a38e-5921c9c59f85",
+        "893e5754-3e6c-46f6-bc00-5f36778aa465",
+        "ee5629a6-9c9b-438e-89a3-a080e25de984",
+        "3d9dc494-cfbe-4e2e-885f-4edb40ad2fc9",
+        "736eff3c-d2eb-4fb2-adad-8f925cff0166",
+        "0a8a250f-de67-49d7-b8de-acf122698843",
+        "9b77a8d8-09cd-43b3-8736-fdbf71a25f51",
+        "2d85f6ff-6769-482b-86cc-b737882dc2e0"
+      ],
+      "body": "Zhang Yu's example is the Tang general Pei Xingjian (裴行儉): he suddenly moved a finished camp onto high ground against his officers' wishes; that night a storm flooded the old site more than ten feet deep. Asked how he knew, he laughed and told them just to follow his orders without asking why.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "若裴行儉令軍士下營訖，忽使移就崇岡。初，將吏皆不悅，是夜風雨暴至，前設營所水深丈餘，將士驚服，因問曰︰「何以知風雨也？」行儉笑曰︰「自今但依吾節制，何須問我所由知也！」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9d15a0b1-ce26-4069-89e5-8ddea9445c7a",
+      "anchorTokenIds": [
+        "9e309e70-16cc-4c6c-8933-bca4494f4941",
+        "14154473-82aa-4f7e-8df9-7964dda38fa1",
+        "3a9ec0bd-9af3-44cd-bf25-b7800b85e8ea",
+        "1045d0ae-be3d-4384-94c4-0e8fa491ba46",
+        "56c71dca-1a27-43fe-ba13-1210777ddeb2",
+        "0c197e88-a6e5-4228-b016-d2958218877a"
+      ],
+      "body": "Readings of 易其居，迂其途 differ. Du Mu: leave a safe position for a dangerous one and take the long way instead of the short, so the troops resolve to fight to the death. Wang Xi: shifting camp is to draw the enemy into battle, and the roundabout route feigns distance for a surprise attack.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰易其居，去安從危；迂其途，捨近卽遠，士卒有必死之心。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "王晳曰︰處易者，將致敵以求戰也；迂途者，示遠而密襲也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

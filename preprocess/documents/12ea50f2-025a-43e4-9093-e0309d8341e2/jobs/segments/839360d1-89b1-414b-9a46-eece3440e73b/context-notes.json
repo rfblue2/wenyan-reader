@@ -1,0 +1,78 @@
+{
+  "segmentId": "839360d1-89b1-414b-9a46-eece3440e73b",
+  "model": "editor",
+  "inputHash": "sha256:40045e46ace71718a21c8086238950813102ac55cb4211982b001cdd699a2e17",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fe3aa9a4-e77f-4cc7-b796-3cbdca5bc1e4",
+      "anchorTokenIds": [
+        "acfafc74-fb77-425e-a133-d89224bfbbc7",
+        "27ab1994-c24c-4f05-9f6d-0e8beeeea52f",
+        "ffa562f7-ad53-4023-bd23-7bcc9778b54f"
+      ],
+      "body": "Du Mu says ordinary people recognize a victory only after the army is routed and its general killed, whereas the skilled general already knows the outcome in the councils at court. Zhang Yu puts it as seeing what has not yet taken shape, while the crowd knows only what is already plain.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "衆人之所見，破軍殺將，然後知勝；我之所見，廟堂之上，罇俎之間，已知勝負者矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "衆人所知，已成已著也；我之所見，未形未萌也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "c1dd1292-b77a-43e3-802d-429fd3740a66",
+      "anchorTokenIds": [
+        "acfafc74-fb77-425e-a133-d89224bfbbc7",
+        "27ab1994-c24c-4f05-9f6d-0e8beeeea52f"
+      ],
+      "body": "Li Quan illustrates foresight beyond the crowd with Han Xin (韓信) against Zhao. Han Xin promised his officers a meal once Zhao was broken, and they only pretended to agree. He deployed with his back to a river, and Zhao laughed at him. He then broke Zhao, ate, and beheaded the lord of Cheng'an (成安君).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "李筌曰︰知不出衆知，非善也。韓信破趙，未餐而出井陘，曰︰「破趙會食。」時諸將嘸然，佯應曰︰「諾。」乃背水陳。趙乘壁望見，皆大笑，言漢將不便兵也。乃破趙，食，斬成安君。此則衆所不知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "05155180-9d7d-43f1-9de6-ee4ebb9558da",
+      "anchorTokenIds": [
+        "912c8368-3f45-49a8-8ef0-9b51690f700d",
+        "7a2805a2-2c27-4fc8-ba17-f21459d4a1dd",
+        "d32d7345-f23c-4ad4-9714-5ed45aeeea7c",
+        "e1a3b8d7-19b3-4cba-89c9-11a1b8f33cbb",
+        "664fbfca-a1d7-4096-b855-ec102e2319a6"
+      ],
+      "body": "Cao Cao glosses this kind of victory as 'contending at the point of the blades'. Du Mu says the truly skilled general works by hidden plans, so on the day he defeats the enemy no blade is bloodied. Chen Hao (陳皥) calls 'subduing the enemy without battle' the best of the best.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰爭鋒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "我之善者，陰謀潛運，攻必伐謀，勝敵之日，曾不血刃。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "潛運其智，專伐其謀，未戰而屈人之兵，乃是善之善者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

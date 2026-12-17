@@ -1,0 +1,68 @@
+{
+  "segmentId": "7157b3ed-fff1-4f43-8d1c-ff80771df510",
+  "model": "editor",
+  "inputHash": "sha256:85101ca52ab58d9202696ce0b75dce8a9969c1949be423f2e447cb419060f832",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6c6b193c-c172-451b-86e4-a423ec351886",
+      "anchorTokenIds": [
+        "f0521c07-e3a8-424f-8434-c7ba06552d14",
+        "f9861665-7d60-4a9b-a57a-0eb32f2e2e5d",
+        "78d45388-a9a8-4b43-9019-bf0fe0e8596e",
+        "5f88d27f-8f95-4378-a9ae-1f2fe6106e5c"
+      ],
+      "body": "交地 appears twice here. In the Eleven Commentaries text the second clause belongs to crossroads ground: 衢地，吾將固其結 'on crossroads ground I will strengthen my alliances'. Du Mu and Zhang Yu explain it as binding the neighbouring states to oneself with gifts and oaths, which fits the definition of crossroads ground earlier in the chapter.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "交地，吾將謹其守；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "衢地，吾將固其結；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰結交諸侯，使之牢固。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "財幣以利之，盟誓以要之，堅固不渝，則必爲我助。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "8477b693-64af-4401-b049-24cd1d3d0f9b",
+      "anchorTokenIds": [
+        "411e4e48-a753-4ebd-92d5-5569e24ff0df",
+        "2b68beac-7eae-4a10-bfd8-f6f4c12a7af3",
+        "633a4bb9-9ee0-4363-aa9d-c5775fc12694",
+        "8b0f0b2a-81b4-45bc-92d5-95a926a33325"
+      ],
+      "body": "趨其後 was disputed. Cao Cao: the advantageous ground is ahead, so hurry the rear forward. Chen Hao rejects that and the other readings: send picked troops to seize the ground first, then if the enemy comes to contest it, bring the main army up behind him. He says this is how Zhao She defeated the Qin army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰利地在前，當速進其後也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "所謂爭地必趨其後者，若地利在前，先分精銳以據之，彼若恃衆來爭，我以大衆趨其後，無不剋者。趙奢所以破秦軍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

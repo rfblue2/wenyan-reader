@@ -1,0 +1,39 @@
+{
+  "segmentId": "a8341a67-19c2-4868-9111-fae7a83eae02",
+  "model": "editor",
+  "inputHash": "sha256:3ddabd969a1d2b503671181c1362f4309a3adc9b8a685bb386cc720977b54d6a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e2cb8eea-f16c-4d87-92dc-bc5eb53864b0",
+      "anchorTokenIds": [
+        "def13a82-2b34-4875-b985-96e149751c95",
+        "94b5ced4-8072-4425-9f2b-71872048401a",
+        "ec8849ae-75de-4c77-b5bf-6c079d051c74",
+        "68d6d5b3-8674-4340-b010-6fcf65ecc12e",
+        "9782f05b-128e-44a7-8908-ac63cc44553a",
+        "70afd1bb-dde1-45af-ae5d-e149428196c7",
+        "aedd853a-e920-49e6-8d2c-bcce71133588",
+        "314e546e-c9ae-43bb-a150-9f1973bb378c",
+        "3205bcf7-1b48-4614-8d92-fd8e5a9baf70",
+        "b4159fdd-dbd3-49d8-92cf-4670ef544273",
+        "5e5c041b-4322-467b-906f-03f464bc9111",
+        "9718b230-c8f9-4730-825a-24d12ead1402",
+        "99ecda04-2525-494f-9069-2952691a1394",
+        "3bfbe849-af2a-42bd-a022-8f056c08353a",
+        "a83eb2b8-f661-4b43-aa8d-de2f889d4ad1",
+        "72d3ad91-6934-4425-80c4-835be4477072",
+        "99d42837-ab06-441e-8274-92a7e8f9b0a9"
+      ],
+      "body": "Zhang Yu spells out the mechanism: unable to tell where the chariots, cavalry or infantry will come from, the enemy splits his forces to guard every point, so wherever the battle actually happens, a large concentrated force meets an isolated detachment.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰不能測吾車果何出，騎果何來，徒果何從，故分離其衆，所在輒爲備，遂致衆散而弱，勢分而衰，是以吾所與接戰之處，以大衆臨孤軍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

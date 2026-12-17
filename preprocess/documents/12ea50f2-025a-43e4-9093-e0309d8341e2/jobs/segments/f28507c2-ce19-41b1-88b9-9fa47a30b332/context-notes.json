@@ -1,0 +1,74 @@
+{
+  "segmentId": "f28507c2-ce19-41b1-88b9-9fa47a30b332",
+  "model": "editor",
+  "inputHash": "sha256:52dd5f2d7a1c8a7d478d157cb28e07ff36c2fd82ae0e420e68696f24ba1d1341",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "762ca050-06ed-460d-b8e9-3999f416434b",
+      "anchorTokenIds": [
+        "fdcde74c-e4c3-4321-a59f-bf65e74f8a63",
+        "5d330e27-47e6-4e06-9409-84aba0a972b7",
+        "5c11e1bc-3bc1-415e-a655-f75ce355587f",
+        "45659e69-843a-4cac-9f03-4903ca6cd9a4",
+        "04d89bdc-d323-4c89-852a-32743d906afb",
+        "256de5e3-3265-4378-b9c3-d2884ac9fd33"
+      ],
+      "body": "The *Eleven Commentaries* base text reads 兵非益多也 and records the wording with 貴 only as a variant. Cao Cao and Wang Xi read the line as assuming the two sides are evenly matched in strength: once that holds, adding more troops is no gain in itself.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "兵非益多也，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰權力均。一云「兵非貴益多」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "王晳曰︰晳謂權力均足矣，不以多爲益。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "2c911ff1-8eec-47ca-8374-14d8e200d9a9",
+      "anchorTokenIds": [
+        "d7824c59-2143-4974-818e-40b7ab3d82b7",
+        "f9899907-ed41-4105-b87a-e7c1105de814",
+        "7fe0cf86-88c6-43ea-83cf-039414ebd99e",
+        "b38a23d8-bebb-4d1e-9baf-21dae9f31206",
+        "70dac962-1a82-41da-92ae-0fcd1f7ea539",
+        "3bf452d7-8ab9-42f7-93f0-99edda1d627f",
+        "5e417814-4649-4b18-8338-d9df6ad1194d",
+        "72c40b8b-5316-47f3-8162-6e48d4cfa138"
+      ],
+      "body": "Commentators split on 取人. Cao Cao and Zhang Yu take it as finding men: even from among the camp servants one can draw enough strength, with no need to borrow troops from allies. Jia Lin takes 人 as the enemy: using strategy to size him up and take him.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰厮養足也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張預曰︰兵力旣均，又未見便，雖未足剛進，足以取人於厮養之中，以并兵合力，察敵而取勝，不必假他兵以助己。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "賈林曰︰雖無武勇之力而輕進，足以智謀料敵、併力而取敵人也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

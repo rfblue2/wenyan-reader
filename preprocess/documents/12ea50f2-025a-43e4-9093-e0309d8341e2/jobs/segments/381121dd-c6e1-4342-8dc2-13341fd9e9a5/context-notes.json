@@ -1,0 +1,36 @@
+{
+  "segmentId": "381121dd-c6e1-4342-8dc2-13341fd9e9a5",
+  "model": "editor",
+  "inputHash": "sha256:3a99f09d51715ad5fc1d98d964a7efe4068cc380a4c2fb9c630a9af8f3ecfbdf",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "49394390-39ea-4022-8d19-813bbe25fb18",
+      "anchorTokenIds": [
+        "446e5e46-0634-45f1-a531-bfb20f396d33",
+        "64db5a6f-3208-468a-a64c-42cba0241bd9"
+      ],
+      "body": "Cao Cao (曹操) explains 'easy victory' as catching things while they are still small: attack what can be beaten and leave alone what cannot. Du Mu (杜牧) says that when the enemy's plans first show signs, one moves against them covertly, so little force is spent and the victory is slight, hence 'easy'. Zhang Yu (張預) contrasts this with a hard victory, won only after the blades clash.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰原微易勝，攻其可勝，不攻其不可勝也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "敵人之謀，初有萌兆，我則潛運以能攻之，用力旣少，制勝旣微，故曰「易勝」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "交鋒接刃，而後能制敵者，是其勝難也；見微察隱，而破於未形者，是其勝易也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

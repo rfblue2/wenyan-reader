@@ -1,0 +1,41 @@
+{
+  "segmentId": "61f182b4-7177-4a85-b7fc-700633799a69",
+  "model": "editor",
+  "inputHash": "sha256:7c93df3deb3979267d35bbafacd30091c6174f67e93a40d6635462e06b212d0f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "361efa24-254d-465e-89b8-ec921d51fbdb",
+      "anchorTokenIds": [
+        "a18e3b84-0fa7-4308-b129-1820e3585fc4",
+        "93af4a64-cf8e-4a52-b6bf-879a888e4b15"
+      ],
+      "body": "四軍 sums up the four army positions this chapter has just covered: in mountains, near rivers, in salt marshes, and on flat land.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "李筌曰：四者，山、水、斥澤、平陸也。○張預曰：山水斥澤平陸之四軍也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d9973ab6-70bb-412f-8f67-739efbe95092",
+      "anchorTokenIds": [
+        "0ebea28b-f0f7-4927-a4b9-391c99387851",
+        "887f53c7-7af9-416b-9658-a0d8b0642c00",
+        "ca7bfd69-5ff8-4f00-8d8c-5f62f4f7e385"
+      ],
+      "body": "Cao Cao (曹操) explains 四帝 as the lords of the four quarters, who all styled themselves 帝 when the Yellow Emperor first rose. Mei Yaochen (梅堯臣) suspects 四帝 is a copying error for 四軍, and He Yanxi (何氏) agrees. Zhang Yu (張預) adds that all military methods were traced back to the Yellow Emperor.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰：黃帝始立，四方諸侯無不稱帝，以此四地勝之也。……梅堯臣曰：四帝當為四軍，字之誤歟。……何氏曰：梅氏之說得之。……兵家之法，皆始於黃帝，故云然也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

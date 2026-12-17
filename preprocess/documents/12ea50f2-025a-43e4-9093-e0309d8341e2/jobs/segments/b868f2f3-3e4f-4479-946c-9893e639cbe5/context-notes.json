@@ -1,0 +1,32 @@
+{
+  "segmentId": "b868f2f3-3e4f-4479-946c-9893e639cbe5",
+  "model": "editor",
+  "inputHash": "sha256:3f1cc8e4bd46102ced2bc86e417281dc15f17a01638a660b84ee442c01264544",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "eb751513-4524-435e-b023-f7e892615bca",
+      "anchorTokenIds": [
+        "698e4b00-fe7c-4c8b-998d-fc6fe7bd5482",
+        "652b4b34-1180-47b6-bb7d-baaa6bc96c02",
+        "86a1be23-733a-4f5e-a551-a403b125f5c8",
+        "291639e6-0ba9-4767-841c-0e7634ca5efb"
+      ],
+      "body": "This opens a second pass through the nine grounds, now explained by the soldiers' state of mind. Zhang Yu: the side that raises troops first is the 'guest'; deep in enemy land the men hold together, but near the border they drift away home. Mei Yaochen notes that Sunzi goes back over the nine grounds because he cares so much about adapting to them.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "先舉兵者爲客，入深則專固，入淺則士散。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "深則專固，淺則散歸。此而下重言九地者，孫子勤勤於九變也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

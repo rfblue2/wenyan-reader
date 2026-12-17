@@ -1,0 +1,42 @@
+{
+  "segmentId": "23302ae7-4a67-4cb6-9554-50e6effb7887",
+  "model": "editor",
+  "inputHash": "sha256:8a29a5a7eff875200eb01a7bb6542db8473b9aeef8dd8c5f29d022ea4de0cb04",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d45fa99c-1557-41c3-955b-e3ae79073b21",
+      "anchorTokenIds": [
+        "9bc999ac-507c-4b6b-a73b-ae21564ee4e9",
+        "2078ea28-cce5-40bc-9c26-e029d13179a6"
+      ],
+      "body": "Most commentators read 其 as the enemy: when a hegemon's army attacks a large state, that state cannot gather its forces. Zhang Yu (張預) records a different reading: a ruler who keeps attacking large states on the strength of his wealth makes his own people resentful, so they will not rally.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰恃富強之勢，而亟伐大國，則己之民衆將怨苦而不得聚也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "740e4e55-9cb6-424e-8011-9c95cc08a7d3",
+      "anchorTokenIds": [
+        "492346cb-a155-474b-8f70-52b66445f727",
+        "98b48f45-63fb-4c61-9bb5-382d111c2a5e",
+        "68151e73-e017-4911-8e35-896c7ef41fcf",
+        "626269a3-c290-4b0b-97ce-db2b1874d0d9"
+      ],
+      "body": "Zhang Yu (張預) illustrates how the enemy's alliances fall apart with Jin (晉) and Chu (楚) competing for the small state of Zheng (鄭): Zheng sided with whichever of the two had just won.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 九地篇 (Wikisource)",
+          "excerpt": "若晉楚爭鄭，晉勝，則鄭附晉；敗，則鄭叛也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

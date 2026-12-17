@@ -1,0 +1,24 @@
+{
+  "segmentId": "b5289cb8-7837-4f6e-a5fb-65889fb0bd38",
+  "model": "editor",
+  "inputHash": "sha256:7ee1c30a207b6148657628867436b90b2e9ab11e9d9ee7dc2ff0ce26894ed220",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e52fdbde-1004-41ad-93cd-f0329b3e43bb",
+      "anchorTokenIds": [
+        "093b2a17-3b96-42ec-b467-68c1ba81346c",
+        "633a29e5-78c6-4648-a21d-f3e751c65de9"
+      ],
+      "body": "Du Mu (杜牧) reads 無形 as keeping one's 虛實 hidden: a spy who penetrates deep still cannot learn where we are strong or weak. Zhang Yu (張預) says one begins by using 虛實 to give the enemy a shape, and the culmination is to have no trace oneself.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "無形則雖有間者深來窺我，不能知我之虚實。彊弱不泄於外，雖有智能之士，亦不能謀我也。……張預曰：始以虚實形敵，敵不能測，故其極致，卒歸於無形。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

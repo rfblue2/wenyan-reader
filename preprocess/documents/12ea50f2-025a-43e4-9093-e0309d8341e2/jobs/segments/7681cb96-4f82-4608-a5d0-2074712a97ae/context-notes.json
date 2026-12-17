@@ -1,0 +1,58 @@
+{
+  "segmentId": "7681cb96-4f82-4608-a5d0-2074712a97ae",
+  "model": "editor",
+  "inputHash": "sha256:6728fdd34248b2c1a63beae4c0c183a778f4f854bac70c5df8db14ee5bb76fde",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "98923a14-a5ec-420c-a31f-cd6266923e22",
+      "anchorTokenIds": [
+        "45656098-89a9-4190-99f1-ec793038a05c",
+        "913b0ea5-aa7e-41ef-88a4-54adde01b6f9",
+        "d16beabd-7197-4af1-8d41-3a6618d049ef",
+        "d54747e9-74c0-481b-a816-72549c90298d",
+        "aed9a5a1-4929-45b1-8898-d5f78499f87f"
+      ],
+      "body": "Cao Cao, the first commentator on Sunzi, illustrates 'some cities are not to be attacked' from his own campaign in Xu province: he bypassed the walled towns of Hua and Fei, pushed deep into the province, and took fourteen counties. Zhang Yu adds a Zuo zhuan example: the minister Xun Ying opposed attacking the small city of Biyang because it was small but strong, so a victory would bring no glory and a failure would bring ridicule.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "操所以置華、費而深入徐州，得十四縣也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "士匄請伐偪陽，荀罃曰「城小而固，勝之不武，弗服爲笑」是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "db97d5e3-8fe5-48be-ad88-4f32c68f16c8",
+      "anchorTokenIds": [
+        "27acb2a6-279a-4acf-b8ee-ce665ca10f31",
+        "40816eda-af52-48db-8922-19ae386ab147",
+        "30d5646d-9244-411c-88da-e0a53bbf144b",
+        "b6d4ca46-ebfc-4b4d-bb7e-8f2a12fd2dff",
+        "ac794505-c490-4727-af84-3af77521a67f"
+      ],
+      "body": "'Some orders of the ruler are not to be accepted' is the most famous line of this chapter. Cao Cao and Li Quan read it as freedom for the field commander to act as circumstances demand. Li Quan cites two generals who punished men close to the ruler despite their rank: Sima Rangju executed the favourite Zhuang Jia, and Wei Jiang executed a servant of Yang Gan, the ruler's brother. Zhang Yu records the reading that this line sums up the 'nine variations' listed before it, which a general decides on the spot without referring them back to court.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "苟便於事，不拘君命。穰苴斬莊賈，魏絳戮楊干是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "或曰︰自「圮地無舍」至「地有所不爭」爲九變，謂此九事皆不從中覆，但臨時制宜，故統之以「君命有所不受」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

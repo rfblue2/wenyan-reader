@@ -1,0 +1,52 @@
+{
+  "segmentId": "64cea119-c7db-4dc1-8f6a-58d1f4b80d19",
+  "model": "editor",
+  "inputHash": "sha256:3509ee11420b6895e4d8de4bf717c88cb069780357992c22db293bcb3ea5a631",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "98caa982-94a8-4fa3-9b76-41e7e42ae9df",
+      "anchorTokenIds": [
+        "a218c4ec-fb1c-4a66-83a2-b28a3de07070",
+        "c59981ac-4600-4179-9060-aa240d7ff5d3",
+        "8da1cafe-4beb-4d76-98ef-3cf8524bb662",
+        "35bfbc3a-5e8e-49ba-bc20-65b2bb8f327f",
+        "558f8204-de27-4663-a19b-700801dbc0e9"
+      ],
+      "body": "Cao Cao reads 籍 as a levy: troops are raised once and win, without going home to raise more. Zhang Yu counts the 'three carryings' of grain: carried out at the start, seized from the enemy once over the border, and sent to meet the army on its return; the skilled general avoids a third carrying because the middle stage lives off the enemy.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：籍，猶賦也。言初賦民而便取勝，不復歸國發兵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "糧始出則載之，越境則掠之，歸國則迓之，是不三載也。此言兵不可久暴也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6faf0eef-1be4-4219-ab03-6888dd8684b3",
+      "anchorTokenIds": [
+        "584c5240-9bb2-4ec8-b8b1-76306cba5b6b",
+        "7fd6a91d-6703-4cac-9d5b-f14eaac02b0e",
+        "531e1f51-7b66-4fde-901c-5e4f41aafc20",
+        "fb00ed2d-e2d2-4378-8e6d-c57fe6c99ce9",
+        "b7df2626-90d4-406d-a5ef-5b07aba00073"
+      ],
+      "body": "Zhang Yu explains the split: equipment comes from home because it is light and easy to bring, while grain is taken from the enemy because it is heavy and hard to transport.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "張預曰：器用取於國者，以物輕而易致也；糧食因於敵者，以粟重而難運也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

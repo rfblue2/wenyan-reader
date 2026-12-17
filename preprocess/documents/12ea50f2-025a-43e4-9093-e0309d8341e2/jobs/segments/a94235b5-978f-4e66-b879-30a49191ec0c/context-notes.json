@@ -1,0 +1,59 @@
+{
+  "segmentId": "a94235b5-978f-4e66-b879-30a49191ec0c",
+  "model": "editor",
+  "inputHash": "sha256:cdaa5d2f91dec99c632efe6d8f686795f7019cf3ac61429e77388db52cdc0dee",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "48da92f4-d168-4823-a7bb-55c9cd564ed7",
+      "anchorTokenIds": [
+        "5529e997-c903-4bae-b8f7-14f5d049f81e",
+        "b975dda1-d26d-48e8-81d2-bafb75358c52",
+        "b3fae068-f5c7-4838-9a3f-87f6febc30c6"
+      ],
+      "body": "Cao Cao (曹操) says the banners look disordered: the army shows the enemy apparent chaos, while gongs and drums keep it in step.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：旌旗亂也；示敵若亂，以金鼓齊之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "9ae8ffa7-9d2d-4c4c-bdff-a0205119c745",
+      "anchorTokenIds": [
+        "5c77cff1-9825-4b69-8248-1be7a6c77cbe",
+        "428d7382-2975-4a15-bfab-6bc117425556",
+        "90633329-63a7-41ee-8ff3-03c0133cecfd",
+        "969c4432-2b67-42ea-85f2-8ba376c3c8f7"
+      ],
+      "body": "Li Quan (李筌) glosses 渾沌 as 'mixed together' and 形圓 as a formation with no front or back. Cao Cao (曹操) says the chariots and horsemen wheel into a round shape yet move in and out in order.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：……車騎轉而形圓者，出入有道，齊整也。○李筌曰：……渾沌，合雜也。形圓，無向背也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "8ab9bc9b-eb6a-4280-86da-3f94a1209410",
+      "anchorTokenIds": [
+        "5529e997-c903-4bae-b8f7-14f5d049f81e",
+        "5c77cff1-9825-4b69-8248-1be7a6c77cbe"
+      ],
+      "body": "Du Mu (杜牧) and Zhang Yu (張預) read the passage as describing battle-array method; Zhang Yu calls it the eight-array method (八陳法), which in his account goes back to the Yellow Emperor's well-field system and survives in Zhuge Liang's square array and Li Jing's six-flower array.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "杜牧曰：此言陳法也。……張預曰：此八陳法也。昔黃帝始立丘井之法，因以制兵。……後世武侯之方陳，李靖之六花，唐太宗之破陳樂舞，皆其遺制也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

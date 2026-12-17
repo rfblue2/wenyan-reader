@@ -1,0 +1,47 @@
+{
+  "segmentId": "c7bcce11-cb8f-41f3-8f2b-f9178d343e89",
+  "model": "editor",
+  "inputHash": "sha256:435fb3b9e8de80a993dab6e9ff156c89373bc0ceab419f1d52a4d14e6cfae677",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4738c053-d2e5-4a96-a074-d1935073eb00",
+      "anchorTokenIds": [
+        "444f018f-7013-410e-9851-c2b99db51532",
+        "2a803ea1-4daf-4f6a-919d-15da5416d3a5"
+      ],
+      "body": "Text variant: the Eleven Commentators edition has no 貴 here and reads 其用戰也勝，久則…. Du Mu takes 勝久 together as 'winning only after a long time': if victory comes only after long resistance, weapons are worn and morale broken. With 貴, the line means 'value a (quick) victory'.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "其用戰也勝，久則鈍兵挫銳，攻城則力屈",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：勝久，謂淹久而後能勝也。言與敵相持，久而後勝，則甲兵鈍弊，銳氣挫衂，攻城則人力殫盡屈折也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e6b84e9e-90f1-4d30-8388-2defca880074",
+      "anchorTokenIds": [
+        "873fff0f-066a-4619-9255-e98548da4186",
+        "c8c31be9-a35a-4738-8f54-20c6564a13e1",
+        "60ed7e20-f7c1-4877-b03c-5e150c55a72a"
+      ],
+      "body": "Zhang Yu's historical example of an army kept too long in the field: Emperor Wu of Han campaigned far and long, emptied the state treasury, and finally issued an edict of remorse (哀痛之詔).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "張預曰：日費千金，師久暴，則國用豈能給？若漢武帝窮征深討，久而不解，及其國用空虛，乃下哀痛之詔是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

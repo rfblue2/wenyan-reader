@@ -1,0 +1,89 @@
+{
+  "segmentId": "75eedd8f-ff79-49b6-b478-9751489a8830",
+  "model": "editor",
+  "inputHash": "sha256:54d2c73ddaa10e0900c9f8d50507dadc644ce98e890d5bdde9920df8aac363af",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "351549e6-a19f-450d-a9fd-b4a5ebf1abc1",
+      "anchorTokenIds": [
+        "1563eb00-8f28-4fd5-8cf2-e725a49c5b85"
+      ],
+      "body": "He shi treats these five items as an older method that Sunzi quotes to set out what decides victory and defeat. Cao Cao says one weighs these five matters to learn the enemy's situation.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "故孫子引古法，以疏勝敗之要也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰勝敗之政，用兵之法，當以此五事稱量，知敵之情。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "9dd0bef2-4c6d-44b1-a55a-49975483c984",
+      "anchorTokenIds": [
+        "f1eeacf5-3b0d-4746-83fb-4919243ff846",
+        "03bace33-8ae5-414e-8879-5a9f8b2646a8",
+        "a40d6981-6eb2-4f02-b6f1-c7a10877b0ff",
+        "6047bc4a-b415-4b88-b1ba-ecb5b388fd10"
+      ],
+      "body": "Wang Xi takes the first four terms as kinds of measurement: length (丈尺), capacity (㪷斛), count (百千), and weight (權衡). Jia Lin applies them to the campaign: 度 is measuring the land; 量, assessing manpower and granaries; 數, calculating numbers; and 稱, weighing the virtue and abilities of both sides.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "王晳曰︰丈尺也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "王晳曰︰㪷斛也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "王晳曰︰百千也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "王晳曰︰權衡也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰度土地也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰量人力多少，倉廩虛實。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰算數也，以數推之，則衆寡可知、虛實可見。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰旣知衆寡，兼知彼我之德業輕重、才能之長短。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "c9dfdc69-92e5-4939-9522-515681be3bbf",
+  "model": "editor",
+  "inputHash": "sha256:a46af525f26db760a6b11e492f82aed83ea76d8783cd250eecb5ca87c163d6d7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "40e259ad-dc89-4787-a0a0-567c46441847",
+      "anchorTokenIds": [
+        "c2ab2e41-f343-4144-824a-e75fc9614fe5"
+      ],
+      "body": "The *Sunzi jizhu* text writes 錯 here; Li Quan (李筌) glosses it as 置 'set, place', which is the sense of 措. Cao Cao (曹操) reads 因形 as 'according to the enemy's form'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰：因敵形而立勝。○李筌曰：錯，置也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "fa37156a-07c8-4611-b278-046ffff04165",
+      "anchorTokenIds": [
+        "72c3fb5f-e017-4686-bb17-784d50d85c95"
+      ],
+      "body": "Wang Xi (王晳) cites Han Xin's (韓信) battle with his back to the river, where he seized the Zhao camp's flags: onlookers saw only his men fighting to the death, not how he had made the Zhao army panic and flee.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "王晳曰：若韓信背水拔幟是也。人但見水上軍殊死戰，不可敗。及趙軍驚亂遁走，不知吾能制使之然者，以何道也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

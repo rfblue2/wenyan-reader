@@ -1,0 +1,33 @@
+{
+  "segmentId": "23a58974-a7ed-40d3-94fa-5c00a995260c",
+  "model": "editor",
+  "inputHash": "sha256:a9f12e1c12ba93143ee26f2a029462a75eba8f468a3642604a8a5db0a815904b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "71b500d8-3b39-4650-b8c4-ada51b18cbf5",
+      "anchorTokenIds": [
+        "f856feb4-0183-4031-a0cf-c52c60a4f39f",
+        "0146d568-bb38-42fd-b657-e8c55272794b",
+        "ab88f8c6-6193-46a1-b6dd-bd2035105c40",
+        "18e239ea-97e0-44f8-8d64-93dc6c7afb32",
+        "80502e78-3f19-4e83-b30f-1db3422adf7a"
+      ],
+      "body": "Zhang Yu illustrates 易敵 with a clash between Qi and Jin: the Duke of Qi boasted he would wipe out the enemy before breakfast, charged without armoring his horses, and was defeated. Chen Hao adds a *Zuozhuan* saying that even wasps and scorpions carry poison, so no enemy is too small to respect.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "齊晉相攻，齊侯曰︰「吾姑滅此而朝食。」不介馬而馳之，爲晉所敗是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "《左傳》曰︰「蜂蠆有毒，而況國乎？」則小敵亦不可輕。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "segmentId": "7bcbe105-0a1d-479c-a60e-b73ed3f05921",
+  "model": "editor",
+  "inputHash": "sha256:833fc94eb922ab3b466dba57f06f5fbe4ff7ecd55db81a6dc63a221ed44c86ff",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ee7c9955-b2ae-4654-8339-8e00fda54f3e",
+      "anchorTokenIds": [
+        "df09fdb9-af8f-4e85-92d4-fb11588b3c8a",
+        "39c09d10-0cc8-4eb0-a103-b2ed123706b8",
+        "09040934-e9d5-468f-8292-92878272c56f",
+        "2cfcc767-3543-4fbd-968e-e0236991f01d"
+      ],
+      "body": "Wang Xi glosses the four cost items: 內 is the home state and 外 the army's camp; 賓客 are envoys from other lords plus the banquets given to officers in the army; glue-and-lacquer and chariots-and-armour name the smallest and the largest items of upkeep. Du Mu ties 賓客 to the diplomatic rites of exchanging envoys among the feudal lords.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "王晳曰：内，謂國中；外，謂軍所也。賓客，若諸侯之使及軍中宴饗吏士也。膠漆、車甲，舉細與大也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：軍有諸侯交聘之禮，故曰「賓客」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6be60510-d3cf-48a9-af75-be763086d486",
+      "anchorTokenIds": [
+        "e86a5d00-cfd6-45a7-9f4b-6acc50741e34",
+        "d52e973d-2ce6-4421-871e-e40b50521cb6"
+      ],
+      "body": "Commentators read 千金 as a figure for enormous spending rather than an exact sum. Li Quan adds that supplying an army a thousand li away takes twenty people to support one soldier, and Mei Yaochen reads the whole sentence as a warning against keeping an army in the field for long, the theme of the rest of the chapter.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "李筌曰：夫軍出於外，則帑藏竭於内。舉千金者，言多費也。千里之外贏糧，則二十人奉一人也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：舉師十萬，饋糧千里，日費如此，師久之戒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

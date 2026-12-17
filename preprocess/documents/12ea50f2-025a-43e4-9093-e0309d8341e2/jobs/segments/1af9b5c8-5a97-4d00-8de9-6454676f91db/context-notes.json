@@ -1,0 +1,23 @@
+{
+  "segmentId": "1af9b5c8-5a97-4d00-8de9-6454676f91db",
+  "model": "editor",
+  "inputHash": "sha256:2a972a42206a06a5aad48926ac5f1f7124b9c49847afb1b022213806acdb3e6a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d181b7e5-b32a-48b1-aafd-e6cceb13bd18",
+      "anchorTokenIds": [
+        "77e6f2c9-93ae-4c73-88f7-431d38a0bc72"
+      ],
+      "body": "Zhang Yu explains that ground has both a fixed form and variations: a general who knows the lie of the land but not how to adapt to it cannot turn the terrain to his advantage. Terrain types are treated at length in the chapters 'Terrain' (地形) and 'Nine Grounds' (九地).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "凡地有形有變，知形而不曉變，豈能得地之利？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

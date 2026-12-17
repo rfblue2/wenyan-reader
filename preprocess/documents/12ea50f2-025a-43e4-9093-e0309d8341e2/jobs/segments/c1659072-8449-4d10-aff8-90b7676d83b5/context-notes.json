@@ -1,0 +1,30 @@
+{
+  "segmentId": "c1659072-8449-4d10-aff8-90b7676d83b5",
+  "model": "editor",
+  "inputHash": "sha256:39b2024820d3c5298434a98da647dbdf5cca5d9bdf90ef622630f0678ca1ce3c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b4c2f25c-ddf7-4a4b-8693-083596e9a92e",
+      "anchorTokenIds": [
+        "d54a8321-6cfa-44a5-8666-bacd2d274227",
+        "9faae2ba-ce15-4da9-a382-b8bcf4138473"
+      ],
+      "body": "Commentators read this line two ways. Du Mu (杜牧) and Zhang Yu (張預) take it as deception: only an army that is truly ordered, brave and strong can safely fake disorder, timidity and weakness to lure the enemy. Li Quan (李筌) reads it as a warning that each quality breeds its opposite when relied on, citing the Qin dynasty, which unified the realm yet collapsed under its second emperor Huhai (胡亥) when Chen Sheng (陳勝) and Wu Guang (吳廣) rose up.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "言欲僞爲亂形，以誘敵人，先須至治，然後能爲僞亂也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "至胡亥矜驕，陳勝吳廣乗弊而起，所謂亂生於治也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

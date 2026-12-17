@@ -1,0 +1,66 @@
+{
+  "segmentId": "68bdff0e-f013-43ca-ab4b-ac5ac3caee1c",
+  "model": "editor",
+  "inputHash": "sha256:fb7041efb12ea33103e1b5e5ea922a179d0cf2490bf9add3ade0e44bff6fc5c8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6fa615ef-1d5b-4509-bc7f-98eea6bc8166",
+      "anchorTokenIds": [
+        "d693d455-5e95-4dab-a56b-184bb811095f"
+      ],
+      "body": "\"Closest\" in a literal sense: commentators picture the spy taking orders inside the general's own tent or bedchamber, trusted as a confidant above all other soldiers.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "受辭指蹤，在於卧內。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "三軍之士，然皆親撫，獨於間者以腹心相委，是最爲親密也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ba00d81f-b402-4f75-979e-e88ae945b655",
+      "anchorTokenIds": [
+        "d9adf408-7b39-4458-9532-c46805e6a4a1",
+        "3e524cc0-6625-4a5e-abc4-0044b5d589bd"
+      ],
+      "body": "On the lavish rewards, Zhang Yu cites Chen Ping (陳平), who asked the future Han founder for a vast sum of gold to sow distrust between Xiang Yu and his ministers.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "非高爵厚利，不能使間。陳平曰︰「願出黃金四十萬斤，間楚君臣。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "7bbf0060-13f1-45a9-8eee-51a8f539b0bf",
+      "anchorTokenIds": [
+        "8a45ce53-7111-406a-ba10-b50d6f7c038d"
+      ],
+      "body": "Du Mu notes a variant reading 審 (\"careful\") for 密 (\"secret\"). Zhang Yu glosses the line: only the general and the spy hear of the matter.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "「密」一作「審」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "惟將與間得聞其事，非密與？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

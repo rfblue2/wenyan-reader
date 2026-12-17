@@ -1,0 +1,25 @@
+{
+  "segmentId": "702dd2ca-fd01-485f-a9c8-53fc8420dc3e",
+  "model": "editor",
+  "inputHash": "sha256:d3adc07b96d253f0dcf883445a2b8cf252b1433a0a6e596c19bfae0fb1768c0f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0bf39786-7b4e-4587-bd12-3fd1deeaf540",
+      "anchorTokenIds": [
+        "40118af5-a892-4e7a-83bd-7b1c8d48134f",
+        "0e4e7671-974d-4654-9d0a-21a0795925b2",
+        "4533300c-7491-4801-88d5-17c40ae67c50"
+      ],
+      "body": "This seems to contradict chapter 4, which says victory \"can be known but cannot be made\" (勝可知而不可為). Zhang Yu explains that chapter 4 is about an enemy that is prepared. Here Sunzi is reckoning against Yue, which he judges cannot know the place and day of battle, so victory can be made.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "《形篇》云「勝可知而不可爲」，今言「勝可爲」者何也？蓋《形篇》論攻守之勢，言敵若有備，則不可必爲也，今則主以越兵而言，度越人必不能知所戰之地日，故云「可爲」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

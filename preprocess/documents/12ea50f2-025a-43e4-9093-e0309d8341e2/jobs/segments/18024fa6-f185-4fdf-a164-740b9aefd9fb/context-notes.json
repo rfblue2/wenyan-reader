@@ -1,0 +1,46 @@
+{
+  "segmentId": "18024fa6-f185-4fdf-a164-740b9aefd9fb",
+  "model": "editor",
+  "inputHash": "sha256:80f5647fe92f4a3b63026a69801e59f59117d63a88db496fcc0e9394f0a921da",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ad6818e5-f241-4dcf-996c-02eb5403e1b6",
+      "anchorTokenIds": [
+        "d98f1cfd-78c9-473f-9a28-b53fe664afae"
+      ],
+      "body": "縻 is literally a halter or tether. Li Quan (李筌) glosses it as 絆 'hobble', likening a ruler who directs the army's advances and retreats to one who ties the legs of a fine horse so it cannot gallop.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "李筌曰：縻，絆也。不知進退者，軍必敗，如絆驥足，無馳騁也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "7143c57b-3d21-41df-97db-afbf5865cd51",
+      "anchorTokenIds": [
+        "63fb6a77-1733-4579-a039-a1cf08d10516",
+        "be33604c-6211-435e-af9f-07f9805d64d6",
+        "4d8d3f42-9ef6-4269-8c49-2a0205fcbb76"
+      ],
+      "body": "Commentators link this to the maxim attributed to the Taigong (太公) that an army cannot be directed from the court. Du Mu (杜牧) gives the example of Han Emperor Xuan (漢宣) demanding a decisive battle when Zhao Chongguo (趙充國) wanted to set up military farms.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "故太公曰：「國不可以從外治，軍不可以從中御。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "如趙充國欲爲屯田，漢宣必令決戰；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

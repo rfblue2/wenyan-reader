@@ -1,0 +1,46 @@
+{
+  "segmentId": "f76e70cb-0db6-4d78-bde1-a8f2ca139050",
+  "model": "editor",
+  "inputHash": "sha256:b488c58484e9033fcbc61b0cbb9eadb9c7f7f610b67417e94b9fc2287877a199",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b4ec8eb7-f222-4a4d-bab7-a27ef36e696d",
+      "anchorTokenIds": [
+        "961623fa-ac16-4458-986b-96b28dd2147b",
+        "910209be-b433-4145-ba9b-1ca0db444109",
+        "0cb1da1b-93a5-458f-9959-716aa9015923"
+      ],
+      "body": "An enemy that advances in perfect order and great strength is showing it has nothing to fear, so it may hold some surprise in reserve. 治變 means adapting rather than forcing battle; Zhang Yu links it to the old military maxims 'advance when you see an opening, withdraw when you see difficulty' and 'when he is strong, avoid him' (cf. chapter 1).",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "梅堯臣曰︰正正而來，堂堂而陳，示無懼也，必有奇變。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "《軍政》曰︰「見可而進，知難而退。」又曰︰「強而避之。」言須識變通。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "bddf74bb-c93b-4043-bd53-0f2c02a5a370",
+      "anchorTokenIds": [
+        "79c57427-cea6-4335-a77c-96b6fb7fc852"
+      ],
+      "body": "Du Mu's example: when Cao Cao besieged Ye (204 CE) and Yuan Shang came to relieve it, Cao said he would avoid Yuan if he came by the main road, but would capture him if he came along the Western Hills. Yuan took the hill route and was routed.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "公曰︰「尚若從大道來，當避之；若循西山來，此成擒耳。」尚果循西山來，逆擊，大破之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

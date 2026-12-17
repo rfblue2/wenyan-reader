@@ -1,0 +1,60 @@
+{
+  "segmentId": "04cd9756-29a8-45d3-83d9-b76d0d47cc66",
+  "model": "editor",
+  "inputHash": "sha256:c5ef7e013923a630d00e924531991da943de65c97d8582326031088c8a843611",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ce46be65-717d-4512-a8dd-5a4a730cf94d",
+      "anchorTokenIds": [
+        "394547b2-7280-497e-9ea6-ddbbe91e8459",
+        "aa9a0f2a-e76e-4312-9f23-df835ef0648f",
+        "76ead553-d316-4165-b904-8752607cb420"
+      ],
+      "body": "Du Mu reads the chain as stages of strategic calculation. 度 is 'calculating' one's own territory, population, revenue, chariots, and terrain against the enemy's. 量 is weighing both sides' strength. 數 is the use of stratagems, and 稱 is comparing which side will win.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "度者，計也。言度我國土大小，人戶多少，征賦所入，兵車所籍，山河險易，道里迂直，自度此事與敵人如何，然後起兵。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "量者，酌量也。言度地已熟，然後能酌量彼我之強弱也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "稱，校也。機權之數已行，然後可以稱校彼我之勝負也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "dfb0ab64-f8a1-4129-9ca0-66a9b6e684f1",
+      "anchorTokenIds": [
+        "659e9da2-fe60-475d-b8e4-2f4b6dd13c25",
+        "ed0fb5c7-db44-441e-9f2b-e148a01ff142",
+        "268f5f8b-6fab-400e-a0d4-63779a56bac5"
+      ],
+      "body": "Zhang Yu takes 稱 as 'suitable, matched': when the terrain and the number of troops match each other, the troops are deployed neither too close nor too far apart, so victory is possible. He says all five arise from the terrain, which is why the chain begins with 地.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "稱，宜也。地形與人數相稱，則踈密得宜，故可勝也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "五者皆因地形而得，故自地而生之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

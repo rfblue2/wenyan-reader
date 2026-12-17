@@ -1,0 +1,39 @@
+{
+  "segmentId": "404f3a5e-291a-4aea-b41b-1e9e035fff32",
+  "model": "editor",
+  "inputHash": "sha256:f05f921b6555a37770e5f3de6dfccdf6a5a11b420e8b55addbcf4890bd177e1d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "74937f2a-4be1-4057-8c55-3db018e6212d",
+      "anchorTokenIds": [
+        "caa1174b-9314-4935-af81-1d64029662d6",
+        "e345c79d-9f1e-410e-91a1-4fadc478513b"
+      ],
+      "body": "Du You (杜佑) records a variant reading 擇人而任之 'selects men and employs them', but notes that most commentators have 任勢.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "故能擇人而任勢，一作故能擇人而任之，諸家作任勢者，多矣。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c7158fdd-6a89-48b2-bcca-65a3c23ced7a",
+      "anchorTokenIds": [
+        "40f8147c-8013-4f19-8b4c-268bcf789d5d"
+      ],
+      "body": "Zhang Yu takes 擇人 as fitting each man to a task: the greedy, the foolish, the clever and the brave each have their use. He quotes the Weiliaozi (尉繚子): use each man for what he is good at.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "任人之法，使貪使愚，使智使勇，各任自然之勢，不責人之所不能。故隨材大小，擇而任之。《尉繚子》曰：“因其所長而用之。”",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

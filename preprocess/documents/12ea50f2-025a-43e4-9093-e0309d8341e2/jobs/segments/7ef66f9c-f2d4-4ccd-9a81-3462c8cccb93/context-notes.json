@@ -1,0 +1,50 @@
+{
+  "segmentId": "7ef66f9c-f2d4-4ccd-9a81-3462c8cccb93",
+  "model": "editor",
+  "inputHash": "sha256:7ad9de17027b9f6ceaebfcc957f523ffcc23ae59ee88a552feb9520afeda95fa",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d0ae73ca-70be-4a76-bc7f-fd8cc92e1281",
+      "anchorTokenIds": [
+        "455460dc-f8eb-4035-8f4d-6c7e5c09cd66",
+        "a08a180f-6715-4503-97e1-54682e654c13",
+        "aa8822e0-f44d-4169-8ff6-ee080068e739",
+        "81337a5f-db62-4123-8632-d10232f5cd6e",
+        "b7803037-09fb-4868-9c26-8f5f3105750e",
+        "4398a133-7ec0-43d2-ad07-2880e35a6281"
+      ],
+      "body": "Most commentators read 攜手 as leading the whole army as easily as leading one man by the hand. Jia Lin takes it differently, as the ease of turning a formation about, so that front becomes rear and left becomes right and a million men move like one.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰言使三軍之士，如牽一夫之手，不得已，皆須從我之命，喻易也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "賈林曰︰攜手，翻迭之貌，便於回運，以前爲後，以後爲前，以左爲右，以右爲左，故百萬之衆如一人也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d8adf3d4-db0e-43a7-9ca3-ad5ff0d7bdab",
+      "anchorTokenIds": [
+        "33f178aa-186c-41a1-90ab-f0cdda878f22",
+        "c2781fa7-1132-426b-8092-3cac95cefae1"
+      ],
+      "body": "Mei Yaochen: the troops follow because their situation leaves them no other way, not because they are persuaded.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰用三軍如攜手使一人者，勢不得已，自然皆從我所揮也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

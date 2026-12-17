@@ -1,0 +1,54 @@
+{
+  "segmentId": "3b98f5b7-1599-4ca3-9284-dfc9a554a81e",
+  "model": "editor",
+  "inputHash": "sha256:2e5ca647bde36f3179ac2ba845722fbf859747555b1905fea549bde4ae2f582f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b2957e91-dca4-4dab-93f0-ec6c0a07072f",
+      "anchorTokenIds": [
+        "e2d11b84-b1fc-4036-8518-cc300bfc68bf",
+        "e06ac6a1-29c5-440a-8555-227880fcb815"
+      ],
+      "body": "The Eleven Commentators text opens with 必索 (\"be sure to seek out\"): 必索敵人之間來間我者.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "必索敵人之間來間我者，因而利之，導而舍之，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "1c9e8a06-d1d3-410a-9894-37712dc1d1f2",
+      "anchorTokenIds": [
+        "419e1c7d-0dda-418a-bae6-6b035fcb7f21"
+      ],
+      "body": "舍 \"lodge\" means detaining the enemy agent as a guest. Zhang Yu: the longer he stays and talks, the more we learn of the enemy, and the other four kinds of spy all depend on what the converted spy reveals.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "言舍之者，謂稽留其使也。淹延旣久，論事必多，我因得察敵之情。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e2e7c0a6-3efe-4b81-a72c-83960c7e9443",
+      "anchorTokenIds": [
+        "a4908368-cd36-4ec5-9f42-cbd8ae09efa4"
+      ],
+      "body": "A classic case cited by the commentators: when Qin besieged Yuyu, the Zhao general Zhao She fed a Qin spy well and sent him home; the spy reported that Zhao's army was timid and halted, and Zhao She then marched swiftly and defeated Qin.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "秦間來，奢善食遣之。間以報秦將，以爲奢師怯弱而止不行。奢隨而卷甲趨秦師，擊破之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

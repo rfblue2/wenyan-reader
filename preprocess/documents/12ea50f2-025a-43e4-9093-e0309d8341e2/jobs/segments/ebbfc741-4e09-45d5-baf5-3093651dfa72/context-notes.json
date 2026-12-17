@@ -1,0 +1,56 @@
+{
+  "segmentId": "ebbfc741-4e09-45d5-baf5-3093651dfa72",
+  "model": "editor",
+  "inputHash": "sha256:b4cc7dac0cf13ecf6ad6b7a173ce8a8d4327a9a1a8531523a91e6237f36b6a5c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ada99e24-6b28-4d9e-9ce9-3fc9747a2114",
+      "anchorTokenIds": [
+        "bb50618f-2cc2-42a3-9c98-900af8898e3a",
+        "c18d7976-9338-4541-ad66-459adedbf37c",
+        "f9448619-829d-418d-a83c-7ed4f3f46664"
+      ],
+      "body": "Mei Yaochen explains why shallow entry is 'light': home is still close, so the soldiers' minds are not fully on the fight. This is the mirror image of 'heavy ground', where the men treat the army as their home.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "歸國尚近，心不能專。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "士卒以軍爲家，故心無散亂。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "7115596c-9183-4422-86ef-892e7c8f5fdf",
+      "anchorTokenIds": [
+        "f00cc0ca-43ea-4338-984b-820a0c72bb93",
+        "f388afb0-e6f6-4b1d-b95b-7775ec9b4469",
+        "348e2b7c-33ad-45f1-989d-44fe4257e244",
+        "f48e4f00-6ef0-4c0a-b8d1-421d50a9b3d6",
+        "68721e88-38cf-4a8c-abc2-d003dd6c0444"
+      ],
+      "body": "Zhang Yu: narrow in front and rugged behind, so that both advance and retreat are controlled by the enemy. On 'death ground' there is nowhere to go on any side.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "前狹後險，進退受制於人也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "左右前後，窮無所之地。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

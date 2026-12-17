@@ -1,0 +1,61 @@
+{
+  "segmentId": "0678c9a6-8131-4eb1-8db1-cae238cca579",
+  "model": "editor",
+  "inputHash": "sha256:3eafb93269d547205547a3047674927df12e3a46171a542a26864eea946e94dd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "320114f3-1845-49c4-8bfd-54d602ed0a6e",
+      "anchorTokenIds": [
+        "ad810477-401d-44da-acb5-7bb9a64cb10d",
+        "f0e87337-2f1d-44c5-b677-7cb5f416fd88",
+        "67d0ede6-5a79-4ce7-b8d4-9584e60b4489",
+        "bad12cd7-0573-471d-bc5c-e115527fcc68",
+        "d771a77f-09fb-4507-b93c-5d558dd525a1",
+        "bd2060ee-d08e-4f9e-9b43-b9fffff9ef83",
+        "34b6b529-beee-450d-bb87-0aa83668883f"
+      ],
+      "body": "Cao Cao glosses 方馬 as tying up the horses and 埋輪 as burying the chariot wheels to show the army will not move. Du Mu adds that such physical measures to fix men in place are not enough: one must place the soldiers where they must die unless they fight, so that each fights for himself.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰方馬，縛馬也。埋輪，示不動也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "須任權變，置士於必死之地，使人自爲戰，相救如兩手，此乃守固必勝之道而足爲恃也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "deedc9ec-cebb-4ebd-ac1c-1a7ddf4c0478",
+      "anchorTokenIds": [
+        "15bdb4c4-d02f-403f-b392-fbee76a74aa1",
+        "51dd07e2-e881-42e7-8107-2358fc02d1c4",
+        "dbf78746-6978-410f-b603-2c84b3892f72",
+        "04954c84-744d-49bc-bfbf-339fc80b2549",
+        "d28083e7-57d9-43cf-ae04-875840625697",
+        "4e026fde-e747-4f5a-9e96-84f879b49c67"
+      ],
+      "body": "Wang Xi reads 剛柔 as the strong and the weak among the troops: both can be put to use because the terrain makes it so. Zhang Yu: with the advantage of ground, even weak soldiers can beat the enemy.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "王晳曰︰剛柔，猶強弱也。言三軍之士，強弱皆得其用者，地利使之然也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰得地利，則柔弱之卒亦可以克敵，況剛強之兵乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

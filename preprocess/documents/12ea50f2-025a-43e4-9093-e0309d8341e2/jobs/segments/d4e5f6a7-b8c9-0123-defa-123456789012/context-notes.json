@@ -1,0 +1,24 @@
+{
+  "segmentId": "d4e5f6a7-b8c9-0123-defa-123456789012",
+  "model": "editor",
+  "inputHash": "sha256:001022c1a3bfac8ab1ac9bd3439543d8cdd1b14648ebaa28d43421babba5d990",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "127f466d-92eb-46d8-9e06-56e775c1bec3",
+      "anchorTokenIds": [
+        "8bf3a298-b4f3-4bd2-8c21-38e75af0f4b1",
+        "c18b03d5-73d7-41af-8800-34f624344f47"
+      ],
+      "body": "傳 is read two ways. Cao Cao (曹操) glosses it as 洩 'leak': these tactics must not be divulged beforehand. Du Mu (杜牧) glosses it as 言 'state': they are not fixed rules and can only be applied once the enemy's dispositions are seen, so they cannot be laid down in advance.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "曹操曰：傳，猶洩也。兵無常勢，水無常形，臨敵變化，不可先傳也。……杜牧曰：傳，言也。此言上之所陳，悉用兵取勝之策，固非一定之制；見敵之形，始可施爲，不可先事而言也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

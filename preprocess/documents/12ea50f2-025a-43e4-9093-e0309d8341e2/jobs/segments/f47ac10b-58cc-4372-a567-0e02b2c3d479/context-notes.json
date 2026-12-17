@@ -1,0 +1,38 @@
+{
+  "segmentId": "f47ac10b-58cc-4372-a567-0e02b2c3d479",
+  "model": "editor",
+  "inputHash": "sha256:1e7d585dae039c78682afa8897ce479ddd857bb4c878082ca2b461d07ba84cf7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "57ab9514-98b5-4d54-adc0-e0fbfc7d512d",
+      "anchorTokenIds": [
+        "dbbe8af3-3666-4931-8f51-ec46901c8232"
+      ],
+      "body": "Commentators read 外 in two ways. Cao Cao (曹操) and Du Mu (杜牧) take it as 'beyond the regular methods': once the plan is accepted, one seeks shi to help it outside the standard rules. Jia Lin (賈林) takes 外 concretely: flanking or rear attacks that support the main battle line (正陳).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "曹操曰：常法之外也。……賈林曰：計其利，聽其謀，得敵之情，我乃設奇譎之勢以動之。外者，或傍攻，或後躡，以佐正陳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e5776199-f4af-4720-9b10-07b398289f4f",
+      "anchorTokenIds": [
+        "3ca8b14a-0362-43e5-b142-a7d0c66ff5c2"
+      ],
+      "body": "Zhang Yu (張預) explains that shi must be shaped from the advantages of the actual situation, so it cannot be stated in advance; he marks this line as the turn from fixed calculation to adaptive measures (權變), which the following list of deceptions illustrates. 勢 later gets a whole chapter of its own (勢篇, chapter 5).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "張預曰：所謂勢者，須因事之利，制爲權謀，以勝敵耳，故不能先言也。自此而後，略言權變。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

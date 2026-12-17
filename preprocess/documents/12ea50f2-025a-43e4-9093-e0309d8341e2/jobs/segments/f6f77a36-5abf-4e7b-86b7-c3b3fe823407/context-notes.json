@@ -1,0 +1,68 @@
+{
+  "segmentId": "f6f77a36-5abf-4e7b-86b7-c3b3fe823407",
+  "model": "editor",
+  "inputHash": "sha256:23198e8bd395c1072145d628a4ad8aef078025f99c78ad8db790f3ca80f0fcc4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "82e1f4b2-c1b8-4626-9ab5-ca9d649c3596",
+      "anchorTokenIds": [
+        "dace4825-f470-4cd6-8d0b-d4ba7f5a2d6b",
+        "b315cb76-f7e4-428d-a5c5-82b5ee744f0d",
+        "d87f8167-fbff-43aa-9612-b29fa679dd5d",
+        "b2d5e91e-b857-4866-92e7-b607d310517f"
+      ],
+      "body": "This is the origin of the proverb 知己知彼，百戰不殆. The received *Eleven Commentaries* text puts the enemy first (知彼知己者，百戰不殆) and ends the passage with 每戰必殆 'in every battle you will be in peril', not this edition's 每戰必敗 'you will be defeated'. Zhang Yu reads the pair in terms of the coming chapter: knowing the enemy tells you when you can attack, and knowing yourself tells you when you must defend.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "故曰：知彼知己者，百戰不殆；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "不知彼，不知己，每戰必殆。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：知彼知己者，攻守之謂也。知彼則可以攻，知己則可以守。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "af5461d4-7d08-4173-aab7-f4e1a512dd13",
+      "anchorTokenIds": [
+        "596f05c1-6ecb-4177-b754-3a098bec1d32",
+        "1b752770-f5a6-4577-96c7-a46824ad2ca5",
+        "9de60125-6430-40d2-9def-a3b34e311426",
+        "09faddfc-99aa-469e-8ef1-d2fb6debb434"
+      ],
+      "body": "Li Quan and Du Mu illustrate 'one win, one loss' with Fu Jian of Former Qin. He ignored warnings about the able Jin commanders and boasted that his million-strong army could cut off the Yangzi by throwing in their whips. He was then routed at the Fei River (淝水).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：恃我之強，不知敵不可伐者，一勝一負。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "堅曰：「我以八州之衆，士馬百萬，投鞭可斷江水，何難之有？」後果敗績",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "及堅南伐，曰：「吾士馬百萬，投鞭可濟。」遂有淝水之敗也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

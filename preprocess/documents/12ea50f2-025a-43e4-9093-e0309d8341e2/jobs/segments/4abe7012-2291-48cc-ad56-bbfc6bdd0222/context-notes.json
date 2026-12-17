@@ -1,0 +1,38 @@
+{
+  "segmentId": "4abe7012-2291-48cc-ad56-bbfc6bdd0222",
+  "model": "editor",
+  "inputHash": "sha256:c51e1eb2287ddceca97e6d5c56f8a4623e6fba6b933ce2388cde7a0fb4ffb2a5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "04e7b492-9d6f-49ee-b60b-c0c9c6452439",
+      "anchorTokenIds": [
+        "84ec14a0-5efc-473d-9f7e-269372fd4430",
+        "b4084570-4ffc-4240-b940-c722191bc84a",
+        "2ff7014b-c2dd-4c48-9d29-259ebfa40557",
+        "6477aa4b-72a6-45ff-bca2-cb5db0ee3056"
+      ],
+      "body": "This opening repeats almost word for word the first line of chapter 7 (軍爭). Zhang Yu only remarks that it was already explained there. In chapter 7, Wang Xi says 合軍聚衆 means calling up a state's levies into an army: a large state's three armies came to 37,500 men, or 75,000 if every levy was raised.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "張預曰︰已解上文。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "孫子曰︰凡用兵之法︰將受命於君，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "王晳曰︰大國三軍，總三萬七千五百人；若悉舉其賦，則總七萬五千人。此所謂「合軍聚衆」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

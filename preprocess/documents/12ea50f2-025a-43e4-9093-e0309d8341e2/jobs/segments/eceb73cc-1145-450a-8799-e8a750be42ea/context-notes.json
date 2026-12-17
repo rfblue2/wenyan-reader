@@ -1,0 +1,46 @@
+{
+  "segmentId": "eceb73cc-1145-450a-8799-e8a750be42ea",
+  "model": "editor",
+  "inputHash": "sha256:f08a99b002e7366334041f25415b1a8fc5e5a984594d3f67c9d628012793aea1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6336c4f6-ba18-446a-948f-10f55cd31bc7",
+      "anchorTokenIds": [
+        "33800294-edf5-4936-a0ed-5551bf32ef30"
+      ],
+      "body": "斥 is salty, alkaline ground. Chen Hao (陳皥) describes 斥澤 as salt flats with poor water and grass, too soggy to camp on.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "陳皥曰︰斥，鹹鹵之地，水草惡，漸洳不可處軍。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "39368412-43bb-4a97-8f2f-ce0fcbee88f3",
+      "anchorTokenIds": [
+        "75c21570-ad6b-4c39-98fd-07620a68dade",
+        "33a3aeb2-e595-4cd8-9710-bd71d9fb6d67",
+        "9abe787b-5794-459f-8ad6-39819a9d46d3"
+      ],
+      "body": "Li Quan (李筌) notes that ground with water and trees will not swallow men up. Zhang Yu (張預) gives the two practical reasons: water and grass for fodder and drinking, and trees at the back as a barrier.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "夫有水樹，其地無陷溺也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "必依近水草，以便樵汲；背倚林木，以爲險阻。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

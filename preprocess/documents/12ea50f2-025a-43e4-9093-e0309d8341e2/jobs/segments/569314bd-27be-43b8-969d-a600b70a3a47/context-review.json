@@ -1,0 +1,32 @@
+{
+  "segmentId": "569314bd-27be-43b8-969d-a600b70a3a47",
+  "model": "editor",
+  "inputHash": "sha256:e9ba82e1ddb2e164a302b463df1594971748b0856b996960da75e282bde8aa27",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "110de185-eb52-402b-8886-569ad393d196",
+      "reason": "Jia Lin's conditions (keeping to the way of victory, upholding reward and punishment: 常修用兵之勝道，保賞罰之法度) are not in the cited excerpt, which begins 如此則常爲勝."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "c379430f-7587-4b3c-8a8c-2e941634ac57",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "110de185-eb52-402b-8886-569ad393d196",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

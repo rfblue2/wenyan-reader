@@ -1,0 +1,62 @@
+{
+  "segmentId": "5acf2868-ce19-49f7-a1b3-af3215e4df1f",
+  "model": "editor",
+  "inputHash": "sha256:6f7dc20eaeb910f6cab2d2425753a28ffb93feeb6bef53737778115bfd6d8c58",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c60b3353-7393-45b8-9585-285fe71d4ce7",
+      "anchorTokenIds": [
+        "1f5e6bca-f7c6-4f9c-8ef1-c7ea778149ee",
+        "1550a170-cdcb-44b9-8c67-23e456b8d917",
+        "1d4ebf56-35c1-4377-ad7c-ab335242ee8b",
+        "cb5a3534-a4c9-471c-ac50-d58eb6a80c46"
+      ],
+      "body": "Commentators differ on 不敗之地. Li Quan (李筌) takes 地 literally as strategically vital ground, citing Qin defeating Zhao by first seizing the northern hill. Du Mu reads it as making plans so the enemy cannot defeat you. Zhang Yu reads it as internal readiness: well-examined laws, clear rewards and punishments, good equipment, and trained courage.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "地者，要害之地。秦軍敗趙，先據北山者勝",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "不敗之地者，爲不可勝之計，使敵人必不能敗我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "審吾法令，明吾賞罰，便吾器用，養吾武勇，是立於不敗之地也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fb28d85a-ec6e-4385-af87-df5ad6c04dcf",
+      "anchorTokenIds": [
+        "c4262d70-dfdd-41bd-9c41-ef1d5e142d54",
+        "f5846e30-e1fc-441d-89de-17af31c622c2",
+        "6081600b-c72a-44e1-afbb-a6632a08feed",
+        "ac8032dc-685d-4d9e-b0ce-c1ca3abb8a96"
+      ],
+      "body": "Du Mu explains 不失敵之敗 as watching for any sign that the enemy can be beaten and missing none of it, 'not by a hair'. Wang Xi (王晳) links it to the chapter's opening: always make yourself unbeatable, wait until the enemy can be beaten, and do not miss the moment.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "不失敵人之敗者，言窺伺敵人可敗之形，不失毫髮也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "常爲不可勝，待敵可勝，不失其機。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

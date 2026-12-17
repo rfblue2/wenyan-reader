@@ -1,0 +1,40 @@
+{
+  "segmentId": "839360d1-89b1-414b-9a46-eece3440e73b",
+  "model": "editor",
+  "inputHash": "sha256:8845af938edb0e9247eaed2bf9847662914cdb9d073ede46dd68de10275baaf2",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "c1dd1292-b77a-43e3-802d-429fd3740a66",
+      "reason": "\"Zhao laughed at him\" (趙乘壁望見，皆大笑) is not in either cited excerpt; the quoted passages skip it."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "fe3aa9a4-e77f-4cc7-b796-3cbdca5bc1e4",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "c1dd1292-b77a-43e3-802d-429fd3740a66",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "05155180-9d7d-43f1-9de6-ee4ebb9558da",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

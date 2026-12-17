@@ -1,0 +1,55 @@
+{
+  "segmentId": "d29a1f4c-5e8b-4a2d-9c7f-3b6e8d1a2f45",
+  "model": "editor",
+  "inputHash": "sha256:966d7d3aa9035582dec0d0bf0d81220f9e673f4f0afc85fd749dd548a4fa7585",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9c67ed8e-4e30-4e38-bde8-56ada7d93dec",
+      "anchorTokenIds": [
+        "baff5fea-957d-4b52-a8d7-e54f45b32717",
+        "49eaeb4a-0c45-4d39-b44a-0caa522925de"
+      ],
+      "body": "Zhang Yu (張預) explains the name: in antiquity, when raising an army and appointing a general, the ruler fasted in the ancestral temple and handed the general a completed plan there, hence 'temple calculation'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "張預曰：古者興師命將，必致齋於廟，授以成算，然後遣之，故謂之「廟算」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c4feb473-3e32-4582-b367-8e88f35f1c89",
+      "anchorTokenIds": [
+        "fef75280-8d3b-44a1-9f4d-ca282a4cb527",
+        "6f1db7d1-4854-465b-8857-fb836a2155e6"
+      ],
+      "body": "算 originally means counting rods, and Li Quan (李筌) takes 'many' and 'few' literally from the Taiyi Dunjia (太一遁甲) divination method: above sixty counts is 'many', below sixty is 'few'. Other commentators read it simply as the number of favourable points found in the comparison of the two sides.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "《太一遁甲》置算之法，因六十算已上爲多算，六十算已下爲少算。……張預曰：古者興師命將……籌策深遠，則其計所得者多，故未戰而先勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5a8eb25e-cc5a-4ade-bbe3-49cb22577910",
+      "anchorTokenIds": [
+        "852b1717-137a-4de1-9220-4239ad093767"
+      ],
+      "body": "This closing paragraph returns to the chapter's opening theme of calculation. Wang Xi (王晳) says Sunzi adds it so that readers do not misread the previous line ('cannot be transmitted in advance') as making planning pointless.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "王晳曰：此懼學者惑不可先傳之說，故復言《計篇》義也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

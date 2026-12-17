@@ -1,0 +1,24 @@
+{
+  "segmentId": "5d9052fa-e968-4fd7-ba35-fb00ffdbf651",
+  "model": "editor",
+  "inputHash": "sha256:f46dc696aa2108b0924c8986345191268196eec82e8157401e3fcef381ff08c0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2baf816a-750a-4dd5-a41b-c1262e4b0153",
+      "anchorTokenIds": [
+        "0afe6604-7842-4517-bb76-59ce5a40c739",
+        "f2242db3-8f7c-45d5-84a5-37005463dd8b"
+      ],
+      "body": "The aim is to leave these six harmful places to the enemy. Cao Cao (曹操) says that if the enemy is near them or has them at his back, the advantage is ours; Li Quan (李筌) says a good general draws the enemy into such ground.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰：用兵常遠六害。今敵近背之，則我利敵凶。○李筌曰：善用兵者，致敵之受害之地也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

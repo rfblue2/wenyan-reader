@@ -1,0 +1,35 @@
+{
+  "segmentId": "a8cb376e-a08c-42ab-a70e-584af30166ec",
+  "model": "editor",
+  "inputHash": "sha256:b7bdccc1c561e52de16e7ba6e89fc6a903f66ffd78ff393cd8e5673513a1800c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2c3c77f0-a7cf-4310-a572-8d87aa60bad9",
+      "anchorTokenIds": [
+        "fb2e7ba4-bfc6-4f9d-98bf-8d59db9895bf"
+      ],
+      "body": "This sentence repeats one in chapter 7 (Military Contention, 軍爭) word for word. Mei Yaochen says it was already explained there, and Wang Xi says it is repeated as a warning. Zhang Yu says these three points must be known before one can judge the advantages and dangers of the nine grounds.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "已解《軍爭篇》中。重陳此三者，蓋言敵之情狀、地之利害，當預知焉。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "再陳者，勤戒之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "知此三事，然後能審九地之利害，故再陳於此也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

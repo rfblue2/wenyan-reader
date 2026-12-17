@@ -1,0 +1,27 @@
+{
+  "segmentId": "33f518b3-a004-4f68-9bef-a56d597055c8",
+  "model": "editor",
+  "inputHash": "sha256:cdfeba5822bd278db7d875cd03f5aa85803296dbba3ada48b58faef0a1ee5b73",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "95ece2cd-07c0-4083-a457-941b962212e2",
+      "anchorTokenIds": [
+        "9317474a-379b-49ff-ae0b-10f6936147d0",
+        "b6b3b239-e783-41bf-bd4b-90e6858a52f3",
+        "7dfce827-dfc5-44a4-bf49-e6ba9529728c",
+        "3a74b218-7782-4129-b06d-d6493847f9da",
+        "4ab1cea9-d007-4076-bdf6-6dc8bf8235ac"
+      ],
+      "body": "Zhang Yu (張預) ties this to the 奇正 (unorthodox/orthodox) of the previous chapter: 'making the other show form' means getting the enemy to mistake one's 正 for 奇 and vice versa; 'being formless' means switching between them so the enemy cannot tell. Once the enemy's form shows, one masses against it, while he must split his forces to guard against an unseen opponent.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "吾之正使敵視以爲竒，吾之竒使敵視以爲正，形人者也，以竒爲正，以正爲竒，變化紛紜，使敵莫測，無形者也。敵形旣見，我乃合衆以臨之，我形不彰，彼必分勢以防備。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

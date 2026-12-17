@@ -1,0 +1,40 @@
+{
+  "segmentId": "1f6fa2e5-c7f4-4c81-b174-7e1629729695",
+  "model": "editor",
+  "inputHash": "sha256:d758427cc254179b86410dc431f789ba39f3f81a30b475443525857c2b5118d2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "280428d7-405c-427b-a8db-21a1fbe754f0",
+      "anchorTokenIds": [
+        "b42e240f-ab2b-4b71-8e22-c089cbf2a8e2",
+        "8ed71732-0c47-4a71-85a1-a24f97248a6f"
+      ],
+      "body": "Chen Hao defines the two enemy states concretely: 亂 is disorder in command (inconsistent orders, unclear rewards and punishments), and 嘩 is visible commotion in the ranks (jumbled banners, noisy and careless files). Seeing either is the signal to attack. The commentary edition writes 譁, a variant form of 嘩.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "陳皥曰︰政令不一，賞罰不明，謂之亂；旌旗錯雜，行伍輕囂，謂之譁。審敵如是，則出攻之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e1c2f4aa-e2e4-4b07-910e-d9b645bd3081",
+      "anchorTokenIds": [
+        "fe1f5f70-28aa-4556-82b6-65c49532180f",
+        "26795b00-49bd-4a3f-88a2-2bd12aaba2bd"
+      ],
+      "body": "心 here is above all the general's mind. The preceding line says 將軍可奪心 'the general's mind can be taken'; this maxim is the other side: keep your own mind settled so you can unsettle the enemy commander's.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "張預曰︰治以待亂，靜以待譁，安以待躁，忍以待忿，嚴以待懈，此所謂善治己之心以奪人之心者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

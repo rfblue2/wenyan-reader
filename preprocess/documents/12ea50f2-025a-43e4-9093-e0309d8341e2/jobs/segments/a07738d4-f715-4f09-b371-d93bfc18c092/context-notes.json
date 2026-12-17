@@ -1,0 +1,32 @@
+{
+  "segmentId": "a07738d4-f715-4f09-b371-d93bfc18c092",
+  "model": "editor",
+  "inputHash": "sha256:dc3bd259fc8f88724815eeb63967f9476dc65c9683b863ed92d0a4474925b4b1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a1111d2b-6f46-491f-b0b2-a5c077ff0053",
+      "anchorTokenIds": [
+        "76aa9c47-a0b7-47f2-8862-3289c1fb0814",
+        "0d6184df-64f5-4e4b-aec2-c840c692e2ed",
+        "2619a497-4e64-4b4d-826d-07115cd95dfc",
+        "63f02777-02d7-4cc6-9816-9ce77fb6ea28"
+      ],
+      "body": "無人之地 does not have to mean empty land. Chen Hao says it covers any place that is weakly guarded, badly led or short of supplies. Zhang Yu cites Deng Ai's (鄧艾) conquest of Shu. He marched over 700 li through unguarded country by the Yinping (陰平) path.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "陳皥曰︰夫言空虛者，非止爲敵人不備也。但備之不嚴，守之不固，將弱兵亂，糧少勢孤，我整軍臨之，彼必望風自潰。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "若鄧艾伐蜀，由陰平之徑，行無人之地七百餘里是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "segmentId": "404f3a5e-291a-4aea-b41b-1e9e035fff32",
+  "model": "editor",
+  "inputHash": "sha256:b2a727a9ffac1dd438bb795e347c641c64d922162679e9dc527969f96cc045d9",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "74937f2a-4be1-4057-8c55-3db018e6212d",
+      "reason": "Unsupported attribution: the 一作…任之 variant note follows the embedded main text 故能擇人而任勢 inside Du You's block and is a collation note; neither the excerpt nor the source names Du You as its author."
+    }
+  ]
+}

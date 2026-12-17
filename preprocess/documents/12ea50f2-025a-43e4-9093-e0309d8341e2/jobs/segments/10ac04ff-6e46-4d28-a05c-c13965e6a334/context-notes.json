@@ -1,0 +1,42 @@
+{
+  "segmentId": "10ac04ff-6e46-4d28-a05c-c13965e6a334",
+  "model": "editor",
+  "inputHash": "sha256:85269063bbc02f1c1962d22277b21567430e39f1d9b35ca36159d67dbf8549ae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "950ee2c1-a723-4ffc-8262-a61431ad370c",
+      "anchorTokenIds": [
+        "14c98f51-7952-4588-aa4a-748345768254",
+        "70632d3c-dc24-4fa8-9b3f-e1f2d2b10c24"
+      ],
+      "body": "Zhang Yu (張預) defines 陽 as the southeast and 陰 as the northwest, that is, the sunny and shady sides.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "張預曰：東南為陽，西北為隂。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "f1a4ff25-6b8a-4a90-b729-f11a19eb9603",
+      "anchorTokenIds": [
+        "7d443f20-0a05-4b60-80e2-eb83a275112a",
+        "8ef6ebbd-c9f3-4a2c-8269-5b31fb3b871d",
+        "49503d92-c8cb-4d18-a110-62377a689f0f",
+        "f6270031-3cfc-4f24-ad6a-559c975c7b18"
+      ],
+      "body": "Commentators tie 百疾 to camp health: low, damp ground breeds disease, so high, sunny ground keeps the army well. Zhang Yu (張預) also says high ground gives a better view and is easier to charge from.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "張預曰：居高則便於覘望，利於馳逐，處下則難以為固，易以生疾。……李筌曰：夫人處卑下，必癘疾。惟高陽之地可居也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

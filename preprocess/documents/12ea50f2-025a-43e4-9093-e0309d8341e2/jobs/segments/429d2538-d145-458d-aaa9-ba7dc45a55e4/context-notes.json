@@ -1,0 +1,24 @@
+{
+  "segmentId": "429d2538-d145-458d-aaa9-ba7dc45a55e4",
+  "model": "editor",
+  "inputHash": "sha256:bed37b7cc9823e93f09984d21487f7cdbc901b0b021b89f7fa05a36d3794dd4c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8306f5fa-4971-4d14-ae51-e43b51b11139",
+      "anchorTokenIds": [
+        "cb2d1d53-9c54-4f8c-95a0-354c9bbb5e7a",
+        "c09aee1c-4fbc-4378-b6c7-03899a84ae35"
+      ],
+      "body": "全爭 sums up the three sentences just before it. Mei Yaochen (梅堯臣) explains that contending 'whole' means subduing the enemy without battle, taking cities without siege and destroying states without a long campaign, all by stratagem; that is what 謀攻 'attack by stratagem', the chapter's title, means.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：全爭者，兵不戰，城不攻，毁不久，皆以謀而屈敵，是曰「謀攻」，故不鈍兵利自完。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

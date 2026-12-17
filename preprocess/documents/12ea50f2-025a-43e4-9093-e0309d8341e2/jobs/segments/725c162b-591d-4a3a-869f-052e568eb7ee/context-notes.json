@@ -1,0 +1,47 @@
+{
+  "segmentId": "725c162b-591d-4a3a-869f-052e568eb7ee",
+  "model": "editor",
+  "inputHash": "sha256:6327b7371bb95c4bbe061740a6d77f64f3fa44472a9918e5520da6f6efaae123",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8efde946-61ad-4f81-85be-c08143fc4a85",
+      "anchorTokenIds": [
+        "caf43f42-1f45-4df3-85af-5855804a0a56",
+        "c6e1e611-d27b-4a85-8b9f-9be9d6215220",
+        "0619b8ea-16e2-4e6a-bb30-4716fdc81ff0",
+        "bccf60e6-e7be-4cd6-9945-e54c7787e82f"
+      ],
+      "body": "A string of victories is not the ideal, because every victory won in battle costs heavy casualties.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：戰而後能勝，必多殺傷，故云非善。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5e1c62e9-1988-491f-b020-e81ee9048bed",
+      "anchorTokenIds": [
+        "66ba19d0-a6a3-4b48-9444-2d557ada3d69",
+        "c244f4ba-949e-456c-b691-e6d3a4962365",
+        "38a6c44f-c95b-4fff-b513-f87a3645e1c9",
+        "8d5197a6-a6bc-4c53-b316-ccd9d3a8b463",
+        "f0ed970e-9485-4c8f-bc8a-a177e68c82a4",
+        "08c64d0e-8390-473f-9567-f5c84444f05e",
+        "35e467a7-41db-4576-943f-a536cca08d5a"
+      ],
+      "body": "This is one of the most quoted maxims in the book. He Shi cites the Later Han general Wang Ba (王霸), who would not leave camp to fight Su Mao's raiders, judging that a force far from home and short of food had to win quickly. He quoted this line, and Su Mao withdrew.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "霸曰：「不然。茂客兵遠來，糧食不足，故挑戰，以徼一切之勝。今閉營休土，所謂不戰而屈人之兵，善之善也。」茂乃引退。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

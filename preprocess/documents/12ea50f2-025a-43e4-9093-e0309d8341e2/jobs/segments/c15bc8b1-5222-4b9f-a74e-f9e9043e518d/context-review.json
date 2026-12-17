@@ -1,0 +1,13 @@
+{
+  "segmentId": "c15bc8b1-5222-4b9f-a74e-f9e9043e518d",
+  "model": "editor",
+  "inputHash": "sha256:9dedd78f3f30d0e6ff51d93d0c4fbbfa5f796e52e5ca0ba79ec36a5464de753f",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "a84e47ea-e408-4f38-9a53-278dbf14e252",
+      "reason": "Inaccurate: Zhang Yu's ladder does not double at every step (比參爲伍, 五火爲隊 are fivefold), and the excerpt elides the ladder, so the claim is unsupported by the quoted text."
+    }
+  ]
+}

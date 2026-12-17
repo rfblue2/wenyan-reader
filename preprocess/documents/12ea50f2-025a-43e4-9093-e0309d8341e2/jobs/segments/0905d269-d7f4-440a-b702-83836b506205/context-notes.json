@@ -1,0 +1,36 @@
+{
+  "segmentId": "0905d269-d7f4-440a-b702-83836b506205",
+  "model": "editor",
+  "inputHash": "sha256:350c46bac6d8ae9fe03c72d35ea4f6a3b33bef5a17c2a1c3c61c794165a6ad46",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "edabd902-6361-4c60-a404-92c6b1363b7e",
+      "anchorTokenIds": [
+        "8de1c71f-ff6f-4ade-936e-cf2435941e11",
+        "7c6af428-19f3-449a-aa9c-a91ce987df95"
+      ],
+      "body": "Commentators read 以迂為直 as deception: Cao Cao says you appear to be taking a long route while speeding along it to arrive before the enemy, and Du Mu says the show of distance makes the enemy careless before you dash forward. He Shi (何氏) cites Deng Ai's (鄧艾) surprise route into Shu, which arrived first and made Shu surrender.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "曹操曰：示以遠，速其道里，先敵至也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "誑紿敵人，使其慢易，然後急趨也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "如鍾會伐蜀而鄧艾出奇先至蜀，蜀無備而降。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

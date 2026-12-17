@@ -1,0 +1,47 @@
+{
+  "segmentId": "ba6d69cb-3ea5-48b2-82da-e81a7bdc2375",
+  "model": "editor",
+  "inputHash": "sha256:b83ce7e40a219c55d3fb9d345e4af88a461cc4a34f7df6d55e71abde3fe74a05",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e816f102-39db-47f8-8339-03de24cfc4c6",
+      "anchorTokenIds": [
+        "89515c91-c442-41a8-afe6-7b0aca78adab"
+      ],
+      "body": "司命 is the heavenly 'Controller of Fate' who decides life and death. Du Mu (杜牧) maps the pair onto this chapter's theme: 微 'subtle' is stillness, i.e. defense, and 神 'divine' is movement, i.e. attack; mastering both puts the enemy's life and death in one's hands, 'like Heaven's Controller of Fate'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "杜牧曰：微者，靜也。神者，動也。靜者守，動者攻，敵之死生悉懸於我，故如天之司命。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "95410e65-7b1b-4609-bef3-2f640a2bd464",
+      "anchorTokenIds": [
+        "561a928e-0869-4948-aa4e-0796db01b7b4",
+        "3146d651-1dee-4d68-828e-aa8bcaa667bb",
+        "f597599a-e203-4876-980c-e15f1a6f4f08",
+        "633c791e-8ae7-4a2c-a3c9-6dd826f1fbd2"
+      ],
+      "body": "'Formless' and 'soundless' are not meant literally. He Yanxi (何氏) points out that an army of a million cannot truly lack form or sound; the point is that the enemy cannot see or hear it.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "非無形也，敵人不能窺也。非無聲也，敵人不能聽也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "三軍之衆，百萬之師，安得無形與聲哉？但敵人不能窺聽耳。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

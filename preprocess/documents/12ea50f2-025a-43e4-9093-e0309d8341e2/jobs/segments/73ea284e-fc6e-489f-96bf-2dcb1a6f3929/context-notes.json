@@ -1,0 +1,31 @@
+{
+  "segmentId": "73ea284e-fc6e-489f-96bf-2dcb1a6f3929",
+  "model": "editor",
+  "inputHash": "sha256:5557a7d9545bb2b4c6f421653243102536d8bb2e8e8cdc9d9b7fb74d3412da24",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "616fbdb3-f880-4adc-bd12-0204dc2dcb11",
+      "anchorTokenIds": [
+        "ec129619-5f99-46c9-95fa-4f6a88fb4dd7",
+        "6f71c268-6f2e-40a2-a253-90ef2ccfc0d1",
+        "e5eb06fa-f5ba-41dc-8bfc-21eec446cb25"
+      ],
+      "body": "Commentators take troops that stay calm when fire breaks out as a sign that the enemy is prepared, so an attack would likely fail. He Shi (何氏) cites Man Chong (滿寵) of Wei, who expected Wu to try burning his camp on a windy night, kept his troops on alert, and beat off the raid.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "何氏曰︰火作而敵不驚呼者，有備也。我往攻，則反或受害。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "如魏滿寵征吳，敕諸將曰︰「今夕風甚猛，賊必來燒我營，宜爲之備。」諸軍皆警。夜半，果來燒營，寵掩擊破之者是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

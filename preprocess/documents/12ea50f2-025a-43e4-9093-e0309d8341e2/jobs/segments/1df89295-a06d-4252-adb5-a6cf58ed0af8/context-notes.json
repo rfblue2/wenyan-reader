@@ -1,0 +1,43 @@
+{
+  "segmentId": "1df89295-a06d-4252-adb5-a6cf58ed0af8",
+  "model": "editor",
+  "inputHash": "sha256:0203aba48e74bb9fef5e141f02b4453b980446eee2052e0b9b09d0caaeccab69",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f8f06706-18e9-4a24-af0c-e303c371181e",
+      "anchorTokenIds": [
+        "daadbfd1-6cb0-44fd-960e-012f65a69f7f",
+        "b099859b-1adc-4c08-84b7-65e0dac2a76a",
+        "96ff8d55-cf0f-44c2-a81e-ee649e32565f",
+        "7cc28c3a-2c25-45c8-925a-f1819328cfa8"
+      ],
+      "body": "Commentators read this two ways. Cao Cao (曹操) takes it as a general who first underrates the enemy and then fears their numbers. Zhang Yu (張預) also records a reading where the general is first harsh with his own men and then fears they will turn on him.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰：先輕敵，後聞其衆，則心惡之也。……或曰，先刻暴御下，後畏衆叛巳，是用威行愛不精之甚",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a2dd1efd-8c9e-467c-ba16-8a82b916edd0",
+      "anchorTokenIds": [
+        "561b331b-57bd-417d-96aa-98eeb9d657e5",
+        "f1c42044-c8ab-41e1-9f01-3cffcd209b92",
+        "8b37e0f1-5891-4508-a530-297d2e60beed"
+      ],
+      "body": "Du Mu (杜牧) and Zhang Yu (張預) read 委 as 委質, handing over hostages or pledges: envoys who come with them show the enemy is at the end of its strength and wants to stop fighting.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰：所以委質來謝，此乃勢巳窮，或有他故，必欲休息也。……張預曰：以所親愛委質來謝，是勢力窮極，欲休兵息戰也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

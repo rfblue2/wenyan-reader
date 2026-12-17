@@ -1,0 +1,46 @@
+{
+  "segmentId": "cfec8e62-f78a-4486-8627-7aff2eb2efb9",
+  "model": "editor",
+  "inputHash": "sha256:8c6be515441359ea9662538a362865c0c3c9a33ef58b91d209ba8f13c33bc313",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "77858896-c62b-4d48-b95b-3f34c3dc7a51",
+      "anchorTokenIds": [
+        "5e3fd805-173e-4b00-8052-8c8460a1ab2f",
+        "4fb019f3-cd8e-4d3c-80f9-c857fe914245"
+      ],
+      "body": "Cao Cao (曹操) reads the point as secrecy: the enemy cannot tell where to defend or attack because one's intentions never leak out. Mei Yaochen (梅堯臣) adds that the good attacker keeps his plans hidden and the good defender leaves no gaps.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰：情不泄也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：善攻者，機密不泄，善守者周備不隙。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "805b8062-0193-4369-abc6-8371c8017d1f",
+      "anchorTokenIds": [
+        "5a9454a0-87db-4130-bd16-6245947d8b0e",
+        "6808e137-1274-45ad-9f1c-bf026a225545"
+      ],
+      "body": "Zhang Yu (張預) reads it as deliberate deception: by appearing weak one draws the enemy to attack the wrong place, and by appearing strong one makes him stay on the defensive, so he never learns where he should really attack or defend.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "所謂不足者，非力弱也，蓋示敵以不足，則敵必來攻此，是敵不知其所攻也。所謂有餘者，非力彊也，蓋示敵以有餘，則敵必自守，此是敵不知其所守也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

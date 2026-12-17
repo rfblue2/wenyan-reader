@@ -1,0 +1,32 @@
+{
+  "segmentId": "809e2e4b-3f7f-4513-b77b-1b228e4add30",
+  "model": "editor",
+  "inputHash": "sha256:e9262cc2b006604e6592a52e3fdb2fa3f419dfadc4b5911e99bca395d1547baf",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6f1df1ee-fd90-4a81-b782-be9cd77ee46b",
+      "anchorTokenIds": [
+        "75d3557a-04d3-4a6c-be15-6b2c84192fec",
+        "6366edef-1b78-4b98-a657-e803ca50d78a",
+        "365c49ac-c7b4-4cf7-a78b-55d5bc4757e3",
+        "0e658cda-6fd4-4094-8488-2deb89b07d15"
+      ],
+      "body": "Du Mu cites Han Xin, who said he had not had time to win his officers over and so was in effect 'driving men from the marketplace into battle'; he put them with their backs to a river so each would fight for his life. Zhang Yu cites Zhuge Liang, who, outnumbered by Wei, still sent home soldiers due for rotation to keep his word, and his men chose to stay and fight.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "韓信曰︰「我非素得拊循士大夫，所謂驅市人而戰也。所以使之背水，令其人人自戰。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "諸葛亮與魏軍戰，以寡對衆，卒有當代者，不留而遣之，曰︰「信不可失。」於是人人願留一戰，遂大敗魏兵是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "segmentId": "5941e269-3f04-475b-9bf1-f065b78dcd51",
+  "model": "editor",
+  "inputHash": "sha256:4142aadb0c952b8936b08f7eda9ea4315089a1ad8f6edd4ef353546fff218611",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9ad1f155-9c83-4111-b1da-0fec6a32f870",
+      "anchorTokenIds": [
+        "785e82be-5790-4677-a6da-8c47cc447b00",
+        "5c1dce3b-4f52-47c6-9596-be83b6305eae",
+        "39377aaf-08fe-4a9d-b013-051afdfcff62",
+        "841a3cc1-bc3f-4023-bce2-2bd686243818"
+      ],
+      "body": "Zhang Yu (張預) explains: if you want a battle, stay back from the water so the enemy will cross; if you do not, hold the river line so they cannot. When both sides follow the same logic, nothing happens: Yang Chufu (陽處父) of Jin and Zishang (子上) of Chu each pulled back from the Zhi River to invite the other across, and both went home without fighting.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張預曰︰我欲必戰，勿近水迎敵，恐其不得渡；我不欲戰，則阻水拒之，使不能濟。晉將陽處父與楚將子上夾泜水而軍。陽子退舍，欲使楚人渡；子上亦退舍，欲令晉師渡。遂皆不戰而歸。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "3e331614-30ec-4e6e-8fc5-5e0e70cd95d4",
+      "anchorTokenIds": [
+        "b0defaa9-6480-480d-ac3a-dd8765521349",
+        "96a3888d-a025-4f2f-b1dc-27aebbf05399",
+        "9f7c2fd5-ddf2-406e-be13-fda63f744432"
+      ],
+      "body": "The danger of camping downstream is that an enemy upstream can flood the camp, as Cao Cao (曹操) says, or, as Jia Lin (賈林) adds, send poison down the current.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰恐溉我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "賈林曰︰水流之地，可以溉吾軍，可以流毒藥。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

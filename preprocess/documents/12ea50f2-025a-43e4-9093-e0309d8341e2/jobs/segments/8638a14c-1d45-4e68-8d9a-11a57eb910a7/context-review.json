@@ -1,0 +1,46 @@
+{
+  "segmentId": "8638a14c-1d45-4e68-8d9a-11a57eb910a7",
+  "model": "editor",
+  "inputHash": "sha256:a221f9a67de9a2642b9a0c23010bb9889c1017a1714a4ebe05ec13e421eabcb0",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "aac24402-ed33-414d-80d5-24fa5d1f0e02",
+      "reason": "\"a divination text\" that \"treats 九天 and 九地 as positions in a divination scheme\" is not in the cited excerpts. Source 1 only says troops deploy above 九天 and hide below 九地. Cite 常以直符加時干，後一所臨宮爲九天，後二所臨宮爲九地 or soften the wording."
+    },
+    {
+      "noteId": "3f6ecb71-3558-465b-8062-91f27990c3a3",
+      "reason": "\"Dong Zhuo urged a quick relief\" (卓欲速進赴陳倉) and \"Huangfu Song quoted this chapter … and refused\" (嵩不聽 / 嵩曰…遂不聽) are not in any cited excerpt. Source 0 only says Dong Zhuo was sent to relieve the city."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "aac24402-ed33-414d-80d5-24fa5d1f0e02",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "276938be-b8f2-4630-91ce-849cd2ce823c",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "3f6ecb71-3558-465b-8062-91f27990c3a3",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

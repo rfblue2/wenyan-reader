@@ -1,0 +1,24 @@
+{
+  "segmentId": "108a3312-820c-42b1-987a-fb87d1be2a6d",
+  "model": "editor",
+  "inputHash": "sha256:42f7df60388453265035e38ae2dd53133f67b76d54b8dd281f44892b999b1c64",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "affe93af-0854-4e45-9d5b-a4da942a6810",
+      "anchorTokenIds": [
+        "1327b264-f6cf-425f-9939-9bf96a7b77ba",
+        "81f92365-ca62-46aa-8b26-b384dfb6222e"
+      ],
+      "body": "裏 here stands for the distance unit 里 (lǐ, a Chinese mile), not 裏 \"inside\". Simplified Chinese writes both as 里, and converting back to traditional characters chose the wrong form. Traditional editions read 數十里 and 數里.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "而況遠者數十里，近者數里乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

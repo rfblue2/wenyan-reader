@@ -1,0 +1,55 @@
+{
+  "segmentId": "dc0d355e-6bf5-4e4d-9530-c7e3ae077f5e",
+  "model": "editor",
+  "inputHash": "sha256:2edafb46b0dc4105df266fd7d7cea7d3a794d3e9b549bbf15b05089f02277c0d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fbc01900-8dc6-42e6-9805-13a8804e2e52",
+      "anchorTokenIds": [
+        "8fdf0024-3ca1-4b3a-9d84-cc43ad868410"
+      ],
+      "body": "The *Shiyi jia zhu* text reads 彍弩 where this text has 張弩; Du Mu (杜牧) glosses 彍 as 張 'to draw (a bow)'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "勢如彍弩，節如發機。……杜牧曰：彍，張也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "e72c1cf6-8203-4616-96f7-5977d68ba9c1",
+      "anchorTokenIds": [
+        "14d2540c-830a-4864-a61c-59adbe7ae643",
+        "1c2293d3-3b9b-443a-b787-9dbe9acd0b18"
+      ],
+      "body": "Cao Cao (曹操) and Li Quan (李筌) gloss 險 as 'swift' and 短 as 'close'. Zhang Yu (張預) agrees and gives a concrete rule: when advancing to strike, take fifty paces as the interval and do not go too far.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "曹操、李筌曰：險，猶疾也。……曹操、李筌曰：短，近也。……張預曰：險，疾；短，近也。……其進擊，則以五十步爲節，不可過遠",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "827fb062-86e0-47fe-acaa-4ff17d80855e",
+      "anchorTokenIds": [
+        "65e316f4-8ba7-42cc-a17e-412785fe73e9",
+        "46ecc204-79cc-4a80-9ce8-283a45a163a4"
+      ],
+      "body": "Du Mu (杜牧) takes the trigger image to mean that an army in formation should not chase the enemy far, lest its ranks scatter and the enemy exploit the gap. Wang Xi (王晳) reads the drawn crossbow as waiting, and the trigger as releasing once there is an opening to exploit.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "杜牧曰：……此言戰陳不可遠逐敵人，恐有隊伍離散斷絶，反爲敵所乘也……王晳曰：戰勢如弩之張者，所以有待也；待其有可乘之勢，如發其機。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

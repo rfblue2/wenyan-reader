@@ -1,0 +1,25 @@
+{
+  "segmentId": "21e55b0a-7cfe-4ee3-813f-e7d7ca863d5e",
+  "model": "editor",
+  "inputHash": "sha256:416fdc4509deca6c3f3e4ddb5a19d5fcf662a215fdaa759c182f90eb57143b74",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3730c42b-1b97-466c-a883-09ccb99475ab",
+      "anchorTokenIds": [
+        "ea599182-7b13-4c56-9ec6-f67d1d934814",
+        "c444826e-8e96-4585-bde0-ba3861e4fb21",
+        "568848fa-8fd0-4fe4-b7b1-f82fc9a38623"
+      ],
+      "body": "旅, 卒 and 伍 are the units below the 軍. Zhang Yu gives the Zhou sizes: 500 men to a 旅, 100 to a 卒, 5 to a 伍. The point of going all the way down to five men is that at every scale, winning without fighting is best.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：周制︰萬二千五百人爲軍，五百人爲旅，百人爲卒，五人爲伍。自軍至伍，皆以不戰而勝之爲上。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

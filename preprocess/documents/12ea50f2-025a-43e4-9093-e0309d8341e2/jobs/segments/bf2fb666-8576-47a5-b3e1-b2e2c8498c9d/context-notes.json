@@ -1,0 +1,53 @@
+{
+  "segmentId": "bf2fb666-8576-47a5-b3e1-b2e2c8498c9d",
+  "model": "editor",
+  "inputHash": "sha256:9728f5bd7805e5395e825ff10db6db04bd11419f8dc03fe4afadcfe5b2bbe103",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bff157a3-4e52-4a1a-9d97-24c0400fbb4b",
+      "anchorTokenIds": [
+        "5cd8dd0e-c47c-4ae4-b928-50a6c8fe0068",
+        "b8b50b99-58d5-484d-ab58-413728e0da5c",
+        "a73e96e1-c54e-4978-94a9-f44a99fc3a17"
+      ],
+      "body": "The chapter's ranking of strategies opens here: best is to defeat the enemy's plans, and Cao Cao says this is easiest while those plans are still forming. Attacking cities comes last.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：敵始有謀，伐之易也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "23c1c380-d4fa-4a87-874c-740c80e18538",
+      "anchorTokenIds": [
+        "aecf9af5-4e11-442e-95d5-4aba2c2140bd",
+        "4cceef46-efbd-4b3b-98d5-a126deb527cc"
+      ],
+      "body": "Commentators read 伐交 in two ways. Cao Cao (曹操) takes 交 as two armies about to join battle, so 伐交 means striking just before battle is joined. Du Mu (杜牧) and Wang Xi (王晳) take it more broadly as breaking up the enemy's alliances; Du Mu's examples include Zhang Yi (張儀) offering Chu land to make it break with Qi.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：交，將合也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：非止將合而已，合之者，皆可伐也。張儀願獻秦地六百里於楚懷王，請絶齊交。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "王晳曰：謂未能全屈敵謀，當且間其交，使之解散。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

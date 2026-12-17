@@ -1,0 +1,39 @@
+{
+  "segmentId": "6515e380-ea28-4496-acd4-71e880dfc316",
+  "model": "editor",
+  "inputHash": "sha256:98af243c6c6c7e96e654dc37e68ec9acce3521f47b506cb683aef82353d8f764",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "db6c98cf-a378-46ad-bb56-3f4a60ad6cf0",
+      "anchorTokenIds": [
+        "1db205d0-2932-4ec5-916f-1acd421936fa",
+        "15bb341a-81b8-4d5e-9921-9d7cf47101d0"
+      ],
+      "body": "Du Mu (杜牧) distinguishes the two terms: 勢 is the force of something rushing down from a height, which lets water roll stones; 節 is gauging the distance before striking, which lets the bird break its prey.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "杜牧曰：勢者，自高注下，得險疾之勢，故能漂石也。節者，節量遠近則搏之，故能毁折物也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "67f3668a-461e-4e63-8f58-89a242c1e6a0",
+      "anchorTokenIds": [
+        "14cc9855-2c2e-44ff-8c74-912df4b86279"
+      ],
+      "body": "Zhang Yu (張預) says a hawk gauges the distance and watches carefully before it strikes. He cites the *Weiliaozi* (尉繚子) and Li Jing (李靖) as making the same point: wait, then release.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 勢篇 (Wikisource)",
+          "excerpt": "張預曰：鷹鸇之擒鳥雀，必節量遠近，伺候審而後擊，故能折物。《尉繚子》曰：「便吾器用，養吾武勇，發之如鳥擊。」李靖曰：「鷙鳥將擊，卑飛歛翼。」皆言待之而後發也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/勢篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "segmentId": "ff69f2ab-4a9d-42c3-893b-7df2a2e0038c",
+  "model": "editor",
+  "inputHash": "sha256:fecfb7f2e742aa1737e0ca0f70b55c4f30ca18c48f0378dc06dc14e15e09cea9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "76973a76-5fdc-4775-be71-e58539816932",
+      "anchorTokenIds": [
+        "8842ebf6-3397-44f7-a858-fc3dfe29b84d",
+        "3369a927-4d6d-4ca8-b886-734a44926c11",
+        "ca5c3250-6a21-4d38-b95e-d11fd4d1a4d0",
+        "6ec41234-7f49-4b02-a305-1613bdf2f38b",
+        "c6e26ec4-c827-4350-a81d-a1849aa62c42",
+        "40072854-d8ba-49ad-87a0-92f1e31ba89d",
+        "f198b33b-73de-4819-9819-bce905d34e26",
+        "7f5fa189-76d9-402c-895c-fc3b200ea3ab",
+        "a5363d0e-18ae-4d16-82aa-4643a8b5500c",
+        "97c752f7-f231-4a7a-9e28-1c85dc17a68e",
+        "be84e088-dd6e-4566-b028-3c5f1d6c6814",
+        "536d213e-5418-409d-a317-be7d72584078",
+        "da2a9a6e-dfcc-4fd6-8085-95d021438d9f",
+        "7407ac6f-3f20-4476-9092-8d5677d0c15d",
+        "ffb5fb27-e056-42d0-9ee8-158a00706042",
+        "a1ec3a7d-25fb-49df-a6a0-0b4c99aab198",
+        "d8dc4e97-094b-4597-a0b9-fe9b966e6edf",
+        "0fa0390d-55b7-45ee-9997-a2220ef8601f"
+      ],
+      "body": "Mei Yaochen gives a physical picture of each type: 通 roads crossing freely; 掛 ground like a net that snags whoever goes in; 支 ground where both sides hold each other off; 隘 a valley between two mountains; 險 mountains, rivers and hills. The text itself goes on to define each type by what it does to an army moving in or out.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰道路交達。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰網羅之地，往必掛綴。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰相持之地。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰兩山通谷之間。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰山川丘陵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

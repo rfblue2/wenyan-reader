@@ -1,0 +1,33 @@
+{
+  "segmentId": "f519b4c1-b3cc-4eae-a7d7-0103deb771ae",
+  "model": "editor",
+  "inputHash": "sha256:16a265e7a9a70ee30d9dae1dfe8b7165bab7c9f7d1ed22fd29536f364fe2d04e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "cdbc140e-13a1-42f5-afd9-250a1910d3d6",
+      "anchorTokenIds": [
+        "b2d7b8c9-5883-44f7-8d20-01a9efb49290",
+        "2e2fb34a-8790-4a63-bd75-7dfa5d19dd8f",
+        "98167447-0f13-48d3-856f-f66391814b9d",
+        "142ce3c9-36b0-4995-9a07-017bd21b913c",
+        "8763aabe-31b5-4e5f-a10e-d69e11adfe99"
+      ],
+      "body": "Commentators read this as tying spies to the chapter's theme of foreknowledge (先知): every matter, large or small, should be known in advance.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "言每事皆須先知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "密之又密，則事無巨細，皆先知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

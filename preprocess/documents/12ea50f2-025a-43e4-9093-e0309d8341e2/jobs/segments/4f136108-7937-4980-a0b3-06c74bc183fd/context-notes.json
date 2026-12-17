@@ -1,0 +1,45 @@
+{
+  "segmentId": "4f136108-7937-4980-a0b3-06c74bc183fd",
+  "model": "editor",
+  "inputHash": "sha256:1fff1ac381c2f35e36d5abc74cf466ea0a3781b859eaa2f80f470af009c585b4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2d030389-b853-4a71-8b95-36aceb35ad59",
+      "anchorTokenIds": [
+        "cde249e0-4a9f-4f57-889f-d515eaae89d8"
+      ],
+      "body": "Du You (杜佑) glosses 支 as 'long-lasting': neither side is well placed, so both hold out against each other. Du Mu pictures each army on its own height with a long, narrow strip of flat ground between, where an army that comes down cannot form up and must fight uphill.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "杜佑曰：支，乆也。俱不便，乆相持也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "杜牧曰：支者，我與敵人各守高險對壘，而軍中有平地，狹而且長，出軍則不能成陳，遇敵則自下禦上，彼我之勢俱不利便。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d77a9c28-f12f-4e3a-b5d6-7397e7bbc362",
+      "anchorTokenIds": [
+        "bf3c0a3f-a7f7-48a4-b2b3-12a0d6576546",
+        "7e6b0713-77de-4c1d-b340-5723601ec74d"
+      ],
+      "body": "Zhang Yu takes 利我 as the enemy pretending to turn away, to lure you off your strong ground. Instead you withdraw yourself, and if they follow, you strike when only half of them are out and their ranks are not yet formed. He cites the same advice from Li Jing (李靖).",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "張預曰：利我，謂佯背我去也，不可岀攻。……敵若來追，伺其半岀，行列未定，銳卒攻之，必獲利焉。李靖《兵法》曰：“彼此不利之地，引而佯去，待其半岀而邀擊之。”",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

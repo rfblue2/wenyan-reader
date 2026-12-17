@@ -1,0 +1,34 @@
+{
+  "segmentId": "6d086d24-7ccc-4ffd-a318-ef20cd43fa5c",
+  "model": "editor",
+  "inputHash": "sha256:4620f75230f04180e91d4e615db3f0f1a2446a1416b80223aa97ac5cc75cac84",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d162b628-5a7f-4970-9791-542e54b80665",
+      "anchorTokenIds": [
+        "ff5bbc4a-d558-4a20-a959-734cef2adc7b",
+        "b120b71c-0e2a-4f43-acb9-cd09575a1d36",
+        "3d302edf-08a6-45b8-baeb-cb62244a1b32",
+        "b40ee00a-558e-4b3d-b0ce-34d94e4626f7",
+        "11cb1448-b8b9-4cf2-8138-4d6557ca3357",
+        "f9e77253-db64-4f19-8199-250c58766153"
+      ],
+      "body": "Siege is the worst option because an army camped under strong walls grows tired and the defenders have the advantage. One attacks a city only when nothing else will do.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "若頓兵堅城之下，師老卒惰，攻守勢殊，客主力倍，以此政之爲下也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：攻城則力屈，所以必攻者，蓋不獲已耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "segmentId": "55c04e4a-b56c-43d8-a391-dfde9b017c97",
+  "model": "editor",
+  "inputHash": "sha256:d3efc60bccddf9bcb7c4d844cb5df951b7deebf4c384ab1ef8a929d101f8fd8c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "cc185e68-f5bc-434e-819d-0a7d21beb110",
+      "anchorTokenIds": [
+        "b4bad5f9-8ed2-44db-a5ac-cabef7d1fd16"
+      ],
+      "body": "In the received *Eleven Commentaries* text this chapter is titled simply 形篇. 形 means the visible 'form' or disposition of an army: how it is deployed for attack or defense, and what an enemy can see of it. Zhang Yu explains that the chapter follows 'Planning Attacks' because a disposition becomes visible only when one attacks or defends.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰軍之形也。我動彼應，兩敵相察情也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "張預曰︰兩軍攻守之形也。隱於中，則人不可得而知；見於外，則敵乘隙而至。形因攻守而顯，故次《謀攻》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

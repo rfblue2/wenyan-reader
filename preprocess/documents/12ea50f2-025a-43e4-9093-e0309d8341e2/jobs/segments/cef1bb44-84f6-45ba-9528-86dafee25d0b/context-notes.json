@@ -1,0 +1,75 @@
+{
+  "segmentId": "cef1bb44-84f6-45ba-9528-86dafee25d0b",
+  "model": "editor",
+  "inputHash": "sha256:2b42c32454ec99550e07175d10b57868f82ed1297ae82be64c8e5f5ad662d504",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "28340f4f-4874-491c-9a0b-fe34c5f5829c",
+      "anchorTokenIds": [
+        "0fa83f84-87cf-4b34-ac9b-64a4bd620084",
+        "010ddf8b-58dd-4d8d-9651-83b741a218b1",
+        "df29c344-4622-44aa-8657-2be44773d85b",
+        "48697678-fdf6-4aca-a6d5-c2797b2288db"
+      ],
+      "body": "Cao Cao (曹操) defines the measures: a 鍾 is 6 斛 4 斗 of grain, and a 石 is 120 斤 in weight.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：六斛四㪷爲鍾。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "石者，一百二十斤也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "e9af1574-58a2-43f9-8239-4db51304ce23",
+      "anchorTokenIds": [
+        "4c737e28-d633-41e1-9950-04d3f9291297",
+        "c31b31a2-d2e7-4bd3-9f25-78722dd18c7c"
+      ],
+      "body": "The ratio reflects the cost of hauling supplies: Cao Cao says transport consumes twenty units to deliver one. Du Mu (杜牧) adds that when Qin attacked the Xiongnu, grain shipped from the coastal commanderies to the Northern Loop of the Yellow River cost about thirty 鍾 for each 石 delivered.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "轉輸之法，費二十石得一石。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "秦攻匈奴，使天下運糧，起於黄腄、瑯琊負海之郡，轉輸北河，率三十鍾而致一石。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "81a99aaa-01e5-4543-9265-cece58d841fa",
+      "anchorTokenIds": [
+        "211adeee-72d3-4062-ad88-09c9be3063fc"
+      ],
+      "body": "萁稈 is fodder: Cao Cao glosses 萁 as bean stalks and 稈 as grain straw. Wang Xi (王晳) notes that the *Shiyi jia zhu* graph 𦮼 is now written 萁.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "𦮼，豆稭也。秆，禾藁也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "𦮼，今作「萁」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

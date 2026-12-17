@@ -1,0 +1,70 @@
+{
+  "segmentId": "ee2dd3f2-992c-42fd-8c04-db999e025fa7",
+  "model": "editor",
+  "inputHash": "sha256:52ac9ff02604b736d68a5d716e2db4d131d3a6e7af49111511c159a11d016e3f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2243f7f8-8dae-4962-a536-01a0f7854a3b",
+      "anchorTokenIds": [
+        "4dfd115e-ad49-4066-8b97-0ef5019bad69",
+        "e5fac6cf-33ce-4d86-81ba-822346162049",
+        "3190a4e9-ef9f-4a3f-82b6-f4538a930d63"
+      ],
+      "body": "Du Mu (杜牧) ties this first condition to the chapter's closing saying, 'know the enemy and know yourself' (知彼知己).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：下文所謂「知彼知己」是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "74502958-bf6a-4fe5-b654-94491841f3fb",
+      "anchorTokenIds": [
+        "689b36f9-89d3-40fd-8891-420164e615b9",
+        "7a20187d-1f89-470d-90d1-e4e4838a452a"
+      ],
+      "body": "Wang Xi (王晳) refers 眾寡之用 back to the earlier rules of surrounding, attacking, dividing and fighting according to relative numbers. Du Mu cites Wang Jian (王翦), who told the Qin king he could not conquer Chu without six hundred thousand men.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "王晳曰：謂我對敵兵之衆寡，圍、攻、分、戰是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "如王翦伐荊，曰「非六十萬不可」是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "03c8e88b-3fa2-42fb-b6bb-55a8e983f824",
+      "anchorTokenIds": [
+        "42b6937a-f3bc-4dc6-95aa-9815d84b5d5e",
+        "795990ad-3b4d-43de-8763-70af0b7c828e",
+        "4a5161a9-cd81-4f44-ae38-14fa69b60732"
+      ],
+      "body": "Cao Cao (曹操) glosses 上下 as ruler and ministers. Du You (杜佑) compares Mencius's saying that the right season is less than the advantage of terrain, and terrain less than harmony among people.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：君臣同欲。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "故《孟子》曰：「天時不如地利，地利不如人和。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

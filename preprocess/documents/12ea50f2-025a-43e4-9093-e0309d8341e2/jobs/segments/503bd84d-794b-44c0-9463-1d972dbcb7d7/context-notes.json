@@ -1,0 +1,65 @@
+{
+  "segmentId": "503bd84d-794b-44c0-9463-1d972dbcb7d7",
+  "model": "editor",
+  "inputHash": "sha256:46a7ecb08303cec9c68f065ba85b78c0e4605e9a631a89e769ef9c08a5205ace",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "be9136de-0c02-43cd-8193-a7c0bc2706da",
+      "anchorTokenIds": [
+        "9c1725be-8292-4253-8bc7-8761ca55eb1b",
+        "be42c60e-590a-4035-a81d-76a160a2d72d",
+        "e96f2ef9-fab2-43ac-8c7e-0812c468e9c2",
+        "7c260b6b-4b28-4e7c-87df-a600280d3783",
+        "f059dce4-35b5-4dae-b312-e1d2545875a3"
+      ],
+      "body": "Li Quan (李筌) and Du Mu (杜牧) explain the line as being prepared in advance; Mei Yaochen (梅堯臣) as guarding carefully against the unexpected. Meng Shi (孟氏) glosses 虞 as 度 'reckon' and cites the *Zuo zhuan* saying that without preparing for the unforeseen one cannot field an army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "李筌、杜牧曰：有備預也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：慎備非常。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "孟氏曰：虞，度也。《左傳》曰「不備不虞，不可以師」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "81c3d2e9-1f39-4997-9020-9f73042dff69",
+      "anchorTokenIds": [
+        "d1f29634-ba28-4f79-8e29-772d60c4a60b",
+        "9d86a70b-198f-4c5c-a87a-edc27a2e009d",
+        "c3f643ce-86de-4d11-ba80-58a2524ee451",
+        "db6a352f-a403-4114-be2d-f9ebc839c4ac",
+        "f9e7ad6c-7e4f-41e6-9e7f-a4a12ec22cfd",
+        "d9ef03c5-c1b5-417b-beb3-231ecc4dcfd1"
+      ],
+      "body": "Commentators connect this line to the saying 將在外，君命有所不受 'when the general is in the field, there are ruler's orders he does not accept', which Li Quan (李筌) quotes. They argue that a ruler giving orders from far away cannot react to battlefield conditions, so once he has appointed a capable general he must leave command to him.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "李筌曰：將在外，君命有所不受者勝，真將軍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：自閫以外，將軍制之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "segmentId": "927f50a9-84d5-4a8e-b9ec-076bf331689a",
+  "model": "editor",
+  "inputHash": "sha256:dbc282af928eee61970a9a24d5c75c7836f3dfc0db5255d4c323ea23ba71dd6c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e0f50be0-25bf-4acf-b597-85832527f080",
+      "anchorTokenIds": [
+        "b7980eed-512c-4940-8f07-e4dce15b5d54",
+        "01002a68-4a0a-4a56-a502-11a016fa4fb9",
+        "69213c68-5308-413b-9923-99bc273fe488",
+        "3f4ae50c-984a-4b49-a225-b3ae860b3e90",
+        "705a4d61-cd6b-4009-b1c5-5e4294f9cfb6",
+        "a29af186-0dc4-483b-98c2-36de130976eb",
+        "be94e6ab-ad14-4711-a45b-5dd5fb494593",
+        "3497266e-859f-46c7-8fda-eec65cc95782",
+        "94af3c41-94c3-4739-aea4-6be35d411b8f",
+        "18e2ea09-637b-44be-9e43-23d9f37362f8",
+        "d3ea99f9-b643-4f6f-a968-43474126ead8",
+        "2c9cf38a-92f0-40ea-ac69-c62266b64986"
+      ],
+      "body": "寡 and 眾 here are about strength at the point of contact, not total army size. Zhang Yu: one side is \"few\" because it spreads its troops out guarding against the other; the other is \"many\" because it keeps its force concentrated and makes the opponent do the guarding.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰左右前後，無處不爲備，則無處不兵寡也。所以寡者，爲兵分而廣備於人也；所以衆者，爲勢專而使人備己也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

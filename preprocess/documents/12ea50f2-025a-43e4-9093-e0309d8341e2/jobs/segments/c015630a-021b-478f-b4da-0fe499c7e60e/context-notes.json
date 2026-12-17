@@ -1,0 +1,39 @@
+{
+  "segmentId": "c015630a-021b-478f-b4da-0fe499c7e60e",
+  "model": "editor",
+  "inputHash": "sha256:a5321cc37d6a6dd712d0da9d64c7bd7554c8c59df1eeb22563d31e84deb99721",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "37e51f92-c603-4d5a-8b06-cbcbec511b25",
+      "anchorTokenIds": [
+        "e0959e4b-110b-4535-a432-5d59957a2008"
+      ],
+      "body": "The 孫子集註 text has 弛 'slack' here instead of 馳 'gallop', and the line that defines it reads 卒强吏弱曰弛 'strong soldiers and weak officers is called slack'. Cao Cao explains: the officers cannot control the men, so discipline goes slack and breaks down.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "故兵有走者，有弛者，……卒强吏弱曰弛。……曹操曰：吏不能統，故弛壞。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c50cc02b-4a21-44ac-b27c-fb52ffd8ce2b",
+      "anchorTokenIds": [
+        "4aeee26f-1db2-4773-991a-4fa82fc18c48",
+        "282c88ef-c10d-4b5f-b5e4-7aa20404d437"
+      ],
+      "body": "The 孫子集註 text reads 非天之災 'not disasters from Heaven', without 地. Zhang Yu sums up: the blame for all six defeats lies in human affairs.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "凡此六者，非天之災，將之過也。……張預曰：凡此六敗，咎在人事。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

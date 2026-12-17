@@ -1,0 +1,42 @@
+{
+  "segmentId": "42bff484-a9fa-4d2e-9862-b403da580ec8",
+  "model": "editor",
+  "inputHash": "sha256:5184b44ba076926dbce9153b31371323a91f16745a2d3c19a449bdb8b36033ea",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "62036f13-27b7-4d78-a7c0-51df5c6ba9ee",
+      "anchorTokenIds": [
+        "59908cbb-981e-49d2-964f-ce1b073c82e9",
+        "01b5b468-ab0a-43b0-8b0d-315d4a9c7654"
+      ],
+      "body": "堅 describes a small force that fights stubbornly instead of withdrawing or evading as the previous line advises. Li Quan (李筌) cites Li Ling (李陵), the Han commander who met a hundred thousand Xiongnu with five thousand foot soldiers and was lost.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "李筌曰：小敵不量力而堅戰者，必爲大敵所擒也。漢都尉李陵以步卒五千之衆，對十萬之軍，而見殁匈奴也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ed5e31ac-714b-4277-bbc9-c57d45b9bb3d",
+      "anchorTokenIds": [
+        "f936f76c-1483-4ddc-9d3e-15e4736acf58",
+        "59908cbb-981e-49d2-964f-ce1b073c82e9",
+        "89b1b321-5eb1-40d4-97b7-203c68ade371",
+        "01b5b468-ab0a-43b0-8b0d-315d4a9c7654"
+      ],
+      "body": "The line was quoted as a known rule in the Han. He Shi (何氏) records that when Su Jian (蘇建) lost his whole command of a few thousand against the Shanyu's tens of thousands and returned alone, officers argued against executing him by citing this maxim: he had done all a small force could.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "閎、安曰：「不然。《兵法》：『小敵之堅，大敵之擒也。』今建獨以數千當單于數萬，力戰一日，餘士盡不敢有二心，自歸而斬之，是示後人無歸意也。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

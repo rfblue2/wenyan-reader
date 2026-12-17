@@ -1,0 +1,59 @@
+{
+  "segmentId": "569314bd-27be-43b8-969d-a600b70a3a47",
+  "model": "editor",
+  "inputHash": "sha256:2f38be7ffd5a6116437ab18fc5ff688f973a3241c25f2fc2719acbd4d795ff5c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c379430f-7587-4b3c-8a8c-2e941634ac57",
+      "anchorTokenIds": [
+        "09f3375b-f708-40fd-b4df-24ef355368c2",
+        "5107f1a5-b3c6-46b4-9a62-c13672c50611"
+      ],
+      "body": "Du Mu reads 道 as benevolence and righteousness and 法 as the legal and institutional order. Li Quan gives concrete conduct: attack only rebels and never an innocent state, and let the army take no plunder. Wang Xi takes 法 to mean the five items Sunzi lists next (度, 量, 數, 稱, 勝).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "道者，仁義也；法者，法制也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "以順討逆，不伐無罪之國；軍至，無虜掠",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "法者，下之五事也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "110de185-eb52-402b-8886-569ad393d196",
+      "anchorTokenIds": [
+        "7695e949-13fe-4f7c-8d8f-c9cf444a69a2",
+        "83866f3f-460a-42dd-aa1d-6eede8c80172",
+        "77f58b38-f4e0-478e-a2c6-d6b17aba84bf"
+      ],
+      "body": "Jia Lin explains 勝敗之政: a general who keeps to the way of victory and upholds the rules of reward and punishment always wins, and one who cannot do so loses. Li Quan reads the phrase differently, as 'able to defeat the enemy's failing government' (勝敵之敗政).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰常修用兵之勝道，保賞罰之法度，如此則常爲勝，不能則敗，故曰「勝敗之政」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "立將若此者，能勝敵之敗政也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

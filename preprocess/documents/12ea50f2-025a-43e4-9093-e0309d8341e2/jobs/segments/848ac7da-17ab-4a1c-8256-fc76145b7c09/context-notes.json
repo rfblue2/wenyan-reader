@@ -1,0 +1,50 @@
+{
+  "segmentId": "848ac7da-17ab-4a1c-8256-fc76145b7c09",
+  "model": "editor",
+  "inputHash": "sha256:d255504eff018fe42efac9c5fa807f642d8a3f4c6941b2d9addd9f3da8d67d6b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "873b3c40-db47-4f7d-b080-11adf72b2b00",
+      "anchorTokenIds": [
+        "0196c60d-1aca-45d0-b716-ba5ee3b1663c"
+      ],
+      "body": "委積 'stores' is defined differently: Du Mu says money and goods (財貨), Wang Xi (王晳) says firewood, salt, vegetables and timber. Du Mu defines 輜重 as equipment and the soldiers' clothing.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰：輜重者，器械及軍士衣裝。委積者，財貨也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "王晳曰：委積謂薪鹽蔬材之屬。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "db0b066f-2978-4ac3-a991-04df08a27c22",
+      "anchorTokenIds": [
+        "258c4f3b-ccfc-4446-b024-5b057c7da325"
+      ],
+      "body": "Li Quan cites Guandu, where Cao Cao, on Xun You's (荀攸) plan, burned Yuan Shao's (袁紹) supply train and defeated him. Zhang Yu links the line back to 委軍而爭利: leaving the baggage behind means losing these three supports.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "袁紹有十萬之衆，魏武用荀攸計，焚燒紹輜重而敗紹於官渡。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "此三者謂委軍而爭利也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

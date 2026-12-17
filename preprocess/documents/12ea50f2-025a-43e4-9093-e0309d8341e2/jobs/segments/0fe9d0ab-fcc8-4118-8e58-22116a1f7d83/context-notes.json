@@ -1,0 +1,33 @@
+{
+  "segmentId": "0fe9d0ab-fcc8-4118-8e58-22116a1f7d83",
+  "model": "editor",
+  "inputHash": "sha256:a594a8c58f24c0c7bd41932bdd0e2509a735a0d66d34ef30f53403aca12a7b87",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f76a597b-ad37-45da-b86b-5d65d63865ea",
+      "anchorTokenIds": [
+        "64e33b12-e353-43fa-9ae4-d2d5e0ef3541",
+        "33f98123-b419-4f76-a718-0a0e51438111",
+        "4c10254f-4010-4722-a85e-62256c201286",
+        "f868965c-0150-4f45-b555-58c286d84d2b",
+        "887b7249-4abd-43e4-b63d-f6cbcdbc9e6a"
+      ],
+      "body": "箕, 壁, 翼 and 軫 are lunar lodges (宿), divisions of the sky that the moon passes through on its monthly circuit. Mei Yaochen (梅堯臣) places 箕 in the Dragon's Tail, calls 壁 the Eastern Wall, and puts 翼 and 軫 in the Quail's Tail. Li Quan (李筌) cites the astronomical treatises: when the moon lodges in these, there is much wind.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "李筌曰︰《天文志》︰月宿此者多風。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰箕，龍尾也；壁，東壁也；翼、軫，鶉尾也。宿在者，謂月之所次也。四宿好風，月離必起。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

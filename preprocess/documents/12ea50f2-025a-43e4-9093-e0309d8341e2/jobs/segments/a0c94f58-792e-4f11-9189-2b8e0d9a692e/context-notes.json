@@ -1,0 +1,50 @@
+{
+  "segmentId": "a0c94f58-792e-4f11-9189-2b8e0d9a692e",
+  "model": "editor",
+  "inputHash": "sha256:ba16dc60a1cad5a903f93ad7b8bda743917a180b7ab9f3be86f0b68f44840cb9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "11253242-d120-4251-8300-d0cb01ec2c7e",
+      "anchorTokenIds": [
+        "a4d497a8-324a-4089-b3ff-a9ebc875f1c1"
+      ],
+      "body": "Why a \"dead\" spy: Du Mu explains that the spy, believing the staged story, carries it to the enemy in good faith; when our real moves contradict it, he cannot escape and is killed. Du Mu compares the Han envoy Li Yiji (酈生), who persuaded Qi to stand down its defences just before Han Xin attacked, and was boiled alive by the furious Tian Heng. The Eleven Commentators text reads 令吾間知之 (\"let our spies learn it\") where this edition has 令吾聞知之.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "若我進取，與詐跡不同，間者不能脫，則爲敵所殺，故曰死間也。漢王使酈生說齊，下之；齊罷守備，韓信因而襲之；田橫怒，烹酈生。此事相近。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "死間者，爲誑事於外，令吾間知之，而傳於敵間也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "16c9e9ad-50a3-4daa-9e0a-0c68aef05e1e",
+      "anchorTokenIds": [
+        "2a95050c-a970-404f-badf-e5601f17df5f"
+      ],
+      "body": "The \"living\" spy is the scout who goes, observes and returns alive. Zhang Yu: pick intelligent, capable men to view the enemy's condition and come back to report; Du Mu adds he should look dull outside but be shrewd within, nimble, brave, and able to bear hunger, cold and humiliation.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "選智能之士，往視敵情，歸以報我。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "生間者，必取內明外愚、形劣心壯，趫捷勁勇，閑於鄙事，能忍飢寒垢耻者爲之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "segmentId": "7e54c05d-ce3c-4822-ae1f-7cf6f26b1b86",
+  "model": "editor",
+  "inputHash": "sha256:663051862073f44b88bb605e7fadb329d987dd92b74fcaa9ae5953719ee66ec5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "037bb4d3-563b-4a46-8815-4ab3dc4a0dc8",
+      "anchorTokenIds": [
+        "9e1503a8-eda4-431e-a025-df3da42df447",
+        "c4a267cf-6248-4a91-905e-999e870285ef"
+      ],
+      "body": "畫地 'draw a line on the ground' stands for the flimsiest possible defense; there are no real fortifications. Meng (孟氏) and Mei Yaochen (梅堯臣) read it as a figure for how easy the defense is. The *Sunzi jizhu* text has no 雖 here (我不欲戰，畫地而守之).",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "我不欲戰，畫地而守之。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "孟氏曰以物畫地而守，喻其易也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：畫地，喻易也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "95bbb5a8-af5f-4659-bcdb-3e60fd43ee5f",
+      "anchorTokenIds": [
+        "791896e5-4335-4cbd-b5f6-1a841e9cb294"
+      ],
+      "body": "Cao Cao (曹操) glosses 乖 as 戾 'turn aside': mislead the enemy about gain and harm so he doubts and holds back. Du Mu (杜牧) gives famous examples of bluffing with an open, quiet camp, including Zhao Yun (趙雲) against Cao Cao and Zhuge Liang (諸葛亮) opening the city gates so that Sima Yi (司馬懿) suspected an ambush and withdrew.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰：乖，戾也。戾其道，示以利害，使敵疑也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "亮時意氣自若，勑軍中悉卧旗息鼓，不得輙出，開四門，掃地却灑，宣王疑有伏，於是引去，趨北山。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

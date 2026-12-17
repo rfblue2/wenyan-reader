@@ -1,0 +1,44 @@
+{
+  "segmentId": "2630b48c-2177-4b7e-8f56-63a29e4726d8",
+  "model": "editor",
+  "inputHash": "sha256:00423787de2bf1683886b20175e620cb77f29de366354de92a2659c2148e2932",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0c89837b-73cf-4670-8e28-e94b21425285",
+      "anchorTokenIds": [
+        "8df300b1-442c-4d4e-bd28-a4e8b1110a34"
+      ],
+      "body": "Du Mu stresses that the stone cannot be stopped because of the mountain, not the stone, just as an army wins because of its 勢, not its men. He cites the Jin general Du Yu (杜預, Du Yuankai), who urged pressing on against Wu because the army's momentum was 'like splitting bamboo' (如破竹), the source of the idiom 勢如破竹.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "轉石於千仞之山，不可止遏者，在山不在石也。戰人有百勝之勇，强弱一貫者，在勢不在人也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "今兵威巳成，如破竹，數節之後，迎刃自解，無復著手。此勢也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "bdde5de8-7b04-4752-8bae-06f4681c9031",
+      "anchorTokenIds": [
+        "83a38e07-a54a-4efa-b54e-ed185a3e360e"
+      ],
+      "body": "Zhang Yu quotes the Tang general Li Jing's three kinds of 勢: morale (氣勢), terrain (地勢), and advantage taken from the enemy's state (因勢).",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "李靖曰：“兵有三勢。將輕敵，士樂戰，志勵靑雲，氣等飄風，謂之氣勢。關山狹路，羊腸狗門，一夫守之，千人不過，謂之地勢。因敵怠慢，勞役饑渴，前營未舎，後軍半濟，謂之因勢。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

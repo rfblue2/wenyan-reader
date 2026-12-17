@@ -1,0 +1,45 @@
+{
+  "segmentId": "51974592-9257-4e5f-9d54-8d286575ca33",
+  "model": "editor",
+  "inputHash": "sha256:68547798339a62ef59f3ebf3034930c29897a70dea05561d19ec6310ec8c3f84",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "87610e50-3cae-41cd-a80f-43c30c0dddc2",
+      "anchorTokenIds": [
+        "63961093-d13b-4296-867f-d5a5ef6a7470"
+      ],
+      "body": "The Eleven Commentators text reads 聖智 (\"sagely wisdom\") here instead of 聖賢. Zhang Yu explains the qualities needed: sageliness means understanding everything, wisdom means seeing the first signs of things; some read it as the ability to judge people.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "非聖智不能用間，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "聖，則事無不通；智，則洞照幾先，然後能爲間事。或曰︰聖智則能知人。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9b151f82-7fb2-4b59-b284-681742873246",
+      "anchorTokenIds": [
+        "70eac9c1-d1cc-4649-a097-8390f487d757",
+        "050cb37d-7066-4631-b842-b0168b0c4bd0"
+      ],
+      "body": "Why subtlety is needed to get the truth: Du Mu warns that spies are themselves after money and may bring back empty talk instead of real intelligence, so the general must weigh what is true and false in their reports.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "間亦有利於財寶，不得敵之實情，但將虛辭以赴我約，此須用心淵妙，乃能酌其情僞虛實也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

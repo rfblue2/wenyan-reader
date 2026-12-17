@@ -1,0 +1,55 @@
+{
+  "segmentId": "9f879d76-54b0-45a8-a2f1-ed9091d19ad3",
+  "model": "editor",
+  "inputHash": "sha256:f53ba38859ab7211d8622d30f4ab3dc94b92d3db5824d595df3db65ca6627fda",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0c55a64f-3390-468b-a5d8-a68e06782ddf",
+      "anchorTokenIds": [
+        "b98b7a89-2b94-49d9-a084-50d730750b3e",
+        "446ac630-d8d8-4a27-8ab5-3d7dfd281aa6",
+        "a1268e30-7771-469a-8a95-3beee987c904"
+      ],
+      "body": "The Eleven Commentaries (十一家注) text reads 屈伸之利 \"the advantage of contracting and extending\" where this text has 屈伸之力. Wang Xi explains it: hold back when no opening appears, and press forward when one does.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "九地之變，屈伸之利，人情之理，不可不察。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "言屈伸之利者，未見便則屈，見便則伸。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "7e11c33d-3286-438b-9ec1-b5f9ac1e77eb",
+      "anchorTokenIds": [
+        "3791e15a-c67a-4f8c-be42-24360f4f6da7",
+        "0ae55778-91f0-4ca3-9fda-7344945b14b2",
+        "2a3fde1c-3281-438a-9f28-a3f5a21db282",
+        "c54e9962-3f30-483b-8718-b40aa3874855"
+      ],
+      "body": "Du Mu reads this line as a preface: Sunzi is about to go over the nine grounds a second time, now from the angle of how soldiers feel on each. Wang Xi says 人情之理 points ahead to the lines that follow: men are united when deep in enemy land, scatter when only just across the border, and fight back when surrounded.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "今欲下文重舉九地，故於此重言，發端張本也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "言人情之理者，深專、淺散、圍禦之謂也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

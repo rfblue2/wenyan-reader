@@ -1,0 +1,78 @@
+{
+  "segmentId": "16665c62-c47c-4580-90d7-b5b20a760fac",
+  "model": "editor",
+  "inputHash": "sha256:c2f69bf4a352917597441255e97a4e1ec75ef6dbafc741240c814bef5c735cfe",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "aa2bc5e9-3fed-4540-8af9-6362ce481024",
+      "anchorTokenIds": [
+        "c0b84dee-8505-48a6-a978-2bcd88ad7375",
+        "82edc5f4-0365-45f4-927c-704c59da04c7",
+        "24d01f93-9c57-4182-972b-15f8e527d8d5",
+        "d8206686-c376-45d1-afbf-d6b52100beaf"
+      ],
+      "body": "The *Shiyi jia zhu* text reads 破車 'broken chariots' where this text has 破軍, and 蔽櫓 'screens and large shields' where it has 矛櫓. Zhang Yu (張預) reads the list as moving from the attack chariots (破車罷馬) to the baggage wagons (丘牛大車).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "始言破車疲馬者，謂攻戰之馳車也；次言丘牛大車者，卽輜重之革車也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "9d61532c-3a19-4fef-9bee-e4a947ecd6e6",
+      "anchorTokenIds": [
+        "0159e6bf-2d72-4691-9483-9c4fa0104346",
+        "899ef173-ad78-4a75-92e9-a8512a725652"
+      ],
+      "body": "Commentators differ on 丘牛. Cao Cao (曹操) takes it as oxen levied from the 丘 districts and 大車 as long-hubbed wagons; Li Quan (李筌) and Zhang Yu read 丘 as 'big', so 'big oxen'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：丘牛，謂丘邑之牛；大車，乃長轂車也。○李筌曰：丘，大也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "丘牛，大牛也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "875905e7-9f71-4a0f-ba1b-f56b250fa724",
+      "anchorTokenIds": [
+        "e1c5dbdd-0617-4b40-8337-cd853fea71f4",
+        "e02d0d86-47ac-4a52-80f2-e27518ee7675",
+        "8b0bc140-0e0d-4169-9c9a-06178a853c4c",
+        "d6ca955d-4fa2-4c0f-9245-3565d220cd55"
+      ],
+      "body": "One edition reads 'seven tenths' here as well. Mei Yaochen (梅堯臣) contrasts the two figures: the common people lose seven tenths of their resources supplying the army, the state six tenths of its oxen, horses and equipment.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "一本作「十去其七」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "百姓以財糧力役奉軍之費，其資十損乎七；公家以牛馬器仗奉軍之費，其資十損乎六。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

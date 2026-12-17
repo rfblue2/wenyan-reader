@@ -1,0 +1,53 @@
+{
+  "segmentId": "bc404965-706a-4674-8b27-8a3de52cf296",
+  "model": "editor",
+  "inputHash": "sha256:555dd880013c332796d1aaa8ee6ca153099791d0ba6a7b26fc8d1e6d6ebe0d8d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5ce3bf60-e9bc-4a0e-958e-20c6faad74ff",
+      "anchorTokenIds": [
+        "953af9fb-0230-4c81-b119-d68d058b9fac"
+      ],
+      "body": "Commentators explain the 'means' (因) of a fire attack in two ways. Cao Cao (曹操) says it means traitors inside the enemy camp. Jia Lin (賈林) says it means wind and dry weather. Chen Hao (陳皥) says it is any suitable opportunity, not only traitors.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "曹操曰︰因姦人。○李筌曰︰因姦人而內應也。○陳皥曰︰須得其便，不獨姦人。○賈林曰︰因風燥而焚之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "b99e0b79-96a5-4a34-bc95-bd0d87e19031",
+      "anchorTokenIds": [
+        "953af9fb-0230-4c81-b119-d68d058b9fac",
+        "6207d154-2b69-4ff5-a7b3-0ed6db3f524c",
+        "55d4fde6-5ebb-4137-b113-60229023c9d1",
+        "55a132cb-0bd8-4b5b-81a4-0e2e02a67b42"
+      ],
+      "body": "Textual variant: the Eleven Commentators edition reads 煙火必素具 'the fire-making materials must be prepared in advance'. Cao Cao (曹操) glosses 煙火 as equipment for burning, and Du Mu (杜牧) lists mugwort, reeds, firewood, fodder and oil.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "煙火必素具。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "曹操曰︰煙火，燒具也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰艾蒿、荻葦、薪蒭、膏油之屬，先須修事以備用。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "segmentId": "e28c435b-f20c-4b6e-b8fb-f8d71fa8e673",
+  "model": "editor",
+  "inputHash": "sha256:e91bcd5d5350ccf24eef1e44654c0a15fef5ca11da76ba735cc2ed67577d99db",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "05816ea0-4cee-4b03-a1fd-cfd3cda168bc",
+      "anchorTokenIds": [
+        "485d34ce-7470-4356-ab4c-c731d095d54a",
+        "603b3546-21f9-4e7a-95db-7cb903d1e98b"
+      ],
+      "body": "The received text writes 復 'again' (not 複) and 悅 'pleased' (here 說, its common loan form). Zhang Yu (張預) distinguishes the two moods: joy that shows on the face is 喜, and contentment felt in the heart is 悅.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "怒可以復喜，慍可以復悅，{{*|張預曰︰見於色者，謂之喜；得於心者，謂之悅。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "e567490c-7c4c-49eb-83be-f322f3dc799a",
+      "anchorTokenIds": [
+        "894d6b7d-fdc4-4b3c-8085-3682fe21040a",
+        "a67bd1da-89db-4305-b76e-7594a093f27c"
+      ],
+      "body": "Du Mu (杜牧) stresses that 亡國 here is not destroying someone else's state: a ruler who goes to war in anger without weighing his strength gets his own troops killed and his own state destroyed.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰亡國者，非能亡人之國也，言不度德、不量力，因怒興師，因慍合戰，則其兵自死，其國自亡者也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

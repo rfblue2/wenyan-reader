@@ -1,0 +1,33 @@
+{
+  "segmentId": "530612b3-46a6-4208-aaf1-92de34738243",
+  "model": "editor",
+  "inputHash": "sha256:ea982b9edf7e3d2b473d93cc9521d60d87cf655ea858d8950213a75e1ac2e378",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b2b66b6e-e509-4b77-aa99-d5730867a817",
+      "anchorTokenIds": [
+        "49942fc0-efdb-4b4a-a903-07c2b4f3a163",
+        "1c47d3a2-7496-4fa8-b09b-90563a6abcb3",
+        "100401b6-70d3-4e00-b7fd-0c3b1ebd3b70",
+        "0ef6bded-cec6-4c82-b84c-5d0cfa17d6a9",
+        "70e6bd3b-e767-49e7-b429-5d8e843f548d"
+      ],
+      "body": "'Ten against one' is a manner of speaking, not a set ratio; Wang Xi (王晳) calls it 'a rough figure'. Zhang Yu (張預) explains the logic: seeing the enemy's weak and strong points, one need not guard everywhere and can concentrate in one place, while the enemy, unable to see one's form, spreads out over ten.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "十攻一者，大約言耳。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "見敵虚實，不勞多備，故專爲一屯，彼則不然，不見我形，故分爲十處。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

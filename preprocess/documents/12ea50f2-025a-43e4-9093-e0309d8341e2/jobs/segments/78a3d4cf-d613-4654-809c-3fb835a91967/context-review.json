@@ -1,0 +1,48 @@
+{
+  "segmentId": "78a3d4cf-d613-4654-809c-3fb835a91967",
+  "model": "editor",
+  "inputHash": "sha256:90a5b9373a6686790097921ae817ab743e6734878ff3ea09ae3ae98962b50cac",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "5330a6a9-0b99-422e-baf8-54d2e14e2b17",
+      "reason": "Attributions to Mei Yaochen (sources 1-2) and Du Mu (source 3) are not supported by the cited excerpts, which omit the 梅堯臣曰/杜牧曰 speaker; cite excerpts that include the speaker."
+    },
+    {
+      "noteId": "a7ce739e-bd62-417f-8f0d-81b2708cccff",
+      "reason": "\"so attackers can reach its top\" goes beyond the excerpt 以附其城也 (\"to draw up against the wall\"); cite 李筌 土木山乘城 or soften the wording."
+    },
+    {
+      "noteId": "2ffb9375-c064-419f-9146-9f880c28597d",
+      "reason": "Excerpts omit 杜牧曰/張預曰, so the attributions are unsupported; Du Mu's \"each need a full season to be built properly\" (皆須經時精好成就) is not in the cited excerpt."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "5330a6a9-0b99-422e-baf8-54d2e14e2b17",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "noteId": "a7ce739e-bd62-417f-8f0d-81b2708cccff",
+      "supported": false,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "2ffb9375-c064-419f-9146-9f880c28597d",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

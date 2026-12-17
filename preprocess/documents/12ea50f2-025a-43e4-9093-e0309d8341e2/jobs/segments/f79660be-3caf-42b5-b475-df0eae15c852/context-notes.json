@@ -1,0 +1,29 @@
+{
+  "segmentId": "f79660be-3caf-42b5-b475-df0eae15c852",
+  "model": "editor",
+  "inputHash": "sha256:4d6e3d92f0e24d7ef1d9e6d25d0cae2d64217e977d8abc10d9f3c6d2cc97f7c3",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "025b9753-b76e-4f2c-87c8-767bd092cafa",
+      "anchorTokenIds": [
+        "58c9021c-380a-4bd9-8ade-0ed766f9234a"
+      ],
+      "body": "What the 'nine variations' are is a long-standing puzzle, since the chapter never lists nine items. Cao Cao takes them as departures from normal procedure; Wang Xi reads 九 as 'the utmost', i.e. adapting without limit; Zhang Yu takes them as the variations of the nine kinds of ground treated in chapter 11 (九地).",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "曹操曰︰變其正，得其所用九也。○王晳曰︰晳謂九者，數之極。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "凡與人爭利，必知九地之變，故次《軍爭》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "segmentId": "c1494c3c-1f87-429d-88f4-03f94a684b3f",
+  "model": "editor",
+  "inputHash": "sha256:aedb642e8cf23bcf4cebc621e8994b3a4ef09d05e27d76e5f8815cc2c909644a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1d093446-f232-47ad-8e6d-9a04f951cf2b",
+      "anchorTokenIds": [
+        "1008dc1d-ece9-44be-b58e-7d0c39bbcf70"
+      ],
+      "body": "Du Mu glosses 措 as 置 'set in place' and 忒 as 'error'. Jia Lin (賈林) instead reads 措 as 錯 'mixed': victory can be won in more than one way, so one weighs them together.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "措，猶置也。忒，差忒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "讀「措」爲「錯」，錯雜也。取敵之勝，理非一途，故雜而料之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "aa37e675-d1b5-47f6-b0c5-39407af4c1d7",
+      "anchorTokenIds": [
+        "580494ae-49db-476c-ab60-5da10003125c",
+        "f8993760-2cf0-44e6-9876-cf304fd8515f"
+      ],
+      "body": "Li Quan describes an enemy that has 'already lost' as an army worn out by long campaigning, with lax soldiers and inconsistent orders. Du Mu says one first sees the enemy's already-defeated shape and only then attacks.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "師老卒惰，法令不一，謂「已敗」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "蓋先見敵人已敗之形，然後攻之，故能致必勝之功，不差忒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

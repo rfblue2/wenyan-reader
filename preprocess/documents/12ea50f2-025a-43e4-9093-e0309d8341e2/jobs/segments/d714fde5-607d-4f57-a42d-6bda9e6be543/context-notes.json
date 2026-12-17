@@ -1,0 +1,24 @@
+{
+  "segmentId": "d714fde5-607d-4f57-a42d-6bda9e6be543",
+  "model": "editor",
+  "inputHash": "sha256:48167dc0183bbf9ba4544e381f1634ca7f5e4323c95eec6e3ab2096015db01b4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "24df7995-ac17-4e68-af94-8eec58ba04d4",
+      "anchorTokenIds": [
+        "27398867-f9f8-475d-a499-9b548b725a98",
+        "0cdc7629-d16c-4706-a7ae-da04cbe24465"
+      ],
+      "body": "The commentators agree on what to watch for: an enemy that comes on in anger but neither fights nor withdraws is probably waiting for a hidden force (奇伏) to strike.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰：備竒伏也。……杜牧曰：盛怒出陳，乆不交刃，復不解去，有所待也。當謹伺察之，恐有竒伏旁起也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

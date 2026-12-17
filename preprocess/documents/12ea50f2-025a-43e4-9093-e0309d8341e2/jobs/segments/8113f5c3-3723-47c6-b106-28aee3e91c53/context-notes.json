@@ -1,0 +1,35 @@
+{
+  "segmentId": "8113f5c3-3723-47c6-b106-28aee3e91c53",
+  "model": "editor",
+  "inputHash": "sha256:78ffc714255dc09085779de684720c7120d2eaf84391046bd4392b3453133371",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "db71f4fa-c74b-47f9-b6e3-0457715c6508",
+      "anchorTokenIds": [
+        "1d29a95d-4aa5-48ba-8c94-aa037d795aa9"
+      ],
+      "body": "Cao Cao (曹操) compares war to fire: if not contained it will burn the one who kindles it. Zhang Yu (張預) explains that a long campaign wears out the army and drains its funds, inviting upheaval, so swift victory and quick return are prized. He Shi (何氏) notes that Sunzi returns to the danger of prolonged war at both the start and the end of the chapter.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：久則不利。兵猶火也，不戢將自焚也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "何氏曰：孫子首尾言兵久之理",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "張預曰：久則師老財竭，易以生變，故但貴其速勝疾歸。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

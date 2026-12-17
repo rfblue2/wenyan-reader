@@ -1,0 +1,56 @@
+{
+  "segmentId": "5d8ac59b-c854-4fe7-bcd4-3c94b22b8f25",
+  "model": "editor",
+  "inputHash": "sha256:6a296f645eb4f61b4646e1ac9fee377e47e6aaf2acc278c28a6ead7c22565e0a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "45d3dfe7-5071-4b69-bd54-c6115c863180",
+      "anchorTokenIds": [
+        "5b51c150-bb00-4009-99ea-f497dfabaafc"
+      ],
+      "body": "Commentators read 如林 as orderly ranks, not stillness alone: Du Mu (杜牧) says that when marching slowly the troops must keep lines like the trees of a forest, to guard against surprise attack; Mei Yaochen (梅堯臣) says 'dense and not disordered, like a forest'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰︰徐，緩也。言緩行之時，須有行列如林木也，恐爲敵人之掩襲也。……梅堯臣曰︰如林之森然不亂也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "761967e5-bc95-4c3b-9740-856f81405e6f",
+      "anchorTokenIds": [
+        "c9369edd-c599-4302-92e9-1c1acb5eaa5e"
+      ],
+      "body": "陰 here is overcast, cloud-covered sky. Du Mu (杜牧) and Zhang Yu (張預) both gloss it as dark clouds covering the sky so that the heavenly bodies cannot be seen.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰︰如玄雲蔽天，不見三辰。……張預曰︰如陰雲蔽天，莫覩辰象。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "3f638e82-e696-4a2f-a676-8c483ee3e490",
+      "anchorTokenIds": [
+        "2438a4a5-46f0-4468-bf85-25b246946535",
+        "f914fa4d-e562-4113-85e5-742e70091fbb",
+        "dde74583-8e1a-4325-a923-4dea47f455e0",
+        "6c72cbcc-e22b-42e8-bc81-02b755023b5f"
+      ],
+      "body": "The first four similes, shortened to 風林火山 'wind, forest, fire, mountain', became famous in Japan as the battle-flag motto of the Sengoku-period warlord Takeda Shingen (武田信玄).",
+      "sources": [
+        {
+          "label": "風林火山 (Chinese Wikipedia)",
+          "excerpt": "是日本戰國时期甲斐国將領武田信玄所使用的軍旗，旗帜上书「疾如風，徐如林，侵掠如火，不動如山」。",
+          "url": "https://zh.wikipedia.org/wiki/风林火山",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

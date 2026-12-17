@@ -1,0 +1,60 @@
+{
+  "segmentId": "a750ac30-0594-4b5e-a97f-ea37f1f6ac46",
+  "model": "editor",
+  "inputHash": "sha256:39d908ef5fbd821942261da9efddb7406841d358b94fb95c6c0c5e5a59cca570",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "cb95e83c-0281-402d-bd30-71afe8884431",
+      "anchorTokenIds": [
+        "0e8cd136-da0e-437c-830d-45f841c048d8",
+        "7b4ec024-7e2f-4179-bd31-9fe7aa95c8a2",
+        "0897a713-99da-43b8-ba08-3f4912392133",
+        "9801369e-b45b-4fc2-95e1-e9d09c380edc",
+        "a75a330d-5128-47e2-9c75-8378af3be393"
+      ],
+      "body": "The *Sunzi jizhu* text has no clause 則我眾敵寡 here; it goes straight from 是以十攻其一也 to 能以衆擊寡者. Commentators supply the idea themselves, for example Mei Yaochen (梅堯臣): 'then we are many and the enemy few'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "我專爲一，敵分爲十，是以十攻其一也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "能以衆擊寡者，則吾之所與戰者，約矣。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：離一爲十，我常以十分擊一分，則我衆而敵寡。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5a52ce64-b77d-4f6d-b75a-97acde563e5f",
+      "anchorTokenIds": [
+        "ea167430-7b46-4724-b445-c008daa5bdb9"
+      ],
+      "body": "Du Mu (杜牧) glosses 約 as 少 'few'. Zhang Yu (張預) states the principle: a concentrated force is strong and a dispersed one weak, so striking the few with the many gives great results for little effort.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "杜牧曰：約猶少也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "夫勢聚則彊，兵散則弱，以衆彊之勢擊寡弱之兵，則衆力少而成功多矣。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

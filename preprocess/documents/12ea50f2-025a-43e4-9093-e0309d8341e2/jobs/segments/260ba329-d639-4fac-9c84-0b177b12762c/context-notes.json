@@ -1,0 +1,71 @@
+{
+  "segmentId": "260ba329-d639-4fac-9c84-0b177b12762c",
+  "model": "editor",
+  "inputHash": "sha256:f44898b4769ce773088c3107d0b96c7569c7e810f6dfea1cd8a3ca9887a07354",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "13f45a9b-fce4-4cb3-8aa6-b8ff0abf8091",
+      "anchorTokenIds": [
+        "10260219-012b-42a5-b96e-d548e2d1bc5e",
+        "92b4e61f-437c-43bf-8b8c-a3e3e93346f2",
+        "01592b01-772b-4ec4-8604-c971fd76284c",
+        "3b2ceff3-9d37-4a8d-a485-1d9acae05bac",
+        "b22d415a-f3de-4c8d-97bd-992ae4b89e76",
+        "d773ed01-951b-4444-bd8a-094f56df5503"
+      ],
+      "body": "The *Eleven Commentaries* text reads 卒未親附而罰之, matching 親附 in the second sentence. Zhang Yu has in mind a general newly raised to command who punishes before he has earned trust, and cites Sima Rangju's admission on being appointed that the troops were not yet attached to him.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "卒未親附而罰之，則不服；不服，則難用也；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "張預曰︰驟居將帥之位，恩信未加於民，而遽以刑法齊之，則怒恚而難用。故田穰苴曰︰「臣素卑賤，士卒未附，百姓不信。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "227cf4ad-ff7e-40e1-9227-356745dcac50",
+      "anchorTokenIds": [
+        "170cea09-b32e-48e3-b975-ad4fb70f6600",
+        "ba067e62-a0ad-4501-946f-1b943789336b",
+        "1faa4ba2-15c3-4eaa-8a76-5556b1922e2e",
+        "b75f552c-2535-44c1-8df1-1d89b808b86c",
+        "04a46d93-4f63-4561-979d-fb5dda4ba8f2",
+        "2ccbc2b6-3ec2-474a-8a5e-aa00035e3311",
+        "ecf77147-c41a-4c0a-bd2d-1ad8569a471e",
+        "dfbdcb41-cdbb-46e2-a11b-8fa0be371612",
+        "271faff2-25cf-42aa-94b0-bd01d952517d",
+        "5428da50-e58d-479b-bca6-a5bcc67db643",
+        "26460422-e9ba-49eb-8454-2542bbbe2b73"
+      ],
+      "body": "Cao Cao explains the second case: troops who are attached but never punished grow arrogant and lazy. Wang Xi links this to the 'spoiled children' (驕子) image in the next chapter, *Terrain*.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰恩信已洽，若無刑罰，則驕惰難用也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "王晳曰︰所謂「若驕子」也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 地形篇 (Wikisource)",
+          "excerpt": "厚而不能使，愛而不能令，亂而不能治，譬若驕子，不可用也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

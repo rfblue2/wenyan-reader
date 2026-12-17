@@ -1,0 +1,53 @@
+{
+  "segmentId": "81bc3cf1-a545-4885-8b75-e6dfbe99767e",
+  "model": "editor",
+  "inputHash": "sha256:41d9923803b01aa36ab7133348cda01affbcc393c2d9935e5f769154926d2c76",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2f931691-6149-4e4b-9b27-381ec9586844",
+      "anchorTokenIds": [
+        "73fbd6fd-6686-4f06-bebd-e4a936b2f8ec"
+      ],
+      "body": "中原 is usually understood as the Central Plains, the heartland. Cao Cao (曹操) and Zhang Yu (張預), however, explain the line in terms of 原野 'the open country': the people spend their strength hauling grain across the fields, and the households of the countryside are emptied.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：丘，十六井也。百姓財殫盡而兵不解，則運糧盡力於原野也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "張預曰：運糧則力屈，輸餉則財殫。原野之民，家産内虛，度其所費，十無其七也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ff01a588-c766-4e41-92c9-fb5ca5d9fd98",
+      "anchorTokenIds": [
+        "d6c0f4bc-ab9b-461f-9b90-46caf033af96",
+        "21e5cd43-cfef-4573-bb85-2ff3cd53a62f",
+        "ba9012e4-9f2d-4390-8df2-0ee0c94646c5",
+        "fa15d3a1-9da9-4fe6-ad31-214bae7b9bee"
+      ],
+      "body": "Du Mu takes the figure as seven-tenths of household property lost. Wang Xi says the people's loss is over half, and that 'seven' is chosen to show the state's loss, given in the next line as 'six', as slightly smaller.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "百姓糧盡財竭，力盡於原野，家業十耗其七也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "如此，則民費太半矣。要見公費差減，故云十七。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

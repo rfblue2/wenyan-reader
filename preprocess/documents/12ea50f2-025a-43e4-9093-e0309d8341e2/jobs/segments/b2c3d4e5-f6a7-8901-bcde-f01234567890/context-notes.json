@@ -1,0 +1,43 @@
+{
+  "segmentId": "b2c3d4e5-f6a7-8901-bcde-f01234567890",
+  "model": "editor",
+  "inputHash": "sha256:bb4072cce0e500b83d572a8fe1f8b2e8981a573d9b53bf8d1948e4dc5725b868",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7f24ee21-b5a2-4490-8265-69c2f472a9b8",
+      "anchorTokenIds": [
+        "e936e86d-7dbc-4f2b-b79f-6a4fa7a5a9c2",
+        "5fb7abae-51ad-4ad2-9953-5be4747fe7f4",
+        "84878886-7448-4452-af67-2629cd718aa7"
+      ],
+      "body": "Li Quan (李筌) illustrates 'capable, yet appear incapable' with the Xiongnu: Han envoys saw only weak and old men and urged an attack, but Lou Jing (婁敬) warned it was exactly this trick. Emperor Gaozu attacked anyway and was surrounded at Baideng (白登) for seven days without food. Du You (杜佑) also cites Sun Bin (孫臏) reducing his campfires to lure Pang Juan (龐涓).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "對曰：「夫兩國相制，宜矜誇其長。今臣往，徒見羸老。此必能而示之不能，臣以爲不可擊也。」……高祖爲匈奴所圍，七日乏食。……若孫臏減竈而制龐涓。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "b87a466f-38cf-41a7-ba06-ad92e7da0a95",
+      "anchorTokenIds": [
+        "66607322-251a-437b-a7b3-e6fbbbc07cbe",
+        "e69dca84-ba11-413b-bbd0-90bc983ed593",
+        "749485d5-66e7-4e1b-8beb-938776ea8558",
+        "2ced575c-5f7a-4fdb-b036-13d229f9a89d"
+      ],
+      "body": "The standard example is Han Xin (韓信) against Wei: he lined up boats at Linjin (臨晉) as if to cross there, then crossed elsewhere at Xiayang (夏陽). He Yanxi (何氏) also cites Jin borrowing a road through Yu to attack Guo (假道於虞), which hid a nearer target behind a distant one.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "何氏曰：遠而示之近者，韓信陳舟臨晉而渡夏陽是也；近而示之遠者，晉侯伐虢，假道於虞是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

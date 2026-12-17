@@ -1,0 +1,23 @@
+{
+  "segmentId": "423ab7ed-c95a-486c-a56c-18396ac9718d",
+  "model": "editor",
+  "inputHash": "sha256:8a774038a628084cb0efa2cbf249f5a8ec2ef9eb6ea394e91efef7659cc62bfd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "386fe99b-3b05-42e2-a8d6-47b49d372fbc",
+      "anchorTokenIds": [
+        "d6bebb28-a613-4a32-8898-c8d3b412b419"
+      ],
+      "body": "Cao Cao (曹操) glosses the title as choosing the advantageous route when the army moves. Wang Xi (王晳) says the chapter covers using the terrain and reading the enemy. Zhang Yu (張預) explains why it follows Chapter 8: only after knowing the variations of terrain can one choose what is advantageous when moving the army.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰擇便利而行也。○王晳曰︰行軍當據地便、察敵情也。○張預曰︰知九地之變，然後可以擇利而行軍，故次《九變》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

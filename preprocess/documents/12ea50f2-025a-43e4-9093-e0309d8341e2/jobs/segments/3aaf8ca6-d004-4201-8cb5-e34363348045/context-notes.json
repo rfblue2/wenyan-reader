@@ -1,0 +1,38 @@
+{
+  "segmentId": "3aaf8ca6-d004-4201-8cb5-e34363348045",
+  "model": "editor",
+  "inputHash": "sha256:43a7929ad36c2877e2b3e02f5166d38b05e4fa1dfc57ce6c475d87323ee6b2ca",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f90b71f1-0f53-4709-925e-42ebb73d6a63",
+      "anchorTokenIds": [
+        "fb66ab09-f2d4-4d59-8651-1b5b90748bb8"
+      ],
+      "body": "The *Junzheng* is an older military work that does not survive. Mei Yaochen (梅堯臣) calls it an old canon of the army; Wang Xi (王晳) calls it an ancient military book.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰軍之舊典。○王晳曰︰古軍書。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c6037fe0-d43f-4b3a-80b7-a2c54dff2900",
+      "anchorTokenIds": [
+        "4f9e4298-1105-4455-9c7c-860f0a7405f5"
+      ],
+      "body": "金 is the metal percussion of the army, gongs and bells. Du You (杜佑) glosses 金 as 鉦鐸 (gong and handbell); Wang Xi (王晳) says that sitting and rising, advancing and retreating, fast and slow all had their set signals.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "杜佑曰︰金，鉦鐸也。聽其音聲，以爲耳候。……王晳曰︰鼓鼙、鉦鐸之屬。坐作、進退，疾徐、疏數，皆有其節。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "segmentId": "8ac5e41c-3236-4e78-bc83-93b93ae2b375",
+  "model": "editor",
+  "inputHash": "sha256:ac9001a3a0fe7556a883e4b867ef334ab43a45ee1b2719b1e78aa4f84015783b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "270083cd-f032-4d4a-8593-a396ce055c19",
+      "anchorTokenIds": [
+        "c916f2c0-920a-41e0-9760-b7d94972eaaf",
+        "da0ee9cc-f939-4cf0-b539-11faba4b5d7a",
+        "340b6f73-3040-43d8-b814-375bb4f21ebf",
+        "54eadaf3-8324-4b53-8bc1-ae2a237bb06d",
+        "0682af60-a4ad-49b8-bd73-0c6a617592cc",
+        "3ab4a6c1-2911-4cdf-a5c7-b50a644220f7",
+        "017349db-4dc4-4b20-b5ab-b27e5b91f517"
+      ],
+      "body": "Mei Yaochen: once the ladder is gone the men can advance but not retreat. The image gave rise to the later idiom 上屋抽梯 'climb onto the roof and remove the ladder'.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰可進而不可退也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5349ba07-7ac2-4ef1-9751-6fc751d79d33",
+      "anchorTokenIds": [
+        "d81f0bf9-44eb-4ace-b406-68c934da103c",
+        "af5246ef-5d4e-43a5-b7b2-d6f0f0ecf94a",
+        "bf7e34b6-d173-422d-be79-ef025e9081bd",
+        "4927ce96-645f-4ff9-8714-8eb5f33878e7"
+      ],
+      "body": "Commentators liken this to famous no-retreat moves: Du Mu cites Meng Ming (孟明) of Qin burning his boats, and Zhang Yu cites Xiang Yu (項羽) sinking his boats after crossing the river. Du Mu also notes a variant reading 帥與之登高.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰使無退心，孟明焚舟是也。一本「帥與之登高」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "去其梯，可進而不可退；發其機，可往而不可返。項羽濟河沉舟之類也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

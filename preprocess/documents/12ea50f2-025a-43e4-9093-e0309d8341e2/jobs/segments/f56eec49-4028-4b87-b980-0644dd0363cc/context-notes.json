@@ -1,0 +1,23 @@
+{
+  "segmentId": "f56eec49-4028-4b87-b980-0644dd0363cc",
+  "model": "editor",
+  "inputHash": "sha256:979072b7dacf73e97e95920e8070f518a59d77ebd7f6444ed83b3ecb67604ef5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "17396503-e636-451b-8569-e596ed759efe",
+      "anchorTokenIds": [
+        "efb89609-e975-410d-b7d6-e33d235d8394"
+      ],
+      "body": "Despite the title, this chapter is less about fighting than about its cost: commentators say that once plans are set (chapter 1), one prepares chariots, weapons, provisions and budget. Cao Cao (曹操) sums it up as reckoning the expense first and feeding the army from the enemy.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：欲戰，必先算其費，務因糧於敵也。……張預曰：計算已定，然後完車馬、利器械、運糧草、約費用，以作戰備，故次《計》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "segmentId": "bae2a8e4-c2cb-450d-a727-f4d4dd57c895",
+  "model": "editor",
+  "inputHash": "sha256:7e25335a0a85a72324301401296064c744ea81258ad2ef633df80de49226358c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "478d907f-f7c9-4198-a39b-1e069774bf67",
+      "anchorTokenIds": [
+        "05a003cb-66ca-437f-a260-87d8fee8ed03",
+        "f5d805f2-e6c5-4200-b520-4d64defc4be1"
+      ],
+      "body": "Du Mu spells out the two sides: the harm is exhausting people and wealth; the benefit is swallowing the enemy and enlarging territory. Du You gives cautionary cases of seeing only the gain: Duke Mu of Qin, eager to surprise Zheng, ignored the risk and was routed at Xiao (627 BCE), and King Fuchai of Wu, proud of beating Qi, forgot the threat that ended in Wu's fall at Gusu.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：害之者，勞人費財；利之者，吞敵拓境。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "若秦伯見襲鄭之利，不顧崤函之敗；吳王矜伐齊之功，而忘姑蘇之禍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

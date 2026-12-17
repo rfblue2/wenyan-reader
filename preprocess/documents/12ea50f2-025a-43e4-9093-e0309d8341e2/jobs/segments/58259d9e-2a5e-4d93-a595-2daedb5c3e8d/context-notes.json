@@ -1,0 +1,40 @@
+{
+  "segmentId": "58259d9e-2a5e-4d93-a595-2daedb5c3e8d",
+  "model": "editor",
+  "inputHash": "sha256:269843e4519a9fcb3e312f27baa7605e35ef00e0a2bfb57f4ce1fdf59b1aea45",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d105f4bf-3b03-47c0-9c08-8b968fa73566",
+      "anchorTokenIds": [
+        "021bb395-d354-4e71-be61-3301174f28ec",
+        "0e67406d-5929-432d-b97b-ae61e6354e7e"
+      ],
+      "body": "Commentators read 明 and 強 as describing the result of the attack rather than the attacker: Mei Yaochen (梅堯臣) says fire makes victory 'plain and easy', and Zhang Yu (張預) that with fire one can 'clearly' win; for water, Du You (杜佑) and Mei Yaochen speak of its force, and Zhang Yu explains that water splits the enemy army, so the attacker's position becomes strong.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰明白易勝。○張預曰︰用火助攻，灼然可以取勝。……杜佑曰︰水以爲衝，故強。○梅堯臣曰︰勢之強也。○張預曰︰水能分敵之軍；彼勢分，則我勢強。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "048bd547-7689-4dab-b123-beb7415c1af5",
+      "anchorTokenIds": [
+        "3b451c04-a685-44a2-9d50-ee1b23533228",
+        "9b0dd635-a863-44dc-9dfa-245ceb7691d4"
+      ],
+      "body": "Cao Cao (曹操) explains the contrast: water can only cut off the enemy's roads and divide his army, but cannot seize his stores. Zhang Yu gives examples: Han Xin (韓信) releasing dammed water to kill the Chu general Long Ju (龍且) was only a one-time victory, while Cao Cao's burning of Yuan Shao's (袁紹) baggage train brought Yuan's ruin. Since water is inferior to fire, Sunzi treats fire in detail and water only briefly.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "曹操曰︰火佐者，取勝明也。水佐者，但可以絶敵道、分敵軍，不可以奪敵蓄積。……若韓信決水斬楚將龍且，是一時之勝也。曹公焚袁紹輜重，紹因以敗，是使之滅亡也。水不若火，故詳於火而略於水。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

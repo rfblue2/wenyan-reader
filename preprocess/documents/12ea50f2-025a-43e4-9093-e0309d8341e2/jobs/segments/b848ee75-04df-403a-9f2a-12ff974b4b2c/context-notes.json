@@ -1,0 +1,32 @@
+{
+  "segmentId": "b848ee75-04df-403a-9f2a-12ff974b4b2c",
+  "model": "editor",
+  "inputHash": "sha256:d50cee95fc13bdaa065bbf2e195b48eef632266a37b6b2badf7ba9e25c1ebbcb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e94f79ac-0ecd-4eb0-a282-8059bc463bf9",
+      "anchorTokenIds": [
+        "e3dbed1b-cb68-419b-89fc-839439f43757",
+        "4618b731-052d-41d6-99e2-c018c192698d",
+        "d1ef52dc-6ea5-47dd-98e2-87214992b424",
+        "0c7203d4-e6ab-4651-a187-5466823e0404"
+      ],
+      "body": "The *Shiyi jia zhu* text reads 生民之司命 'arbiter of the people's lives'. Wang Xi (王晳) spells out the stakes: with a worthy general the people keep their lives and the state is secure; otherwise the people are slaughtered and the state is endangered.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "故知兵之將，生民之司命，國家安危之主也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "王晳曰：將賢，則民保其生，而國家安矣；否，則民被毒殺，而國家危矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

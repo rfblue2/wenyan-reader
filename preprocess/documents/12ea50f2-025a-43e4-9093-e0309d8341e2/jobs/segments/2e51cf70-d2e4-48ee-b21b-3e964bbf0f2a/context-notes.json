@@ -1,0 +1,86 @@
+{
+  "segmentId": "2e51cf70-d2e4-48ee-b21b-3e964bbf0f2a",
+  "model": "editor",
+  "inputHash": "sha256:66d8ccb0afa32101bb67a5524aa8ebf55aa8a6ca59a74d6ae0be761266987107",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e22d6694-6af8-4402-9854-dcea70d2bd51",
+      "anchorTokenIds": [
+        "d6fecb7f-0617-457d-aad2-5e9880a145bf",
+        "f842573b-6eed-4206-aa66-f97809d2b02b",
+        "49676e71-ab62-4f70-8aad-8607e674d81e",
+        "e6f89651-4583-43d2-999a-c2ed3ddf1f60",
+        "63147fa0-ca9f-4e27-bcc1-a83012b6fb1b",
+        "36669996-fb79-4cc8-a2aa-898eb30643c5",
+        "6ae3e16f-c84b-4a3f-9aff-c994e6cc03c0",
+        "bd624e6a-da12-4d51-8d2f-5146827e2805"
+      ],
+      "body": "This line sums up the ranking above. The skilled commander wins with the higher methods, spoiling plans, splitting alliances, cutting supply lines, so that the enemy gives in without a battle.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "何氏曰：言伐謀、伐交，不至於戰。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：前所陳者，庸將之爲耳。善用兵者則不然，或破其計，或敗其交，或絶其糧，或斷其路，則可不戰而服之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9408ed5f-9c78-45f9-90e1-1b6b152102c1",
+      "anchorTokenIds": [
+        "1e046d47-fc0c-4baf-afcd-ae1e270ed1a5",
+        "3762a57b-76d8-4305-99cc-17206975be77",
+        "6561001c-9101-4136-ad77-d6b606ba70a3",
+        "a81167c7-0f62-442a-91bd-79151e61d00e",
+        "dadd5fc7-993e-40c2-9479-4cb3af17d117",
+        "00b37dc5-8347-4907-aceb-ed01eb9ece65",
+        "5f442134-3464-4653-a886-0a41918abf20",
+        "9f3a8577-3eb0-4963-8734-ab7218963afa"
+      ],
+      "body": "Du Mu's example of taking a city without assault: Sima Zhao (司馬文王) besieged Zhuge Dan in Shouchun. He did not storm the walls but dug in and waited, and the city fell after the defenders had worn themselves out.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "司馬文王圍諸葛誕於壽春，議者多欲急攻之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "六軍按甲，深溝高壘，而誕自困。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c2885d5a-b217-4903-a6be-5948d4d1ff7b",
+      "anchorTokenIds": [
+        "72f6289b-ed41-4d7d-9a46-63c851f6a25d",
+        "a0f3f099-62a0-4639-835e-73e15ce3c8da",
+        "e2630939-1581-4ed3-80c1-17c8f204bca4",
+        "fc17efeb-6c18-4003-afe6-de7624c591c0",
+        "7690113f-b260-40c7-93b9-7086cd2fa86e",
+        "c90906bf-f326-4b07-b6bd-0941f7634009",
+        "2e9942f8-d561-4231-a4c4-d55ddcca9d3b",
+        "fbd111b7-2953-44c8-977e-ab6c833d7bbf"
+      ],
+      "body": "非久 means without keeping the army in the field for a long time. A long campaign drains the state, as Sunzi argues in the previous chapter (作戰).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：毁滅人國，不久露師也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

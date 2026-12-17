@@ -1,0 +1,24 @@
+{
+  "segmentId": "0db5188f-7b4d-40bb-b1a8-bb0e9b5a3904",
+  "model": "editor",
+  "inputHash": "sha256:40a07f1393838b9e343aa6765c097ee143edddf4f0f7d3f22a130ec3147baf11",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fc66449c-fabf-452f-ac6a-a3dea26f9e4e",
+      "anchorTokenIds": [
+        "4cd9da1d-6c75-4e9c-a7eb-a652f415e9fa",
+        "6ee7be52-2fcc-4f93-a31f-f9050ce03c3d"
+      ],
+      "body": "Li Quan (李筌) reads 不復 as not reusing an earlier plan to win. Wang Xi (王晳) puts the point as: the principle of victory is one, but the forms in which one wins are endless.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "李筌曰：不復前謀以取勝，隨宜制變也。……王晳曰：夫制勝之理惟一，而所勝之形無窮也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

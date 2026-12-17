@@ -1,0 +1,54 @@
+{
+  "segmentId": "4bb83808-059b-4c35-97b3-c8b6987f31b3",
+  "model": "editor",
+  "inputHash": "sha256:144694a7b3dc116e6a0aa32e3afa62c0bbcb803f28cf97484871ea060d895fe6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7056f91a-9aff-4ec1-bd35-cc2be9d2d483",
+      "anchorTokenIds": [
+        "3878a616-7f10-41b6-9f62-a1f2316183ba",
+        "1181a0b7-d019-4566-be27-6a85d4db739c"
+      ],
+      "body": "Cao Cao glosses 蹶 as 挫 'defeat, set back', and Jia Lin (賈林) glosses 上 as 先 'front', so 上將軍 is the commander of the vanguard. Li Quan (李筌) notes that at fifty li the army suffers a setback but is not captured, unlike at a hundred li.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "曹操曰：蹷猶挫也",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "賈林曰：上猶先也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "挫軍之威，不至擒也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9b67bc5c-9886-4da3-8cd0-cf961519afef",
+      "anchorTokenIds": [
+        "c6f78e76-95e6-4027-b6b3-5ccb84360b92",
+        "b958fad3-d650-4d2b-b563-c3603a83775f",
+        "54991cc9-30c2-450c-b033-6e332bd55e34",
+        "6b21626c-846f-4e43-875a-9be56f95c362"
+      ],
+      "body": "Zhang Yu says all three cases (100, 50 and 30 li) describe moving the whole army to contend for advantage, and that at thirty li the army keeps its ranks and strength and may hope to win.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "路近不疲，至者太半，不失行列之政，不絶人馬之力，庶幾可以爭勝。上三事皆謂舉軍而爭利也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "segmentId": "d81e6efc-d2ff-4953-a5b8-ca11ee15f0c2",
+  "model": "editor",
+  "inputHash": "sha256:0a67427c439ac8068e7f07850de697e3d07358c6f3874cdaee3dd82afa177ee7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5d61cdfa-48b8-4dea-9600-2d38abe69638",
+      "anchorTokenIds": [
+        "ed2130d3-4d0b-40b0-9082-08624301f444",
+        "8f099efa-93da-4d48-9f6a-248de4652c8c",
+        "f003fdbe-b48e-4b7d-ba94-a9721dcb331d",
+        "aad11eb6-ba63-436f-bce7-666981841393",
+        "925363bf-35de-4ebd-b1db-729bdc35a52e",
+        "da976be7-363d-4352-8977-38dba1f90201",
+        "8e890ca9-1000-406d-a865-02608b1c8a33"
+      ],
+      "body": "The received *Eleven Commentaries* text reads 不能使敵之可勝, without 必; Li Quan's commentary quotes the line with both 之 and 必 (不能使敵之必可勝). Either way the point is the same. Jia Lin explains that if the enemy is shrewd and well prepared, you cannot force him to be unprepared.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "不能使敵之可勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "不能使敵之必可勝",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "賈林曰︰敵有智謀，深爲己備，不能強令不己備。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

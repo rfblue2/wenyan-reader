@@ -1,0 +1,23 @@
+{
+  "segmentId": "5a7d42bb-67c9-4114-827a-7ea5424deefb",
+  "model": "editor",
+  "inputHash": "sha256:021f670908ca0c5308f0364f9d2b10f784c16f596b5d6a1099d0d0434643de6d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9b7ac363-956d-44c5-b121-a7433d585890",
+      "anchorTokenIds": [
+        "f9b1d8e0-c5ba-4daf-9367-e5cd7482100a"
+      ],
+      "body": "軍爭 is the two armies contending for advantage, above all for favourable ground. Zhang Yu (張預) says this chapter follows 虛實 because one must know both sides' strengths and weaknesses before contending with anyone.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "張預曰：以軍爭爲名者，謂兩軍相對而爭利也。先知彼我之虚實，然後能與人爭勝，故次虚實。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "segmentId": "2ef9d0ec-f00d-4044-b864-a40806d09df3",
+  "model": "editor",
+  "inputHash": "sha256:c64f73ef89dd41c5ce12aa1e0aef36596c73b9e777a1b1b01efcefc310e2ca59",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bee8cead-3b52-4493-b9ac-0da8251f015e",
+      "anchorTokenIds": [
+        "b0e4a3c6-3b7a-4f36-893e-3b281266a657",
+        "3366ffbe-b1f7-4f32-abfb-b5cf1bf052aa",
+        "dbf2196a-8915-4396-a821-6b9bb1284786",
+        "b5067f80-7369-48e0-9223-6cb3ea11f58d",
+        "2ff469cc-f12a-46cb-859c-7e61707a276a",
+        "50f442af-4a2f-4435-89d0-b9e9fe5ab8e7",
+        "ece1f40f-2568-4b99-b09d-ad0465333d9b"
+      ],
+      "body": "Wu (吳) and Yue (越) were neighbouring states in the lower Yangzi region and bitter enemies. Zhang Yu draws the point of the example: if even sworn enemies help each other like two hands when they share danger, men who are not enemies will respond to each other all the more readily, like the snake of Changshan in the lines just before.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰吳、越，仇讎也，同處危難，則相救如兩手，況非仇讎者，豈不猶率然之相應乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "487d0a5a-6aff-4936-a621-3f789b8e3f21",
+      "anchorTokenIds": [
+        "49ae5528-a596-4dd1-8eef-ae4e48711f4b",
+        "363c6f64-5676-4d29-81fa-79218d4a64ef",
+        "9abb62a9-d93e-4bf8-95ed-d8eda492f605",
+        "d67bc958-ddf6-43fb-a3f2-bdf18ddae4ef",
+        "4c840b30-e9df-42fa-9786-d843f0afc925",
+        "dbd0b5d1-ec68-49ce-a2a4-786f68231a04",
+        "ce1eabb7-a656-4202-aa6a-fdb928c41df0"
+      ],
+      "body": "Mei Yaochen and Chen Hao stress that it is the situation (勢) that makes them do it, not goodwill: put men where they must fight together and they will save each other whatever they feel.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰勢使之然。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "人之相惡，莫甚吳越，同舟遇風，而猶相救，何則？勢使之然也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "segmentId": "502235fa-dce7-4c65-b1fc-5f2809613232",
+  "model": "editor",
+  "inputHash": "sha256:9180102c761b35bf4dcf70986992fdc1e3c112aa84eb1f215b851c8284667feb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "eb1d3935-5006-4ed3-921f-714d58d6389c",
+      "anchorTokenIds": [
+        "236bf0b6-b1ea-4f9d-b45e-dd189bb6c71d",
+        "36170ccb-85c0-475a-a1a8-fbca20571bf5",
+        "b38e3d7d-12a5-46c4-b15c-dd772f6776c3"
+      ],
+      "body": "The *Sunzi jizhu* text writes 衝 'charge, strike' for 沖 here. Cao Cao (曹操) explains it as advancing suddenly against the enemy's empty, slack points, and then withdrawing just as fast.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "進而不可禦者，衝其虚也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰：卒往進攻其虚懈，退又疾也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a99f6e56-d705-499f-96e7-991121844cf1",
+      "anchorTokenIds": [
+        "94c26ed1-0eb0-4f51-a084-be43ab1d3530"
+      ],
+      "body": "Li Quan (李筌) reads 速 as 'far': send the baggage train well ahead so the main army can withdraw out of reach. The commentary notes that he takes 速 to mean 遠. Chen Hao (陳皥) rejects Du Mu's (杜牧) reading that a defeated enemy is simply too broken to pursue. He reads the line as advancing through gaps the enemy cannot guard and withdrawing once the gain is made, before the enemy knows where to give chase.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "退者必輜重在先，行遠而大軍始退，是以不可追。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "此筌以速字爲遠者也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "蓋言乗虚而進，敵不知所禦，逐利而退，敵不知所追也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "segmentId": "a11e6476-689d-450f-b589-26e66f8efa69",
+  "model": "editor",
+  "inputHash": "sha256:fc55dd28292baca3b20df0d130e768eca35d3eea6a050319c461d54875724715",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2f72e8a8-0cb1-4a2e-8235-20540c7f943b",
+      "anchorTokenIds": [
+        "cf8391c9-0fcf-4249-8a43-0460c10d05a0",
+        "e7b12093-92b5-4c8c-ada3-10df16566e81",
+        "34347865-93fa-48b8-b2fa-3c03ed3edf93",
+        "1ea01fd1-1c02-47d2-b01a-eda10f5cffb9",
+        "68c5474d-346e-402c-baaf-4fb351bff724",
+        "6033464a-392f-4179-91ef-d26d581b9fec"
+      ],
+      "body": "This follows from the six months of preparation in the line before: a general too angry to wait sends his men straight up the walls like ants, before the siege engines are ready.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：將忿，不待攻器成，而使士卒緣城而上，如蟻之緣牆，必殺傷士卒也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "b97a1b1c-ee0f-44c7-80e2-8525836c31ca",
+      "anchorTokenIds": [
+        "1e6151d7-1b5d-43e0-a0e5-f006cd2dcb33",
+        "8c796f63-fce5-4cd4-98fe-b33850eff240",
+        "836ca1c2-b27e-4df2-b15e-b6d98a09d519",
+        "acb8709f-ff1f-4150-878e-3d629d152a77",
+        "022e0ab2-4ea7-426a-9c24-8cb463c1250a",
+        "31093774-0056-4d6a-9c05-fc88f1741d81"
+      ],
+      "body": "Du Mu gives an example from the fifth century. Emperor Taiwu of the Northern Wei, enraged by the defender Zang Zhi of Song, threw his troops at the walls of Xuyi wave after wave for a month, lost more than half of them, and withdrew without taking the city.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "太武大怒，遂攻城。乃命肉薄登城，分番相代；墜而復昇，莫有退者，屍與城平，復殺其高梁王。如此三旬，死者過半。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

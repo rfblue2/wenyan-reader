@@ -1,0 +1,53 @@
+{
+  "segmentId": "05d04b73-8f65-4fc3-a5be-4e7fb26623e1",
+  "model": "editor",
+  "inputHash": "sha256:059d82f0f1d8c40e1c1e7fa03b6a78553cddc6bbc4c75199234d6ef26be5ea1e",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "37798d83-80ed-4098-8a44-d82b246423f0",
+      "reason": "Du Mu excerpt omits 杜牧曰, so the attribution is unsupported; \"so the case is no model\" (此不可以訓也) is not in any cited excerpt."
+    },
+    {
+      "noteId": "e67c5607-1e8d-4a74-b2a4-6f79c6cda9ee",
+      "reason": "\"every formation has regular and surprise elements regardless of numbers\" (夫戰法，非論衆寡，每陳皆有奇正) is not in the cited Du Mu excerpt."
+    },
+    {
+      "noteId": "0b69d30f-791f-4d31-9fe3-c93a829d6e58",
+      "reason": "Source 3 (則當自逃，守匿其形) omits 杜佑曰, so the Du You attribution is unsupported."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "37798d83-80ed-4098-8a44-d82b246423f0",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "e67c5607-1e8d-4a74-b2a4-6f79c6cda9ee",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "0b69d30f-791f-4d31-9fe3-c93a829d6e58",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ]
+}

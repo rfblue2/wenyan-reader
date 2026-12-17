@@ -1,0 +1,56 @@
+{
+  "segmentId": "8e6a1a24-c870-495b-ba63-e4139dd45c0e",
+  "model": "editor",
+  "inputHash": "sha256:25769b186743d20a81465cc46de992ec1895be17be90b6411ea87a2f1ed9f28b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fcac494c-1875-49c6-aa13-4d884a6b27b7",
+      "anchorTokenIds": [
+        "96fd98d8-3ca8-4c06-908f-3ade0e397a59",
+        "245cf0f1-4e70-4bdc-a4b4-76b67e9e4303",
+        "ae4290f6-f7d7-44be-af75-022e75b2205f",
+        "e02e2ed9-26c0-40eb-87c5-b792e750cb4d",
+        "d139c5e8-8fd7-41da-8e3b-be5ec3844c8e",
+        "cf56a411-c62b-48d7-8843-b5e41fbba30b"
+      ],
+      "body": "Zhang Yu applies the two pairs to different sides of command: in making plans the general is calm and deep so no one can fathom him; in handling his subordinates he is fair and orderly so no one dares to slight him.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰其謀事，則安靜而幽深，人不能測；其御下，則公正而整治，人不敢慢。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "b1daf9fd-8ed0-42b3-a689-2795fbd5b3cc",
+      "anchorTokenIds": [
+        "ff68164d-9805-4df6-893a-a645f7f5ff55",
+        "bb6f740f-87e3-4f38-9844-f533d69bf30a",
+        "bb0b95ea-3f43-40d7-9703-8a2d4f902c13",
+        "5afdb7fd-20b8-48d8-ab4d-5801c3a07564",
+        "3b268f97-afae-4a01-b20b-84eb2d80364f",
+        "5441d58e-9ceb-4a5d-9167-43721d6bec85",
+        "73a8131c-dc6a-44e2-b375-eff905ed0d19",
+        "ef80bde2-2d3b-422e-be74-3953e1f22005"
+      ],
+      "body": "Cao Cao glosses 愚 as 'mislead' and cites the saying that the people can share the joy of a finished success but cannot be consulted at the start. Mei Yaochen: the army's stratagems are something the men are made to follow, not made to understand.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰愚，誤也。民可與樂成，不可與慮始。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰凡軍之權謀，使由之，而不使知之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

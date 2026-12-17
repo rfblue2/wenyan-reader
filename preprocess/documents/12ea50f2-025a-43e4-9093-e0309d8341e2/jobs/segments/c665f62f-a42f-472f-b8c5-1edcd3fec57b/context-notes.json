@@ -1,0 +1,39 @@
+{
+  "segmentId": "c665f62f-a42f-472f-b8c5-1edcd3fec57b",
+  "model": "editor",
+  "inputHash": "sha256:f32d0d6ca91040e859921f1e87d34d2c6bdb637736e111997d6b082753d30258",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b6174dca-5e2e-4bfe-84b1-f5009a648092",
+      "anchorTokenIds": [
+        "a186394f-9f28-4fc5-94e1-103b0d760bc4",
+        "9333ae0e-6e49-49a8-9aa1-775581e3a77f",
+        "da50a15d-be9d-49fe-9c73-d2453ad22b7b",
+        "5deb99a2-ca64-440e-be92-2d12ee877708",
+        "b847f63c-81b9-440b-88bb-0ad78a712094",
+        "54ba3a16-e4a3-4555-80ea-5de35c24f561",
+        "321050aa-648d-4f66-a37f-0c2742e91185",
+        "2766a9f8-a2e5-48ba-9c7a-3c1ec1164464",
+        "3fdc6aca-d07a-4482-85a0-6a79f3d872e2",
+        "62e7ecb2-e5b3-4f82-ab91-2cb15822d1ec",
+        "128cd709-90de-402e-80a6-66e5385400dd"
+      ],
+      "body": "Most commentators read the line as advice on when to switch modes. While the enemy shows no weakness, hide your dispositions and defend. When he becomes beatable, attack. Cao Cao reads the second clause differently: the enemy becomes beatable when he attacks you.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "何氏曰︰未見敵人形勢虛實有可勝之理，則宜固守。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰敵攻己，乃可勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

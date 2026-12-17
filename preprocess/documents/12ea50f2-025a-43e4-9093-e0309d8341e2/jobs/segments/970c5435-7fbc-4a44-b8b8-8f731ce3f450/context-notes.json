@@ -1,0 +1,29 @@
+{
+  "segmentId": "970c5435-7fbc-4a44-b8b8-8f731ce3f450",
+  "model": "editor",
+  "inputHash": "sha256:4b86c6ac3e28547907f241188165b097271201406ebe6b22515b263f35399a45",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5619471e-8a83-409f-9f7b-7155820d860f",
+      "anchorTokenIds": [
+        "8e1b4824-d8ef-4894-832e-39fe522e1c31"
+      ],
+      "body": "Commentators read 掛 as 'snagging, entangling'. Du Mu says it is rough ground that you share with the enemy, where the two positions interlock like a dog's teeth, so every move gets caught. If you attack and fail, the enemy holds the rough ground and blocks your way back. Mei Yaochen (梅堯臣) compares it to a net that catches whoever goes in. The 孫子集註 text writes the character as 挂.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "杜牧曰：挂者險阻之地，與敵共有。犬牙相錯，動有挂礙也。……若徃攻敵人，敵人有備，不能勝之，則爲敵人守險阻邀我歸路，難以返也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：網羅之地，往必掛綴。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

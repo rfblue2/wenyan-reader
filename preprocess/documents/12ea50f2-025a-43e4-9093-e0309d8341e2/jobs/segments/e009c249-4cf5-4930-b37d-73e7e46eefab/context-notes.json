@@ -1,0 +1,38 @@
+{
+  "segmentId": "e009c249-4cf5-4930-b37d-73e7e46eefab",
+  "model": "editor",
+  "inputHash": "sha256:e5fcaf159c46463cfcd5d078aa0c759bf20a14120874ae26ceb4ce850f1b6f0c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "11611abd-a091-4f3a-bbec-68ee7b88ed03",
+      "anchorTokenIds": [
+        "7696e43f-ef7d-4b48-9605-c2f4b07743e3",
+        "0ff5660b-c3b9-4e3f-a387-6ad444ac965b",
+        "09632aef-d697-4b2f-8e57-597371f66910",
+        "eafa5ad3-ce89-414a-944b-1d87078e52c5"
+      ],
+      "body": "Cao Cao reads the line as describing strength: one defends because one's strength is insufficient and attacks because it is more than enough. Zhang Yu reads 不足 and 有餘 as referring to the prospects of victory: one defends while the means of winning are still incomplete and attacks once they are more than sufficient. He explicitly rejects the later reading of 不足 as 'weak' and 有餘 as 'strong'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰吾所以守者，力不足也；所以攻者，力有餘也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "吾所以守者，謂取勝之道有所不足，故且待之；吾所以攻者，謂勝敵之事已有其餘，故出擊之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 形篇 (Wikisource)",
+          "excerpt": "後人謂「不足」爲「弱」，「有餘」爲「強」者，非也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

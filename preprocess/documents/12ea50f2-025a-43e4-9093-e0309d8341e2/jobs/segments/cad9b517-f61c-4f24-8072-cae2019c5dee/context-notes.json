@@ -1,0 +1,38 @@
+{
+  "segmentId": "cad9b517-f61c-4f24-8072-cae2019c5dee",
+  "model": "editor",
+  "inputHash": "sha256:684a0b0792a77cfa0dacd070e43a73026a106f57ad056034e0b8676d78f3ddcd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f2fc9844-d5c0-41cd-bab8-a98558d74ab7",
+      "anchorTokenIds": [
+        "db4b93ff-8f40-465a-b240-2809c256b2c1"
+      ],
+      "body": "數 here points back to 分數 'divisions and numbers' at the start of this chapter: troops organized into units of fixed size. Commentators say an army whose units are firmly in place can show a false disorder without really falling into it.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "實治而僞示以亂，明其部曲行伍之數也。上文所謂治衆如治寡，分數是也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d3c3412c-eb64-40b4-9202-073e3e4b226b",
+      "anchorTokenIds": [
+        "74eab967-b2be-48a9-b9e1-6ed2502fbae6"
+      ],
+      "body": "Zhang Yu illustrates showing a false weakness with a Han story: the Xiongnu hid their strong men and fat horses from Emperor Gaozu's envoys. Only Lou Jing (婁敬) suspected a trap; Gaozu attacked anyway and was surrounded at Baideng (白登).",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "匈奴匿其壯士肥馬，見其弱兵羸畜，使者十軰，皆言可擊，惟婁敬曰：兩國相攻，宜矜誇所長，今徒見老弱，必有奇兵，不可擊也。帝不從。果有白登之圍。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "segmentId": "c24f3f6a-74be-48c9-a35c-a9f7c8ed59b5",
+  "model": "editor",
+  "inputHash": "sha256:98841b0ebb66653daf0a2a5bb3572aa4bb8f065ed787feaa6d5d8ee0c11965f5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "72b10a67-94d1-4dc7-b158-219060d01398",
+      "anchorTokenIds": [
+        "fa2f1ea5-c387-4ef1-af39-9ab03ffa18c5",
+        "a59c05d2-eb61-4b15-ba6c-c9d37dbd3d37"
+      ],
+      "body": "Li Quan (李筌) assigns each signal a role: the drum sends troops forward and the bell pulls them back, while banners mark reward and flags punishment. Zhang Yu (張預) explains that a large army spread over wide ground cannot see or hear itself end to end, so sound and sight signals let even a million men advance and retreat as one.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "李筌曰︰鼓進鐸退，旌賞而旗罰。……張預曰︰夫用兵旣衆，占地必廣，首尾相遼，耳目不接，故設金鼓之聲，使之相聞，立旌旗之形，使之相見。視聽均齊，則雖百萬之衆，進退如一矣",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "21be94d9-03f1-4d65-98f5-3df1631fc78e",
+      "anchorTokenIds": [
+        "16dc6dae-b174-4235-9156-b7c2e13056be"
+      ],
+      "body": "The *Shiyi jia zhu* text reads 一人之耳目 'unify men's ears and eyes', with 人 where this text has 民; the sense is the same.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "夫金鼓旌旗者，所以一人之耳目也；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "segmentId": "49b37b97-bc41-4125-8781-e629f42f11e8",
+  "model": "editor",
+  "inputHash": "sha256:705055270bf08fae0f0016097cf9b7b5bb1ed7880ec7c19c3360decc22df0576",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "459a5ff9-79f3-4b25-9265-d35d0fc3dbda",
+      "anchorTokenIds": [
+        "d96823b3-c4ab-4141-85ca-99eb046ab91b",
+        "6f34606e-6df7-4b19-b133-f4074b2a8587",
+        "82ad65ab-df94-45ea-b4b2-307c9893cc77",
+        "8d22350d-db2f-4f12-8770-00ce34c0c135",
+        "9a024982-78e4-4ebf-9365-2f16cf772aed",
+        "b9f1cfc1-7ac8-4aa6-9c46-bb2c528ca0bd",
+        "aff4db64-9cec-4b5b-814b-c0b66c2d0c78",
+        "d9917775-b8b5-4308-8345-564db2a32f3a",
+        "0c148eec-7c56-4039-91c1-6deb934bbb52"
+      ],
+      "body": "Zhang Yu ties this back to the preceding lines: removing the ladder and releasing the trigger, putting the army in danger in order to win, is what the general must do.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰去梯發機，置兵於危險以取勝者，此將軍之所務也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

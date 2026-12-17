@@ -1,0 +1,29 @@
+{
+  "segmentId": "e1a92662-7e16-4c14-8ec6-9381207dac65",
+  "model": "editor",
+  "inputHash": "sha256:1ec2fb6488f066976625f76e78a7c8ec5460f17a3f050ad5f29da4856f69e56c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "353ad1b5-06e3-4c70-aced-eaabc713a53a",
+      "anchorTokenIds": [
+        "1a4cd5d7-bc99-47b9-a1ad-03d9087d773d"
+      ],
+      "body": "Cao Cao (曹操) glosses the title: before attacking an enemy, one must first plan. Li Quan (李筌) distinguishes 攻 'attack', besieging a city, from 戰 'battle' between drawn-up armies. Zhang Yu (張預) explains that it follows *Waging War* because stratagem can be used only once plans are set and the means of war are gathered.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：欲攻敵，必先謀。○李筌曰：合陳爲戰，圍城曰攻。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "張預曰：計議已定，戰具已集，然後可以智謀攻，故次《作戰》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

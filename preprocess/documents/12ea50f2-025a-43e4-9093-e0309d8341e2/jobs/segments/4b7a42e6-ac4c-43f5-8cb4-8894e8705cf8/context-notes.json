@@ -1,0 +1,40 @@
+{
+  "segmentId": "4b7a42e6-ac4c-43f5-8cb4-8894e8705cf8",
+  "model": "editor",
+  "inputHash": "sha256:4ecafd6d321f5384459d32217e595e6155868b6ee2b0a98caa4baf97ff24321a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d8be5f94-419b-4f91-865a-aa49750a2449",
+      "anchorTokenIds": [
+        "94e9c04c-57d7-450e-83d6-cbf02561aa47"
+      ],
+      "body": "Commentators disagree on what 四五 'four or five' refers to. Cao Cao (曹操) takes it as the advantages and dangers of the nine kinds of ground; he also records another view that it means the four or five matters just mentioned. Zhang Yu (張預) follows the first view: failing to know even one of them means one cannot win completely.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰謂九地之利害。或曰︰上四五事也。○張預曰︰四五，謂九地之利害，有一不知，未能全勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "9a924a1f-0259-4887-94dd-cd4da4a95da3",
+      "anchorTokenIds": [
+        "c02ee87e-b31d-4cdb-be3f-c2067dc4fa31",
+        "23577c4f-6630-49a6-8246-2c4cd1c17eb2",
+        "db01eab4-b579-4545-b487-64fae707905d"
+      ],
+      "body": "Textual variant: the Eleven Commentators edition has 不知一 'not knowing one [of them]' instead of 一不知. The meaning is the same.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 九地篇 (Wikisource)",
+          "excerpt": "四五者不知一，非霸王之兵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "segmentId": "fc5a1449-973e-4dfb-a23b-3d7abb42b61c",
+  "model": "editor",
+  "inputHash": "sha256:53fb46c6138e09e55d3ac9d293d4b4468c0d9442a7c5441f9e68f83441b7f179",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d02128f8-a697-4008-a6d4-08b59eb0519b",
+      "anchorTokenIds": [
+        "0198c2a2-7d30-4200-84d0-d70ff555b8b9",
+        "0ba92ee0-8e78-4113-8281-d4e6733557c2"
+      ],
+      "body": "Cao Cao (曹操) and Li Quan (李筌) cite the *Zuozhuan* battle of Changshao (長勺), where Cao Gui (曹劌) of Lu held back until Qi had drummed three times, then attacked and won: 'the first drum rouses the spirit, the second lets it flag, the third exhausts it'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "李筌曰︰奪氣，奪其銳勇。齊伐魯，戰於長勺。齊人一鼓，公將戰，曹劌曰︰「未可。」齊人三鼓，劌曰︰「可矣。」乃戰，齊師敗績。公問其故，劌曰︰「夫戰，勇氣也，一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "a62b1ffa-2287-4da1-ae98-cb9b15279817",
+      "anchorTokenIds": [
+        "7d93b5f3-1493-44a6-af95-dc19d8bd105a",
+        "2b7d1607-d22c-486a-a5fd-5bf7f22a71bb",
+        "554ed149-95c7-448c-8974-9e8b96e8634e"
+      ],
+      "body": "Mei Yaochen (梅堯臣) and Zhang Yu (張預) read morning, midday and evening as figures for the beginning, middle and end of a campaign or battle, not literal times of day.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰朝，言其始也；晝，言其中也；暮，言其終也。……張預曰︰朝喻始，晝喻中，暮喻末，非以早晚爲辭也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

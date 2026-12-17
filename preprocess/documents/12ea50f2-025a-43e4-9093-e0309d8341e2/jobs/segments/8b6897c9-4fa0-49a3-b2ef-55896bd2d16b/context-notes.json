@@ -1,0 +1,39 @@
+{
+  "segmentId": "8b6897c9-4fa0-49a3-b2ef-55896bd2d16b",
+  "model": "editor",
+  "inputHash": "sha256:115717b569754a7f2f20cce982faa82d128b452fc7539e6d1f4b65b2fd77c459",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "95e0fd05-f6e0-4084-8580-e536fabccaa5",
+      "anchorTokenIds": [
+        "c89e442c-34e7-473c-93a0-df69a9012860"
+      ],
+      "body": "The Sunzi jizhu text reads 水沫至 'foam comes down' where this edition has 水流至. Du Mu (杜牧) explains that foam on a stream shows rain upstream, so one should wait until the foam is gone and the water settles before crossing.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "上雨，水沫至，欲渡者待其定也。……杜牧曰：言過溪澗，見上流有沫，此乃上源有雨。待其沫盡，水定乃可渡。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "265eb1f0-8fb5-4e73-b6a0-71879258087b",
+      "anchorTokenIds": [
+        "45e8cd68-093d-4b13-9c14-84c21524909b",
+        "86ab35ee-16bb-4ac5-a0b8-a8d743e86791"
+      ],
+      "body": "Cao Cao (曹操) says the danger is a sudden flood when the army is half across. Du You (杜佑) adds that muddy water and foam may be a sign that the enemy has dammed the river to cut the army in two.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之九 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰：恐半濟而水遽漲也。……上雨，水當淸而反濁，沫至，此敵人權遏水之占也，欲以中絶軍。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

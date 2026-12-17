@@ -1,0 +1,51 @@
+{
+  "segmentId": "aba49773-fec0-41cd-a43b-1204b469d35c",
+  "model": "editor",
+  "inputHash": "sha256:2ff98c6810ab40ef6e75d8faf2130bc99fa31e1ccd38c1f17540d848a6435bc9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b379eb8c-f673-426e-800b-c6be86072a02",
+      "anchorTokenIds": [
+        "ecae223a-acfc-44a5-b449-7fc722fc6ef5",
+        "0542df2b-5571-4a15-819b-ef7f116446e2",
+        "b5f57e9e-2de2-4646-834e-8d3486b6cc53",
+        "173e5a74-3cec-4180-85a7-7d059abcef1c",
+        "8641af20-e8c9-4fe1-a335-fd765dc206e1",
+        "7f833dc1-5ec4-4134-bbf8-79e3dc483145",
+        "1f82e051-c127-4dfe-8630-106c01f4ef37",
+        "36c9fbc2-55ae-4678-8ddb-7edc0963c781"
+      ],
+      "body": "The traditional commentators read 全國 as taking the enemy state whole: it submits as a whole without being smashed, and conquest by breaking it in battle is only second best. Jia Lin adds that keeping the enemy state whole also keeps one's own state whole.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：興師深入長驅，距其城郭，絶其內外，敵舉國來服爲上。以兵擊破，敗而得之，其次也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "賈林曰：全得其國，我國亦全，乃爲上。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "09d01c61-385d-49af-a4f0-c820c5eae638",
+      "anchorTokenIds": [
+        "3c1c65fa-fc2e-460e-bea9-4225ea001aa0"
+      ],
+      "body": "From here Sunzi steps down a scale of units from the whole state to the smallest squad. A 軍 'army' was the largest unit, 12,500 men according to the Sima Fa (司馬法) as quoted by Cao Cao and Du Mu.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 謀攻篇 (Wikisource)",
+          "excerpt": "曹操、杜牧曰：《司馬法》曰：「一萬二千五百人爲軍。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

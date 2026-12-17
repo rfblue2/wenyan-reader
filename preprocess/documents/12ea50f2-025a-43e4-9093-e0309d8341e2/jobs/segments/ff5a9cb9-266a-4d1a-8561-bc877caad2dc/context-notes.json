@@ -1,0 +1,51 @@
+{
+  "segmentId": "ff5a9cb9-266a-4d1a-8561-bc877caad2dc",
+  "model": "editor",
+  "inputHash": "sha256:d16e8e1cd71db634f4639387b0f4e87135d2325da5900bc256b9696aa132d70b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f43eba29-26f4-4a7a-b9d8-db57d1118b44",
+      "anchorTokenIds": [
+        "179dfeb0-c606-4d3e-b0bd-a79abc429ac1"
+      ],
+      "body": "軍爭 names the chapter. Zhang Yu (張預) explains it as two armies facing each other and contending for advantage, and says the chapter follows 虛實 'Weak Points and Strong' because one must first know the weak and strong points of both sides before contending.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "張預曰：以軍爭爲名者，謂兩軍相對而爭利也。先知彼我之虚實，然後能與人爭勝，故次虚實。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "4297bf11-dbf8-410c-8d0f-9174a516c6bb",
+      "anchorTokenIds": [
+        "fc2726c3-7bbc-4aeb-a418-ee7ea34414c4",
+        "23a8656f-ddc1-4868-bda5-0f5485233fc2"
+      ],
+      "body": "交和 is a technical term. Cao Cao (曹操) says 和 is the camp gate (和門), so 交和 means the two armies' camps face each other; Du Mu (杜牧) cites the Rites of Zhou and Zheng Sizhong for 和門 as a gate marked by two banners. Zhang Yu also records an alternative reading: 和 as harmony, i.e. the army may encamp only once superiors and subordinates are in accord.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "曹操曰：軍門爲和門，左右門爲旗門，以車爲營曰轅門，以人爲營曰人門，兩軍相對爲交和。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰：《周禮》“以旌爲左右和門”。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "或曰，與上下交相和睦，然後可以出兵爲營舍",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

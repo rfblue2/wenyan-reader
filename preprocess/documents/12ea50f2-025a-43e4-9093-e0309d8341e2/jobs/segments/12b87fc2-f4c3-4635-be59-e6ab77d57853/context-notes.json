@@ -1,0 +1,33 @@
+{
+  "segmentId": "12b87fc2-f4c3-4635-be59-e6ab77d57853",
+  "model": "editor",
+  "inputHash": "sha256:227d38112645bf572235e50490b17b9945c1ad97665de3d47c4e0129c51cb903",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "53334d34-b051-471f-8c18-a1cc3049e9c8",
+      "anchorTokenIds": [
+        "9332690b-268e-423b-85dc-44f4bec0c889",
+        "e2ebfece-78e5-48dd-a154-52cf4c330faf",
+        "a53abdba-8f7c-423a-b4df-2f5f5942d5c0",
+        "30ddac11-47d3-4981-9ab7-889c205ac5c4",
+        "ecd6319e-ebeb-43eb-a8f2-2e18dad5764c"
+      ],
+      "body": "Cao Cao sums this up as 'in safety, do not forget danger; always keep up defences'. He Yanxi supports it with the Zuo zhuan maxim 'without preparing for the unforeseen, one cannot lead an army', and lists states that fell through overconfidence: Ju, Qi, Guo and Lu.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "安不忘危，常設備也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "不備不虞，不可以師。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

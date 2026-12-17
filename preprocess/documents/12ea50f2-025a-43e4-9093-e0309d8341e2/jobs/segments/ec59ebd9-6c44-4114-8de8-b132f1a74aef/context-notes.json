@@ -1,0 +1,73 @@
+{
+  "segmentId": "ec59ebd9-6c44-4114-8de8-b132f1a74aef",
+  "model": "editor",
+  "inputHash": "sha256:b959c705d97921d9b317689a8b4a50a4c955e3829181a3966fceb8de622676a2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9f6fb8c9-c741-4691-917c-34da9dc0b960",
+      "anchorTokenIds": [
+        "5a48db53-3775-4c9e-bbe5-f4a5944be194"
+      ],
+      "body": "Cao Cao and Li Quan say the point of camping back from the river is to lure the enemy into crossing. Du Mu (杜牧) cites Guo Huai (郭淮) of Wei: when Liu Bei (劉備) threatened to cross the Han River, Guo drew up away from the water, planning to strike when the enemy was half across, and Liu Bei, suspicious, did not cross.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操、李筌曰︰引敵使渡。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "魏將郭淮在漢中，蜀主劉備欲渡漢水來攻，諸將議衆寡不敵，欲依水爲陳以拒之。淮曰︰「此示弱而不足挫敵，不如遠水爲陳，引而致之，半濟而後擊，備可破也。」旣列陳，備疑，不敢渡。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "abde0d06-73fc-423b-8870-cd102776e629",
+      "anchorTokenIds": [
+        "dc4d722c-b0af-401d-b683-6e689518d85c",
+        "f23343c4-c69f-4eb9-9721-29b35bb17797"
+      ],
+      "body": "Du Mu (杜牧) and Wang Xi (王晳) both take 內 as a copying error for 汭, the bank where a river bends. Wang Xi adds that meeting the enemy right at the bank stops them crossing, while standing too far back lets the chance slip.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "「水內」，乃「汭」也，誤爲「內」耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "王晳曰︰「內」當作「汭」。迎於水汭，則敵不敢濟；遠則趨利不及，當得其宜也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c633bfcf-d4c8-40fd-a72a-7653bf723065",
+      "anchorTokenIds": [
+        "d172898f-323e-436b-9cfc-b5dbdde6970c",
+        "8841f644-0ede-4da6-b2e9-8ba470c5288f"
+      ],
+      "body": "The commentary edition reads 半濟 here. The classic cautionary case is the battle of Hong (泓) in the Spring and Autumn period: the Duke of Song refused his marshal's advice to attack the Chu army before it had finished crossing, and Song was defeated. Zhang Yu (張預) explains why the moment works: halfway across, the enemy's ranks are not yet formed and its front and rear cannot support each other.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "如春秋時宋公及楚人戰於泓，宋人既成列，楚人未旣濟。司馬曰︰「彼衆我寡，及其未旣濟也，請擊之。」公曰︰「不可。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "俟其半濟，行列未定，首尾不接，擊之必勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

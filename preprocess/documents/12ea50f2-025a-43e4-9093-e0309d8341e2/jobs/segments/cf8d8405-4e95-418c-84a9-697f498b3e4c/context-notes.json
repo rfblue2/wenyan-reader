@@ -1,0 +1,40 @@
+{
+  "segmentId": "cf8d8405-4e95-418c-84a9-697f498b3e4c",
+  "model": "editor",
+  "inputHash": "sha256:d91bd23a8ea8dd93aff90c9e11b0576ccdc8bc154a96588215d8a0f1c9463b98",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "72e6ffe4-b3b2-4ca5-ae49-8071241da51c",
+      "anchorTokenIds": [
+        "238fbd43-cbc9-4fbe-81b8-a5f67a0a3d0e",
+        "a10a04d5-7358-44bb-a924-362a259d598d"
+      ],
+      "body": "Some editions read 指向 'point the direction' instead of 掠鄉. On the 掠鄉 reading, Zhang Yu (張預) ties it to living off the enemy's grain: villages hold little, so troops must be split up to forage in many places.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "「掠鄉」一作「指向」。……張預曰︰用兵之道，大率務因糧於敵，然而鄉邑之民，所積不多，必分兵隨處掠之，乃可足用。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "28ea4ee4-ba7d-4855-9a7c-77d9ac831e4d",
+      "anchorTokenIds": [
+        "33b18cbd-a425-403d-bf0d-f26f919fd633",
+        "0d20536c-3f03-4723-8dbd-1af2a57daff7"
+      ],
+      "body": "廓地分利 has two readings. Du Mu (杜牧) takes it as opening up territory and parcelling it out to those with merit; Zhang Yu (張預) prefers dividing troops to hold the advantageous ground so the enemy cannot take it, and doubts the reward reading from the context.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰︰廓，開也。開土拓境，則分割與有功者。……張預曰︰開廓平易之地，必分兵守利，不使敵人得之。或云︰得地則分賞有功者。今觀上下之文，恐非謂此也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

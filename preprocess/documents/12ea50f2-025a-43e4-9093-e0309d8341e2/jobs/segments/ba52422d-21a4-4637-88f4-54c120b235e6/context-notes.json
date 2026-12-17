@@ -1,0 +1,57 @@
+{
+  "segmentId": "ba52422d-21a4-4637-88f4-54c120b235e6",
+  "model": "editor",
+  "inputHash": "sha256:f3ea07ddad725c33ba8ff09971da51f1510ec17e7c6c4b1eb34d3121d1b0fad1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "598549f7-7add-45e5-a577-d7b31ce4b45f",
+      "anchorTokenIds": [
+        "5cda0f81-1f1c-4699-ba58-60fa4726f569",
+        "b2ed1edc-dc00-462d-860c-b4f701d5880d"
+      ],
+      "body": "Commentators disagree on the two kinds of vehicles. Cao Cao (曹操) calls 馳車 a light (fighting) chariot and 革車 a heavy (baggage) wagon. Zhang Yu (張預), following Cao Cao's New Book, counts 75 men to an attack chariot and 25 to a supply wagon, so 1,000 of each with 100 men per pair gives exactly the 100,000 men of the text.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：馳車，輕車也，駕駟馬；革車，重車也……攻守二乘，凡一百人。興師十萬，則用車二千，輕重各半，與此同矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d796a1b4-bcd7-4092-8775-b61034432cf9",
+      "anchorTokenIds": [
+        "6439c7c1-c3cc-4df4-bd82-3f4b4200f1e8",
+        "835a8dab-b3a8-4eb8-87cf-54faee5231d8"
+      ],
+      "body": "駟 is a team of four horses, one per chariot, so 千駟 and 千乘 both mean a thousand chariots. Wang Xi (王晳) notes that a levy of a thousand chariots was the scale of a great feudal lord, so Sunzi is describing a major state's full campaign.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "一乘四馬爲駟，千駟則革車千乘。……有五戎千乘之賦，諸侯之大者。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "052d3245-ed4e-4afe-b549-cd96cf5e9b76",
+      "anchorTokenIds": [
+        "052a30e3-e46f-475d-8e52-31e8dd4f4d96",
+        "25cf3213-eb94-435b-8356-4b96f331071f",
+        "d787a16a-5629-4dbe-bdc2-a956b3be3ead"
+      ],
+      "body": "Cao Cao (曹操) reads 千里 as campaigning a thousand li beyond one's own border. Li Quan (李筌) adds that hauling grain that far takes twenty people to supply one soldier, which is why the chapter later urges feeding the army from the enemy.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "曹操曰：越境千里。……千里之外贏糧，則二十人奉一人也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

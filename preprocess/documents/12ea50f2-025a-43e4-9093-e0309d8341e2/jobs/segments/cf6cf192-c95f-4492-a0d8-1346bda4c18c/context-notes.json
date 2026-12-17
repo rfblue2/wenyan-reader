@@ -1,0 +1,46 @@
+{
+  "segmentId": "cf6cf192-c95f-4492-a0d8-1346bda4c18c",
+  "model": "editor",
+  "inputHash": "sha256:32767193a0ecf393147dfc04406c46e959aa9a06ca6473b78a8cdd8dd5ff1afb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2d52b91b-0a85-4370-ad0e-e74625c1c55a",
+      "anchorTokenIds": [
+        "7fce0af8-21cc-479d-a393-90c7a3892258",
+        "992035e4-ae5f-4f38-b2a4-d1053caee0f4"
+      ],
+      "body": "引勝 has two readings. Cao Cao (曹操) and Li Quan (李筌) gloss 引 as 奪 'take away', giving 'throw away one's own victory'. Du Mu (杜牧) reads it as drawing the enemy on to defeat you, as if leading them to victory.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：引，奪也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：言我軍疑惑，自致擾亂，如引敵人使勝我也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "86c7dcc3-691f-49b3-8453-58c3c639f9b2",
+      "anchorTokenIds": [
+        "55f4fecf-1f8c-469c-8345-206398918836",
+        "3bbaf6d4-ce86-4c27-a0ef-9950d3e47b31"
+      ],
+      "body": "Li Quan (李筌) illustrates with Zhao Kuo (趙括), whom the king of Zhao appointed despite Lin Xiangru's (藺相如) warning that he had only read his father's books. The result was the disaster at Changping (長平), the 'trouble from the feudal lords' this line describes.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "趙上卿藺相如言趙括徒能讀其父書，然未知合變，王今以名使括，如膠柱鼓瑟。此則「不知三軍之權，而同三軍之任」。趙王不從，果有長平之敗，諸侯之難至也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

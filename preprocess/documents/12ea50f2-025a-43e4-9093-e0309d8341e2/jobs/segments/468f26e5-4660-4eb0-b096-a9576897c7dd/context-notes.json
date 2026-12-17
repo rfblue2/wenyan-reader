@@ -1,0 +1,56 @@
+{
+  "segmentId": "468f26e5-4660-4eb0-b096-a9576897c7dd",
+  "model": "editor",
+  "inputHash": "sha256:d1634ab8f40e9a8c8699acbb57b9f22ae29750900821e723b07dbebd055339a1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a23c187d-4902-4caf-b631-f265e5d58ad4",
+      "anchorTokenIds": [
+        "1e1f7cb4-7c8e-4cf2-8b09-87736e400c50",
+        "c1a37898-e33d-44be-a432-169ee81de76e",
+        "1ccc477a-c5ba-40cd-8a18-eda32ad3647a",
+        "2e2c0f34-7046-4986-8bbb-d781d2741af0"
+      ],
+      "body": "Cao Cao and Li Quan read 拙速 as 'clumsy, yet winning by speed', and take 未睹 to mean such a thing does not exist. Du Mu goes further: speed avoids wearing out the army and wasting money, so speed itself counts as skill. The phrase later became the saying 兵貴拙速 'in war, prize speed even if clumsy'; Wei Sigong uses it in his advice to Xu Jingye in 684.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "曹操、李筌曰：雖拙，有以速勝。未睹者，言其無也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：攻取之間，雖拙於機智，然以神速爲上，蓋無老師、費財、鈍兵之患，則爲巧矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "兵貴拙速，宜早渡淮北，親率大衆，直入東都。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d562bdd2-1b23-459a-8497-de6d1cdeb39a",
+      "anchorTokenIds": [
+        "85f2395b-6836-4883-a3c1-684401611580",
+        "2e2c0f34-7046-4986-8bbb-d781d2741af0",
+        "232ca4af-0cff-488f-89bb-fe16bcc3141d",
+        "0a99e24d-6b2d-40c1-8d04-5a4ee66ea46a"
+      ],
+      "body": "Du You's example of a long war ruining a state: Zhibo of Jin besieged the Zhao clan for over a year without returning and was captured by Zhao Xiangzi, which led to his death and the partition of his lands (the prelude to the split of Jin, 453 BCE).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "若智伯圍趙，逾年不歸，卒爲襄子所擒，身死國分。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

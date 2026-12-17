@@ -1,0 +1,33 @@
+{
+  "segmentId": "38e39df3-715d-4282-aca8-b2872c3fc1f2",
+  "model": "editor",
+  "inputHash": "sha256:d3d4309d2cff58111645e8a5c8660a86f1fc0cadbfddfacd5080b51774667db8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "416a2bb6-18bf-4259-a72f-fc47d7b52420",
+      "anchorTokenIds": [
+        "cae4b4db-dc73-4458-ad0f-9b0f3d8761ab",
+        "ec37db19-97e9-430e-9c18-dc2a770b6967",
+        "0c5c39fe-30ff-46c8-9d9d-0b7c9012aa8d",
+        "107e06f9-9075-4f70-b9f7-91b5c1b89871",
+        "0b6017a5-15da-46d8-8f0c-88489b04f612"
+      ],
+      "body": "Cao Cao glosses 業 as 'affairs, undertakings': keep rival states worn out with tasks so they never rest. Du You's example is the state of Han persuading Qin to dig a canal, a scheme meant to tie up Qin's labour.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "業，事也。使其煩勞，若彼入我出，彼出我入也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "能以事勞役諸侯之人，令不得安佚。韓人令秦鑿渠之類是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

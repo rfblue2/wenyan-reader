@@ -1,0 +1,63 @@
+{
+  "segmentId": "35c11aed-182e-4824-bb05-e14f6841b8af",
+  "model": "editor",
+  "inputHash": "sha256:8eb01c0c72424f7b5f8982ef8a9ccd695ff6d5ddb5dfdcfee5fbf26b5103a680",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "592495e0-cd7b-4852-a3d1-5ddc26f90514",
+      "anchorTokenIds": [
+        "c7fc5e2f-3f85-4242-bee8-e82b25832e63"
+      ],
+      "body": "The received text reads 圮地 'ruined ground': low, waterlogged or broken country with nothing to rely on, where an army should not camp. Commentators describe it as mountain forest, passes and marshes. 泛 'flooded' gives a similar sense.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "曹操曰︰無所依也。水毁曰圮。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "張預曰︰山林、險阻、沮澤，凡難行之道，爲圮地。以其無所依，故不可舍止。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5ba3f55b-e454-4ad5-bd64-b5893e682b31",
+      "anchorTokenIds": [
+        "16c6873a-38b2-4951-88b7-62002799b2c3",
+        "0f9f7568-08b6-4b55-bba6-86b9b49a99dd",
+        "7528f364-f855-4f6e-9606-33e8f4c2bf42",
+        "52f69f8b-4eef-414f-a569-f36c46093491"
+      ],
+      "body": "These kinds of ground return in chapter 11 (九地), where they are defined in full. Zhang Yu holds that these five are the 'nine variations' given only in outline, which is why the list stops at five.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "從「圮地無舍」至此爲九變，止陳五事者，舉其大略也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "4b9efb4d-31bc-4efa-80a8-01b5b0daf4e6",
+      "anchorTokenIds": [
+        "52f69f8b-4eef-414f-a569-f36c46093491",
+        "7f6cb6f6-90bb-4ea2-b40f-c0b3ffd00a7e"
+      ],
+      "body": "The classic example is Han Xin's battle of Jingxing (204 BCE), where he drew up his troops with a river at their backs so that they had to fight to survive, and defeated Zhao.",
+      "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "張預曰︰走無所往，當殊死戰，淮陰背水陳是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

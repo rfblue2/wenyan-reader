@@ -1,0 +1,46 @@
+{
+  "segmentId": "8c4c06ca-1886-4d5c-9f2b-331ad952b21b",
+  "model": "editor",
+  "inputHash": "sha256:083408253fb3852c25fd86c30f0bf2cb45f9c4b04c4b4bc890d578c81fa699a6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f966f4f0-dc56-41b6-9bdb-83b24c8157b2",
+      "anchorTokenIds": [
+        "f95f66e5-0d92-4d28-a956-7e0986b02416"
+      ],
+      "body": "Du Mu (杜牧) says soldiers do not all become angry of their own accord; the general stirs their anger. His example is Tian Dan (田單) at Jimo, who got the besieging Yan army to cut off the noses of captured Qi soldiers and dig up the graves outside the city, which enraged the defenders.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "萬人非能同心皆怒，在我激之以勢使然也。田單守卽墨，使燕人劓降者，掘城中人墳墓之類是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "fd4bd3cd-8514-4ce6-8036-680a58206805",
+      "anchorTokenIds": [
+        "e1a02003-3143-4779-b0d1-4c1cfa6a79c5",
+        "92a318c2-41b9-42f6-aa78-cb4ec7907e57",
+        "f8850411-fcf7-46c8-ab4e-d8d9bcb4de77"
+      ],
+      "body": "Du Mu reads 貨 as the rule that captured goods are used to reward the soldiers, so that each fights for gain. Wang Xi (王晳) qualifies this: it means generous rewards, since letting the troops seize plunder for themselves can break discipline.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "謂得敵之貨財，必以賞之，使人皆有欲，各自爲戰。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "王晳曰：謂設厚賞耳。若使衆貪利自取，則或違節制耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

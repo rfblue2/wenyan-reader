@@ -1,0 +1,30 @@
+{
+  "segmentId": "66f40597-49f4-4d98-8fba-b7c002a70c01",
+  "model": "editor",
+  "inputHash": "sha256:956df089444774fa7395c3753a621811b8d67e1b371b339b63307c12bfd7dddf",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2506e210-838d-424b-ae8c-55800da1ea00",
+      "anchorTokenIds": [
+        "b9afdc0e-c8ec-454f-8595-0e7a796b76e8",
+        "1e775d5b-3aab-4135-a1a5-2b960825e430"
+      ],
+      "body": "Commentators read this as advice to rely on the situation the general creates, not on forcing his men. Mei Yaochen (梅堯臣) puts it: using men through 勢 is easy, demanding it of them by force is hard. Du Mu adds that the general first weighs the 勢, then assigns men by their abilities.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "用人以勢則易，責人以力則難。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "言善戰者先料兵勢，然後量人之材，隨短長以任之，不責成於不材者也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

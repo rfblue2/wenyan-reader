@@ -1,0 +1,29 @@
+{
+  "segmentId": "7c104805-58e3-4d85-b560-e5bf0d8b81a4",
+  "model": "editor",
+  "inputHash": "sha256:37e612bd1c477e30b95914fdb9f668f34ba9547d7c18ab99d52db709e6041be0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6c135f25-32eb-4279-a1f3-5ae209cb7474",
+      "anchorTokenIds": [
+        "82cd365f-2bef-4e5c-bbab-cf621e13e0e3"
+      ],
+      "body": "Commentators read each of the five dangers as one quality pushed too far. He Yanxi (何氏) points back to Chapter 1, where a general needs wisdom, trustworthiness, humaneness, courage and strictness together. Zhang Yu (張預) says a wise general can be brave without being set on dying, careful without being set on surviving, firm without being provoked, upright without being shamed, and humane without being worn out.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "何氏曰︰將材古今難之，其性往往失於一偏爾。故孫子首篇言「將者，智、信、仁、勇、嚴」，貴其全也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "智者則不然，雖勇而不必死，雖怯而不必生，雖剛而不可侮，雖廉而不可辱，雖仁而不可煩也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

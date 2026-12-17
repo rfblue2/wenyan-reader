@@ -1,0 +1,24 @@
+{
+  "segmentId": "d66ddaaf-7c80-4a39-85c4-f4314c1f220d",
+  "model": "editor",
+  "inputHash": "sha256:ea7c3de99dd69d488401fd0f0f9dafd4540a4d5113b848789d7043b913a18c20",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "98be9114-5d57-479e-ba35-24fc2a5bc741",
+      "anchorTokenIds": [
+        "5326802f-447c-4456-b43f-20df24eb1320",
+        "80862d75-9d23-4414-a386-a66785cc76cc"
+      ],
+      "body": "Du Mu (杜牧) illustrates the rule with Wu Qi (吳起): fighting Qin, a soldier charged ahead before the lines met and came back with two heads. Wu Qi had him beheaded anyway, saying he was indeed a man of talent but had not acted on orders.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "吳起與秦人戰，戰未合，有一夫不勝其勇，前獲雙首而返，吳起斬之。軍吏進諫曰︰「此材士也，不可斬。」吳起曰︰「信材士，非令也。」乃斬之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

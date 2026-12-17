@@ -1,0 +1,46 @@
+{
+  "segmentId": "74826628-dc51-468d-8205-fdecd1c34420",
+  "model": "editor",
+  "inputHash": "sha256:09db957d49a5e9a14e87dc7245e544db408b577c1fe93369bd66d87391ec8936",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5a530538-85dc-435b-91e0-842d7307695f",
+      "anchorTokenIds": [
+        "8bebc156-6749-4b90-b859-904685b1c0cb",
+        "bd2a7b02-35dc-4b1c-ba65-541134d56bed"
+      ],
+      "body": "Zhang Yu (張預) says the five fires are the five targets listed at the start of the chapter: men, stores, baggage, depots and formations.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "五火，卽人、積、輜、庫、隊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "ecfbf8d4-7005-4bab-bfa9-f50307354e24",
+      "anchorTokenIds": [
+        "ab515aa0-a83b-4eea-b938-a32ac132fa42",
+        "db1422b8-a855-48fd-9aff-66f637c07bda"
+      ],
+      "body": "Du Mu (杜牧) explains why the response must be early: fire is used to throw the enemy into confusion and is not expected to defeat him by itself. Attack as soon as the fire starts; once it dies down and the enemy is calm again, attacking gains nothing. Du You (杜佑) adds that agents set the fire inside the enemy camp.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰凡火，乃使敵人驚亂，因而擊之，非謂空以火敗敵人也。聞火初作卽攻之；若火闌衆定而攻之，當無益，故曰早也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "杜佑曰︰使間人縱火於敵營內，當速進以攻其外也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

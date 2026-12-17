@@ -1,0 +1,40 @@
+{
+  "segmentId": "5f160cc5-ec28-473d-ab9c-710ad21d5b06",
+  "model": "editor",
+  "inputHash": "sha256:670ed2e1853dd84337345a926830b56ed1d3fbaa4f540657e3014e145c6efcf7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "739835e1-3778-4602-bd03-ed1ac82e7244",
+      "anchorTokenIds": [
+        "a7c00f34-7ac8-49d8-8163-4d173d121054",
+        "8fe757ab-968b-4f2c-a137-a0df2b8d42dd"
+      ],
+      "body": "The received text ends 不合於利而止 'if it does not accord with advantage, stop'; 上 here is a copying error for 止. It also reads 致戰 'bring on battle' where this text has 攻戰. Zhang Yu (張預) quotes the *Weiliaozi* (尉繚子) to the same effect: troops are not raised in anger; advance when you see victory, stop when you do not.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "將不可以愠而致戰；……合於利而動，不合於利而止。……《尉繚子》曰︰「兵起非可以忿也。見勝則興，不見勝則止。」",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "01c2148b-278a-4206-ab23-6355f07a84e9",
+      "anchorTokenIds": [
+        "18a7cf31-7334-410f-b00b-157075b0e22b",
+        "a9ad7522-0a75-4b11-a945-e09b34a6e6c3"
+      ],
+      "body": "Zhang Yu (張預) explains why 怒 is paired with the ruler and 慍 with the general: 怒 'anger' is greater than 慍 'resentment', and only a ruler can raise an army, while a general can only fight. As a warning he cites the Marquis of Xi (息侯), who attacked Zheng after a quarrel with its ruler, from which the gentleman knew Xi would perish.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "若息侯與鄭伯有違言而伐鄭，君子是以知息之將亡。……怒大於慍，故以主言之；慍小於怒，故以將言之。君則可以興兵，將則止可言戰。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "segmentId": "c30acff0-d84a-42ac-a7bf-26dabccdd113",
+  "model": "editor",
+  "inputHash": "sha256:b4cb288b4f2c6a44bc7c4c8b0a6142944e6397f1bce640f541528328a49da308",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d9eed349-cd77-412e-bcaa-2662104fc393",
+      "anchorTokenIds": [
+        "1308ec7e-756a-4608-90c8-c6db4c04d9cc",
+        "aba4e600-a267-437e-ae92-b932d5af9359",
+        "5c975ba5-c89e-4cd1-bcea-69c497b53448"
+      ],
+      "body": "Commentators explain why only the first captors are rewarded: capturing ten chariots takes many men, too many to reward all. Mei Yaochen (梅堯臣) says rewarding one encourages a hundred; Zhang Yu (張預) says the large reward goes to those who first broke the enemy line, to spur the rest.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：徧賞則難周，故獎一而勸百也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "以其人衆，故不能徧賞，但以厚利賞其陷陳先獲者，以勸餘衆。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "e950db27-1265-47cb-81be-9c29fb6ae509",
+      "anchorTokenIds": [
+        "b98bd5dc-d42e-46f4-ba60-9e0df56e7d6e",
+        "93542bc6-15ab-49ee-bee4-1208219676b4"
+      ],
+      "body": "Zhang Yu notes that the ancients matched like against like, chariots capturing chariots. He cites Wu Qi (吳起), who told his army before fighting Qin that chariots that took no chariots would earn no merit, even if the enemy was routed.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "古人用兵，必使車奪車，騎奪騎，步奪步，故吳起與秦人戰，令三軍曰：「若車不得車，騎不得騎，徒不得徒，雖破軍，皆無功。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "c5d33025-15f6-4db4-ab21-0aab0b7e3087",
+      "anchorTokenIds": [
+        "19d431cb-5195-466d-a535-8b73b66a5219",
+        "fe81db6c-2e76-41de-8bb7-adbe33f0baee"
+      ],
+      "body": "The captured chariots' flags are changed so that their colours match one's own; Jia Lin (賈林) adds that this keeps them from being recognised.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "○賈林曰：令不識也。○張預曰：變敵之色，令與己同。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

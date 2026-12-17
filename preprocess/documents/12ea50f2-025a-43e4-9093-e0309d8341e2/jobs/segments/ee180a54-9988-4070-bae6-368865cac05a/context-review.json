@@ -1,0 +1,36 @@
+{
+  "segmentId": "ee180a54-9988-4070-bae6-368865cac05a",
+  "model": "editor",
+  "inputHash": "sha256:a59eadb6a83587f3edf2caafdfbe5d96bc4f6385e2cec1c9e66df7e4e43982da",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "de99adcb-d80b-4e42-b243-6cb8ffb32ea9",
+      "reason": "Li Quan's definition of 仞 as eight 尺 (李筌曰：八尺曰仞) is not in the cited excerpt, which has only Cao Cao's. Add Li Quan's line or drop his name."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "de99adcb-d80b-4e42-b243-6cb8ffb32ea9",
+      "supported": false,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "8f67e00a-8830-414a-802a-a13d9a83db06",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "8c704c5f-6a51-4adb-a583-db3fc0c2087c",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    }
+  ]
+}

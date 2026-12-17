@@ -1,0 +1,40 @@
+{
+  "segmentId": "a8c3d5e7-2f1b-4c9a-8e6d-7f3b2a1c4d5e6",
+  "model": "editor",
+  "inputHash": "sha256:8ac86cce245d4f122a41cade35447a207b6258056b92c0b4214868556541c62b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "98b209f8-6792-4cf9-817c-0be1ed1a659c",
+      "anchorTokenIds": [
+        "ddbc49b0-dc56-4370-b131-f9ba48e89047",
+        "60a0fb07-884d-4375-a800-d5509b77025d"
+      ],
+      "body": "The Eleven Commentaries edition reads 而況於無算乎, with 於 before 無算; the meaning is the same.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "多算勝，少算不勝，而況於無算乎！",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "c9a2a045-278f-4a04-a31b-9df5e57544d8",
+      "anchorTokenIds": [
+        "80dff771-6fbd-41ae-90e2-7502dc730e29",
+        "d6125d87-03c0-475f-8bdc-4174a9069066"
+      ],
+      "body": "Zhang Yu (張預) sums up the chapter with a maxim Sunzi states in chapter 4 (軍形): the victorious army wins first and then seeks battle; the defeated army fights first and then seeks victory.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 計篇 (Wikisource)",
+          "excerpt": "故曰：勝兵先勝而後求戰，敗兵先戰而後求勝。有計無計，勝負易見。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/計篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

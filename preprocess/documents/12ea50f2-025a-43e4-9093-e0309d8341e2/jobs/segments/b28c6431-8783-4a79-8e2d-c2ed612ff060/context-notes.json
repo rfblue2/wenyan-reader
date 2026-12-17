@@ -1,0 +1,29 @@
+{
+  "segmentId": "b28c6431-8783-4a79-8e2d-c2ed612ff060",
+  "model": "editor",
+  "inputHash": "sha256:2da2958111a7547524fac29b1153768c2b858aa067043fa769b6a8c2888d1287",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "cb721ba2-3feb-4723-a141-075efbbb828a",
+      "anchorTokenIds": [
+        "2dc2d4c0-ecc9-4d24-a076-80e4267514b1"
+      ],
+      "body": "Zhang Yu applies this to soldiers: deep in danger they stop being afraid and fight because they must. This anticipates the Nine Grounds chapter (九地), where Sunzi says 兵士甚陷則不懼 'when soldiers are in deep peril they no longer fear'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "三軍之衆，甚陷則不懼，無所往則固，不得已則闘，亦自然之道。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十一 九地篇 (Wikisource)",
+          "excerpt": "兵士甚陷則不懼，",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

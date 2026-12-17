@@ -1,0 +1,24 @@
+{
+  "segmentId": "664e3d25-2a35-4995-801c-030f74d6ba36",
+  "model": "editor",
+  "inputHash": "sha256:dec81258bf2d9ed16a9e81800b997c790349a2ede6f6fc030dc4b727eece4a2f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7aa8d956-ae2b-423c-8e30-f4ca4c465ef0",
+      "anchorTokenIds": [
+        "ac48944d-e288-4519-bf88-2b4ff5c00af2",
+        "40f171e4-253c-4b7e-a0b4-d19de5d24f9d"
+      ],
+      "body": "Mei Yaochen explains the image: logs and stones are heavy, easy to move with 勢 but hard to shift by force, and a large army is the same.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "木石重物也，易以勢動，難以力移。三軍至衆也，可以勢戰，不可以力使，自然之道也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

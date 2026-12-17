@@ -1,0 +1,36 @@
+{
+  "segmentId": "a22e6b3b-8d18-4ce0-b51f-f5b025111678",
+  "model": "editor",
+  "inputHash": "sha256:90bef041cbae3ddb844a2b43f37293aaff82888347a89a20e5aff9025eb22e7a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4e2632e4-fa29-47e1-a34c-dff4668fdbfa",
+      "anchorTokenIds": [
+        "36304a3e-62e1-49be-8381-29c33ea3eac9",
+        "4b62193f-d049-491d-93d5-e840b5707087"
+      ],
+      "body": "Commentators read 周 two ways. Cao Cao (曹操) takes it as 'close, secret': a general whose plans do not leak. Du Mu (杜牧) and He Shi (何氏) take it as 'complete' in talent, with 隙 as a gap in ability.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：將周密，謀不泄也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "杜牧曰：才周也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "何氏曰：周，謂才智具也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

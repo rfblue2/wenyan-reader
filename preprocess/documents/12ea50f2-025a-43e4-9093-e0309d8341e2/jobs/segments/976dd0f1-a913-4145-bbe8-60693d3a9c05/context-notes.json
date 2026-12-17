@@ -1,0 +1,31 @@
+{
+  "segmentId": "976dd0f1-a913-4145-bbe8-60693d3a9c05",
+  "model": "editor",
+  "inputHash": "sha256:70e415d7d21841d94cec8fc229cf5a8563aa241f72cdd0ddb46444e3bf3a37c8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e3795466-954b-4961-9fcd-2e27c80d1993",
+      "anchorTokenIds": [
+        "8770f759-1195-409c-a5b6-581187cf17da",
+        "d8980eb0-6776-44a3-a002-64b4a528ee22",
+        "b10a71c6-1007-45cf-9c5a-426bd6524774"
+      ],
+      "body": "Cao Cao reads 過則從 as: once soldiers are in extreme danger, they follow the general's plans. Zhang Yu cites Ban Chao in Shanshan, who planned to kill the Xiongnu envoys with only a few dozen men; his soldiers answered that in a place of danger, life or death, they would follow him.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰陷之甚過，則從計也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "若班超在鄯善，欲與麾下數十人殺虜使，乃諄諭之，其士卒曰「今在危亡之地，死生從司馬」是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

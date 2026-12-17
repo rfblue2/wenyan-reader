@@ -1,0 +1,32 @@
+{
+  "segmentId": "c30acff0-d84a-42ac-a7bf-26dabccdd113",
+  "model": "editor",
+  "inputHash": "sha256:cbb420d8ad3b82d83a024e81b3a3f835e8ca195e5e1d1f12215e4c67c827bc2f",
+  "attempts": 1,
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
+    {
+      "noteId": "d9eed349-cd77-412e-bcaa-2662104fc393",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "e950db27-1265-47cb-81be-9c29fb6ae509",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "c5d33025-15f6-4db4-ab21-0aab0b7e3087",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    }
+  ]
+}

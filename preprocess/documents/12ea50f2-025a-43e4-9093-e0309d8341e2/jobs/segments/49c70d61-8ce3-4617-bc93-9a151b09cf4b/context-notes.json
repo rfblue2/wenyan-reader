@@ -1,0 +1,67 @@
+{
+  "segmentId": "49c70d61-8ce3-4617-bc93-9a151b09cf4b",
+  "model": "editor",
+  "inputHash": "sha256:755752a5bd20fcc628b224448503ddeaffb7158717e7f6539513e07a114f6e70",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2fa3f363-c53b-4042-8330-b9e68b83ba5f",
+      "anchorTokenIds": [
+        "1316d892-7c54-4091-9bbd-0426d931036d",
+        "f906fbc7-bfbd-495e-8d95-1f3f30569e35",
+        "d49f2204-3e26-4028-812c-a7c534fee312",
+        "a661a1cf-0899-4cf8-8603-f0cf0e3f327a",
+        "5c491921-feef-4b34-8ddb-b0a13635fb68",
+        "4d56012c-4422-4bd4-ac30-dc307fdd7734",
+        "cedef6c1-f56d-46f7-921d-070df6b9c53b",
+        "06f3a0b7-6a05-4e60-b46d-1fb2fb941f4e",
+        "fedb402a-3af6-47c8-a585-e4f795636f25"
+      ],
+      "body": "The *Eleven Commentaries* text reads 令之以文 'command them with 文' where this edition has 合. Cao Cao glosses 文 as benevolence and 武 as law; Li Quan as kindness and punitive authority.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "故令之以文，齊之以武，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "曹操曰︰文，仁也；武，法也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "李筌曰︰文，仁恩；武，威罰。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "f9dff015-8889-4750-9343-a6efa3554a18",
+      "anchorTokenIds": [
+        "9222d68b-fcaa-4be1-b66f-14b815f057ce",
+        "67c2d4d4-59ca-4cbc-86ab-7c4719bb2d19",
+        "db137838-0104-403f-88ba-fc0151571a6b",
+        "7a9d1e36-9483-47e9-be1f-cbf81b00065c"
+      ],
+      "body": "Zhang Yu notes that the *Book of Documents* puts authority before affection, while Sunzi puts kindness first. He explains the difference by audience: a true king's people are already attached and need only more authority, whereas the Warring States armies Sunzi addresses lived under harsh laws and lacked kindness.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "或問曰︰《書》云︰「威克厥愛，允濟；愛克厥威，允罔功。」言先威也。孫武先愛，何也？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "武之所陳，戰國之兵也。霸者之於民，法令素酷，人心易離，及其用之，惟患乎少恩也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

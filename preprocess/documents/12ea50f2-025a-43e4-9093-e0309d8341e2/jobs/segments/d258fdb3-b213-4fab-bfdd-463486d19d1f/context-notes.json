@@ -1,0 +1,42 @@
+{
+  "segmentId": "d258fdb3-b213-4fab-bfdd-463486d19d1f",
+  "model": "editor",
+  "inputHash": "sha256:db8e2166de29323adb2149b7e5244e5fe19ff8d2054814d0ba2fd8eb67dac944",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "92d89e38-6b5c-4c7b-a903-dc10e2852509",
+      "anchorTokenIds": [
+        "a3399810-5206-4f59-9aab-4ea0c83ef4f5",
+        "18fe7b86-64df-4343-8203-5c3e48569f32",
+        "bbe681d6-57b3-481b-b52c-8fbfef92cdd8"
+      ],
+      "body": "Zhang Yu's example has some irony: when Wu invaded Chu and occupied its capital Ying but stayed too long, Yue invaded Wu, and even men like Wu Zixu and Sun Wu himself, the traditional author of this text, could not repair the damage.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "若吳伐楚入郢，久而不歸，越兵遂入吳。當是時，雖有伍員、孫武之徒，何嘗能爲善謀於後乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "618f49fb-ec05-41ca-8d98-62fbb816d734",
+      "anchorTokenIds": [
+        "7d7216e3-22ed-41be-aa86-fe651e098d89",
+        "da95bd2b-6ff1-479e-bcc5-2d0e6e64f236",
+        "9ea53281-f59b-4397-9f3a-19d23441d26b"
+      ],
+      "body": "Li Quan, writing in the Tang, points to the recent fall of the Sui: Emperor Yang's endless campaigns and canal works drained the state, rebels such as Yang Xuangan and Li Mi rose 'taking advantage of the exhaustion', and even able ministers like Su Wei and Gao Jiong could not have saved it.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷上 · 作戰篇 (Wikisource)",
+          "excerpt": "隋大業初，煬帝重兵好征，力屈鴈門之下，兵挫遼水之上，疏河引淮，轉輸彌廣，出師萬里，國用不足。於是楊玄感、李密乘其弊而起，縱蘇威、高熲，豈能爲之謀也？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/卷上",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

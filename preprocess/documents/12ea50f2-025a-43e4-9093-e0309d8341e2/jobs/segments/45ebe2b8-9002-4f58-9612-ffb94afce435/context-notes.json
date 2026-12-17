@@ -1,0 +1,49 @@
+{
+  "segmentId": "45ebe2b8-9002-4f58-9612-ffb94afce435",
+  "model": "editor",
+  "inputHash": "sha256:d9725ef142a9c72e74be39cf42d035546abf0b1d0cadb2f3942edbfb0987f92e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "df61f944-2964-4300-ae85-415ac15bcaf2",
+      "anchorTokenIds": [
+        "fb37b62e-71b1-4613-84b7-e8d444ab11ac",
+        "9230a8fa-728b-4a03-aa0d-934c727b72f4",
+        "3ce40d43-34e9-49b3-9267-e1bb84490dc8"
+      ],
+      "body": "Cao Cao (曹操) explains this with a saying from the *Sima fa* (司馬法): army protocol does not enter the state, and state protocol does not enter the army. Zhang Yu (張預) adds that benevolence and righteousness govern a state but not an army, citing Duke Xiang of Song (宋公), who would not seize grey-haired enemies and was defeated by Chu.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "曹操曰：「軍容不入國，國容不入軍」，禮不可以治兵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "宋公不擒二毛，而衂於楚，是不以權變治軍也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "f78e1f44-f7ce-46d1-aeca-ce5db2183151",
+      "anchorTokenIds": [
+        "a66857a7-91ce-4c8c-a306-bee79dbe649f",
+        "c7b27751-0900-441c-9d0e-1e37f61b8119",
+        "b2fba29e-5d2a-4fc1-9f2a-0e987b278b9f",
+        "de1cb0ff-9d03-426d-b65c-3ff81c19c618"
+      ],
+      "body": "Zhang Yu reads this second clause as putting men who do not understand military expediency into joint command with the general. He cites the battle of Bi (邲), where the deputy Xian Hu (先縠) defied the commander Xun Linfu (荀林父), and notes that in his own Song times palace eunuchs were sent to supervise armies with the same harm.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 謀攻篇 (Wikisource)",
+          "excerpt": "若邲之戰，中軍帥荀林父欲還，裨將先縠不從，爲楚所敗是也。近世以中官監軍，其患正如此。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/謀攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "segmentId": "6c16cd5d-18da-4cf2-8cd3-6ed3230c29a9",
+  "model": "editor",
+  "inputHash": "sha256:2d220dd81585ca07ca5dca3718697985ab49a58ded493b4d082ff896c18c2749",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ccf8ab1c-4778-4b84-ad92-e406beba1300",
+      "anchorTokenIds": [
+        "a999f989-54a8-41bc-bccc-b7a420d2ace3",
+        "83e0613b-c34e-45c6-9694-5bac47cd7329",
+        "9e9fd11d-b354-4ff6-80e9-31400f1a0ffa",
+        "09532f84-9768-4c0d-b686-54257807e290",
+        "bfffbe6c-2169-4033-b055-e1b603b82d07"
+      ],
+      "body": "Du Mu (杜牧) says that if the enemy camps in a grassy marsh or behind burnable stockades, one should set the fire at the right time without waiting for help inside. He cites Li Ling (李陵) in the Han campaign against the Xiongnu: the Xiongnu set fires upwind of him, and Li Ling burned the reeds first to cut off the fire.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "若敵居荒澤草穢，或營栅可焚之地，卽須及時發火，不必更待內發作然後應之",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "d8ec6b51-6a64-40f1-83c7-5e4b40e1b133",
+      "anchorTokenIds": [
+        "cf0a87d6-ddf2-4454-b6bd-7b653772d7ee",
+        "772311f8-0d32-4849-94a7-2ef57f8d67ce",
+        "a8480ec4-0a00-4a87-a327-49d6578903b4",
+        "87972313-b180-4376-b9e7-215f776796ef"
+      ],
+      "body": "Du Mu (杜牧) explains: if the fire is set on the enemy's east side, attack from the east too; attacking from the west would put one in the fire's path along with the enemy. Zhang Yu (張預) adds that an enemy driven back by the fire fights to the death if met head-on.",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "若火發東面，攻其西，則與敵人同受也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "張預曰︰燒之必退，退而逆擊之，必死戰，故不便也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "5e21e210-60c4-465b-a4ae-080f3a8fe58e",
+      "anchorTokenIds": [
+        "51e1fb00-649f-4cbc-9392-3dee3a9cd554",
+        "ccde3075-8ea6-4ee1-bbd0-672fbffc04d5",
+        "20b859b2-1e5e-4eed-82f8-db46ad7e0fe4",
+        "76c793af-4d31-4056-aff8-a6cec34d8277",
+        "77717308-0f6d-41a3-a7d4-55ca75309f37",
+        "8aecb1f3-fb2b-4577-8e7b-3cb79632c895"
+      ],
+      "body": "Mei Yaochen (梅堯臣) reads this as a regular pattern: wind that rises by day stops at night, and wind that rises at night stops by day. Du Mu (杜牧) and Zhang Yu (張預) quote the Laozi: 'A gust of wind does not last the whole morning.'",
+      "sources": [
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰凡晝風必夜止，夜風必晝止，數當然也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子十一家注, 火攻篇 (Wikisource)",
+          "excerpt": "杜牧曰︰《老子》曰︰「飄風不終朝。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/火攻篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

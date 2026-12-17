@@ -1,0 +1,86 @@
+{
+  "segmentId": "b5c4d05f-34d2-4fe7-8355-91e6fd5a6080",
+  "model": "editor",
+  "inputHash": "sha256:5707afb3ea884a1f2fc9647b36e639d0fab02bb841d2c4cfa7aa08bd0eedba6a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a91483c1-4c8e-487d-9231-624beadd3d2a",
+      "anchorTokenIds": [
+        "4f0e7fd8-cd7a-4fec-ad6c-883c62e5ecd6",
+        "2c714f6c-3025-4b46-aa01-2e1b6dcda563",
+        "ba90c3bd-d863-48ed-b022-37c1ac685646",
+        "de6a66b9-12c4-4840-9086-a6e80d6fa69c",
+        "e9d9c51a-cebe-444d-9fab-c50f85f842b1",
+        "09258828-6e40-4f82-baa6-f0aaec2215c8"
+      ],
+      "body": "This text differs from the Eleven Commentaries text, which has no clause 衢地吾將謹其恃 (its crossroads clause is 固其結, in the previous segment) and reads 圮地 'difficult ground' instead of 泛地, and 塗 for 途. Commentators explain it as ground with nothing to hold on to, to be crossed quickly.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "圮地，吾將進其塗；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰疾過去也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "無所依，當速過。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "3671612d-6af1-491b-b9b5-c9c8c073f04e",
+      "anchorTokenIds": [
+        "bdc8f460-91ee-4e8d-a046-9fe67a30ed15",
+        "9b0436be-8b3b-49da-a829-fe7b5620d308",
+        "2483fe0d-b0ed-402d-8bc9-1806f24121ad"
+      ],
+      "body": "Cao Cao glosses 繼其食 as plundering the enemy, and Li Quan notes a variant reading 掠 'plunder' for 繼. Mei Yaochen: the road home is too long to fetch grain from one's own state, so the army must feed itself from enemy land.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰掠彼也。○李筌曰︰館穀於敵也。「繼」一作「掠」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "道旣遐絶，不可歸國取糧，當掠彼以食軍。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "aa98b56c-24cd-4170-9063-7dffc8ea344c",
+      "anchorTokenIds": [
+        "0b4ea3b3-1d2a-452c-be71-44f93db17943",
+        "95c035ad-3f60-4b6d-9410-5c09e9a7f606",
+        "f5b38ed9-3d02-404c-8873-9d59ad267050"
+      ],
+      "body": "Here Sunzi turns his own rule on its head. Du Mu: the military rule 'leave a gap when you surround an army' offers the enemy a way out so they stop fighting to the death; when we are the ones surrounded, we block that gap ourselves. Zhang Yu's example is Gao Huan (later honoured as Emperor Shenwu of Northern Qi), who tied oxen and horses across the road, after which his outnumbered men fought to the death and won.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "《兵法》「圍師必闕」，示以生路，令無死志，因而擊之；今若我在圍地，敵開生路以誘我卒，我返自塞之，令士卒有必死之心。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "吾在敵圍，敵開生路，當自塞之，以一士心。齊神武繫牛馬以塞路，而士卒死戰是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

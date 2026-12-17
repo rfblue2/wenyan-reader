@@ -1,0 +1,41 @@
+{
+  "segmentId": "46fbe76d-991a-4761-8a4c-830e86107063",
+  "model": "editor",
+  "inputHash": "sha256:d26bfaaa0f465010bb985344921871effc5645a7a12704214d55659f94075a2d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b908cd1e-636a-4153-a680-dab999aba014",
+      "anchorTokenIds": [
+        "952e6022-d537-494d-b0fb-fdce2b5f9f4a"
+      ],
+      "body": "五行 are the Five Phases (wood, fire, earth, metal, water), each overcoming another in a cycle, so none wins for good. Wang Xi (王晳) glosses the line as 'they overcome one another in turn'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "王晳曰：迭相克也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "b612be61-4436-4906-bfea-d0b891a82428",
+      "anchorTokenIds": [
+        "8e73aad6-2634-4b22-8270-4869cee14c97",
+        "0fb0030b-b804-48aa-b3fa-3ed509823893",
+        "d1979cf3-81b6-4857-9159-2e4253af0b35",
+        "dd7ae43d-402a-4f4e-a2e1-bc9647cb9fab"
+      ],
+      "body": "Li Quan (李筌) explains with the calendar: the day is divided into 100 刻; at the summer solstice daytime is 60 刻 and night 40, at the winter solstice the reverse. The moon goes from new (朔) through first quarter and full (望) to last quarter and dark (晦), which is its 'death and life'.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "夏至之日，晝六十刻，夜四十刻。冬至之日，晝四十刻，夜六十刻，長短不均也。月初爲朔，八日爲上弦，十五日爲望，二十四日爲下弦，三十日爲晦，則死生義也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

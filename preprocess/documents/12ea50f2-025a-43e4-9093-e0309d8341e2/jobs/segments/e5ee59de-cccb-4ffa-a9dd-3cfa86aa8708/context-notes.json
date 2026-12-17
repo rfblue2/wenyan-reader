@@ -1,0 +1,30 @@
+{
+  "segmentId": "e5ee59de-cccb-4ffa-a9dd-3cfa86aa8708",
+  "model": "editor",
+  "inputHash": "sha256:074ae746a0c06819fcbad941668924e300ff5b91edf89ee9022a69a4228ac519",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "11581dc3-a9ef-4d69-945c-5da7d22f4287",
+      "anchorTokenIds": [
+        "d3ce9171-b7db-4acd-a021-d4133e31bc89",
+        "1c107dc9-1fa8-4400-827a-effe968db920"
+      ],
+      "body": "遠 ground means the two camps are far apart. Cao Cao glosses 挑戰 as luring the enemy out to fight. Du Mu imagines camps thirty li apart: whoever marches over to offer battle arrives tired against a rested foe, so with equal strength neither side gains. If you must fight, he says, move your camp closer first.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "曹操曰：挑戰者延敵也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "杜牧曰：譬如我與敵壘相去三十里，若我來就敵壘而延敵欲戰者，是我困敵銳，故戰者不利。……然則如何？曰：欲必戰者，則移相近也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

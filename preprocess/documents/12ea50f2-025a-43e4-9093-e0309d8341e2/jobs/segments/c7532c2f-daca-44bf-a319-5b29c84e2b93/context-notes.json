@@ -1,0 +1,73 @@
+{
+  "segmentId": "c7532c2f-daca-44bf-a319-5b29c84e2b93",
+  "model": "editor",
+  "inputHash": "sha256:a07e54dd9d3dda8026bca0d57d508dc512b75eb68f69ad1d12372a8d111e5a94",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2bf39120-b24f-443b-adec-b0ace660cf4a",
+      "anchorTokenIds": [
+        "106e7227-8df9-48ab-9a4f-1ebbc33d147f",
+        "7b3a5754-e9fd-4f3c-849e-adf1e700e412"
+      ],
+      "body": "豫交 is read two ways. Cao Cao takes it as forming alliances (結交), which needs knowledge of the lords' plans; Du Mu rejects this, reading 豫 as 'beforehand' and 交 as 'cross weapons, engage'. Chen Hao says both readings work.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "曹操曰：不知敵情謀者，不能結交也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "杜牧曰：非也。豫，先也，交，交兵也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "二說並通。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6021cac9-d6c0-4cf5-9a86-8a3715977168",
+      "anchorTokenIds": [
+        "db79e4b7-2053-4170-9220-6776933f710b",
+        "44c6683b-65d6-42a2-9e1b-21f13045341d"
+      ],
+      "body": "Cao Cao defines the terrain terms: 險 is ground with pits and ditches, 阻 is ground alternately high and low, 沮 is waterlogged grassy ground, and 澤 is where many waters collect without flowing.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "坑壍者爲險，一髙一下者爲阻，水草漸洳者爲沮，衆水所歸而不流者爲澤。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "39ed1e82-05ac-4a96-abea-22dec928ae9e",
+      "anchorTokenIds": [
+        "f74532c7-68d3-45e2-84a1-3a14395a05ce"
+      ],
+      "body": "鄉導 are local guides. Zhang Yu cites Wu's attack on Lu, when men of Zeng (鄫) guided Wu to take Wucheng. This whole sentence is repeated in the 九地 chapter; Mei Yaochen (梅堯臣) notes there that it was already explained in 軍爭.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "吳伐魯，鄫人導之以克武城，是也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：巳解《軍爭篇》中。重陳此三者",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

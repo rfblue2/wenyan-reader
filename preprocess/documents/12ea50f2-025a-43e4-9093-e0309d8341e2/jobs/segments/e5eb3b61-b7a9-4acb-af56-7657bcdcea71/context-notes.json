@@ -1,0 +1,56 @@
+{
+  "segmentId": "e5eb3b61-b7a9-4acb-af56-7657bcdcea71",
+  "model": "editor",
+  "inputHash": "sha256:e5313185de37c8ea987e82382d1c68d6d3a165fcaacf6127159d645a58c1dd1b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d6748927-ddc8-46f5-a00a-45ee716fe97a",
+      "anchorTokenIds": [
+        "ad504070-a70d-4f3c-b020-4b13c3a6e171",
+        "ee68fdd5-070a-40e3-ab40-52b74bb688fa",
+        "02cceeb6-c6d2-4b1e-8c65-68a26ec73840",
+        "efca9ade-444e-4376-9a07-01870cdf929f"
+      ],
+      "body": "In the *Eleven Commentaries* text this simile is preceded by 焚舟破釜 'burn the boats and break the cooking pots', which this edition lacks. Li Quan explains that burning boats and bridges hardens the troops' resolve and removes any thought of turning back.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "焚舟破釜，若驅羣羊，驅而往，驅而來，莫知所之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "李筌曰︰還師者，皆焚舟梁，堅其志，旣不知謀，又無返顧之心，是以如驅羊也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "f24f4a39-ae90-4b29-8489-f9edce08ba80",
+      "anchorTokenIds": [
+        "87b1b318-9bfb-4875-b075-e43660d00794",
+        "1d3a0d50-af3c-4caa-a4df-0b8f71d1c2c9",
+        "64b02c99-26a5-44ba-a6db-e442526ded09",
+        "0e16592a-fe1a-486b-a042-168caaa7928d"
+      ],
+      "body": "Du Mu: the troops know only the orders to advance or withdraw, not what is being attacked or taken. Zhang Yu: as a flock goes wherever the shepherd drives it, the army moves only at the general's signal.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰三軍但知進退之命，不知攻取之端也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰羣羊往來，牧者之隨；三軍進退，惟將之揮。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

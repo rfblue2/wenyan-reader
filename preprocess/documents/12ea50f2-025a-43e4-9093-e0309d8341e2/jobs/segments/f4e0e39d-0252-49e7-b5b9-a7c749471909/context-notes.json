@@ -1,0 +1,55 @@
+{
+  "segmentId": "f4e0e39d-0252-49e7-b5b9-a7c749471909",
+  "model": "editor",
+  "inputHash": "sha256:7d62489854c2a775845e2fafc2c5767c7fa9a7bf76271a8cbc58aba790199529",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ec044511-1a1f-4237-b550-80655c0a277e",
+      "anchorTokenIds": [
+        "8f34cfab-b493-481b-8b6d-7e96ae17e771",
+        "60a3ec74-a307-4259-8513-1b179e0d86d0",
+        "dceddc3d-efea-47ca-8f84-b87bfeb5c897",
+        "b29d1336-ce13-4f48-bb05-aad86486d304",
+        "efc6474f-e437-4eee-9f91-6ce9a52812b2"
+      ],
+      "body": "Sunzi presents himself as advising King Helü of Wu, and Yue was Wu's neighbour and enemy, so \"the soldiers of Yue\" are the likely opponent. Zhang Yu even thinks 吾 \"I\" is a copying error for 吳 \"Wu\". Li Quan instead read 越 as \"to exceed\" (\"troops that outnumber ours\"), a reading Chen Hao rejects.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "陳皥曰︰孫子爲吳王闔閭論兵，吳與越讎，故言越；謂過人之兵，非義也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰「吾」字作「吳」，字之誤也。吳、越鄰國，數相侵伐，故下文云「吳人與越人相惡也」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "李筌曰︰越，過也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "1d9b3e41-03c4-4f45-bd26-d30688f895e4",
+      "anchorTokenIds": [
+        "0aa95244-1a00-40ed-b92c-8e5c0211e3a0",
+        "b33a4d36-1d1a-408e-adb1-4862a140f3d6"
+      ],
+      "body": "The Song-era commentary edition reads 亦奚益於勝敗哉 \"what use is that to victory or defeat?\", meaning their numbers do not decide the outcome. This text has only 勝.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "以吾度之，越人之兵雖多，亦奚益於勝敗哉？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

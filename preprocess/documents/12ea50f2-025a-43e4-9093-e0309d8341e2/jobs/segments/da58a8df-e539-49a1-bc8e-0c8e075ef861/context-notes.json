@@ -1,0 +1,25 @@
+{
+  "segmentId": "da58a8df-e539-49a1-bc8e-0c8e075ef861",
+  "model": "editor",
+  "inputHash": "sha256:6bdb6a67bd0dd5cb8b172ccf0f4731df3ef9406694cc1e52bcaa897070ca14f2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1110dff6-30fb-4a38-8b82-99b0db92c61d",
+      "anchorTokenIds": [
+        "5bda8f41-54c8-482a-a299-9b060d64897c",
+        "f974c043-9400-437a-b4fe-aae037a50b8e",
+        "30b8c69f-ca8d-4d46-832a-9be03e35c82a"
+      ],
+      "body": "Commentators give a classic example of being first on the field. The Zhao general Zhao She relieved the siege of Yuyu (閼與) by sending ten thousand men to seize the northern hill first. The Qin army came later, could not climb it, and was routed.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "又曰︰「先據北山者勝，後至者敗。」趙奢卽發萬人趨之。秦兵後至，爭山，不得上。趙奢縱兵擊之，大破秦軍，遂解閼與之圍。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

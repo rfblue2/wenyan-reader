@@ -1,0 +1,63 @@
+{
+  "segmentId": "3b78e19f-1139-4b6a-96d0-a2ab53f7620c",
+  "model": "editor",
+  "inputHash": "sha256:78191298d8dfe5d34a615d29b49e5952af1b6cf45aaf3cf7ae3c3c913a9c898f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e9c4e02b-60c9-413b-90b0-9b0e27a8e66b",
+      "anchorTokenIds": [
+        "8a387abf-dbc4-4c91-ab0f-739a103befcc",
+        "3934f5a4-77cf-4473-9038-cf416828c2cc",
+        "c4a096ea-8db4-4951-ab8b-f6fa52fb6539",
+        "9caba90f-6aad-4858-a956-cea9d30dfd6c",
+        "a9e06221-eead-4fb7-965b-bd14529e0a6e"
+      ],
+      "body": "What the enemy 'must rescue', according to Cao Cao (曹操) and Li Quan (李筌): cut his supply lines, hold his route home, or attack his ruler.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操李筌曰：絶其糧道，守其歸路，攻其君主也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "746bfa51-625f-4673-894d-0fa49c0119ce",
+      "anchorTokenIds": [
+        "c512b615-efb0-4164-9ca4-e6ae5425f98b",
+        "15d2e06d-4211-42e7-acdf-5e40b66066af",
+        "2654efc3-b4c4-45d8-87d1-38b470f66fa6",
+        "ef1be3f3-8685-46ea-9ea3-42512c22db93"
+      ],
+      "body": "He Yanxi (何氏) cites Sima Yi (司馬宣王) against Gongsun Yuan (公孫文懿) in Liaodong (238 CE). Gongsun's men sat behind high ramparts, so Sima Yi bypassed them and marched on their base at Xiangping (襄平), quoting this very line. They came out to stop him and were beaten in three battles. Zhang Yu (張預) adds the Spring and Autumn case where Hu Yan (狐偃) got Chu to lift its siege of Song by attacking Chu's allies Cao and Wei.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "賊堅營高壘，欲以老吾兵也。古人言曰，敵雖高壘，不得不與我戰者，攻其所必救也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "賊見兵出其後，果邀之",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "乃縱兵逆擊，大破之，三戰皆捷。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "若楚人圍宋，晉將救之，狐偃曰：“楚始得曹而新婚於衞，若伐曹衞，楚必救之，則宋免矣。”從之而解。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

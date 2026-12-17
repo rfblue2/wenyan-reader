@@ -1,0 +1,53 @@
+{
+  "segmentId": "1f5131e5-29e4-47bd-af7c-1ba8173efd23",
+  "model": "editor",
+  "inputHash": "sha256:c12fab9cd70566112c41057a47c7903b1e7019ada228485b41f5cdc84f09f51b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fcb50163-8998-4288-8cb7-a5d817e32138",
+      "anchorTokenIds": [
+        "90c951d8-283b-4e48-8070-5f471e0c7b44",
+        "04136d36-0fc4-4326-9be5-714d9b584037",
+        "4b807984-3171-4228-bb17-073fd25224a5"
+      ],
+      "body": "Most commentators take this as mixing the captured chariots in with one's own rather than using them as a separate unit. Du Mu (杜牧) reads it differently: soldiers may freely ride the chariots they capture, without official record.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "張預曰：己車與敵車參雜而用之，不可獨任也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "杜牧曰：士卒自獲敵車，任雜然自乘之，官不録也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "ede8af03-a584-4515-a470-5da67e66749e",
+      "anchorTokenIds": [
+        "031bbe13-1d84-439c-b383-caaad433baf9",
+        "757b871f-27c1-4613-bb09-d718882f4946"
+      ],
+      "body": "Li Quan (李筌) illustrates treating captives well with Emperor Guangwu of Han (光武), who went among tens of thousands of surrendered Bronze Horse rebels with only a light escort; they said he had put his true heart in their bellies and resolved to die for him. Wang Xi (王晳) cautions that lavishing favour on new adherents can alienate one's own men.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "後漢光武破銅馬賊於南陽，虜衆數萬，各配部曲，然人心未安。光武令各歸本營，乃輕行其間以勞之。相謂曰：「蕭王推赤心置人腹中，安得不投死乎！」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子, 作戰篇 (Wikisource)",
+          "excerpt": "若厚撫初附，或失人心。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-15"
+        }
+      ]
+    }
+  ]
+}

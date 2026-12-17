@@ -1,0 +1,52 @@
+{
+  "segmentId": "fcb1eabb-c126-4be1-ae97-74fef07d67f5",
+  "model": "editor",
+  "inputHash": "sha256:d3b7a19671f76d0414dc2669e90d969f62d83ebea7f962817b349e0d767d747b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d67176a1-be1c-4115-ab7f-308cac7fd395",
+      "anchorTokenIds": [
+        "2c674f82-71aa-4109-b043-02fc3c7c0c38",
+        "57007d7d-7b58-4736-b4b0-a638849bdf35"
+      ],
+      "body": "He Shi illustrates 勞之 with Wu Zixu's (伍員) plan against Chu. Wu split its army into three and raided in turn. Each raid drew out all of Chu's forces, until Chu was worn out and Wu took its capital Ying (郢).",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "若爲三師以肄焉︰一師至，彼必皆出；彼出則歸，彼歸則出，彼必道弊。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "闔閭從之，楚於是乎始病。吳遂入郢。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "6258c162-2141-4f3c-956f-d71f8dbd949b",
+      "anchorTokenIds": [
+        "26978eb3-1b59-40ea-955a-bcb58d5342e7",
+        "bf2b3010-cd2b-4e47-905e-ada0117ef77c"
+      ],
+      "body": "The usual way to starve a well-fed enemy is to cut his supply lines. Li Quan adds burning his stores and cutting his growing crops.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰︰絶糧道以饑之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "李筌曰︰焚其積聚，芟其禾苗，絶其糧道。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

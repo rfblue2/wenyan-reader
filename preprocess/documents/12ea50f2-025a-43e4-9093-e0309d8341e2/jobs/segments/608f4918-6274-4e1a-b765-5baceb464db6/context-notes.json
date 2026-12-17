@@ -1,0 +1,33 @@
+{
+  "segmentId": "608f4918-6274-4e1a-b765-5baceb464db6",
+  "model": "editor",
+  "inputHash": "sha256:784a12c6e65a6df37d2efef5c169ad46f03bee795d4119444aea79a0151279d4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "285a32cb-0e17-4c8b-953d-469f8c66c236",
+      "anchorTokenIds": [
+        "1fc46a91-51a9-49de-b84c-e75b0d5257fd",
+        "6a72f56b-5c08-4cb1-a181-1e295e1aaf56",
+        "10397f6d-c643-4aa9-92d8-e50971fd31df",
+        "1ad5996d-4349-40be-a354-2f331bb62a2b",
+        "c8eb5f64-81fc-4f3c-b3fc-dd016adebad8"
+      ],
+      "body": "致人 'bring the enemy to you' is the key idea of the chapter. Make the enemy march to you, and you stay fresh while he tires. Zhang Yu links it to the chapter title: drawing the enemy out keeps him 虛 and you 實.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "王晳曰︰致人者，以佚乘其勞；致於人者，以勞乘其佚。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "張預曰︰致敵來戰，則彼勢常虛；不往赴戰，則我勢常實。此乃虛實彼我之術也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "1db3a68a-3d8f-4141-930f-8203f98eca2e",
+  "model": "editor",
+  "inputHash": "sha256:93fd861012e6a529d4cecf8e7281eec27d0cb949399a2f23a6e48098630072bb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9d60c468-5b11-4f6f-937e-db712d36a0b8",
+      "anchorTokenIds": [
+        "aa8fb7a9-43df-49f4-bea2-82b144d7f327"
+      ],
+      "body": "Commentators' standard example is Sun Bin (孫臏) at Maling (馬陵). Retreating from Wei, he had the Qi army light fewer cooking fires each day so that Pang Juan (龐涓) would think its soldiers were deserting. Pang Juan rushed after him and was killed in an ambush at Maling.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "孫臏曰：“齊國號怯，三晉輕之。令入魏境，爲十萬竈，明日爲五萬竈。”",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "50014fda-7592-4489-b8a0-f79701bf88d6",
+      "anchorTokenIds": [
+        "41714998-f994-4ac4-bf77-9a5c3d310865"
+      ],
+      "body": "Zhang Yu notes that Li Jing (李靖) reads 本 for 卒, giving 以本待之 'await him with the main body', which Zhang Yu explains as the regular, disciplined force.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "李靖以卒爲本，以本待之者，謂正兵節制之師。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

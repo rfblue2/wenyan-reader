@@ -1,0 +1,29 @@
+{
+  "segmentId": "5c143af9-8c35-46ed-a314-1e67c6148bbc",
+  "model": "editor",
+  "inputHash": "sha256:81ca0f4468b92e26734275b723609757b0a47c4edf7dfffc39b6ffac347d4bf7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7076c6e2-08d2-46c7-8cac-bfb9e5374302",
+      "anchorTokenIds": [
+        "4ffedea2-8d89-4cf3-8e08-c08ca98648cd"
+      ],
+      "body": "The chapter is titled 'Nine Variations', but it never lists nine items in a clear way, and the commentators disagreed about what they are. He Yanxi notes that more than ten commentators explained the chapter without one of them spelling out the nine. Jia Lin takes the 'advantage of the nine variations' to mean a general who adapts to circumstances instead of following fixed rules.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "孫子以《九變》名篇，解者十有餘家，皆不條其九變之目者何也？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "將帥之任機權，遇勢則變，因利則制，不拘常道，然後得其通變之利。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

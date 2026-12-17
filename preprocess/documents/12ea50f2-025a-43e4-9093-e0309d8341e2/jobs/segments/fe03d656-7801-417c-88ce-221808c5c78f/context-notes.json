@@ -1,0 +1,54 @@
+{
+  "segmentId": "fe03d656-7801-417c-88ce-221808c5c78f",
+  "model": "editor",
+  "inputHash": "sha256:a0787795e7378b53977cb673c807090c03904e14339a70dc0103f3eb817f6d04",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "459dcfa6-2487-41c3-b73b-e9aff793de7e",
+      "anchorTokenIds": [
+        "553c9c49-e84a-4375-81a6-2b5261499d15"
+      ],
+      "body": "Our text reads 候之 'watch them'; the *Sunzi jizhu* text reads 作之 'stir them up'. Li Quan (李筌) took the word as 候, watching cloud vapours, wind, birds and men's moods; Du Mu (杜牧) reads 作 as provoking the enemy so that their response shows whether they are orderly or not.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "李筌曰：候望雲氣風鳥人情，則動靜可知也。……此筌以作字爲候字者也。杜牧曰：作，激作也。言激作敵人，使其應我，然後觀其動靜理亂之形也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "090a4a42-1f64-4e28-acb0-b14dd0d60eae",
+      "anchorTokenIds": [
+        "d56842ef-58c8-4122-991d-c501ce2870d3",
+        "9d81e8c9-36fd-4b7e-84af-b32756567b56"
+      ],
+      "body": "Zhang Yu (張預) explains 形之 by the earlier line 'he who is skilled at moving the enemy shows a form': show weakness and the enemy advances, show strength and it withdraws, and its movement reveals whether its ground is deadly or safe. He defines 死地 as ground where one is overthrown and 生地 as advantageous ground.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "形之以弱則彼必進，形之以彊則彼必退，因其進退之際，則知彼所據之地死與生也。上文云“善動敵者，形之，敵必從之”，是也。死地謂傾覆之地，生地謂便利之地。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "0e60a91a-4656-4dbc-ae16-35f5fc25b3be",
+      "anchorTokenIds": [
+        "5f7cb588-0898-4836-bf6d-a06379902974"
+      ],
+      "body": "Cao Cao (曹操) glosses 角 as 量 'measure'. Wang Xi (王晳) takes it as 'match against each other': pit our strength against theirs to learn where each side has surplus or lack, and only then plan attack or defence.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之六 虛實篇 (Wikisource)",
+          "excerpt": "曹操曰：角，量也。……王晳曰：角謂相角也。角彼我之力，則知有餘不足之處，然後可以謀攻守之利也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

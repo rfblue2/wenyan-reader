@@ -1,0 +1,51 @@
+{
+  "segmentId": "aa0903a4-5a9a-48b2-941d-399e0db95b3f",
+  "model": "editor",
+  "inputHash": "sha256:e130d78b5cbf3f5c36240197e3f706f34a06b7cacf713e7d95139982ccb8b144",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "93102744-4534-421d-b81f-96929ff0fa0a",
+      "anchorTokenIds": [
+        "4843089d-851f-402e-8eec-145d4a70646e",
+        "f9fa794b-48f9-4e63-9c16-b6b46d3663f8"
+      ],
+      "body": "Cao Cao (曹操) defines 隘 ground as a valley passage between two mountains. Du Mu explains 盈 with an image: camp right across the mouth of the pass, level with both slopes, like water filling a vessel to the brim. If the enemy holds only part of the pass and has not filled its mouth, Du You says you may go in after them.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "曹操曰：隘形者，兩山間通谷也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "杜牧曰：盈者滿也。言遇兩山之間，中有通谷，則須當山口爲營，與兩山口齊如水之在器而盈滿也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "若敵人據隘之半，不知齊口滿盈之道，我則入隘以從之。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "8a338796-33f7-4cfb-8bae-d39ab960fc49",
+      "anchorTokenIds": [
+        "5375f058-66a6-4b71-98ff-e39095856981"
+      ],
+      "body": "Li Quan (李筌) gives historical cases of passes left unguarded: Zhao did not hold the mouth of the Jingxing (井陘) pass, and Han Xin (韓信) took it.",
+      "sources": [
+        {
+          "label": "孫子集註, 卷之十 地形篇 (Wikisource)",
+          "excerpt": "趙不守井陘之口，韓信下之。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

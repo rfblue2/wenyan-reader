@@ -1,0 +1,37 @@
+{
+  "segmentId": "1fec8f58-5a52-462d-a0b1-87e239a191d2",
+  "model": "editor",
+  "inputHash": "sha256:abd4b758a53abc9c60891e3aa3085de0f658b50872489425536adcbf94b5fe8a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3749ec9e-09f5-42ac-ac88-b7947d7c5155",
+      "anchorTokenIds": [
+        "663d464c-5a7e-49f8-bc48-707101353501",
+        "36ed8970-ef34-4822-945a-246005cacd3e",
+        "27658781-9980-4e52-927e-0f5a8d0c60ac",
+        "5c83bc26-e5ef-4f17-9fa8-1c9adb4ece0c",
+        "1c9b3bda-1048-4f89-b81c-ce63e248f1ea",
+        "bc67053e-f6b3-43d3-833c-1f896fb3809a",
+        "3a92917f-97c2-436a-9b3c-7c3a067395bf",
+        "c98ba234-04ba-4e9a-b306-ff0145c17668",
+        "ad52549a-4e01-46d3-a5ff-49acf624e1a8"
+      ],
+      "body": "Commentators explain the contrast in practical terms. You make yourself unbeatable by your own work: drilling troops, keeping defenses ready, and hiding your dispositions. Whether you can win depends on the enemy showing a gap or a lapse you can exploit.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "曹操曰︰守固備也。自修理，以待敵之虛懈也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 形篇 (Wikisource)",
+          "excerpt": "王晳曰︰不可勝者，修道保法也；可勝者，有所隙耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

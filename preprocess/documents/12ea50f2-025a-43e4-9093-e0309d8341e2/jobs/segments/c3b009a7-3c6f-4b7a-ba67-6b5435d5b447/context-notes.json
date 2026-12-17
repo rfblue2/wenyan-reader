@@ -1,0 +1,49 @@
+{
+  "segmentId": "c3b009a7-3c6f-4b7a-ba67-6b5435d5b447",
+  "model": "editor",
+  "inputHash": "sha256:06062f0f074fd9395ab236e85880d34066a52e81d9e654b6d44ccdeb0a5e28a7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bbfbaa08-9ad3-4059-b913-a228efaa10dd",
+      "anchorTokenIds": [
+        "ebaa3368-4f3d-4cbc-8021-720d4718b95f",
+        "fe5a63f9-a2d8-4485-88c2-71806c4304e1",
+        "0668747d-68b0-4733-bbd7-25ac90afd307"
+      ],
+      "body": "Commentators read 素 as time-depth: Mei Yaochen as 'long-established', Du Mu as 'beforehand'. Orders must be trusted in peacetime, before battle, if the troops are to obey when it comes.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰素，舊也。威令舊立，教乃聽服。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜牧曰︰素，先也。言爲將，居常無事之時，須恩信威令先著於人，然後對敵之時，行令立法，人人信伏。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "dcba1a0a-3b28-47e2-aa30-2d80dba12ed6",
+      "anchorTokenIds": [
+        "cfb2be53-413f-4644-be28-b0804bf37c61",
+        "a1307a5a-175b-481f-8f19-f7bdbcf66513",
+        "b4fb8e0c-3f13-4508-8638-ffc0ce96bc1f",
+        "164ddcf3-5af8-4c38-ab1f-785d4a143e7b"
+      ],
+      "body": "The *Eleven Commentaries* text has the order 令不素行 'orders are not habitually carried out', with the negation before 素.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "令不素行以教其民，則民不服。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
