@@ -1,0 +1,13 @@
+{
+  "segmentId": "cf0bcf93-196d-458b-ac69-54a3f3e8d084",
+  "model": "editor",
+  "inputHash": "sha256:78029fc5e86110353d1d32b664585afcb0ba08b69b41e003555cd1465e2b6e68",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "2109efff-24f2-4a84-ab90-09ccf08ae5e3",
+      "reason": "Two claims are not in the cited excerpts. \"so Qin thought he would not advance\" needs 間以報秦，秦將大喜，曰“夫去國三十里而軍不行，乃增壘，閼與非趙地也。”; \"seizing the northern hill first\" needs 有一卒曰“先據北山者勝。” (the excerpt 奢使萬人據之 does not say what was seized). Add both passages or drop the claims."
+    }
+  ]
+}

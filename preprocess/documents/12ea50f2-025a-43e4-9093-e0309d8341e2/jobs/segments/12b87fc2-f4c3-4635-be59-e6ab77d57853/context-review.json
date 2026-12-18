@@ -1,0 +1,23 @@
+{
+  "segmentId": "12b87fc2-f4c3-4635-be59-e6ab77d57853",
+  "model": "editor",
+  "inputHash": "sha256:ad7e830e831d07a964a9f3aef1683efe1c9fb77159846a4eaf9ead4ccd406308",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "53334d34-b051-471f-8c18-a1cc3049e9c8",
+      "reason": "The list of states (Ju, Qi, Guo, Lu) has no cited excerpt: add 若夫莒以恃陋而潰，齊以狎敵而殲，虢以易晉而亡，魯以果邾而敗. 'Fell' overstates it: only Guo perished; Ju was routed, Qi's force wiped out, Lu defeated — reword (e.g. 'came to grief'). The maxim's excerpt omits 《傳》曰, so its source is unsupported; include it (the Zuo zhuan identification is fine). Also, Cao Cao's and He Yanxi's comments sit under 無恃其不攻，恃吾有所不可攻也, but the anchors cover only 無恃其不來; extend anchors to the second clause or the whole sentence."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "53334d34-b051-471f-8c18-a1cc3049e9c8",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

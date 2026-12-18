@@ -1,0 +1,13 @@
+{
+  "segmentId": "3033b7f9-2512-4d47-939e-2d2df649c074",
+  "model": "editor",
+  "inputHash": "sha256:0ea422f02952aae740991956863768442b10b7781a10b71431669737855b4fcb",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "5e5ff8ac-348b-4534-b613-a3876a787426",
+      "reason": "\"Most commentators\" is not supported by two excerpts. Jia Lin ties 利/危 to who reaches the ground first, and He Shi ties it to winning or losing. Name Cao Cao and Zhang Yu only, or cite Li Quan (將善則利，不善則危) as well and say \"several\"."
+    }
+  ]
+}

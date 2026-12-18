@@ -1,0 +1,23 @@
+{
+  "segmentId": "5c143af9-8c35-46ed-a314-1e67c6148bbc",
+  "model": "editor",
+  "inputHash": "sha256:7b76039ac32924f0cf4950be65952cc7125b07d458f7eb62b4819216f03e0421",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "7076c6e2-08d2-46c7-8cac-bfb9e5374302",
+      "reason": "'the commentators disagreed about what they are' has no cited support; He Yanxi's excerpt says only that no one itemised them. Cite differing readings (e.g. 賈林曰︰九變，上九事 vs 張預曰︰何以知九變爲九地之變) and He's own count (其數十矣，使人不得不惑), or drop the clause. This also largely repeats the title segment's note (九變第八); consider keeping only the Jia Lin point here."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "7076c6e2-08d2-46c7-8cac-bfb9e5374302",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

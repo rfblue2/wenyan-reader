@@ -9,13 +9,13 @@
       "anchorTokenIds": [
         "fb66ab09-f2d4-4d59-8651-1b5b90748bb8"
       ],
-      "body": "The *Junzheng* is an older military work that does not survive. Mei Yaochen (梅堯臣) calls it an old canon of the army; Wang Xi (王晳) calls it an ancient military book.",
+      "body": "The *Junzheng* (軍政) is an older military work. Mei Yaochen (梅堯臣) calls it an old canon of the army; Wang Xi (王晳) calls it an ancient military book.",
       "sources": [
         {
           "label": "十一家注孫子, 軍爭篇 (Wikisource)",
           "excerpt": "梅堯臣曰︰軍之舊典。○王晳曰︰古軍書。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -28,9 +28,15 @@
       "sources": [
         {
           "label": "十一家注孫子, 軍爭篇 (Wikisource)",
-          "excerpt": "杜佑曰︰金，鉦鐸也。聽其音聲，以爲耳候。……王晳曰︰鼓鼙、鉦鐸之屬。坐作、進退，疾徐、疏數，皆有其節。",
+          "excerpt": "杜佑曰︰金，鉦鐸也。聽其音聲，以爲耳候。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "王晳曰︰鼓鼙、鉦鐸之屬。坐作、進退，疾徐、疏數，皆有其節。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

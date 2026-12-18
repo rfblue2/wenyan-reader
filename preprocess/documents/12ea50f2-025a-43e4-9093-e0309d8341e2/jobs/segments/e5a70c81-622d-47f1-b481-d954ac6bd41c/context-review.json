@@ -1,0 +1,23 @@
+{
+  "segmentId": "e5a70c81-622d-47f1-b481-d954ac6bd41c",
+  "model": "editor",
+  "inputHash": "sha256:1195b6cf41891e24e407c9d7c9a9bc706110de5511820a22a038d42fa2903834",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "ada4225f-d577-4945-bbcb-73ef16dab533",
+      "reason": "Three claims are not in the cited excerpts: that Zichan's case is Zhang Yu's example of the first half (此是在利思害也), that Chu did later attack Zheng (後楚果伐鄭), and that the story is from the Zuo zhuan (the page does not name it). Extend the Zhang Yu excerpt to 「…禍莫大焉。」後楚果伐鄭。此是在利思害也, and cite Zuozhuan 襄公八年 (鄭子國、子耳侵蔡…唯子產不順，曰：小國無文德而有武功，禍莫大焉) for the Zuo zhuan source, or drop it."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "ada4225f-d577-4945-bbcb-73ef16dab533",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

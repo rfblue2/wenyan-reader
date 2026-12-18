@@ -12,34 +12,13 @@
         "8d8a3ee9-d815-4df6-a0bd-72622c253875",
         "1f65be07-fabc-4ee0-8a16-82b37aef9815"
       ],
-      "body": "Commentators connect this maxim to the advantage of the 'host' who waits on prepared ground over the 'guest' who must march to him, and to the principle of chapter 6 (虛實): 致人而不致於人 'make the enemy come to you, do not be brought to him'.",
+      "body": "Li Quan (李筌) sums up this maxim as 客主之勢, the relative positions of guest and host. Du Mu (杜牧) ties it to an earlier line of the text, 致人而不致於人 'bring others to you, do not be brought to them'.",
       "sources": [
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
           "excerpt": "李筌曰︰客主之勢。○杜牧曰︰上文云「致人而不致於人」是也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "033f033f-d73d-4d30-a05e-b42a1b55d7b1",
-      "anchorTokenIds": [
-        "8d8a3ee9-d815-4df6-a0bd-72622c253875"
-      ],
-      "body": "The Eleven Commentators edition reads 以怯待勞 here, but its commentators paraphrase it as 閑佚 'at ease, rested', matching the 佚 of this text.",
-      "sources": [
-        {
-          "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "以近待遠，以怯待勞，以飽待飢，此治力者也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
-        },
-        {
-          "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "以我之閑佚，待彼之疲勞",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     }

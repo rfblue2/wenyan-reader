@@ -1,0 +1,13 @@
+{
+  "segmentId": "fc5a1449-973e-4dfb-a23b-3d7abb42b61c",
+  "model": "editor",
+  "inputHash": "sha256:b6713b6b76c419656ac2862bd27797ec5172857b22f7ad515f3a73774a9bb6b5",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "d02128f8-a697-4008-a6d4-08b59eb0519b",
+      "reason": "The excerpt is Li Quan only and never names the Zuozhuan, so neither Cao Cao's citation nor the Zuozhuan source is supported. Add 曹操曰︰《左氏》言︰「一鼓作氣，再而衰，三而竭。」; note that Cao Cao quotes only the saying and does not tell the Changshao battle."
+    }
+  ]
+}

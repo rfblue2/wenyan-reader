@@ -30,13 +30,13 @@
       "anchorTokenIds": [
         "adb31b78-e599-4683-a816-a2973e1ec39e"
       ],
-      "body": "Wang Xi (王晳) says 必 is a copying error for 畢 'all', giving 'can make the whole host meet the enemy without defeat'.",
+      "body": "Wang Xi (王晳) says 必 is a copying error for 畢 'all': because 奇 and 正 keep generating each other, the whole host can meet the enemy without defeat.",
       "sources": [
         {
           "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
-          "excerpt": "王晳曰：必當作畢，字誤也。",
+          "excerpt": "王晳曰：必當作畢，字誤也。奇正還相生，故畢受敵而無敗也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -46,13 +46,31 @@
         "8332268b-b008-45af-bf8c-d70cb032c919",
         "3975e444-a462-4dfb-b1e0-c9d86f0fbb00"
       ],
-      "body": "The *Sunzi jizhu* text writes this character as 碬, and Mei Yaochen (梅堯臣) glosses it as 'stone'. Cao Cao (曹操) explains 虛實 here as striking utter emptiness with utter solidity. Zhang Yu (張預) points ahead to the next chapter, 虛實, and reads the four terms of this passage as a sequence: set 分數 first, then train 形名, then distinguish 奇正, and only then can 虛實 be seen.",
+      "body": "The *Sunzi jizhu* text writes 碬 where this text has 碫, and Mei Yaochen (梅堯臣) glosses it as 'stone'. Cao Cao (曹操) explains 虛實 here as striking utter emptiness with utter solidity. Zhang Yu (張預) quotes a line from the next chapter (下篇), 'the skilled fighter brings others to him and is not brought to them', as the method of 虛實. He reads the four terms of this passage as a sequence: set 分數 first, then train 形名, then distinguish 奇正, and only then can 虛實 be seen.",
       "sources": [
         {
           "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
-          "excerpt": "兵之所加，如以碬投卵者，虚實是也。……曹操曰：以至實擊至虚。……梅堯臣曰：碬，石也，音遐。……夫合軍聚衆，先定分數。分數明，然後習形名。形名正，然後分奇正。奇正審，然後虚實可見矣。四事所以次序也。",
+          "excerpt": "兵之所加，如以碬投卵者，虚實是也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "曹操曰：以至實擊至虚。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "梅堯臣曰：碬，石也，音遐。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之五 勢篇 (Wikisource)",
+          "excerpt": "張預曰：下篇曰“善戰者致人而不致於人”，此虚實彼我之法也。……夫合軍聚衆，先定分數。分數明，然後習形名。形名正，然後分奇正。奇正審，然後虚實可見矣。四事所以次序也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

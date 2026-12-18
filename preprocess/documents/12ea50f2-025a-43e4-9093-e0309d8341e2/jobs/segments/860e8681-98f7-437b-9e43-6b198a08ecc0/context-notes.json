@@ -11,19 +11,31 @@
         "dc778b1b-6623-43da-9c3f-90cad101b40c",
         "140b8c80-b082-43c5-9541-5e4802c0ac5d"
       ],
-      "body": "Leaving a gap for a surrounded army goes back to the Sima fa: show the enemy a way out so they do not fight to the death. Du You adds that this applies on open ground; if the enemy holds a strong position with relief nearby, the siege should stay tight. The commentary edition reads 圍師必闕 'you must leave a gap'.",
+      "body": "Cao Cao (曹操) quotes the Sima fa (司馬法) for this rule: surround three sides and leave one open, to show a way to live. Du Mu (杜牧) adds that this keeps the enemy from resolving to die fighting. Du You (杜佑) applies it to open ground; if the enemy holds a strong position with powerful relief outside, the siege need not leave a gap. The commentary edition reads 圍師必闕 'you must leave a gap'.",
       "sources": [
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "圍師必闕",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
+        },
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
           "excerpt": "曹操曰︰《司馬法》曰︰「圍其三面，闕其一面，所以示生路也。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "若敵臨危據險，彊救在表，當堅固守之，未必闕也。",
+          "excerpt": "杜牧曰︰示以生路，令無必死之心，因而擊之。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "杜佑曰︰若圍敵平陸之地，必空一面，以示其虛，欲使戰守不固，而有去留之心。若敵臨危據險，彊救在表，當堅固守之，未必闕也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -33,19 +45,19 @@
         "ff46bad4-84ea-45fb-bf80-726af70e26dc",
         "6c8c74b2-2d64-41da-9ae3-ecf3c7aaeec2"
       ],
-      "body": "The rule rests on the saying 'even a cornered beast fights' (困獸猶鬬), spoken by Fugai of Wu in the Zuozhuan. Du Mu cites the Han general Zhao Chongguo, who followed the fleeing Qiang slowly: 'press them gently and they run without looking back; press them hard and they turn and fight to the death.'",
+      "body": "Du Mu illustrates the rule with two stories. When Wu had routed Chu and was about to strike again, Fugai (夫槩王) warned that 'even a cornered beast fights, let alone men'. The Han general Zhao Chongguo (趙充國) followed the fleeing Qiang slowly: 'Go easy and they run without looking back; press them and they turn and fight to the death.'",
       "sources": [
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "夫槩王曰︰「困獸猶鬬，況人乎？",
+          "excerpt": "杜牧曰︰春秋時，吳伐楚，楚師敗走，及清發，闔閭復將擊之。夫槩王曰︰「困獸猶鬬，況人乎？",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "充國曰︰「窮宼也，不可迫。緩之則走不顧，急之則還致死。」",
+          "excerpt": "漢宣帝時，趙充國討先零羌。羌覩大軍，棄輜重，欲渡湟水，道阨狹，充國徐行驅之。或曰︰「逐利行遲。」充國曰︰「窮宼也，不可迫。緩之則走不顧，急之則還致死。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -55,19 +67,31 @@
         "b510a14c-237f-49ed-adc7-1c65568eb80e",
         "46c3ef91-f23a-40bd-ad0d-559c140ad6fa"
       ],
-      "body": "Early commentators took 餌兵 as food or drink left behind poisoned. Chen Hao and Zhang Yu argue it covers any lure: supplies, livestock or baggage abandoned to draw the enemy into a trap. Chen Hao even suggests 食 'eat' may be a scribal error for 貪 'covet'.",
+      "body": "Li Quan (李筌) and Du Mu take 餌兵 as poison: Li Quan recalls Qin poisoning the upper Jing river, and Du Mu warns against eating food and drink the enemy suddenly abandons. Chen Hao (陳皥) and Zhang Yu (張預) say it is not only poison. For Zhang Yu any gain used to hold the enemy is bait, as when Cao Cao baited Ma Chao with livestock and Yuan Shao with baggage. Chen Hao even suspects that 食 'eat' should be 貪 'covet'.",
       "sources": [
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "卽知餌兵非止謂置毒也。「食」字疑或爲「貪」字也。",
+          "excerpt": "李筌曰︰秦人毒涇上流。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "夫餌兵，非止謂置毒於飲食，但以利留敵，皆爲餌也。",
+          "excerpt": "杜牧曰︰敵忽棄飲食而去，先須嘗試，不可便食，慮毒也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "陳皥曰︰此之獲勝，蓋亦偶然，固非爲將之道，垂後世法也。孫子豈以他人不能致毒於人腹中哉？此言喻魚若見餌，不可食也。敵若懸利，不可貪也。曹公與袁紹將文醜等戰，諸將以爲敵騎多，不如還營，荀攸曰︰「此所以餌敵也，安可去之？」卽知餌兵非止謂置毒也。「食」字疑或爲「貪」字也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 軍爭篇",
+          "excerpt": "張預曰︰《三略》曰︰「香餌之下，必有懸魚。」言魚貪餌，則爲釣者所得；兵貪利，則爲敵人所敗。夫餌兵，非止謂置毒於飲食，但以利留敵，皆爲餌也。若曹公以畜產餌馬超，以輜重餌袁紹",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -83,15 +107,21 @@
       "sources": [
         {
           "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "杜牧曰︰蓋以銳卒勿攻，歸師勿遏，窮宼勿迫，死地不可攻。",
+          "excerpt": "軍有所不擊",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "故列於《九變》篇中。",
+          "excerpt": "杜牧曰︰蓋以銳卒勿攻，歸師勿遏，窮宼勿迫，死地不可攻。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "excerpt": "言有如此之軍，皆不可擊。斯統言爲將須知有此不可擊之軍，卽須不擊，益爲知變也。故列於《九變》篇中。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

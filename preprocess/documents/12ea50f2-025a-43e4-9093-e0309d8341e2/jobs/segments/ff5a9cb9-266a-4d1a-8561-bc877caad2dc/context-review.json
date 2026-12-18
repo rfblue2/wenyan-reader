@@ -1,0 +1,31 @@
+{
+  "segmentId": "ff5a9cb9-266a-4d1a-8561-bc877caad2dc",
+  "model": "editor",
+  "inputHash": "sha256:533ec16d645c2ebe985323e410e4995fe8943385010d4adcca103f706313bf01",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "4297bf11-dbf8-410c-8d0f-9174a516c6bb",
+      "reason": "'Zheng Sizhong' is wrong: the source reads 鄭司農 (Zheng Sinong, i.e. Zheng Zhong). His description of the gate marked by two banners (立兩旌旗表之) is also not in the cited excerpt, which stops at the Zhouli quotation. Correct the name and extend the excerpt."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "f43eba29-26f4-4a7a-b9d8-db57d1118b44",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "4297bf11-dbf8-410c-8d0f-9174a516c6bb",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ]
+}

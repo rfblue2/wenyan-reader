@@ -1,0 +1,51 @@
+{
+  "segmentId": "860e8681-98f7-437b-9e43-6b198a08ecc0",
+  "model": "editor",
+  "inputHash": "sha256:77253e4a6e78362f89272447b89b9a46be7360dddab621d800914a081e90256d",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "e5ef9ad2-fb3f-4a2f-8c65-c79aaddb5ee0",
+      "reason": "Du You's condition that the gap applies on open ground (若圍敵平陸之地，必空一面) is not in any cited excerpt; only the 臨危據險 exception is quoted. Extend the second excerpt to include it."
+    },
+    {
+      "noteId": "a8b1af65-7b93-49fc-a7e8-a27fef89c00b",
+      "reason": "The poison reading credited to early commentators (Li Quan 秦人毒涇上流; Du Mu 慮毒也) has no cited excerpt, and neither do livestock and baggage as lures (Zhang Yu: 以畜產餌馬超，以輜重餌袁紹). Cite those passages, and name Li Quan and Du Mu instead of 'early commentators'."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "e5ef9ad2-fb3f-4a2f-8c65-c79aaddb5ee0",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "d54ed28a-b42a-4599-a947-beae4bddfed3",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "a8b1af65-7b93-49fc-a7e8-a27fef89c00b",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "61d9788f-e725-4cbe-9db0-597d94cd9f48",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

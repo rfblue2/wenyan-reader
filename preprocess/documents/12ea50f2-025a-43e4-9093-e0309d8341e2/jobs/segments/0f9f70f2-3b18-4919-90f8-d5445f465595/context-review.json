@@ -1,0 +1,35 @@
+{
+  "segmentId": "0f9f70f2-3b18-4919-90f8-d5445f465595",
+  "model": "editor",
+  "inputHash": "sha256:f1b6d0e5b9d241ceb1a3f0f77df20832a98098ae85ae18d060b06ef8a31ea186",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "ec727427-a206-4d08-aba6-0e5ff69b01dc",
+      "reason": "Not in the excerpts: that Deng Qiang made the judgement (excerpt 2 omits 鄧羌說黃眉曰), and that Yao Xiang was provoked, came out and was killed (黃眉從之。襄怒出戰，黃眉等斬之). For Ziyu, the page names neither the Zuo zhuan nor Chengpu; cite Zuozhuan 僖公二十八年 (執宛春以怒楚…乃拘宛春於衛…子玉怒，從晉師; 城濮之戰) or drop those details."
+    },
+    {
+      "noteId": "d809f733-5ebd-4303-a6f7-207631866c32",
+      "reason": "The cited Chen Hao excerpt covers only the rescue examples; 'a general who loves his people can be worn down by rushing to rescue everyone under threat' is Cao Cao/Zhang Yu, not Chen Hao. Cite 曹操曰︰…愛民者，則必倍道兼行以救之，救之則煩勞也 or 張預曰︰…若無微不救，無遠不援，則出其所必趨，使煩而困也 and attribute accordingly."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "ec727427-a206-4d08-aba6-0e5ff69b01dc",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "noteId": "d809f733-5ebd-4303-a6f7-207631866c32",
+      "supported": false,
+      "sourceIndexes": [
+        0
+      ]
+    }
+  ]
+}

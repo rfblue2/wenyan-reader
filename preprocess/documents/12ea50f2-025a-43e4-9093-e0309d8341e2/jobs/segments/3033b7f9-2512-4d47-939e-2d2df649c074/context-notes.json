@@ -25,19 +25,37 @@
         "5df5c917-bfed-4c43-a44e-3f9cb45b19e7",
         "5c31f984-5618-4edf-8cf4-7025c9282d69"
       ],
-      "body": "Most commentators take the two clauses as depending on who contends: Cao Cao says it brings advantage for the skilled and danger for the unskilled; Zhang Yu says the wise who understand 迂直 gain, while the mediocre fall into danger.",
+      "body": "Commentators differ on what decides between 利 and 危. For Cao Cao (曹操), Li Quan (李筌) and Zhang Yu (張預) it is who contends: the skilled or wise gain, the unskilled or mediocre fall into danger. Jia Lin (賈林) says it is who reaches the advantageous ground first. He Shi (何氏) says it is the outcome: winning brings advantage, losing brings danger.",
       "sources": [
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
           "excerpt": "曹操曰：善者則以利，不善者則以危。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "李筌曰：夫軍者，將善則利，不善則危。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
           "excerpt": "張預曰：智者爭之則爲利，庸人爭之則爲危，明者知迂直，愚者昧之故也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "賈林曰：我軍先至，得其便利之地則爲利，彼敵先據其地，我三軍之衆馳往爭之，則敵佚我勞，危之道也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "何氏曰：此又言出軍行師，驅三軍之衆與敵人相角逐，以爭一日之勝，得之則爲利，失之則爲危，不可輕舉。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

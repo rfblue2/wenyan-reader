@@ -25,25 +25,25 @@
         "fc2726c3-7bbc-4aeb-a418-ee7ea34414c4",
         "23a8656f-ddc1-4868-bda5-0f5485233fc2"
       ],
-      "body": "交和 is a technical term. Cao Cao (曹操) says 和 is the camp gate (和門), so 交和 means the two armies' camps face each other; Du Mu (杜牧) cites the Rites of Zhou and Zheng Sizhong for 和門 as a gate marked by two banners. Zhang Yu also records an alternative reading: 和 as harmony, i.e. the army may encamp only once superiors and subordinates are in accord.",
+      "body": "Cao Cao (曹操) says the army's gate is called 和門, and 交和 is when two armies face each other. Du Mu (杜牧) cites the Rites of Zhou and Zheng Sinong (鄭司農), who describes the 和 gate as marked by two banners. Zhang Yu (張預) also reports another view: 和 is harmony, so the army may go out and encamp only once superiors and subordinates are in accord.",
       "sources": [
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
           "excerpt": "曹操曰：軍門爲和門，左右門爲旗門，以車爲營曰轅門，以人爲營曰人門，兩軍相對爲交和。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "杜牧曰：《周禮》“以旌爲左右和門”。",
+          "excerpt": "杜牧曰：《周禮》“以旌爲左右和門”。鄭司農曰：“軍門曰和，今謂之壘門，立兩旌旗表之，以叙和出入，明次第也。”",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "或曰，與上下交相和睦，然後可以出兵爲營舍",
+          "excerpt": "張預曰：軍門爲和門，言與敵對壘而舍，其門相交對也。或曰，與上下交相和睦，然後可以出兵爲營舍",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     }

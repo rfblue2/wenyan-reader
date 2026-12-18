@@ -1,15 +1,10 @@
 {
   "segmentId": "ee180a54-9988-4070-bae6-368865cac05a",
   "model": "editor",
-  "inputHash": "sha256:cc1a3f4823347bcaac57fbec144c85315874001e91dc5bbe2753d9536dc969b5",
+  "inputHash": "sha256:ffe7fc2ade3ed5e6080606378a2a4bae221c5b96af8594cb42304553ee313ef1",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "8c704c5f-6a51-4adb-a583-db3fc0c2087c",
-      "reason": "The gloss of the variant as an extra 民也 'it is the people' is misleading and rests only on this transcription's comma. The 十一家注孫子 text punctuates 勝者之戰民也，若決積水…, where 民 goes with 戰 ('the way a victor has his people fight') and 也 marks the topic. Give the variant as 勝者之戰民也, citing 十一家注孫子, and drop the 'it is the people' translation."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "de99adcb-d80b-4e42-b243-6cb8ffb32ea9",
@@ -21,13 +16,6 @@
     {
       "noteId": "8f67e00a-8830-414a-802a-a13d9a83db06",
       "supported": true,
-      "sourceIndexes": [
-        0
-      ]
-    },
-    {
-      "noteId": "8c704c5f-6a51-4adb-a583-db3fc0c2087c",
-      "supported": false,
       "sourceIndexes": [
         0
       ]

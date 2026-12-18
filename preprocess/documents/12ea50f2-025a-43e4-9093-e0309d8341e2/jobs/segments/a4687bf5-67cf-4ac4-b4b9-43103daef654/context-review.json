@@ -1,13 +1,18 @@
 {
   "segmentId": "a4687bf5-67cf-4ac4-b4b9-43103daef654",
   "model": "editor",
-  "inputHash": "sha256:d24f77fb9f9cb536b2540a5e32d578ea0b5d3a76503b0164442ddb2854c0b5d6",
+  "inputHash": "sha256:8850758a98ddde3d16d6f374ec863188869d6bd2d5f965fbeb2922c26c79eabd",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
     {
       "noteId": "fdb69c9d-f9b4-4545-a2da-267b01f9679c",
-      "reason": "The body attributes the 必趨 wording to Cao Cao's gloss on the previous sentence, but the cited excerpt (出其所必趨，攻其所必救) is his gloss on 能使敵人不得至者，害之也, several sentences earlier. His gloss on the previous sentence (安能動之) is 攻其所必愛，出其所必趨，則使敵不得不相救也. Cite that excerpt instead, or correct the location in the body."
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
     }
   ]
 }

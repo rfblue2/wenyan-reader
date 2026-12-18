@@ -1,13 +1,35 @@
 {
   "segmentId": "05f25820-bcd9-4cf1-b4be-ddb131417938",
   "model": "editor",
-  "inputHash": "sha256:dbd99374c07b841e9c9e9ee86d34e7adf61cf02602028953e22106e824a877b9",
+  "inputHash": "sha256:9677cd1414cd03c817e4d156a7af6f20548d7e020eb39dad7eecd822dc05a26f",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
     {
       "noteId": "ecd8a75d-5569-4d1a-b2f1-db92a4ba2b98",
-      "reason": "Zhang Yu's critique of fixed 奇正 views names the Weiliaozi, Cao Cao and Li Weigong (Li Jing), not Li Quan; the note implies Zhang Yu addressed Li Quan's view."
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "noteId": "a58c2bfb-8db6-474d-a6fb-b9eefbdde425",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "011bb114-7547-4dc8-9d3d-3d340f8668aa",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
     }
   ]
 }

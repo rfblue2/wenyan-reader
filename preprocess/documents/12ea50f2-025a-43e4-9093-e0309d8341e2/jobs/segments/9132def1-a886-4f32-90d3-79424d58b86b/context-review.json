@@ -1,0 +1,21 @@
+{
+  "segmentId": "9132def1-a886-4f32-90d3-79424d58b86b",
+  "model": "editor",
+  "inputHash": "sha256:79bb7473b32dab7ca772fccfae5b64f463d78bd62db9d44acc10ba608fc375d9",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "30bf867b-4275-4c99-bbe8-a4a6fa301297",
+      "reason": "\"(one 舍)\" is not in the cited Zhang Yu excerpt; it is Du Mu: 凡軍一日行三十里爲一舍. Add that passage or drop the parenthesis."
+    },
+    {
+      "noteId": "80f9cf6b-d31a-4bac-a3f3-759e6afacaca",
+      "reason": "\"the commanders of the three armies\" is not in the cited excerpts, which only mention 三帥. Extend the Du You excerpt to include 則三軍之將爲敵所擒也."
+    },
+    {
+      "noteId": "bede6b41-ee50-4870-ba17-1643ef53dd99",
+      "reason": "\"to seize the key point\" is not in the cited Du Mu excerpt. Add 凡爭利，必是爭奪要害 or drop the clause."
+    }
+  ]
+}

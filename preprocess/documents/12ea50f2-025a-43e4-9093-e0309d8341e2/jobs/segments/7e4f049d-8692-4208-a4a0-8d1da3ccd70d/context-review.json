@@ -1,0 +1,13 @@
+{
+  "segmentId": "7e4f049d-8692-4208-a4a0-8d1da3ccd70d",
+  "model": "editor",
+  "inputHash": "sha256:09b2b3f8a36000823f08dd8cfb01d5258ba6c67d02457cfe57931948d0880a30",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "033f033f-d73d-4d30-a05e-b42a1b55d7b1",
+      "reason": "怯 is almost certainly a transcription error on the Wikisource page, not an edition variant: the 四部叢刊 孫子集註 text of the same commentaries reads 以佚待勞, and on the cited page itself Zhang Yu writes 佚以待勞. Drop the note."
+    }
+  ]
+}

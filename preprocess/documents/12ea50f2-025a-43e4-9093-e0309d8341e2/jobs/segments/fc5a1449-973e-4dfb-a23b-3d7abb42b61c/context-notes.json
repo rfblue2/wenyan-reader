@@ -10,13 +10,19 @@
         "0198c2a2-7d30-4200-84d0-d70ff555b8b9",
         "0ba92ee0-8e78-4113-8281-d4e6733557c2"
       ],
-      "body": "Cao Cao (曹操) and Li Quan (李筌) cite the *Zuozhuan* battle of Changshao (長勺), where Cao Gui (曹劌) of Lu held back until Qi had drummed three times, then attacked and won: 'the first drum rouses the spirit, the second lets it flag, the third exhausts it'.",
+      "body": "Cao Cao (曹操) quotes a saying from the Zuozhuan (左氏): 'the first drum rouses the spirit, the second lets it flag, the third exhausts it'. Li Quan (李筌) tells the battle behind it: at Changshao (長勺), Cao Gui (曹劌) had the duke of Lu hold back until Qi had drummed three times, then attack, and Qi was routed.",
       "sources": [
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "曹操曰︰《左氏》言︰「一鼓作氣，再而衰，三而竭。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
+        },
         {
           "label": "十一家注孫子, 軍爭篇 (Wikisource)",
           "excerpt": "李筌曰︰奪氣，奪其銳勇。齊伐魯，戰於長勺。齊人一鼓，公將戰，曹劌曰︰「未可。」齊人三鼓，劌曰︰「可矣。」乃戰，齊師敗績。公問其故，劌曰︰「夫戰，勇氣也，一鼓作氣，再而衰，三而竭。彼竭我盈，故克之。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -27,13 +33,19 @@
         "2b7d1607-d22c-486a-a5fd-5bf7f22a71bb",
         "554ed149-95c7-448c-8974-9e8b96e8634e"
       ],
-      "body": "Mei Yaochen (梅堯臣) and Zhang Yu (張預) read morning, midday and evening as figures for the beginning, middle and end of a campaign or battle, not literal times of day.",
+      "body": "Mei Yaochen (梅堯臣) and Zhang Yu (張預) read morning, midday and evening as beginning, middle and end. Mei says troops start out keen, and after a long time grow slack and long for home. Zhang Yu says the words do not refer to early or late in the day.",
       "sources": [
         {
           "label": "十一家注孫子, 軍爭篇 (Wikisource)",
-          "excerpt": "梅堯臣曰︰朝，言其始也；晝，言其中也；暮，言其終也。……張預曰︰朝喻始，晝喻中，暮喻末，非以早晚爲辭也。",
+          "excerpt": "梅堯臣曰︰朝，言其始也；晝，言其中也；暮，言其終也。謂兵始而銳，久則惰而思歸，故可擊。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "十一家注孫子, 軍爭篇 (Wikisource)",
+          "excerpt": "張預曰︰朝喻始，晝喻中，暮喻末，非以早晚爲辭也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-16"
         }
       ]
     }

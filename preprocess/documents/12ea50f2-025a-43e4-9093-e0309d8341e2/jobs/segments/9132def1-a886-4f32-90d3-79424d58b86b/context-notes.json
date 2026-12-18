@@ -12,13 +12,19 @@
         "c52e44e4-561b-46a3-a1ba-ff9d018d3d86",
         "1a5a30d5-d9b4-4e58-8386-7d4bbf193a06"
       ],
-      "body": "A normal day's march was thirty li (one 舍). Zhang Yu defines 倍道 as marching over sixty li and 兼行 as marching day and night without stopping, so a hundred-li dash far exceeds normal pace.",
+      "body": "Du Mu (杜牧) gives an army's normal day's march as thirty li, called one 舍. Zhang Yu (張預) defines 倍道 as marching over sixty li and 兼行 as marching day and night without stopping, so a hundred-li dash far exceeds normal pace.",
       "sources": [
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "凢軍日行三十里則止，過六十里已上為倍道，晝夜不息爲兼行",
+          "excerpt": "杜牧曰：此說未盡也。凡軍一日行三十里爲一舍",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "張預曰：卷甲，猶悉甲也。悉甲而進，謂輕重俱行也。凢軍日行三十里則止，過六十里已上為倍道，晝夜不息爲兼行",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -28,19 +34,19 @@
         "40c5ae6d-3463-414a-a442-dd5e926e073d",
         "9299b333-9603-4608-a521-60628f98298f"
       ],
-      "body": "三將軍 are the commanders of the three armies (三軍). Du You (杜佑) and Zhang Yu cite Qin's surprise expedition against Zheng, which ended with all three Qin commanders captured by Jin.",
+      "body": "Du You (杜佑) and Zhang Yu (張預) take 三將軍 as the commanders of the three armies (三軍). Du You's example is Qin's raid on Zheng, in which all three Qin commanders were captured; Zhang Yu likewise cites Jin's capture of Qin's three commanders.",
       "sources": [
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "若秦伯襲鄭，三帥皆獲是也。",
+          "excerpt": "杜佑曰：若不慮上二事，欲從速疾卷甲束仗濳軍夜行，若敵知其情，邀而擊之，則三軍之將爲敵所擒也。若秦伯襲鄭，三帥皆獲是也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "若晉人獲秦三帥是也。",
+          "excerpt": "故三軍之帥必皆爲敵所擒。若晉人獲秦三帥是也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     },
@@ -50,19 +56,25 @@
         "43b3c523-784f-4c4f-9f42-552b7eba867d",
         "d389e743-a8ba-4508-a0b8-8dc5598cf6cd"
       ],
-      "body": "Du Mu reads 十一而至 as a deliberate method: send the strongest one in ten ahead to seize the key point while the rest follow in relays. Chen Hao (陳皥) rejects this, saying it simply means only one in ten arrives and nine are exhausted.",
+      "body": "Du Mu reads 十一而至 as a deliberate method when one must contend: send the strongest one in ten ahead to seize the key point while the rest follow in succession. Chen Hao (陳皥) rejects this, saying it simply means only one in ten arrives and nine are exhausted.",
       "sources": [
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "凢十人中擇一人最勁者，先往，其餘者則令繼後而往",
+          "excerpt": "其法什一而至者，不得巳，必須爭利，凢十人中擇一人最勁者，先往，其餘者則令繼後而往",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "凢爭利，必是爭奪要害，雖千人守之，亦足以拒抗敵人，以待繼至者。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-16"
         },
         {
           "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
           "excerpt": "陳皥曰：杜說别是用兵一途，非什一而至之義也。蓋言百里爭利，勁者先，疲者後，十中得一而至，九皆疲困，一則勁者也。",
           "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-16"
         }
       ]
     }

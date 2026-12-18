@@ -1,13 +1,24 @@
 {
   "segmentId": "a167028f-1136-46f3-938a-bb4d5d5f852a",
   "model": "editor",
-  "inputHash": "sha256:0fed05c761caa4320ec935404fdd2dd1accfe2ee2654d447a26b1cde4482e4a1",
+  "inputHash": "sha256:136b8bb45d1be0b4c8cddf1bf0523725b4af36fc84232ddd3ee8ab0c6bdf4605",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
+    {
+      "noteId": "90fdebd7-37e8-427b-80c2-c28be420027b",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
     {
       "noteId": "4413956a-c467-41a1-9ac2-ff640fe8a247",
-      "reason": "Misattribution: 奇正相生，如循環之無端，孰能窮之 is the next line of Sunzi's main text (the Wikisource layout merges it into Zhang Yu's block), not Zhang Yu's comment; it also duplicates the following segment."
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
     }
   ]
 }

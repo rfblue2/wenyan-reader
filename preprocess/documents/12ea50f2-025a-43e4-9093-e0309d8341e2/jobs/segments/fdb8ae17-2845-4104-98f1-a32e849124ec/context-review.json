@@ -1,13 +1,20 @@
 {
   "segmentId": "fdb8ae17-2845-4104-98f1-a32e849124ec",
   "model": "editor",
-  "inputHash": "sha256:1ffe06c9aed63ff8587bc18f548fe911b18be18efde5a4256675f5b19ddfbc42",
+  "inputHash": "sha256:cf740259c4194d4d6d647b16a1493a8fcb9d0dbf9d5599ad3a3baa4759d23aad",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
     {
       "noteId": "2af16e43-1b00-4b17-81d6-5ba31bb94293",
-      "reason": "Claim that Zhang Yu pairs defense with \"below the nine earths\" (藏於九地之下, in his comment on 守其所不攻) has no cited excerpt; only the 九天 attack half is sourced. Add the Zhang Yu 守 excerpt."
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
     }
   ]
 }
