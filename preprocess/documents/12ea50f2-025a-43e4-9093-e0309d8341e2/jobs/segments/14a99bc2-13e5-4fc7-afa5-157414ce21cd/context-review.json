@@ -1,23 +1,19 @@
 {
   "segmentId": "14a99bc2-13e5-4fc7-afa5-157414ce21cd",
   "model": "editor",
-  "inputHash": "sha256:dd1ea5ee594aaf47e40c595c80b86224e503fd03e83e1d1791e43fbc5e5f32c0",
+  "inputHash": "sha256:57735fd287af29a2055b4c9b667e90ec496952f59b0d62e430b322c42732390b",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "4f4dfd53-18eb-4e5d-9576-56e1c7bc2acd",
-      "reason": "Cao Cao is misread: 下五事 means the five items after the nine variations, not 'the last five items of the nine variations'. Zhang Yu says so explicitly (曹公言「下五事」爲五利者，謂「九變」之下五事也，非謂「雜於利害」已下五事也), so Cao and Zhang agree rather than differ; rewrite that contrast and cite the Zhang passage. The closing sentence (knowing the gains but not when to refuse them) needs 貪此五利，不知其變，豈惟不得人用，抑亦敗軍傷士也. If a contrasting reading is wanted, Wang Xi's 雖知五地之利 is one."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "4f4dfd53-18eb-4e5d-9576-56e1c7bc2acd",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1,
-        2
+        2,
+        3
       ]
     }
   ]

@@ -32,9 +32,15 @@
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "絶山依谷，",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "杜牧曰︰絶，過也；依，近也。言行軍經過山險，須近谷而有水草之利也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -66,13 +72,19 @@
         "cfe376a1-ffd7-43c1-9258-b8d82bd0c294",
         "5c348043-5510-48da-8129-d55727251fdd"
       ],
-      "body": "Some early editions read 戰降無登 instead. Du Mu (杜牧) notes the variant and glosses 降 as 'down': when fighting below a hill, do not follow the enemy uphill.",
+      "body": "Some early editions read 戰降無登 instead, as Du Mu (杜牧) notes. Du You (杜佑) glosses 降 as 'down', meaning the foot of a hill: when fighting there, if the enemy draws you uphill, do not climb after them.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "一作「戰降無登」，降，下也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "杜佑曰︰無迎高也。降，下也，謂山下也。戰於山下，敵引之上山，無登逐也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

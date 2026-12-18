@@ -1,0 +1,39 @@
+{
+  "segmentId": "a484e69d-37a8-4660-bf47-ebe94f3bd38c",
+  "model": "editor",
+  "inputHash": "sha256:81d7356766f2104ac1feba9e813524dcb7d6596dab87bc76f70315283bac6df4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b2fa5f77-5242-4e7b-a8ff-145b1917f21c",
+      "anchorTokenIds": [
+        "5fd5ef4a-a7ad-489b-8e7c-1998fdb71f3e",
+        "cf5359c4-ae57-45c5-8ebc-773b46ba52a6",
+        "5f1694e2-e547-425c-a750-125ab761e22b",
+        "0e18abed-a304-42eb-9dde-786203a1981e",
+        "36b78af0-bd54-472f-8cd2-29596a9e953e"
+      ],
+      "body": "Cao Cao: kindness cannot be used alone, nor can punishment. Du Mu quotes Huang Shigong: soldiers may be treated humbly but must not be spoiled. He lists commanders who punished men they cared about, such as Zhuge Liang executing Ma Su in tears.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "曹操曰︰恩不可專用，罰不可獨任。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰黃石公曰︰「士卒可下，而不可驕。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "馬謖軍敗，諸葛亮對泣而行誅；鄉人盜笠，呂蒙垂涕而後斬；馬逸犯禾，曹公割髮而自刑",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

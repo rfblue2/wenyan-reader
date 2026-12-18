@@ -1,0 +1,32 @@
+{
+  "segmentId": "64eacad1-2319-44e5-bd3e-9077f39f1b39",
+  "model": "editor",
+  "inputHash": "sha256:4744cb24a499754f96511a1aa0491f074b168eae4cd8aa599fb817a64f9ffd80",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "42070503-191c-4d7e-9788-66451e47acdd",
+      "anchorTokenIds": [
+        "50066c45-ecf2-4480-9e1d-666034482eac",
+        "35cc322a-7ee4-4a8a-a9e3-6dfff2d4c865",
+        "86b3e484-c966-42fa-98a4-3c49254dbf49",
+        "8b66854e-de32-421e-a581-4be5064c4908"
+      ],
+      "body": "Du Mu: for one who understands war, victory and defeat are settled before he moves, so he is neither confused nor stuck. He notes a variant reading 動而不困，舉而不頓. Chen Hao glosses 窮 as 困, 'hard-pressed'.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰未動未舉，勝負已定，故動則不迷，舉則不窮也。一云「動而不困，舉而不頓」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "陳皥曰︰窮者，困也",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

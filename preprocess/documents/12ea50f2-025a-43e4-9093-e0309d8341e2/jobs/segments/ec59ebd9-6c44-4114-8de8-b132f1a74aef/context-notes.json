@@ -31,7 +31,7 @@
         "dc4d722c-b0af-401d-b683-6e689518d85c",
         "f23343c4-c69f-4eb9-9721-29b35bb17797"
       ],
-      "body": "Du Mu (杜牧) and Wang Xi (王晳) both take 內 as a copying error for 汭, the bank where a river bends. Wang Xi adds that meeting the enemy right at the bank stops them crossing, while standing too far back lets the chance slip.",
+      "body": "Du Mu (杜牧) and Wang Xi (王晳) both take 內 as a copying error for 汭. Wang Xi adds that meeting the enemy at the 汭 deters them from crossing, while standing too far back means one cannot reach them in time to take the advantage.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
@@ -53,19 +53,37 @@
         "d172898f-323e-436b-9cfc-b5dbdde6970c",
         "8841f644-0ede-4da6-b2e9-8ba470c5288f"
       ],
-      "body": "The commentary edition reads 半濟 here. The classic cautionary case is the battle of Hong (泓) in the Spring and Autumn period: the Duke of Song refused his marshal's advice to attack the Chu army before it had finished crossing, and Song was defeated. Zhang Yu (張預) explains why the moment works: halfway across, the enemy's ranks are not yet formed and its front and rear cannot support each other.",
+      "body": "The commentary edition reads 半濟 here. He Shi (何氏) cites the cautionary case of the battle of Hong (泓) in the Spring and Autumn period: the Duke of Song refused his marshal's advice to attack the Chu army before it had finished crossing, struck only after it had formed up, and Song was defeated because he ignored the advice. Zhang Yu (張預) explains why the moment works: halfway across, the enemy's ranks are not yet formed and its front and rear cannot support each other.",
       "sources": [
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "客絶水而來，勿迎之於水內，令半濟而擊之，利；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
+        },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "如春秋時宋公及楚人戰於泓，宋人既成列，楚人未旣濟。司馬曰︰「彼衆我寡，及其未旣濟也，請擊之。」公曰︰「不可。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "旣陳而後擊之，宋師敗績",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "宋公違之，故敗也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "俟其半濟，行列未定，首尾不接，擊之必勝。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     }

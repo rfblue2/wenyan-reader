@@ -1,0 +1,13 @@
+{
+  "segmentId": "732b039b-b2fd-4dc8-ba77-3405880aa064",
+  "model": "editor",
+  "inputHash": "sha256:26d054e1073dc2e1df8f3dfd131a5d5d91e2ed5606df8253bc5df82eab6cadf7",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "dd92838e-3e32-47e2-a6a6-97bf383b290b",
+      "reason": "Two claims are unsupported. (1) 'to force the return of Lu's lost land' is not in the Zhang Yu excerpt, which says only 嘗執匕首刼齊桓公. Shiji 86 supports it: 「桓公乃許盡歸魯之侵地。」 (https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷086). (2) 'Some modern scholars think Cao Mo and Cao Gui were the same man' has no source. Cite a modern scholarly source or delete the sentence."
+    }
+  ]
+}

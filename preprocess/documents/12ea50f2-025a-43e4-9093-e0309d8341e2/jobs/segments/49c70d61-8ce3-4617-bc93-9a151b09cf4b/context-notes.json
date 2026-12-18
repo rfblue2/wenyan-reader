@@ -47,19 +47,25 @@
         "db137838-0104-403f-88ba-fc0151571a6b",
         "7a9d1e36-9483-47e9-be1f-cbf81b00065c"
       ],
-      "body": "Zhang Yu notes that the *Book of Documents* puts authority before affection, while Sunzi puts kindness first. He explains the difference by audience: a true king's people are already attached and need only more authority, whereas the Warring States armies Sunzi addresses lived under harsh laws and lacked kindness.",
+      "body": "Zhang Yu notes that the *Book of Documents* puts authority before affection, while Sunzi puts kindness first. He explains the difference by audience: a true king's people have long received his favour and are already attached, so the only worry is too little authority; Sunzi describes Warring States armies, whose hegemons ruled by harsh laws and whose people were easily alienated, so the worry is too little kindness.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "或問曰︰《書》云︰「威克厥愛，允濟；愛克厥威，允罔功。」言先威也。孫武先愛，何也？",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "excerpt": "《書》之所稱，仁人之兵也。王者之於民，恩德素厚，人心已附，及其用之，惟患乎寡威也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "武之所陳，戰國之兵也。霸者之於民，法令素酷，人心易離，及其用之，惟患乎少恩也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     }

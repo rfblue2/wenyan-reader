@@ -1,0 +1,45 @@
+{
+  "segmentId": "9ea3cb10-3364-4cd8-828c-f4d28cce46d4",
+  "model": "editor",
+  "inputHash": "sha256:3cc4a8041c1c0d4625bc551e20e794ca628ca05bb16dd26b9067d1d729f6ae5b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5b76ca2d-eb81-499a-9806-faeabc6ac187",
+      "anchorTokenIds": [
+        "1c1d665d-4672-4bdf-bfc1-4e34becdbdf5",
+        "09754229-c3ed-4e6c-a1b4-45c300543ada"
+      ],
+      "body": "選鋒 are picked men put in the vanguard. Zhang Yu: without them, a small, weak force sent against a large, strong one will be routed. A picked vanguard both raises one's own spirit and breaks the enemy's. Li Quan glosses 北 as a defeated army.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰設若奮寡以擊衆，驅弱以敵強，又不選驍勇之士，使爲先鋒，兵必敗北也。凡戰，必用精銳爲前鋒者，一則壯吾志，一則挫敵威也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "李筌曰︰軍敗曰北，不料敵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "a1ef4f78-1f1b-48c9-80f8-8c9fdef5bd39",
+      "anchorTokenIds": [
+        "1c1d665d-4672-4bdf-bfc1-4e34becdbdf5"
+      ],
+      "body": "Du Mu's example: when Xie Xuan (謝玄) of the Eastern Jin was stationed at Guangling while Fu Jian was strong, he recruited brave men, among them Liu Laozhi (劉牢之). He gave Liu Laozhi command of the picked troops as the vanguard, and they became known as the Beifu army (北府兵).",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "東晉大將軍謝玄北鎮廣陵時，苻堅強盛，玄多募勇勁。劉牢之、何謙、諸葛侃、高衡、劉軌、田洛、孫無終等，以驍猛應募，玄以牢之領精銳，爲前鋒，百戰百勝，號爲北府兵。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

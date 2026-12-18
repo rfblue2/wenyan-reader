@@ -1,23 +1,14 @@
 {
   "segmentId": "7681cb96-4f82-4608-a5d0-2074712a97ae",
   "model": "editor",
-  "inputHash": "sha256:43a35143f6f9cc6bc3917c0a764a619c5dfb3aee2ecd27ac59525eda3183908d",
+  "inputHash": "sha256:1e6f6eb7369da5b54c4c5becf05b915ba3b5ed21996194d5bb12990ec5fc917e",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "98923a14-a5ec-420c-a31f-cd6266923e22",
-      "reason": "'the first commentator on Sunzi' has no cited source; cite one or drop it. The page does not name the Zuo zhuan for the Biyang story; cite Zuozhuan 襄公十年 (晉荀偃、士匄請伐偪陽…荀罃曰：城小而固，勝之不武，弗勝為笑) or drop the attribution."
-    },
-    {
-      "noteId": "db97d5e3-8fe5-48be-ad88-4f32c68f16c8",
-      "reason": "'the most famous line of this chapter' is unsupported; drop it. The cited 苟便於事，不拘君命 is Li Quan's wording; for Cao Cao add 曹操曰︰苟便於事，不拘於君命也. The details 'favourite' and 'Yang Gan, the ruler's brother' / 'a servant' are not in the excerpt: cite Shiji 司馬穰苴列傳 (願得君之寵臣…使莊賈往) and Zuozhuan 襄公三年 (晉侯之弟揚干亂行於曲梁，魏絳戮其僕)."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "98923a14-a5ec-420c-a31f-cd6266923e22",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1
@@ -25,7 +16,7 @@
     },
     {
       "noteId": "db97d5e3-8fe5-48be-ad88-4f32c68f16c8",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1

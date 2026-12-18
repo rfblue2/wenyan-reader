@@ -9,19 +9,25 @@
       "anchorTokenIds": [
         "58c9021c-380a-4bd9-8ade-0ed766f9234a"
       ],
-      "body": "What the 'nine variations' are is a long-standing puzzle, since the chapter never lists nine items. Cao Cao takes them as departures from normal procedure; Wang Xi reads 九 as 'the utmost', i.e. adapting without limit; Zhang Yu takes them as the variations of the nine kinds of ground treated in chapter 11 (九地).",
+      "body": "What the 'nine variations' are was unclear to the commentators. He Yanxi (何氏) notes that more than ten commentators explained the chapter without one of them itemising the nine, and that the list actually runs to ten items. Cao Cao (曹操) takes them as departures from normal procedure; Wang Xi (王晳) reads 九 as 'the utmost', so that the method of war is to vary to the utmost; Zhang Yu (張預) takes them as the variations of the nine kinds of ground (九地之變).",
       "sources": [
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "曹操曰︰變其正，得其所用九也。○王晳曰︰晳謂九者，數之極。",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "曹操曰︰變其正，得其所用九也。○王晳曰︰晳謂九者，數之極。用兵之法，當極其變耳。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         },
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "凡與人爭利，必知九地之變，故次《軍爭》。",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "何氏曰︰孫子以《九變》名篇，解者十有餘家，皆不條其九變之目者何也？蓋自「圮地無舍」而下，至「君命有所不受」，其數十矣，使人不得不惑。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "張預曰︰……凡與人爭利，必知九地之變，故次《軍爭》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

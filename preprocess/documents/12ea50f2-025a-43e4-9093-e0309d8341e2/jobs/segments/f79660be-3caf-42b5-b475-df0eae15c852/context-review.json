@@ -1,22 +1,18 @@
 {
   "segmentId": "f79660be-3caf-42b5-b475-df0eae15c852",
   "model": "editor",
-  "inputHash": "sha256:8bbe8fead87c2d2cc3feb7c2dd4ea3166a68f3d6a630a560243ab463cfca67b4",
+  "inputHash": "sha256:11021f9603424fd00743d134cafd741f0789b21289b0a584edb445ce511b8d9b",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "025b9753-b76e-4f2c-87c8-767bd092cafa",
-      "reason": "'a long-standing puzzle, since the chapter never lists nine items' has no cited excerpt; cite 王晳曰︰…不知曹公謂何爲九 or 何氏曰︰孫子以《九變》名篇，解者十有餘家，皆不條其九變之目者何也. Wang Xi's 'adapting without limit' needs the rest of his comment: 用兵之法，當極其變耳 (the excerpt stops at 數之極). Cao Cao's 'departures from normal procedure' (變其正) is fine."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "025b9753-b76e-4f2c-87c8-767bd092cafa",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
-        1
+        1,
+        2
       ]
     }
   ]

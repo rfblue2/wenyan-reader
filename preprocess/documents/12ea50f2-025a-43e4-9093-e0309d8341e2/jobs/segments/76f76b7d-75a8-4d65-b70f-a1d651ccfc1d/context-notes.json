@@ -1,0 +1,33 @@
+{
+  "segmentId": "76f76b7d-75a8-4d65-b70f-a1d651ccfc1d",
+  "model": "editor",
+  "inputHash": "sha256:1bbca892fac6e01adca3fbbd4d8f2d6da0ffb39af1b489697f83e45045db03eb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "abc781c0-47f4-4b3d-b61e-07038ea273cc",
+      "anchorTokenIds": [
+        "0cb9f4df-8ce7-46d4-ae31-5bfe1ead7594",
+        "559b3680-31fd-4d58-8f5a-8d168e7b2fc8",
+        "077da464-8c93-4ad1-97b9-e1ecd0ea3517",
+        "db058cae-e22b-477a-9811-579ccaace5b4",
+        "8fefbc26-e07e-43b1-a1cd-6acfb7289a61"
+      ],
+      "body": "Du Mu defines 地形 as how steep or easy the ground is, how far, and how direct or roundabout the routes in and out are. Mei Yaochen: knowing the enemy and yourself without knowing the terrain, you may still fail to win.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰地形者，險易遠近，出入迂直也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰知彼知己，而不知地形，亦或不勝。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

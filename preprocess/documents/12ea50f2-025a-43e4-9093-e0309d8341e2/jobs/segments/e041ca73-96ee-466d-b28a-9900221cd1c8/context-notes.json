@@ -1,0 +1,36 @@
+{
+  "segmentId": "e041ca73-96ee-466d-b28a-9900221cd1c8",
+  "model": "editor",
+  "inputHash": "sha256:a9652f8a560a2787879dcb266fea4be9b0d16ccb1d41a609fb0c653dde27bc31",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1ea97fe3-ef7b-42f5-ae35-0b554fa340ca",
+      "anchorTokenIds": [
+        "d5683145-9409-414e-b634-d2884f95ba35",
+        "062cd63b-3ae5-42a2-b71b-53f8d76100a3",
+        "0a509dde-ae9a-4fa2-b024-89dd56c60290",
+        "517ab0c2-b3e3-417f-8489-666f1f28f5f0",
+        "8cad4d2b-d81f-421b-9e4e-4e94bbaa77da",
+        "77dda08a-3ccf-4a11-b1a1-c31815c1eb30",
+        "ca067611-9847-41bd-8013-d2b2ce48570c",
+        "9dbd5b52-dfe8-4827-b292-6990e74f87dc"
+      ],
+      "body": "Mei Yaochen: knowing yourself but not the enemy, you may still win sometimes. Cao Cao and Li Quan, commenting on the last of these three parallel clauses, read 勝之半 as an outcome that cannot be known in advance.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰知己而不知彼，或有勝耳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "曹操、李筌曰︰勝之半者，未可知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

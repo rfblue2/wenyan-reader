@@ -1,0 +1,13 @@
+{
+  "segmentId": "a8cb376e-a08c-42ab-a70e-584af30166ec",
+  "model": "editor",
+  "inputHash": "sha256:ba07c55bfa77348b8056c67126ea5e618f409b42d5c54c005f154c0682832d2b",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "2c3c77f0-a7cf-4310-a572-8d87aa60bad9",
+      "reason": "Unsupported and inaccurate: 'repeats one in chapter 7 word for word'. Mei's 「已解《軍爭篇》中」 and Cao Cao's 「上已陳此三事，而復云者…故復言之」 support a repetition but not an exact match, and the 軍爭篇 text differs: 「故不知諸侯之謀者，不能豫交」 has 故 for 是故 and 豫 for 預. Say 'almost word for word' and cite the 軍爭篇 line (https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇), or cite Cao Cao's 上已陳此三事. Anchor: the note is about the whole sentence, but it is anchored only to 是故. Anchor it to the three clauses, or at least to 諸侯之謀/行軍/鄉導."
+    }
+  ]
+}

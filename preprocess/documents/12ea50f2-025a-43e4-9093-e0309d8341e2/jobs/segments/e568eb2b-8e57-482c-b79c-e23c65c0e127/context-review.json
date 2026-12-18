@@ -1,0 +1,13 @@
+{
+  "segmentId": "e568eb2b-8e57-482c-b79c-e23c65c0e127",
+  "model": "editor",
+  "inputHash": "sha256:0da407d7fce515e039f6eb92bf486f588da7216750c9c621135547a6b71803e1",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "124b0f9a-0b02-4b70-bdca-cd1a3bef3c08",
+      "reason": "Two claims are unsupported. (1) The excerpt does not say that light ground is 'near home, where his men can easily scatter'. That describes 散地 (諸侯自戰其地，曹操曰︰士卒戀土，道近易散). This chapter defines 輕地 as 入人之地而不深者 (曹操曰︰士卒皆輕返也). Drop that wording, or quote what supports it. (2) The claim that 客/主人 mean the invading and the defending army has no cited support. Cite e.g. 「杜牧曰︰言大凡爲攻伐之道，若深入敵人之境，士卒有必死之志，其心專一，主人不能勝我也。」 (十一家注孫子/九地篇)."
+    }
+  ]
+}

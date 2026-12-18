@@ -11,13 +11,19 @@
         "227cf32e-21e0-4160-b037-ea2553fa5ca2",
         "341432d2-0014-43bc-b8fa-a2842e5c0380"
       ],
-      "body": "The commentators read this as an army that has slipped away and left its tents standing as a decoy, so the birds settle on the empty camp. Zhang Yu cites two *Zuozhuan* episodes: a spy reports 'there are crows on the Chu tents', and the Jin officer Shuxiang (叔向) says 'there are crows on the walls; the Qi army must have fled.'",
+      "body": "Du Mu and Zhang Yu read this as an army that has slipped away and left its tents standing as a decoy, so the birds settle on the empty camp. Zhang Yu gives two examples: when Chu attacked Zheng and the Zheng people were about to flee, a spy reported 'there are crows on the Chu tents', and they stayed; and when Jin attacked Qi, Shuxiang (叔向) said 'there are crows on the walls; the Qi army must have fled.'",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "凡敵潛退，必存營幕；禽鳥見空，鳴集其上。楚伐鄭，鄭人將奔，諜告曰︰「楚幕有烏。」乃止。又，晉伐齊，叔向曰︰「城上有烏，齊師其遁。」此乃設留形而遁也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "杜牧曰︰設留形而遁。",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "excerpt": "張預曰︰凡敵潛退，必存營幕；禽鳥見空，鳴集其上。楚伐鄭，鄭人將奔，諜告曰︰「楚幕有烏。」乃止。又，晉伐齊，叔向曰︰「城上有烏，齊師其遁。」此乃設留形而遁也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -56,9 +62,9 @@
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "張遼屯長社，夜，軍中忽亂，一軍盡擾。遼謂左右勿動，是必有造變者，欲以動亂人耳。乃令軍士安坐，遼中陳而立，有頃卽定。此則能持重也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "張預曰︰軍中多驚擾者，將不持重也。張遼屯長社，夜，軍中忽亂，一軍盡擾。遼謂左右勿動，是必有造變者，欲以動亂人耳。乃令軍士安坐，遼中陳而立，有頃卽定。此則能持重也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -73,9 +79,9 @@
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "魯莊公敗齊於長勺，曹劌請逐之。公曰︰「若何？」對曰︰「視其轍亂而旗靡，故逐之。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "杜牧曰︰魯莊公敗齊於長勺，曹劌請逐之。公曰︰「若何？」對曰︰「視其轍亂而旗靡，故逐之。」",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

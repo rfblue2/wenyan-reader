@@ -1,0 +1,17 @@
+{
+  "segmentId": "b930a11a-5112-4746-b45f-160840652100",
+  "model": "editor",
+  "inputHash": "sha256:cbdaa97fb0ba641300db6b1494328b3ed68a6a060ff1b3f93de8db7fc8ea5c8c",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "c597998c-53a0-4601-be70-9e82eec2c344",
+      "reason": "Part of the Du Mu paraphrase lacks a citation. 'while no opening has appeared' and 'let a retreating one go' are not in the excerpt; 十一家注孫子/九地篇 has 「我欲擊敵，未見其隙，則藏形閉跡，敵人之所爲，順之勿驚」 and 「假如欲退而歸，則開圍使去，以順其退」."
+    },
+    {
+      "noteId": "9f4dffca-8f2b-46c3-97ec-14c3a71a1452",
+      "reason": "Zhang Yu's Modu/Donghu example is not cited. 十一家注孫子/九地篇 (commentary on 順詳敵之意) has 「若東胡遣使謂冒頓曰︰『欲得頭曼千里馬。』冒頓與之。復遣使來曰︰『願得單于一閼氏。』冒頓又與之。及其驕怠而擊之，遂滅東胡是也。」 and, on this line, 「張預曰︰敵旣驕惰，則并兵力以向之……則明如冒頓滅東胡之事是也。」"
+    }
+  ]
+}

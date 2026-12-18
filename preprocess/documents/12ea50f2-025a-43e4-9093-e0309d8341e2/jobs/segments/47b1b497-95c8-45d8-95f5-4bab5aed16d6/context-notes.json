@@ -11,19 +11,19 @@
         "6dfd96e6-9a55-49d4-8c77-1771642af6f8",
         "5d518974-da5f-4f43-905a-2e8b1912c2f9"
       ],
-      "body": "The *Eleven Commentaries* text reads 辭卑而益備, 'humble words but increasing preparations'. Du Mu's example is Zhao She (趙奢), who went to relieve Yuyu (閼與) but halted thirty li from Handan and kept strengthening his ramparts. He fed a Qin spy well and sent him back; the Qin general concluded Zhao would not fight, and Zhao She then marched at double speed and crushed the unprepared Qin army.",
+      "body": "The *Eleven Commentaries* text reads 辭卑而益備, 'humble words but increasing preparations'. Du Mu's example is Zhao She (趙奢), who went to relieve Yuyu (閼與) but halted thirty li from Handan, strengthened his ramparts and did not advance. He fed a Qin spy well and sent him back, and the delighted Qin general declared that Yuyu no longer belonged to Zhao. Zhao She then marched at double speed and crushed the unprepared Qin army.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "辭卑而益備者，進也；",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "辭卑而益備者，進也；",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "趙奢救閼與，去邯鄲三十里，增壘不進。秦間來，必善食遣之。間以報秦將。秦將果大喜，曰︰「閼與非趙所有矣。」奢旣遣秦間，乃倍道兼行，掩秦不備，擊之，遂大破秦軍也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "杜牧曰︰言敵人使來，言辭卑遜，復增壘塗壁，若懼我者，是欲驕我使懈怠，必來攻我也。趙奢救閼與，去邯鄲三十里，增壘不進。秦間來，必善食遣之。間以報秦將。秦將果大喜，曰︰「閼與非趙所有矣。」奢旣遣秦間，乃倍道兼行，掩秦不備，擊之，遂大破秦軍也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -36,19 +36,19 @@
         "a7b2568c-7598-4fbd-b735-351fccd593bd",
         "de0fe80a-4f3c-4ff5-abfe-13ebe2fefe37"
       ],
-      "body": "Cao Cao calls this simply deception (詭詐). Zhang Yu's example is from the *Zuozhuan*: a Qin envoy came by night to challenge the Jin army to battle the next day, but the Jin officer Yu Pian (臾駢) saw that the envoy's eyes darted and his words were wild, and judged that Qin was afraid. Qin did slip away that night.",
+      "body": "Cao Cao calls this simply deception (詭詐). Zhang Yu's example: a Qin envoy came by night to challenge the Jin army to battle the next day, but the Jin officer Yu Pian (臾駢) saw that the envoy's eyes darted and his words were wild, and judged that Qin was afraid. Qin did slip away that night.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "曹操曰︰詭詐也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "曹操曰︰詭詐也。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "秦行人夜戒晉師曰︰「兩軍之士，皆未憗也。來日請相見。」晉臾駢曰︰「使者目動而言肆，懼我也。」秦果宵遁。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "張預曰︰使來辭壯，軍又前進，欲脅我而求退也。秦行人夜戒晉師曰︰「兩軍之士，皆未憗也。來日請相見。」晉臾駢曰︰「使者目動而言肆，懼我也。」秦果宵遁。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },

@@ -1,0 +1,13 @@
+{
+  "segmentId": "976dd0f1-a913-4145-bbe8-60693d3a9c05",
+  "model": "editor",
+  "inputHash": "sha256:86ea702ddc030f58ca5acf7ebcffc29f54314f3ae543ac7228787602fefd0f1a",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "e3795466-954b-4961-9fcd-2e27c80d1993",
+      "reason": "Unsupported claim: 'Xiongnu envoys'. Zhang Yu's excerpt has only 虜使 ('the barbarian envoys'), and the page does not name the Xiongnu. Say 'the enemy (虜) envoys', or add an external source, such as 後漢書·班超傳 on the Xiongnu embassy to Shanshan, with an excerpt naming 匈奴."
+    }
+  ]
+}

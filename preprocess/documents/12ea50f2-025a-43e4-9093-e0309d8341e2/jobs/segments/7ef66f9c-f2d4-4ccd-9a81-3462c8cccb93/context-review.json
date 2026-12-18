@@ -1,0 +1,13 @@
+{
+  "segmentId": "7ef66f9c-f2d4-4ccd-9a81-3462c8cccb93",
+  "model": "editor",
+  "inputHash": "sha256:f74acc32a95deba303d36db1a51f9114247691d3e6c4ecada5e9565969fa9eb5",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "d0ae73ca-70be-4a76-bc7f-fd8cc92e1281",
+      "reason": "'Most commentators' rests on Du Mu alone. Add at least one more: 「張預曰︰三軍雖衆，如提一人之手而使之，言齊一也。」 (十一家注孫子/九地篇). Or say 'Du Mu reads…' instead."
+    }
+  ]
+}

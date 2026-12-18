@@ -10,19 +10,19 @@
         "631e50b4-4b2c-4091-9f43-6c60c24385b4",
         "5d7d2708-f508-4372-830d-078ac8988144"
       ],
-      "body": "Chen Hao reads the distant challenge as bait: the enemy wants to draw us forward, then strike when it has the advantage. Zhang Yu links both clauses to the *Weiliaozi* (尉繚子), which says an enemy that has taken strong ground 'has no mind to fight', and one that offers battle from afar 'lacks full strength'.",
+      "body": "Chen Hao reads the distant challenge as bait: the enemy wants to draw us forward, then strike when it has the advantage. Zhang Yu links both clauses to the *Weiliaozi* (尉繚子). He reads 'whoever has taken strong ground has no mind to fight' as meaning we should not fight an enemy that already holds strong ground. He reads 'whoever offers battle lacks full strength' as an enemy far off luring us forward, so that we cannot strike with full strength.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "若遠而挑戰者，欲誘我使進，然後乘利而奮擊也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "陳皥曰︰敵人相近而不挑戰，恃其守險也；若遠而挑戰者，欲誘我使進，然後乘利而奮擊也。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "《尉繚子》曰︰「分險者，無戰心。」言敵人先分得險地，則我勿與之戰也。又曰︰「挑戰者，無全氣。」",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "《尉繚子》曰︰「分險者，無戰心。」言敵人先分得險地，則我勿與之戰也。又曰︰「挑戰者，無全氣。」言相去遠，則挑戰而延誘我進，卽不可以全氣擊之，與此法同也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -37,15 +37,15 @@
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "敵人捨險而居易者，必有利也。或曰︰敵欲人之進，故處於平易，以示利而誘我也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "張預曰︰敵人捨險而居易者，必有利也。或曰︰敵欲人之進，故處於平易，以示利而誘我也。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "一本云「士爭其所居者，易利也」。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "杜牧曰︰言敵不居險阻，而居平易，必有以便利於事也。一本云「士爭其所居者，易利也」。",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

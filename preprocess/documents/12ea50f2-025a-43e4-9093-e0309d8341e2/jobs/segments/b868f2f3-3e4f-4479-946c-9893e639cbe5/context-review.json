@@ -1,0 +1,13 @@
+{
+  "segmentId": "b868f2f3-3e4f-4479-946c-9893e639cbe5",
+  "model": "editor",
+  "inputHash": "sha256:d3cc2fb196d0c74350d0b2727174383c51904fbd64c09aedc2a84bc8689fdda4",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "eb751513-4524-435e-b023-f7e892615bca",
+      "reason": "Missing citation and a mixed attribution. 'Now explained by the soldiers' state of mind' is not supported by either excerpt. The page has Wang Xi on the preceding line, 「言人情之理者，深專、淺散、圍禦之謂也」, and Du Mu, 「言屈伸之利害，人情之常理，皆因九地以變化。今欲下文重舉九地」; cite one of them. 'Drift away home' is attributed to Zhang Yu, but 歸 is Mei Yaochen's 散歸; Zhang Yu says only 士散. Either drop 'home' from the Zhang Yu sentence or credit it to Mei."
+    }
+  ]
+}

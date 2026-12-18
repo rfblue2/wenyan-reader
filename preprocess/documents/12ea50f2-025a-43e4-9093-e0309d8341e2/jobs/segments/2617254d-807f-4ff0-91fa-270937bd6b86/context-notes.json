@@ -1,0 +1,36 @@
+{
+  "segmentId": "2617254d-807f-4ff0-91fa-270937bd6b86",
+  "model": "editor",
+  "inputHash": "sha256:354618fc6648930b4233a69c650c559279d91f9f4462efc29e0f79bd8dc27723",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a8f417be-ca6d-443a-a6ba-4b4cfeb0d939",
+      "anchorTokenIds": [
+        "15d42224-cd1d-4422-b2ce-f173e8c0ccd9",
+        "a88467d4-2742-41cf-b3f7-bbc8f3937e67"
+      ],
+      "body": "Du Mu glosses 主 as the ruler and cites Huang Shigong: once the army is in the field, the general decides on his own. Mei Yaochen and Zhang Yu likewise say a general in the field may decline the ruler's orders.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰主者，君也。黃石公曰︰「出軍行師，將在自專；進退內御，則功難成。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰將在軍，君命在有不受。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰苟有必勝之道，雖君命不戰，可必戰也；苟無必戰之道，雖君命必戰，可不戰也。與其從令而敗事，不若違制而成功。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

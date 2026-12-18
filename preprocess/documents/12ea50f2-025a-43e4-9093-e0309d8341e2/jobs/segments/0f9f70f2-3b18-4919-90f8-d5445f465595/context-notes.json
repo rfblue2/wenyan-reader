@@ -11,25 +11,19 @@
         "42add7b6-4188-4afe-946b-ebcf763e8979",
         "63ec30af-af9d-424a-a4cf-316726782896"
       ],
-      "body": "Du Mu illustrates 'the hot-tempered can be provoked' with the Sixteen Kingdoms general Yao Xiang. When Former Qin sent Fu Huangmei and Deng Qiang against him, Deng Qiang judged that Yao Xiang was stubborn and easily roused, so they provoked him into battle; he came out and was killed. Zhang Yu adds the Zuo zhuan example of Ziyu of Chu, whom Jin angered by seizing his envoy, drawing him into the defeat at Chengpu.",
+      "body": "Du Mu (杜牧) illustrates 'the hot-tempered can be provoked' with Yao Xiang (姚襄) of the Sixteen Kingdoms. When Former Qin sent Fu Huangmei and Deng Qiang against him, he held his fortified camp; Deng Qiang judged that he was stubborn and easily roused, so they pressed on his camp. He came out in anger and was killed. Zhang Yu (張預) adds the example of Ziyu (子玉) of Chu, whom Jin angered by seizing his envoy, so that he pursued the Jin army and was defeated.",
       "sources": [
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "十六國姚襄攻黃落，前秦苻生遣苻黃眉、鄧羌討之。",
+          "excerpt": "杜牧曰︰……十六國姚襄攻黃落，前秦苻生遣苻黃眉、鄧羌討之。襄深溝高壘，固守不戰。鄧羌說黃眉曰︰「襄性剛很，易以剛動；若長驅鼓行，直壓其壘，必忿而出師，可一戰而擒也。」黃眉從之。襄怒出戰，黃眉等斬之。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "襄性剛很，易以剛動；",
+          "excerpt": "張預曰︰剛愎褊急之人，可凌侮而致之。楚子玉剛忿，晉人執其使以怒之，果從晉師，遂爲所敗是也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
-        },
-        {
-          "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "楚子玉剛忿，晉人執其使以怒之，果從晉師，遂爲所敗是也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -40,13 +34,25 @@
         "90311249-8d50-4066-8973-364e6ac4f54b",
         "5473211e-01f7-422d-a3b9-7aa11327ab9f"
       ],
-      "body": "Chen Hao explains that a general who loves his people can be worn down by rushing to rescue everyone under threat. Some cases call for rescue and some do not: Xiang Yu had to relieve Zhao, while Zhou Yafu rightly left Liang to hold out alone.",
+      "body": "Cao Cao (曹操) explains that a general who loves his people will rush to rescue them and be worn down; Zhang Yu (張預) warns against rescuing every small or distant place. Chen Hao (陳皥) adds that some cases call for rescue and some do not: Xiang Yu had to relieve Zhao, while Yafu (亞夫) left Liang to hold out alone.",
       "sources": [
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "兵有須救、不必救者，項羽救趙，此須救也；亞夫委梁，不必救也。",
+          "excerpt": "曹操曰︰出其所必趨，愛民者，則必倍道兼行以救之，救之則煩勞也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "張預曰︰民雖可愛，當審利害；若無微不救，無遠不援，則出其所必趨，使煩而閑也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "陳皥曰︰兵有須救、不必救者，項羽救趙，此須救也；亞夫委梁，不必救也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

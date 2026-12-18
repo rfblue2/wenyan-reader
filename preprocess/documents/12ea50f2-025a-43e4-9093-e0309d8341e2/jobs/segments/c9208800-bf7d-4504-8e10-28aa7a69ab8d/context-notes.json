@@ -1,0 +1,34 @@
+{
+  "segmentId": "c9208800-bf7d-4504-8e10-28aa7a69ab8d",
+  "model": "editor",
+  "inputHash": "sha256:40fc5963f52f78c11bc83e1896a1a8cffc642eb239deacadc11b81f4fe829dd8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "359be18a-8680-44fb-91f5-683561e62ba5",
+      "anchorTokenIds": [
+        "f60064b6-64d4-4e44-8be1-27b8a59f8e8e",
+        "111bdcf5-c1bb-4850-bbee-0360aab4fd3f",
+        "491ef545-4b16-4800-b665-06f2602b87a0",
+        "9f4265a7-3e99-4c8d-8dd7-9bfdc50f0ff5",
+        "804236a7-9667-483d-b5ec-0c5aa80a1a14",
+        "29948217-7f95-4b40-8125-f775d9d7e902"
+      ],
+      "body": "Du Mu illustrates with Wu Qi (吳起), who shared food and hardship with his lowest soldiers and sucked the pus from one soldier's abscess. The soldier's mother wept: Wu Qi had done the same for the boy's father, who then died fighting without turning back, and she expected her son to die the same way.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰戰國時，吳起爲將，與士卒最下者同衣食，卧不設席，行不乘騎，親裹贏糧，與士卒分勞苦。卒有病疽，吳起吮之，其卒母聞而哭之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "母曰︰「往年，吳公吮其父，其父不旋踵而死於敵；今復吮此子，妾不知其死所矣！」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

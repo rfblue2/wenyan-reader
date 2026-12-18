@@ -9,25 +9,31 @@
       "anchorTokenIds": [
         "dba95cf6-3c52-414e-8d91-c9db9b5d3da5"
       ],
-      "body": "Sunzi does not say what the 'five advantages' are, and the commentators differ. Cao Cao says they are the last five items of the nine variations; Zhang Yu takes them to be the five lines from 'some roads are not to be followed' to 'some orders of the ruler are not to be accepted'. Jia Lin instead reads them as five tempting gains: taking the short road, attacking an isolated army, attacking an endangered city, seizing land that can be taken, and accepting orders when the army can be used. A general who knows these gains but not when to refuse them cannot get full use of his men.",
+      "body": "Sunzi does not say here what the 'five advantages' are. Cao Cao (曹操) says they are the five items below; Zhang Yu (張預) explains that this means the five items after the nine variations, the lines from 'some roads are not to be followed' to 'some orders of the ruler are not to be accepted'. Jia Lin (賈林) lists the five tempting gains: taking the short road, attacking an isolated army, attacking an endangered city, seizing land that can be taken, and accepting orders when the army can be used. A general greedy for these gains who does not know their variations not only fails to get the use of his men but loses armies.",
       "sources": [
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "謂下五事也。○「九變」一云「五變」。",
+          "excerpt": "曹操曰︰謂下五事也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "自「塗有所不由」至此，爲五利。",
+          "excerpt": "張預曰︰凡兵有利有變，知利而不識變，豈能得人之用？曹公言「下五事」爲五利者，謂「九變」之下五事也，非謂「雜於利害」已下五事也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",
-          "excerpt": "貪五利者︰途近則由，軍勢孤則擊，城勢危則攻，地可取則爭，軍可用則受命。",
+          "excerpt": "張預曰︰苟便於事，不從君命。夫槩王曰「見義而行，不待命」是也。自「塗有所不由」至此，爲五利。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "賈林曰︰五利、五變，亦在九變之中。……貪五利者︰途近則由，軍勢孤則擊，城勢危則攻，地可取則爭，軍可用則受命。貪此五利，不知其變，豈惟不得人用，抑亦敗軍傷士也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

@@ -1,0 +1,58 @@
+{
+  "segmentId": "1542aae7-6801-4822-881b-2088b5f5d34c",
+  "model": "editor",
+  "inputHash": "sha256:8d6f93b18b90fb01d5f721b552ecd937010f4d938b025d6759af671f42973353",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "39e9f145-1f06-4c87-8376-340c06252445",
+      "anchorTokenIds": [
+        "63950b08-814e-4297-ada4-64d275477374",
+        "79888204-b6f8-48ba-8d72-4d96879a1370"
+      ],
+      "body": "Du Mu notes a variant reading 易 for 助, and Jia Lin quotes the line as 兵之易也. Du Mu holds that the core of warfare is benevolence, righteousness and discipline, with terrain only an aid.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰夫兵之主，在於仁義節制而已；若得地形，可以爲兵之助，所以取勝也。「助」一作「易」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "賈林曰︰戰雖在兵，得地易勝，故曰︰「兵之易也。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "c35b7bf8-9a54-4d21-beb8-9f81f513b3fa",
+      "anchorTokenIds": [
+        "9f993b55-42b2-43a3-8ee3-10237170687d",
+        "65daef8a-75f5-48d2-933a-3e810b3fa8e6",
+        "14fd23b9-6757-42cc-a89a-6422862448fd",
+        "d5254130-b991-4677-9eff-30a233482410",
+        "10c7d28a-7b53-42a1-be10-1da488edce5a",
+        "14870eb3-f479-48c6-adc5-de8150ac51c6",
+        "17e2e3e1-b3cd-4764-9192-5496236724ff",
+        "05e43235-2fba-40ef-baa3-97c6ee3ed8af"
+      ],
+      "body": "Zhang Yu ranks the two: reading the terrain is the secondary matter, and assessing the enemy is the root. A general who knows both has mastered the way of command.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰能審地形者，兵之助耳，乃末也；料敵制勝者，兵之本也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰旣能料敵虛實強弱之情，又能度地險阨遠近之形，本末皆知，爲將之道畢矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

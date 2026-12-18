@@ -13,19 +13,25 @@
         "2228aca5-451d-4d30-a439-66571fc006ac",
         "073ff0cb-e1ae-49a0-8ffd-3c5940bf372d"
       ],
-      "body": "The *Eleven Commentaries* base text reads 粟馬肉食，軍無懸缻 'feeding grain to the horses and eating meat, the army has no hanging pots', and records this segment's wording only as a variant (一云). Du Mu, on the base text, reads it as an army spending its grain on the horses, slaughtering livestock to feast the men, and smashing its cooking pots to show it will not cook again.",
+      "body": "The *Eleven Commentaries* base text reads 粟馬肉食，軍無懸缻 'feeding grain to the horses and eating meat, the army has no hanging pots'. A variant it records (一云) matches this segment's first clause, 殺馬肉食者，軍無糧也, but both readings have 懸缻 where this segment has 懸甀. Li Quan reads the variant as killing the horses to eat their meat. Du Mu, on the base text, reads it as spending grain on the horses, slaughtering livestock to feast the men, and smashing the cooking pots to show the army will not cook again.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "粟馬肉食，軍無懸缻，不返其舍者，窮宼也。{{*|一云「殺馬肉食者，軍無糧也；軍無懸缻，不返其舍者，窮宼也」。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "粟馬肉食，軍無懸缻，不返其舍者，窮宼也。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "杜牧曰︰粟馬，言以糧穀秣馬也。肉食者，殺牛馬饗士也。軍無懸缻者，悉破之，示不復炊也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "一云「殺馬肉食者，軍無糧也；軍無懸缻，不返其舍者，窮宼也」。○李筌曰︰殺其馬而食肉，故曰軍無糧也",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "excerpt": "杜牧曰︰粟馬，言以糧穀秣馬也。肉食者，殺牛馬饗士也。軍無懸缻者，悉破之，示不復炊也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -37,19 +43,25 @@
         "37f05ac5-377d-499c-b896-7bdb97a5c64f",
         "6a02b508-db0a-4530-ae55-526f1e818fac"
       ],
-      "body": "Commentators take 窮寇 as an enemy with no way back that is ready to fight to the death. Wang Xi advises holding firm and waiting for it to wear itself out. Zhang Yu compares Meng Ming (孟明) of Qin burning his boats and the Chu army breaking its cauldrons.",
+      "body": "Du Mu and Wang Xi take 窮寇 as an enemy set on one decisive fight to the death. Wang Xi says that not returning to camp means it has no thought of going back, and advises holding firm and waiting for it to wear itself out. Zhang Yu compares Meng Ming (孟明) burning his boats and the Chu army breaking its cauldrons.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "皆謂以死決戰耳。敵如此者，當堅守以待其弊也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "如此皆是窮宼，必欲決一戰爾。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "孟明焚舟，楚軍破釜之類是也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "王晳曰︰粟馬肉食，所以爲力且久也。軍無缻，不復飲食也。不返舍，無回心也。皆謂以死決戰耳。敵如此者，當堅守以待其弊也。",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
+          "excerpt": "張預曰︰捐糧穀以秣馬，殺牛畜以饗士，破釜及缻不復炊爨，暴露兵衆不復反舍，茲窮宼也。孟明焚舟，楚軍破釜之類是也。",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

@@ -1,0 +1,49 @@
+{
+  "segmentId": "01a93795-94e2-4626-97f3-38eea1d2ae3b",
+  "model": "editor",
+  "inputHash": "sha256:2b0b6ef34f006c38321829b305081c912249eeefb89e24f2a5fc9545dfab5635",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d98d407e-82d2-4519-a3f5-84a81333f0e4",
+      "anchorTokenIds": [
+        "48238cb5-459a-4887-9b8f-02c6c80acc38",
+        "ce832eed-32e6-4fed-95f4-8b322cce2237",
+        "87dc9219-120b-4475-b013-9f36ad05ea77",
+        "06c2c391-b869-4c9f-9ddc-2b336089b3b9",
+        "6e6853d6-adfc-4478-b484-722fc171f637"
+      ],
+      "body": "Chen Hao restates the six defeats as six failings: not weighing numbers, lacking punishment and kindness, neglecting training, anger without reason, laws not enforced, and not choosing picked troops.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "陳皥曰︰一曰不量寡衆，二曰本乏刑德，三曰失於訓練，四曰非理興怒，五曰法令不行，六曰不擇驍果，此名六敗也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "eff8d094-4b7e-47c3-a6d6-a0168fa82858",
+      "anchorTokenIds": [
+        "c8dbc052-9b45-4ce3-bb7e-30b58989be00",
+        "38dd0f02-4740-4c5f-8d41-7a9f70c0666f",
+        "7139e001-86c9-495b-97aa-7b0118c8811f",
+        "dfbecdc2-cd7d-48b8-ae98-ed666f4fd339",
+        "494a2000-f4f2-4170-ae05-3f3aec06594e",
+        "328f2f3b-30d3-41ed-9d8c-3e3b972a4f7d",
+        "50b3bbf0-2922-4faa-a910-12cea9392ce8",
+        "103aca6d-0893-4ceb-9dfd-b30d5764411d"
+      ],
+      "body": "The same closing formula ends the chapter's earlier list of six kinds of terrain, so the two lists of six are framed in parallel.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇, Sunzi main text (Wikisource)",
+          "excerpt": "凡此六者，地之道也，將之至任，不可不察也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

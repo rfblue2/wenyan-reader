@@ -1,0 +1,32 @@
+{
+  "segmentId": "c3c94810-d73d-48c6-af4a-ef0d9be368fa",
+  "model": "editor",
+  "inputHash": "sha256:ac61a7e209e52d8c2b22cd06d3ed7aba6fee560e207502a365fa8772d67a020a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f7a06299-a467-4fbc-834c-86c89c95bf5c",
+      "anchorTokenIds": [
+        "a831896a-8fb7-442b-86f1-89fc6011ddde",
+        "5ae74469-3bff-4621-9c05-e2aa998308b8",
+        "8977058c-c9cb-4e35-b7c3-8c084c1c16dc",
+        "2accf0e9-da9a-427e-9539-c756603263f2"
+      ],
+      "body": "Du You explains knowing the ground as using passes and high, sunny positions, and knowing heaven as following the seasons. His comment ends with 勝乃可全, the reading of this text; the main text of the Eleven Commentators edition reads 勝乃不窮.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜佑曰︰知地之便，知天之時。地之便，依險阻、向高陽也；天之時，順寒暑、法刑德也。旣能知彼知己，又按地形、法天道，勝乃可全，又何難也？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇, Sunzi main text (Wikisource)",
+          "excerpt": "知天知地，勝乃不窮。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

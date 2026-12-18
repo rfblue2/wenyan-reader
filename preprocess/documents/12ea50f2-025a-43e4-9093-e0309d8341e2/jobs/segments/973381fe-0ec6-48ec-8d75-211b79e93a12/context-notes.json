@@ -1,0 +1,30 @@
+{
+  "segmentId": "973381fe-0ec6-48ec-8d75-211b79e93a12",
+  "model": "editor",
+  "inputHash": "sha256:07ba1e1d86fb6b9818c56b7410227f15b4cdf75bb0b5ac1f36512d0421363521",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0ca4f8f4-4b7a-48a2-878a-f7d8968473e9",
+      "anchorTokenIds": [
+        "618c2cc8-e69f-4b40-a9f2-6e5b1260fb05",
+        "58a79517-209f-438f-9be4-0df1526c9223"
+      ],
+      "body": "Du Mu takes 此 as knowledge of terrain: steep and narrow ground, and distances. Zhang Yu takes it as knowing both the enemy's situation and the advantages of the ground.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰謂知險阨遠近也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰旣知敵情，又知地利，以戰則勝；俱不知之，以戰卽敗。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

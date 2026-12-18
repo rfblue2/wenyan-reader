@@ -11,19 +11,19 @@
         "3772506d-b5ae-4c11-beb8-b79674cc2b7b",
         "cb90881f-2c66-4dad-bd0b-e38f417c6cd8"
       ],
-      "body": "Du You and Zhang Yu take 杖 as soldiers leaning on their spears and halberds; Du Mu notes that one version writes it 仗 'weapon'. Zhang Yu points out that the whole army eats at the same time, so if one man is hungry, the whole army is.",
+      "body": "Du You takes 杖 as soldiers leaning on their spears and halberds, and Zhang Yu as men leaning on their weapons; Du Mu notes that one version writes it 仗 'weapon'. Zhang Yu points out that the whole army eats at the same time, so if one man is hungry, the whole army is.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "一本從此「仗」字。○杜佑曰︰倚仗矛戟而立者，飢之意。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "杜牧曰︰不食必困，故杖也。一本從此「仗」字。○杜佑曰︰倚仗矛戟而立者，飢之意。",
+          "accessedAt": "2026-12-17"
         },
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
-          "excerpt": "三軍飲食，上下同時，故一人飢，則三軍皆然。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
-          "accessedAt": "2026-12-13"
+          "excerpt": "張預曰︰凡人不食則困，故倚兵器而立，三軍飲食，上下同時，故一人飢，則三軍皆然。",
+          "accessedAt": "2026-12-17"
         }
       ]
     },

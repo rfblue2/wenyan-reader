@@ -1,19 +1,14 @@
 {
   "segmentId": "4abe7012-2291-48cc-ad56-bbfc6bdd0222",
   "model": "editor",
-  "inputHash": "sha256:f78612f50d768e8940b488a2e3e7765cb5929427eb7ddabd98c47c43a3744eca",
+  "inputHash": "sha256:d6195db895177d628633be40105b8ffd7c75ccca4dbefac786f54b0b6271fa74",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "04e7b492-9d6f-49ee-b60b-c0c9c6452439",
-      "reason": "Anchors cover 將受命君 but skip 於 and leave out 合軍聚合, the phrase Wang Xi's levy explanation is about; anchor the whole clause. The 軍爭篇 excerpt stops at 將受命於君, so it does not show the chapter 7 line also has 合軍聚衆; extend it (孫子曰︰凡用兵之法︰將受命於君，…合軍聚衆). This text reads 聚合 where chapter 7 has 聚衆; say so, since the note quotes 合軍聚衆 as if it were this line."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "04e7b492-9d6f-49ee-b60b-c0c9c6452439",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1,

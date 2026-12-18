@@ -9,37 +9,38 @@
       "anchorTokenIds": [
         "c7fc5e2f-3f85-4242-bee8-e82b25832e63"
       ],
-      "body": "The received text reads 圮地 'ruined ground': low, waterlogged or broken country with nothing to rely on, where an army should not camp. Commentators describe it as mountain forest, passes and marshes. 泛 'flooded' gives a similar sense.",
+      "body": "The received text reads 圮地 'ruined ground' here. Cao Cao (曹操) explains it as ground with nothing to rely on, ruined by water; Li Quan (李筌) as low ground where marching means being flooded, which is close to the sense of 泛 'flooded'. Zhang Yu (張預) describes it as mountain forest, passes and marshes, where an army should not camp.",
       "sources": [
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "曹操曰︰無所依也。水毁曰圮。",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "圮地無舍，……曹操曰︰無所依也。水毁曰圮。○李筌曰︰地下曰圮，行必水淹也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         },
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
           "excerpt": "張預曰︰山林、險阻、沮澤，凡難行之道，爲圮地。以其無所依，故不可舍止。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     },
     {
       "id": "5ba3f55b-e454-4ad5-bd64-b5893e682b31",
       "anchorTokenIds": [
+        "c7fc5e2f-3f85-4242-bee8-e82b25832e63",
         "16c6873a-38b2-4951-88b7-62002799b2c3",
         "0f9f7568-08b6-4b55-bba6-86b9b49a99dd",
         "7528f364-f855-4f6e-9606-33e8f4c2bf42",
         "52f69f8b-4eef-414f-a569-f36c46093491"
       ],
-      "body": "These kinds of ground return in chapter 11 (九地), where they are defined in full. Zhang Yu holds that these five are the 'nine variations' given only in outline, which is why the list stops at five.",
+      "body": "Zhang Yu (張預) holds that these five lines are the 'nine variations', given only in outline, which is why the list stops at five. He adds that the 九地 chapter likewise gives only six of the variations of the nine kinds of ground.",
       "sources": [
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
-          "excerpt": "從「圮地無舍」至此爲九變，止陳五事者，舉其大略也。",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "從「圮地無舍」至此爲九變，止陳五事者，舉其大略也。《九地篇》中說九地之變，唯言六事，亦陳其大略也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     },
@@ -49,13 +50,19 @@
         "52f69f8b-4eef-414f-a569-f36c46093491",
         "7f6cb6f6-90bb-4ea2-b40f-c0b3ffd00a7e"
       ],
-      "body": "The classic example is Han Xin's battle of Jingxing (204 BCE), where he drew up his troops with a river at their backs so that they had to fight to survive, and defeated Zhao.",
+      "body": "Li Quan (李筌) and Zhang Yu (張預) both point to Han Xin (韓信, the Marquis of Huaiyin 淮陰): placed where they could only die, his men each fought for their lives and he defeated Zhao. Zhang Yu names his array with a river at its back.",
       "sources": [
         {
-          "label": "Eleven Commentators on Sunzi, 九變篇",
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
+          "excerpt": "李筌曰︰置兵於必死之地，人自爲私鬬，韓信破趙，此是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子 · 九變篇 (Wikisource)",
           "excerpt": "張預曰︰走無所往，當殊死戰，淮陰背水陳是也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九變篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-17"
         }
       ]
     }

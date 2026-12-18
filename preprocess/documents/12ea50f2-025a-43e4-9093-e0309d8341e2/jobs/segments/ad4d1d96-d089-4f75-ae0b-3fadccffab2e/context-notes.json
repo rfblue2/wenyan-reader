@@ -1,0 +1,41 @@
+{
+  "segmentId": "ad4d1d96-d089-4f75-ae0b-3fadccffab2e",
+  "model": "editor",
+  "inputHash": "sha256:127780d6276c5bc17031d554c025b16cf2940e836a041e6d74a568156a49a99d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "28d63231-d8cf-46c8-9319-8eab3f9ed564",
+      "anchorTokenIds": [
+        "486fb3b9-bde9-433a-84c4-bd3ba37f4960",
+        "e9e192a1-c3b0-4667-a12c-d96c840f44ba",
+        "c67b9e2e-443b-498f-9479-0c81a9ddbc6f",
+        "0aad723a-bbeb-453f-8263-8994ee859c2c",
+        "c5409489-de23-4aa9-b1f5-2dfacefd4707",
+        "eeeb939e-4b3c-432e-a5c9-f59f414c3aae",
+        "27fbda39-f8b0-4f90-b682-da94cd1d9d04",
+        "8fdf480f-a3dc-4fbc-88ec-613054d1b6b4",
+        "593d6069-2334-42ca-a31d-6e401a83a576",
+        "33ec095d-f8fd-469c-ac6a-b8f3ec7e976c",
+        "76149b78-2e0e-4dfb-a69c-26ef38707905",
+        "f06fb99b-c3c1-4c97-96e4-518b7812237a",
+        "e7627760-15fc-4cf6-b3aa-c37b0ba0dd77"
+      ],
+      "body": "Zhang Yu glosses the four phrases: the commander has no authority, drill does not follow the old methods, officers do not hold their posts for long, and soldiers lack discipline. Du Mu reads 吏卒無常 differently, as officers and men not keeping to regular rules, so that the deployed troops go every which way.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰將弱不嚴，謂將帥無威德也；教道不明，謂教閱無古法也；吏卒無常，謂將臣無久任也；陳兵縱橫，謂士卒無節制也。爲將若此，自亂之道。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "杜牧曰︰言吏卒皆不拘常度，故引兵出陳，或縱或橫，皆自亂之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

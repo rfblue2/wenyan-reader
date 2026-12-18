@@ -1,0 +1,90 @@
+{
+  "segmentId": "b1e1977a-1162-4ab6-942b-2637af823e5e",
+  "model": "editor",
+  "inputHash": "sha256:39a923e4eb58a17b62376eec6e7c060670faa7b6ce157d9f66e459e9ebaf32b6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e15b66ac-bfa5-46dc-af87-b276de6a884f",
+      "anchorTokenIds": [
+        "9c98c951-8bf5-45f2-8061-14a907f08877",
+        "c73234e1-a3fc-4f40-976b-82a54e773165",
+        "aaab6a88-ac37-4d9d-bb51-1b9780ac694f",
+        "3ed72102-a1a5-45cc-b019-f6ae5958fc62",
+        "7a75741b-0ed4-4009-bdd1-6381655ea8a1",
+        "973484c8-b6bd-41d4-965a-c9c64c417e72"
+      ],
+      "body": "Zhang Yu explains 勢均 as the two sides being matched in the generals' wisdom and courage and in the quality of their troops. Even then one should not fight lightly, so attacking a larger force with a small one must end in flight. Cao Cao sums it up as failing to measure one's strength.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰勢均，謂將之智勇、兵之利鈍一切相敵也。夫體敵勢等，自不可輕戰；況奮寡以擊衆，能無走乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "曹操曰︰不料力。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "d7dd8d4f-ba7f-4751-91a9-aeee9f7ca7e2",
+      "anchorTokenIds": [
+        "10cdff3a-b1a0-4146-bacc-823e103a251f",
+        "f0209703-3f67-41c9-a7ec-b0966efaa224",
+        "85c0e57f-209d-4d3e-a659-1856b006345a",
+        "78bef449-ae8b-4ee1-bc3e-435a254c323b",
+        "d692a9e3-509d-44e0-a267-27bbde791ec8"
+      ],
+      "body": "The Eleven Commentators edition writes 弛 ('slack, falling apart') here, and Cao Cao explains it as officers unable to control their men. Du Mu cites a case from early in his own dynasty's Changqing reign: Tian Bu led the Wei troops, who held him in contempt. He could not discipline them, and when battle came they scattered and he cut his own throat.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇, Sunzi main text (Wikisource)",
+          "excerpt": "卒強吏弱，曰弛；",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "曹操曰︰吏不能統，故弛壞。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "國家長慶初，命田布帥魏以伐王延湊。布長在魏，魏人輕易之，數萬人皆乘驢行營，布不能禁。居數月，欲合戰，兵士潰散，布自剄身死。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "5a9cb468-c3a8-4310-8bc4-6cfc516435c2",
+      "anchorTokenIds": [
+        "c655f589-0446-4185-8296-e2af37ca5cf4",
+        "98d3a3da-012f-42fc-a770-8d274a5408cc",
+        "546cdb33-0c4c-4221-a541-db5d85c8b935",
+        "81c17c35-7353-4f47-954f-1e29c9d7099a",
+        "ce5493a0-441e-4c15-916b-a55495d074c9"
+      ],
+      "body": "Cao Cao: the officers are strong and want to advance, but the weak soldiers give way, so the army sinks into defeat. Zhang Yu adds that the soldiers lack training, so they cannot all fight bravely together.",
+      "sources": [
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "曹操曰︰吏強欲進，卒弱輒陷，敗也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子·地形篇 (Wikisource)",
+          "excerpt": "張預曰︰將吏剛勇欲戰，而士卒素乏訓練，不能齊勇同奮，苟用之，必陷於亡敗。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/地形篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

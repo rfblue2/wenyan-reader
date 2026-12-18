@@ -1,19 +1,14 @@
 {
   "segmentId": "3aaf8ca6-d004-4201-8cb5-e34363348045",
   "model": "editor",
-  "inputHash": "sha256:506a83f5af7437803d303ecd9cb64a56cafb464aa5dd75b40c8523ffdbffb60f",
+  "inputHash": "sha256:9722aee5438db9d296b4184fed7ff6b709dcc096fe238278155051688ca5348c",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "f90b71f1-0f53-4709-925e-42ebb73d6a63",
-      "reason": "'does not survive' is not supported by the cited excerpt or page, which only call the Junzheng an old canon / ancient military book. Cite a source for its loss or drop the claim."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "f90b71f1-0f53-4709-925e-42ebb73d6a63",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0
       ]
@@ -22,7 +17,8 @@
       "noteId": "c6037fe0-d43f-4b3a-80b7-a2c54dff2900",
       "supported": true,
       "sourceIndexes": [
-        0
+        0,
+        1
       ]
     }
   ]

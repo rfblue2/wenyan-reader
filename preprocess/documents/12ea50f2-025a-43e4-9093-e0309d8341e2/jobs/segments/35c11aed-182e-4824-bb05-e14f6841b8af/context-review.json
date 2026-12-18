@@ -1,27 +1,14 @@
 {
   "segmentId": "35c11aed-182e-4824-bb05-e14f6841b8af",
   "model": "editor",
-  "inputHash": "sha256:e13ae1336c534e967cb644a26548d154c6545f0dbbfcc49a8fd26d3761f897af",
+  "inputHash": "sha256:82e5c476042dd03b68961171438d77644a264cf09f94283230b121f603ae9f0d",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "592495e0-cd7b-4852-a3d1-5ddc26f90514",
-      "reason": "'low' is not in the cited excerpts (Cao Cao: 水毁, 無所依; Zhang Yu: 山林、險阻、沮澤). Cite 李筌曰︰地下曰圮，行必水淹也 (which also supports the 泛 'flooded' comparison) or 陳皥曰︰圮，低下也, or drop 'low'."
-    },
-    {
-      "noteId": "5ba3f55b-e454-4ad5-bd64-b5893e682b31",
-      "reason": "Anchors omit 泛地, but the note is about all five grounds ('these five'); add its token."
-    },
-    {
-      "noteId": "4b9efb4d-31bc-4efa-80a8-01b5b0daf4e6",
-      "reason": "The excerpt (淮陰背水陳是也) does not support Han Xin by name, Jingxing, the victory over Zhao, or 204 BCE. Add 李筌曰︰置兵於必死之地，人自爲私鬬，韓信破趙，此是也 for Han Xin and Zhao; cite Shiji 淮陰侯列傳 for Jingxing (信乃使萬人先行，出，背水陳…鼓行出井陘口); cite a source for the date or drop it (the Shiji passage gives no year)."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "592495e0-cd7b-4852-a3d1-5ddc26f90514",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0,
         1
@@ -29,16 +16,17 @@
     },
     {
       "noteId": "5ba3f55b-e454-4ad5-bd64-b5893e682b31",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0
       ]
     },
     {
       "noteId": "4b9efb4d-31bc-4efa-80a8-01b5b0daf4e6",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
-        0
+        0,
+        1
       ]
     }
   ]
