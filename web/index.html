@@ -42,6 +42,8 @@ header button{flex:none}
 
 /* Contents: a drawer listing every chapter and paragraph */
 #tocd{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink)}
+/* opposite the commentary pane, so it never hides notes or new words */
+:root[data-flow=h] #tocd{margin:0 auto 0 0;border-inline-start:0;border-inline-end:1px solid var(--rule)}
 #tocd::backdrop{background:rgb(0 0 0/.3)}
 #tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--rule);background:var(--leaf)}
 #tocd h2{font:600 18px/1.3 var(--print);margin:0}
