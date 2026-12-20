@@ -37,8 +37,9 @@ def run_package_document(
     input_hash = package_input_hash(
         normalized_hash=normalized.normalized_hash,
         glossary=glossary,
-        paragraph_assembly_hashes={
-            item.paragraph_id: item.assembly_input_hash for item in ready_paragraphs
+        paragraphs={
+            item.paragraph_id: (item.assembly_input_hash, item.ordinal, item.chapter_paragraph_count)
+            for item in ready_paragraphs
         },
         common_words=common_words,
     )

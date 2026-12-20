@@ -52,6 +52,7 @@ header button{flex:none}
 #toclist a{display:block;padding:6px 0;font:400 18px/1.5 var(--print);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #toclist a:hover{color:var(--qing)}
 #toclist a[aria-current]{color:var(--qing);font-weight:600}
+#toclist .gap{padding:6px 0;font-size:15px;line-height:1.5}
 #toclist .empty{border:0;padding:6px 0 12px}
 
 main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
@@ -235,7 +236,7 @@ async function openDoc(id) {
   S.doc = doc; S.chapters = chapters;
   S.common = new Set((await commonWords()).flatMap(w => w.senses.map(commonKey)));
   S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
-  S.paras = chapters.flatMap(ch => ch.paragraphs.map(p => ({id: p.id, url: ch.dir + p.path, chapter: ch})));
+  S.paras = chapters.flatMap(ch => ch.paragraphs.map((p, i) => ({id: p.id, url: ch.dir + p.path, chapter: ch, n: p.ordinal ?? i + 1})));
 }
 
 async function show(pi, si) {
@@ -270,8 +271,8 @@ function render(turned = false) {
   else if (S.notes) notesPanel(seg);
   placeCard();
 
-  const total = S.paras.length, n = S.para.segments.length;
-  $('pos').innerHTML = `<span>Paragraph ${S.pi + 1} of ${total}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
+  const total = S.paras.length, n = S.para.segments.length, here = S.paras[S.pi];
+  $('pos').innerHTML = `<span>Paragraph ${here.n} of ${here.chapter.paragraphCount ?? here.chapter.paragraphs.length}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
   $('prev').disabled = S.pi === 0 && S.si === 0;
   $('next').disabled = S.pi === total - 1 && S.si === n - 1;
   $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
@@ -287,8 +288,14 @@ function render(turned = false) {
 function contents() {
   const cur = S.paras[S.pi].chapter.id;
   $('toclist').innerHTML = S.chapters.map(ch => {
-    const items = S.paras.flatMap((p, pi) => p.chapter.id === ch.id ? [`<li><a href="#r-${esc(S.doc.id)}-${esc(p.id)}-1" data-pi="${pi}" lang="zh-Hant"${pi === S.pi ? ' aria-current="true"' : ''}>Paragraph ${pi + 1}</a></li>`] : []);
-    return `<details${ch.id === cur ? ' open' : ''}><summary lang="zh-Hant">${esc(ch.title)}</summary>${items.length ? `<ol start="${S.paras.findIndex(p => p.chapter.id === ch.id) + 1}">${items.join('')}</ol>` : '<p class="empty">Not ready yet.</p>'}</details>`;
+    const mine = S.paras.map((p, pi) => ({p, pi})).filter(x => x.p.chapter.id === ch.id);
+    const count = ch.paragraphCount ?? mine.length;
+    const items = Array.from({length: count}, (_, i) => {
+      const x = mine.find(x => x.p.n === i + 1);
+      return x ? `<li value="${i + 1}"><a href="#r-${esc(S.doc.id)}-${esc(x.p.id)}-1" data-pi="${x.pi}" lang="zh-Hant"${x.pi === S.pi ? ' aria-current="true"' : ''}>Paragraph ${i + 1}</a></li>`
+        : `<li value="${i + 1}" class="gap">Not ready yet</li>`;
+    });
+    return `<details${ch.id === cur ? ' open' : ''}><summary lang="zh-Hant">${esc(ch.title)}</summary>${items.length ? `<ol>${items.join('')}</ol>` : '<p class="empty">Not ready yet.</p>'}</details>`;
   }).join('');
   $('toclist').querySelectorAll('details[open]').forEach(previews);
   $('tocd').showModal();

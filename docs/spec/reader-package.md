@@ -37,13 +37,14 @@ Entry point.
 
 ## `chapter.json`
 
-Navigation only.
+Navigation only. Only paragraphs that are ready are listed. `ordinal` is the paragraph's 1-based position in the chapter's source, and `paragraphCount` counts every paragraph in the chapter, so the reader can number paragraphs as in `status` and show gaps.
 
 ```json
 {
   "id": "481af6b4-…",
   "title": "始計第一",
-  "paragraphs": [{"id": "048109b3-…", "path": "paragraphs/048109b3-….json"}]
+  "paragraphCount": 9,
+  "paragraphs": [{"id": "048109b3-…", "ordinal": 1, "path": "paragraphs/048109b3-….json"}]
 }
 ```
 

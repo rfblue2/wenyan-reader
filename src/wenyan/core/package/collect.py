@@ -1,3 +1,4 @@
+from collections import Counter
 from dataclasses import dataclass
 
 from wenyan.core.assembly.state import AssemblyState, ParagraphAssembly, inspect_paragraph_assembly
@@ -13,6 +14,8 @@ class ReadyParagraph:
     chapter_id: ChapterId
     chapter_title: str
     paragraph_id: ParagraphId
+    ordinal: int
+    chapter_paragraph_count: int
     package: ParagraphPackage
     assembly_input_hash: ContentHash
 
@@ -22,7 +25,11 @@ def collect_ready_paragraphs(
     document_id: DocumentId,
 ) -> tuple[ReadyParagraph, ...]:
     items: list[ReadyParagraph] = []
-    for chapter, paragraph in iter_paragraphs(artifacts, document_id):
+    pairs = list(iter_paragraphs(artifacts, document_id))
+    counts = Counter(chapter.id for chapter, _ in pairs)
+    ordinals: Counter[ChapterId] = Counter()
+    for chapter, paragraph in pairs:
+        ordinals[chapter.id] += 1
         match inspect_paragraph_assembly(artifacts, document_id, paragraph.id):
             case ParagraphAssembly(state=AssemblyState.CURRENT, input_hash=input_hash):
                 package_ref = ParagraphRef(
@@ -33,6 +40,8 @@ def collect_ready_paragraphs(
                         chapter_id=chapter.id,
                         chapter_title=chapter.title,
                         paragraph_id=paragraph.id,
+                        ordinal=ordinals[chapter.id],
+                        chapter_paragraph_count=counts[chapter.id],
                         package=artifacts.read(package_ref, ParagraphPackage),
                         assembly_input_hash=input_hash,
                     ),

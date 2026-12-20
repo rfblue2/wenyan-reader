@@ -11,13 +11,13 @@ def package_input_hash(
     *,
     normalized_hash: ContentHash,
     glossary: GlossaryDraft,
-    paragraph_assembly_hashes: Mapping[ParagraphId, ContentHash],
+    paragraphs: Mapping[ParagraphId, tuple[ContentHash, int, int]],
     common_words: CommonWordList,
 ) -> ContentHash:
     payload = {
         "normalizedHash": normalized_hash,
         "glossary": glossary.model_dump(by_alias=True),
-        "paragraphs": dict(paragraph_assembly_hashes),
+        "paragraphs": dict(paragraphs),
         "commonWords": common_words.model_dump(by_alias=True),
     }
     return sha256_text(json.dumps(payload, sort_keys=True, ensure_ascii=False))

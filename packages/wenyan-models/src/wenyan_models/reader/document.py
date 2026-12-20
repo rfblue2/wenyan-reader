@@ -27,6 +27,8 @@ class ParagraphNavItem(BaseModel):
     model_config = DEFAULT_ARTIFACT_CONFIG
 
     id: ParagraphIdField
+    ordinal: int
+    """1-based position of the paragraph in its chapter's source, counting paragraphs not packaged."""
     path: str
 
 
@@ -35,6 +37,8 @@ class ChapterPackage(BaseModel):
 
     id: ChapterIdField
     title: str
+    paragraph_count: int = Field(alias="paragraphCount")
+    """Paragraphs in the chapter's source, including those not packaged yet."""
     paragraphs: tuple[ParagraphNavItem, ...]
 
 

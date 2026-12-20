@@ -37,12 +37,13 @@ def build_document_package(
     for chapter_id, paragraph_items in chapters.items():
         chapter_title = paragraph_items[0].chapter_title
         paragraph_nav = tuple(
-            ParagraphNavItem(id=item.paragraph_id, path=_paragraph_path(item.paragraph_id))
+            ParagraphNavItem(id=item.paragraph_id, ordinal=item.ordinal, path=_paragraph_path(item.paragraph_id))
             for item in paragraph_items
         )
         chapter_packages[chapter_id] = ChapterPackage(
             id=chapter_id,
             title=chapter_title,
+            paragraphCount=paragraph_items[0].chapter_paragraph_count,
             paragraphs=paragraph_nav,
         )
         chapter_nav.append(
