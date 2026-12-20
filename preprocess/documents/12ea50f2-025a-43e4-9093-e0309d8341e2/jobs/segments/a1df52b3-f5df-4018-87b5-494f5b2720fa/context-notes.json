@@ -1,0 +1,23 @@
+{
+  "segmentId": "a1df52b3-f5df-4018-87b5-494f5b2720fa",
+  "model": "editor",
+  "inputHash": "sha256:e9810585b6c20c70732ebe42a7c87d04137230d60e104ee153a025df4836b751",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c52c74fb-8045-461e-b21e-be270ae65383",
+      "anchorTokenIds": [
+        "e17c9271-0078-44b9-b1ed-fc72c0236370"
+      ],
+      "body": "Cao Cao (曹操) explains the title as the nine kinds of ground on which one fights. Zhang Yu (張預) says the chapter discusses the configuration of ground (地勢), which is why it follows the chapter 地形 'Terrain'.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰欲戰之地有九。○李筌曰︰勝敵之地有九，故次《地形》之下。○王晳曰︰用兵之地，利害有九也。○張預曰︰用兵之地，其勢有九。此論地勢，故次《地形》。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

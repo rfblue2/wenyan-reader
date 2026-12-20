@@ -1,0 +1,94 @@
+{
+  "segmentId": "64a8cc0b-0645-49e1-b4b5-9af682617d2e",
+  "model": "editor",
+  "inputHash": "sha256:cd03bad5032a6af89822e494cba549cb6e618eee2f5e251110ca52e6d583ee4f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c975dfc0-d1fc-4c84-9600-b94aaf0582e2",
+      "anchorTokenIds": [
+        "5501d673-e541-4025-b0d2-7932b4f95725"
+      ],
+      "body": "Cao Cao explains 交地 as ground where roads cross. Du Mu describes it as broad, level country where both sides can come and go.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰道正相交錯也。○杜牧曰︰川廣地平，可來可往，足以交戰對壘。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "44bb29f3-9f6e-42fb-98da-07e47cacb71a",
+      "anchorTokenIds": [
+        "6e319a68-5adf-45e5-af53-34dbe1ac7e47",
+        "0693c71a-188e-43ca-b441-e353732ee218"
+      ],
+      "body": "Cao Cao explains 三屬 as facing the enemy with other states alongside. Meng Shi (孟氏) gives Zheng (鄭), bordered by Qi, Chu, and Jin, as an example.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰我與敵相當，而旁有他國也。○孟氏曰︰若鄭界於齊、楚、晉是也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "1c370be8-0351-4f7c-bfda-ed6b99362138",
+      "anchorTokenIds": [
+        "b17572e3-ad2e-4560-904f-00f7ae7b03d9",
+        "d9b22560-c56c-46b6-8d54-3f349a4c0aa6",
+        "f2addf0b-46b8-4c94-b587-6a34f6635795",
+        "ab9e13ab-1ac1-451e-a91d-8e0fb5f1eba0",
+        "1b640c5b-d348-466b-9701-9af00862afed"
+      ],
+      "body": "Cao Cao and Du Mu read this as gaining the support of neighboring states. Cao Cao says arriving first wins their help. Du Mu says one must reach the junction first and bind the neighboring states to oneself, and that 天下 here means the feudal lords.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰先至得其國助也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰衢地者，三屬之地，我須先至其衝，據其形勢，結其旁國也。天下，猶言諸侯也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "00eb7f3f-2f71-4ad6-afcf-a1bdcc009c26",
+      "anchorTokenIds": [
+        "9b7a111e-4560-4110-ac11-be6948c12211",
+        "a958c8e5-e2af-4198-8bd0-5ed95147d8f6",
+        "982ce777-d90a-475f-a0d4-081ca181bdbb",
+        "77e9b299-5a26-48e4-921a-8bd96d27d94d"
+      ],
+      "body": "Cao Cao calls 重地 ground from which it is hard to return. Du You (杜佑) glosses 背 as 'to leave' and 多 as a long distance: the army is far from its own cities and deep in enemy land. Du Mu instead reads it as having already passed many of the enemy's cities.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰難返之地。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜佑曰︰難返還也。背，去也。「背」與「倍」同。多，道里多也。遠去己城郭，深入敵地，心專意一，謂之重地也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰入人之境已深，過人之城已多，津梁皆爲所恃，要衝皆爲所據，還師返旆，不可得也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "segmentId": "7157b3ed-fff1-4f43-8d1c-ff80771df510",
+  "model": "editor",
+  "inputHash": "sha256:892c500addddaeb3cdb9ec97719ecdab000d1aca614cec9df3143d07dc2ddd9b",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "6c6b193c-c172-451b-86e4-a423ec351886",
+      "reason": "\"fits the definition of crossroads ground earlier in the chapter\" is uncited; add 諸侯之地三屬，先至而得天下之衆者."
+    },
+    {
+      "noteId": "8477b693-64af-4401-b049-24cd1d3d0f9b",
+      "reason": "\"Chen Hao rejects that and the other readings\" is uncited. His dismissal is 二說皆非也, which refers to two prior readings and does not clearly include Cao Cao's. Cite it and match the wording to it."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "6c6b193c-c172-451b-86e4-a423ec351886",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "noteId": "8477b693-64af-4401-b049-24cd1d3d0f9b",
+      "supported": false,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

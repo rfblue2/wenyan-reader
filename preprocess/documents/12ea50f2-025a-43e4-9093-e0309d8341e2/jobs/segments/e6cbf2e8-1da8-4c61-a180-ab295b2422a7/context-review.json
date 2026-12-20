@@ -1,0 +1,22 @@
+{
+  "segmentId": "e6cbf2e8-1da8-4c61-a180-ab295b2422a7",
+  "model": "editor",
+  "inputHash": "sha256:0c2398c01fc72cb71c7c36aac8a3803f4263f3e88e14d969ff3489439b82b4c8",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "0625f67b-539e-4da4-88c2-a0c6473fdb93",
+      "reason": "Only Han Xin's quotation is cited. These claims are uncited: the Jingxing setting, the formation with the river behind, the troops fighting to the death, the defeat of Zhao, and the officers' objection about the rule. He Shi's passage has them: 未至井陘口三十里, 背水陳, 軍皆殊死戰，不可敗, 大破虜趙軍, and 《兵法》︰右背山陵，前左水澤。今者，將軍令臣等反背水陳. \"204 BCE\" and \"the idiom 背水一戰\" are not on the page; cite another source or drop them."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "0625f67b-539e-4da4-88c2-a0c6473fdb93",
+      "supported": false,
+      "sourceIndexes": [
+        0
+      ]
+    }
+  ]
+}

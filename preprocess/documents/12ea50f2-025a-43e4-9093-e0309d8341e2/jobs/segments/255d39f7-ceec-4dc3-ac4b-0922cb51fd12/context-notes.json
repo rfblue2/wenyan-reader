@@ -1,0 +1,35 @@
+{
+  "segmentId": "255d39f7-ceec-4dc3-ac4b-0922cb51fd12",
+  "model": "editor",
+  "inputHash": "sha256:0324689fabe87233fd8402adeb507380259208e328d3616775921cd11fd166b6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ef5a447d-9fce-44c1-b54b-af9ef4677ea5",
+      "anchorTokenIds": [
+        "fd70b97c-9765-4e13-942d-fc3513a7f643",
+        "b405f0f8-5c79-4dd3-b344-780bad1e835f",
+        "77d85dad-c572-4355-b82c-fe42922ac819",
+        "7ceccc3e-e68a-424b-ba45-adc489ed1ce0",
+        "7bedb3b5-bf1a-4485-9b25-9a67e614f98a",
+        "44b227f5-c523-4a3d-8dad-65a4d4f131bd",
+        "3cfec8b9-9ada-4534-be94-660bb69b46b5"
+      ],
+      "body": "Du Mu and Zhang Yu say this is done by deception and sudden strikes. Du Mu speaks of hitting the front and then the rear, or feinting east and striking west. Zhang Yu says that when the enemy saves its front its rear is exposed, so its scattered soldiers cannot regroup and its assembled troops cannot act as one.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰多設變詐，以亂敵人，或衝前掩後，或驚東擊西，或立僞形，或張奇勢，我則無形以合戰，敵則必備而衆分。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰出其不意，掩其無備，驍兵銳卒，猝然突擊。彼救前則後虛，應左則右隙。使倉惶散亂，不知所禦，將吏士卒，不能相赴。其卒已散而不復聚，其兵雖合而不能一。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

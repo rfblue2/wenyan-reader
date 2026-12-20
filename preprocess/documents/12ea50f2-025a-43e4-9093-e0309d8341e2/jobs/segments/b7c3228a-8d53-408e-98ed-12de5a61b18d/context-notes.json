@@ -1,0 +1,105 @@
+{
+  "segmentId": "b7c3228a-8d53-408e-98ed-12de5a61b18d",
+  "model": "editor",
+  "inputHash": "sha256:8084fd52321d4866c5dc4f32da69851c197382ab754b630160819d954899ca70",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "41fd470f-f469-408d-a42f-bdaf0ed7d6cc",
+      "anchorTokenIds": [
+        "8df392f2-9712-4fbf-938a-96665d0f7ef6",
+        "0572aecc-6ec6-4853-98ef-6bc6dd8645f1",
+        "2d020d3a-31e1-46ec-9253-3c0257ca70f5"
+      ],
+      "body": "Cao Cao says one should not attack on contested ground but get there first. Du Mu explains 無攻 as not attacking once the enemy already holds it.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰不當攻，當先至爲利也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰無攻者，言敵人若已先得其地，則不可攻也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "5b62e92a-347a-4310-a07d-fde7e85bd790",
+      "anchorTokenIds": [
+        "d72c6a27-d470-4f6c-be9e-da2a16ead30b",
+        "b3f5aaf8-430b-4d50-a4d4-6208373f251b",
+        "e38ada47-d5a1-4e6f-8859-7ec45ff2c120"
+      ],
+      "body": "Commentators differ on what must not be cut off. Cao Cao and Du Mu mean one's own columns, which must stay linked so the enemy cannot exploit a gap. Du You says the roads cannot be blocked with troops, since both sides can come and go.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰相及屬也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰川廣地平，四面交戰，須車騎部伍，首尾聯屬，不可使之斷絶，恐敵人因而乘我。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜佑曰︰相及屬也。俱可進退，不可以兵絶之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "58fcea2a-4a72-4011-ba63-abdad1a3e117",
+      "anchorTokenIds": [
+        "2a986b82-e160-4fbe-afcb-0ac4130af565",
+        "ab20345b-4cf6-4b88-8fde-f2bf23695e08",
+        "bb1a1bd7-96b5-491c-a4de-8a849f9c953d"
+      ],
+      "body": "Cao Cao glosses 合交 as forming ties with the feudal lords; Mei Yaochen says this is done with rich gifts.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰結諸侯也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰地雖四通，何以得天下之助？當以重幣合。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "9c90a571-c1f3-4202-9f60-bd3d59543179",
+      "anchorTokenIds": [
+        "5d7088c0-2687-4c38-8706-14327b34a408",
+        "1e1b1439-9be0-4e97-8ef1-d78dc9d5e438"
+      ],
+      "body": "Cao Cao and Meng Shi take 掠 as foraging: Cao Cao speaks of stockpiling grain, Meng Shi of feeding off the enemy. Li Quan reads it as 'do not plunder', so as not to lose the people's support, and cites Emperor Gaozu of Han (漢高祖), who took no women or treasure when he entered Qin.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰畜積糧食也。○李筌曰︰深入敵境，不可非義，失人心也。漢高祖入秦，無犯婦女，無取寶貨，得人心如此。筌以「掠」字爲「無掠」字。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "孟氏曰︰因糧於敵也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

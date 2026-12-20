@@ -1,0 +1,65 @@
+{
+  "segmentId": "e74467e0-12fd-4566-a2fb-3d62bb5261b3",
+  "model": "editor",
+  "inputHash": "sha256:1174f43a1cb89aed552ecfb76ae583938848484ab3cf70d09d99d09dbf139d7d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "92c5af9b-d9d4-401c-81f7-a3dec9f64565",
+      "anchorTokenIds": [
+        "b37ba265-5cdc-42df-b6f2-774892554037"
+      ],
+      "body": "Cao Cao explains 散地 'dispersive ground': soldiers are attached to their home soil, and with home close by they scatter easily. Du Mu (杜牧) adds that near home they have no resolve to die when advancing and a place to flee to when retreating.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰士卒戀土，道近易散。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "杜牧曰︰士卒近家，進無必死之心，退有歸投之處。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "e0e88cf0-7ab9-4280-bcfc-5876f3e112bd",
+      "anchorTokenIds": [
+        "1931b4d0-ee49-4000-a6ec-ae2e481ddb94"
+      ],
+      "body": "Cao Cao and Li Quan (李筌) take the 輕 of 輕地 as 'light' in the sense that soldiers readily turn back: just inside enemy territory, retreat is easy.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰士卒皆輕返也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "李筌曰︰輕於退也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "47b4b692-b210-4283-a3cb-b3ce1f138ddf",
+      "anchorTokenIds": [
+        "1f78acc7-fdf3-4da5-a985-fa16f918fba0"
+      ],
+      "body": "Li Quan describes 爭地 'contested ground' as a choke point or strong position where whoever occupies it first wins. Cao Cao says holding it lets the few beat the many and the weak strike the strong.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "曹操曰︰可以少勝衆，弱擊強。○李筌曰︰此阨喉守險地，先居者勝，是爲爭地也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

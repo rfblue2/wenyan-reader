@@ -1,0 +1,29 @@
+{
+  "segmentId": "fe21fd3b-add6-4a17-974b-0f9fbda743e8",
+  "model": "editor",
+  "inputHash": "sha256:14b9ff90d86caf991eab5a5cb950e270857dfc43a14d4ea26bb9602d7fc3a85d",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "cd81cacd-f8dc-4c2e-93c6-aa7ad06af97f",
+      "reason": "The cited page does not mention Sunzi. Two claims are therefore unsupported: that the 常山 here is that mountain, and that \"the received text here reflects Han-dynasty editing\". Cite a source tying Sunzi's 常山 to the taboo change, or drop the inference. \"Northern Sacred Peak\" is uncited; the page has 又名…北岳. The excerpt copies wiki markup ([[汉文帝|汉文帝刘恒]]); quote the rendered text."
+    }
+  ],
+  "sourceGrounding": [
+    {
+      "noteId": "8e79eb80-3902-4f8a-bfa0-fe5132cbd1df",
+      "supported": true,
+      "sourceIndexes": [
+        0
+      ]
+    },
+    {
+      "noteId": "cd81cacd-f8dc-4c2e-93c6-aa7ad06af97f",
+      "supported": false,
+      "sourceIndexes": [
+        0
+      ]
+    }
+  ]
+}

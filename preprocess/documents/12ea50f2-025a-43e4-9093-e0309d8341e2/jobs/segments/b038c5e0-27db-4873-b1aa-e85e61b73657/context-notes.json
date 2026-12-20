@@ -1,0 +1,32 @@
+{
+  "segmentId": "b038c5e0-27db-4873-b1aa-e85e61b73657",
+  "model": "editor",
+  "inputHash": "sha256:ba3a7dfd75f38164f2ded5be2c8cb62bf30de83eb5d796e9b446b95e3bfe2fc8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2dbf0ab5-1d6d-4adf-b8fa-174ca8d9f0f7",
+      "anchorTokenIds": [
+        "a0c1abf3-a348-413b-bcec-e7f9d54ba941",
+        "e3cd633d-f74d-48d1-ba26-1d02fcc821b7",
+        "43d403c0-7a6d-48bf-b1b3-f59f98ad926a",
+        "5793e63e-78e3-408d-832f-4a1079b4da99"
+      ],
+      "body": "Mei Yaochen and Zhang Yu read this line with the one before it: even when the enemy has been thrown into disorder, move only if there is advantage and stop if there is none.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰然能使敵若此，當須有利則動，無利則止。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        },
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰彼雖驚擾，亦當有利則動，無利則止。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}

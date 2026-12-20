@@ -1,0 +1,26 @@
+{
+  "segmentId": "2b64d9b4-8926-420c-b739-31cfe6da8e4b",
+  "model": "editor",
+  "inputHash": "sha256:db8ccb4aecb2e77b865c58abf28c4b9430123b51738bda5eed3fa8cafda3e67a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "29e248da-2915-4e20-b24f-60a392107690",
+      "anchorTokenIds": [
+        "8fab5d67-f969-4914-b4f9-b5201e6d9183",
+        "c405b6ec-9799-44db-83df-d935514df8bc",
+        "307123d0-5ff9-476f-8dd4-56978eff1e08",
+        "63881e97-e3f7-4819-8f33-efa0de139bf5"
+      ],
+      "body": "Zhang Yu reads the snake as a figure for battle formation. He quotes a work he calls the 八陳圖 'Diagram of the Eight Formations': wherever the enemy strikes becomes the head, and if it charges the center, head and tail both come to the rescue.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 九地篇 (Wikisource)",
+          "excerpt": "張預曰︰率，猶速也。擊之則速然相應，此喻陳法也。《八陳圖》曰︰「以後爲前，以前爲後，四頭八尾，觸處爲首，敵衝其中，首尾俱救。」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
