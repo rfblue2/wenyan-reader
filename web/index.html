@@ -40,10 +40,11 @@ header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);borde
 header button{flex:none}
 #toc{margin-inline-start:auto}
 
-/* Contents: a drawer listing every chapter and paragraph */
-#tocd{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink)}
-/* opposite the commentary pane, so it never hides notes or new words */
-:root[data-flow=h] #tocd{margin:0 auto 0 0;border-inline-start:0;border-inline-end:1px solid var(--rule)}
+/* Contents: every chapter and paragraph. A column on wide screens, a drawer on narrow ones,
+   always on the side opposite the commentary pane so it never hides notes or new words */
+#tocd{inset:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink);overflow:auto}
+:root[data-flow=h] #tocd{border-inline-start:0;border-inline-end:1px solid var(--rule)}
+@media(max-width:1099px){:root[data-flow=h] #tocd{margin:0 auto 0 0}}
 #tocd::backdrop{background:rgb(0 0 0/.3)}
 #tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--rule);background:var(--leaf)}
 #tocd h2{font:600 18px/1.3 var(--print);margin:0}
@@ -56,6 +57,18 @@ header button{flex:none}
 #toclist a[aria-current]{color:var(--qing);font-weight:600}
 #toclist .gap{padding:6px 0;font-size:15px;line-height:1.5}
 #toclist .empty{border:0;padding:6px 0 12px}
+@media(min-width:1100px){
+  #toc,#tocd .top button{display:none}
+  body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
+  :root[data-flow=v] body:has(#tocd:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(14em,19em)}
+  body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
+  body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:2}
+  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:1}
+  #tocd{display:block;position:static;grid-row:1/-1;grid-column:1;width:auto;height:auto;margin:0}
+  :root[data-flow=v] #tocd{grid-column:2;border-inline-end:0;border-inline-start:1px solid var(--rule)}
+  #tocd .top{min-height:65px}
+  #toclist summary{font-size:17px}#toclist a{font-size:16px}
+}
 
 main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
 main>*{flex:none}
@@ -169,13 +182,13 @@ footer .mid{display:flex;gap:8px}
 <header>
   <a href="#" class="seal" aria-label="Library">文言</a>
   <span id="title"></span>
-  <button id="toc" type="button" aria-haspopup="dialog" hidden>Contents</button>
+  <button id="toc" type="button" popovertarget="tocd" hidden>Contents</button>
   <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
 </header>
-<dialog id="tocd" aria-labelledby="toch" closedby="any">
-  <div class="top"><h2 id="toch">Contents</h2><form method="dialog"><button>Close</button></form></div>
+<nav id="tocd" aria-labelledby="toch" popover hidden>
+  <div class="top"><h2 id="toch">Contents</h2><button type="button" popovertarget="tocd" popovertargetaction="hide">Close</button></div>
   <div id="toclist"></div>
-</dialog>
+</nav>
 <main id="main"><p class="msg">Loading…</p></main>
 <footer id="bar" hidden>
   <button id="prev" type="button" aria-label="Previous"></button>
@@ -198,7 +211,7 @@ const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' :
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('toc').hidden = !reading; $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = $('tocd').hidden = !reading; $('flow').hidden = !reading;
   $('title').textContent = title;
 }
 
@@ -239,6 +252,7 @@ async function openDoc(id) {
   S.common = new Set((await commonWords()).flatMap(w => w.senses.map(commonKey)));
   S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
   S.paras = chapters.flatMap(ch => ch.paragraphs.map((p, i) => ({id: p.id, url: ch.dir + p.path, chapter: ch, n: p.ordinal ?? i + 1})));
+  buildContents();
 }
 
 async function show(pi, si) {
@@ -268,6 +282,7 @@ function render(turned = false) {
   });
   html += esc(open);
   chrome(true, S.doc.title);
+  markContents();
   $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>${S.words || S.notes ? '<aside id="side" aria-label="New words and notes"><section id="panel"></section></aside>' : ''}${glossCard(seg)}`;
   if (S.words) wordsPanel(seg);
   else if (S.notes) notesPanel(seg);
@@ -286,22 +301,27 @@ function render(turned = false) {
 }
 
 // Contents: chapters fold open on demand; each paragraph is named by its opening words,
-// fetched only for chapters that are open.
-function contents() {
-  const cur = S.paras[S.pi].chapter.id;
+// fetched only for chapters that are open. Built once per document; markContents follows the reader.
+function buildContents() {
   $('toclist').innerHTML = S.chapters.map(ch => {
     const mine = S.paras.map((p, pi) => ({p, pi})).filter(x => x.p.chapter.id === ch.id);
     const count = ch.paragraphCount ?? mine.length;
     const items = Array.from({length: count}, (_, i) => {
       const x = mine.find(x => x.p.n === i + 1);
-      return x ? `<li value="${i + 1}"><a href="#r-${esc(S.doc.id)}-${esc(x.p.id)}-1" data-pi="${x.pi}" lang="zh-Hant"${x.pi === S.pi ? ' aria-current="true"' : ''}>Paragraph ${i + 1}</a></li>`
+      return x ? `<li value="${i + 1}"><a href="#r-${esc(S.doc.id)}-${esc(x.p.id)}-1" data-pi="${x.pi}" lang="zh-Hant">Paragraph ${i + 1}</a></li>`
         : `<li value="${i + 1}" class="gap">Not ready yet</li>`;
     });
-    return `<details${ch.id === cur ? ' open' : ''}><summary lang="zh-Hant">${esc(ch.title)}</summary>${items.length ? `<ol>${items.join('')}</ol>` : '<p class="empty">Not ready yet.</p>'}</details>`;
+    return `<details><summary lang="zh-Hant">${esc(ch.title)}</summary>${items.length ? `<ol>${items.join('')}</ol>` : '<p class="empty">Not ready yet.</p>'}</details>`;
   }).join('');
-  $('toclist').querySelectorAll('details[open]').forEach(previews);
-  $('tocd').showModal();
-  $('toclist').querySelector('[aria-current]')?.scrollIntoView({block: 'center'});
+}
+
+function markContents() {
+  $('toclist').querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const a = $('toclist').querySelector(`a[data-pi="${S.pi}"]`);
+  a?.setAttribute('aria-current', 'true');
+  const d = a?.closest('details');
+  if (d && !d.open) d.open = true;
+  a?.scrollIntoView({block: 'nearest'});
 }
 
 function previews(d) {
@@ -429,12 +449,11 @@ $('next').onclick = () => step(1);
 $('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
 $('notes').onclick = () => { S.notes = !S.notes; if (S.notes) S.words = false; render(); };
 $('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
-$('toc').onclick = contents;
 $('toclist').addEventListener('toggle', e => e.target.open && previews(e.target), true);
-$('toclist').onclick = e => { if (e.target.closest('a')) $('tocd').close(); };
-$('tocd').onclick = e => { if (e.target === $('tocd')) $('tocd').close(); };
+$('toclist').onclick = e => { if (e.target.closest('a') && $('tocd').matches(':popover-open')) $('tocd').hidePopover(); };
+$('tocd').addEventListener('toggle', e => e.newState === 'open' && $('toclist').querySelector('[aria-current]')?.scrollIntoView({block: 'center'}));
 document.addEventListener('keydown', e => {
-  if (!S.para || $('tocd').open || $('bar').hidden) return;
+  if (!S.para || $('tocd').matches(':popover-open') || $('bar').hidden) return;
   const fwd = vertical() ? 'ArrowLeft' : 'ArrowRight', back = vertical() ? 'ArrowRight' : 'ArrowLeft';
   if (e.key === 'Escape' && (S.tok || S.note !== null)) { S.tok = null; S.note = null; render(); }
   else if (e.key === fwd) step(1);

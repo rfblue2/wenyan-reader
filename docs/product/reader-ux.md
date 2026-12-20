@@ -25,7 +25,7 @@ Shows the current segment and reading controls:
 
 - Current segment text.
 - Previous and next navigation.
-- A **Contents** drawer, opened from the header, to jump to any chapter or paragraph.
+- Contents beside the text (a drawer on narrow screens) to jump to any chapter or paragraph.
 - Controls for revealing new glosses or notes.
 
 Default quiet reading layout:
