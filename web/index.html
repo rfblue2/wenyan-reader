@@ -37,8 +37,22 @@ button:disabled{opacity:.3;cursor:default}
 header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);border-bottom:1px solid var(--rule)}
 .seal{display:grid;place-items:center;width:44px;height:44px;background:var(--seal);color:#f6efe6;border-radius:4px;text-decoration:none;font:700 15px/1.05 var(--print);writing-mode:vertical-rl;letter-spacing:.05em}
 #title{font:600 18px/1.3 var(--print);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-select{max-width:12em;font-family:var(--print);background:var(--paper)}
 header button{flex:none}
+#toc{margin-inline-start:auto}
+
+/* Contents: a drawer listing every chapter and paragraph */
+#tocd{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink)}
+#tocd::backdrop{background:rgb(0 0 0/.3)}
+#tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--rule);background:var(--leaf)}
+#tocd h2{font:600 18px/1.3 var(--print);margin:0}
+#toclist{padding:4px 20px 28px}
+#toclist summary{font:600 19px/1.4 var(--print);padding:12px 0;cursor:pointer;border-bottom:1px solid var(--rule)}
+#toclist summary:hover{color:var(--qing)}
+#toclist ol{margin:6px 0 14px;padding-inline-start:2.4em;color:var(--mute);font-size:14px}
+#toclist a{display:block;padding:6px 0;font:400 18px/1.5 var(--print);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#toclist a:hover{color:var(--qing)}
+#toclist a[aria-current]{color:var(--qing);font-weight:600}
+#toclist .empty{border:0;padding:6px 0 12px}
 
 main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
 main>*{flex:none}
@@ -140,7 +154,7 @@ footer .mid{display:flex;gap:8px}
   main.reader:not(:has(#side)){grid-template-rows:minmax(0,1fr)}
 }
 @media(max-width:600px){
-  header{gap:10px}#title{display:none}select{flex:1;max-width:none}
+  header{gap:10px}#title{display:none}
   footer #pos{order:-2;width:100%;justify-content:center}
   .lbl{display:none}#prev,#next{font-size:20px;padding:0 16px}
 }
@@ -152,9 +166,13 @@ footer .mid{display:flex;gap:8px}
 <header>
   <a href="#" class="seal" aria-label="Library">文言</a>
   <span id="title"></span>
-  <select id="chap" aria-label="Chapter" hidden></select>
+  <button id="toc" type="button" aria-haspopup="dialog" hidden>Contents</button>
   <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
 </header>
+<dialog id="tocd" aria-labelledby="toch" closedby="any">
+  <div class="top"><h2 id="toch">Contents</h2><form method="dialog"><button>Close</button></form></div>
+  <div id="toclist"></div>
+</dialog>
 <main id="main"><p class="msg">Loading…</p></main>
 <footer id="bar" hidden>
   <button id="prev" type="button" aria-label="Previous"></button>
@@ -169,7 +187,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const cache = new Map();
 const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
 let base = 'content/';
-const S = {doc: null, paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null, common: new Set()};
+const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null, common: new Set()};
 const commonKey = g => `${g.surface}|${g.pinyin}`;
 const vertical = () => document.documentElement.dataset.flow === 'v';
 
@@ -177,7 +195,7 @@ const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' :
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('chap').hidden = !reading; $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = !reading; $('flow').hidden = !reading;
   $('title').textContent = title;
 }
 
@@ -214,11 +232,10 @@ async function openDoc(id) {
     json(root + doc.glossIndexPath),
     Promise.all(doc.chapters.map(c => json(root + c.path).then(ch => ({...ch, dir: root + c.path.replace(/[^/]+$/, '')})))),
   ]);
-  S.doc = doc;
+  S.doc = doc; S.chapters = chapters;
   S.common = new Set((await commonWords()).flatMap(w => w.senses.map(commonKey)));
   S.gloss = new Map(glosses.glosses.map(g => [g.id, g]));
   S.paras = chapters.flatMap(ch => ch.paragraphs.map(p => ({id: p.id, url: ch.dir + p.path, chapter: ch})));
-  $('chap').innerHTML = chapters.map(ch => `<option value="${esc(ch.id)}">${esc(ch.title)}</option>`).join('');
 }
 
 async function show(pi, si) {
@@ -255,7 +272,6 @@ function render(turned = false) {
 
   const total = S.paras.length, n = S.para.segments.length;
   $('pos').innerHTML = `<span>Paragraph ${S.pi + 1} of ${total}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
-  $('chap').value = S.paras[S.pi].chapter.id;
   $('prev').disabled = S.pi === 0 && S.si === 0;
   $('next').disabled = S.pi === total - 1 && S.si === n - 1;
   $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
@@ -264,6 +280,26 @@ function render(turned = false) {
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
   document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
+}
+
+// Contents: chapters fold open on demand; each paragraph is named by its opening words,
+// fetched only for chapters that are open.
+function contents() {
+  const cur = S.paras[S.pi].chapter.id;
+  $('toclist').innerHTML = S.chapters.map(ch => {
+    const items = S.paras.flatMap((p, pi) => p.chapter.id === ch.id ? [`<li><a href="#r-${esc(S.doc.id)}-${esc(p.id)}-1" data-pi="${pi}" lang="zh-Hant"${pi === S.pi ? ' aria-current="true"' : ''}>Paragraph ${pi + 1}</a></li>`] : []);
+    return `<details${ch.id === cur ? ' open' : ''}><summary lang="zh-Hant">${esc(ch.title)}</summary>${items.length ? `<ol start="${S.paras.findIndex(p => p.chapter.id === ch.id) + 1}">${items.join('')}</ol>` : '<p class="empty">Not ready yet.</p>'}</details>`;
+  }).join('');
+  $('toclist').querySelectorAll('details[open]').forEach(previews);
+  $('tocd').showModal();
+  $('toclist').querySelector('[aria-current]')?.scrollIntoView({block: 'center'});
+}
+
+function previews(d) {
+  d.querySelectorAll('a[data-pi]').forEach(async a => {
+    const p = await json(S.paras[+a.dataset.pi].url);
+    a.textContent = p.segments[0]?.text ?? a.textContent;
+  });
 }
 
 const entry = id => S.gloss.get(id);
@@ -384,9 +420,12 @@ $('next').onclick = () => step(1);
 $('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
 $('notes').onclick = () => { S.notes = !S.notes; if (S.notes) S.words = false; render(); };
 $('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
-$('chap').onchange = e => show(S.paras.findIndex(p => p.chapter.id === e.target.value), 0);
+$('toc').onclick = contents;
+$('toclist').addEventListener('toggle', e => e.target.open && previews(e.target), true);
+$('toclist').onclick = e => { if (e.target.closest('a')) $('tocd').close(); };
+$('tocd').onclick = e => { if (e.target === $('tocd')) $('tocd').close(); };
 document.addEventListener('keydown', e => {
-  if (!S.para || e.target.matches('select') || $('bar').hidden) return;
+  if (!S.para || $('tocd').open || $('bar').hidden) return;
   const fwd = vertical() ? 'ArrowLeft' : 'ArrowRight', back = vertical() ? 'ArrowRight' : 'ArrowLeft';
   if (e.key === 'Escape' && (S.tok || S.note !== null)) { S.tok = null; S.note = null; render(); }
   else if (e.key === fwd) step(1);
