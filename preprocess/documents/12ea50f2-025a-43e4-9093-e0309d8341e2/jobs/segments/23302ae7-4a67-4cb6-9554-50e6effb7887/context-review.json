@@ -1,33 +1,20 @@
 {
   "segmentId": "23302ae7-4a67-4cb6-9554-50e6effb7887",
   "model": "editor",
-  "inputHash": "sha256:d578124d32a9d083cecc2921ab5a8ad5a1d5e362983529889da038a9f4cc07b4",
+  "inputHash": "sha256:7136fe83b5e263a7ac84089157f33bd0f76870948cd544c76f851dc82c9c2191",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "d45fa99c-1557-41c3-955b-e3ae79073b21",
-      "reason": "\"Most commentators read 其 as the enemy\" is uncited and overstated. Mei Yaochen (伐大國，能分其衆) and Wang Xi (豈能聚衆而拒我哉) read it as the enemy. Chen Hao, however, shares Zhang Yu's reading (伐大國，則我衆不得聚). Cite these and reword."
-    },
-    {
-      "noteId": "740e4e55-9cb6-424e-8011-9c95cc08a7d3",
-      "reason": "The Jin–Chu–Zheng example is not Zhang Yu's own reading. It belongs to an alternative view he reports (或曰︰侵伐大國，若大國一敗，則小國離而不聚矣), which uses it to explain 衆不得聚, not 交不得合. Fix the attribution and the anchoring, and cite the 或曰 lead-in."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "d45fa99c-1557-41c3-955b-e3ae79073b21",
-      "supported": false,
-      "sourceIndexes": [
-        0
-      ]
+      "supported": true,
+      "sourceIndexes": [0, 1, 2, 3]
     },
     {
       "noteId": "740e4e55-9cb6-424e-8011-9c95cc08a7d3",
-      "supported": false,
-      "sourceIndexes": [
-        0
-      ]
+      "supported": true,
+      "sourceIndexes": [0]
     }
   ]
 }

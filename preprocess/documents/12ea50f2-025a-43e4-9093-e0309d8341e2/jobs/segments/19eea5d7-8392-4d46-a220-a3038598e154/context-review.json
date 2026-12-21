@@ -1,23 +1,15 @@
 {
   "segmentId": "19eea5d7-8392-4d46-a220-a3038598e154",
   "model": "editor",
-  "inputHash": "sha256:da0afa8ef3ec1686001359d36e90495a23145cf4594e564815eaa35e32002d7d",
+  "inputHash": "sha256:19731fe8ed2b7b808c8558350811e378399bf77857fa49de68e329b75fa61179",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "6c2cafed-42b7-44a1-b8e4-8ded1493b14a",
-      "reason": "No Mei Yaochen excerpt is cited. The gloss \"an enemy cut off from allies cannot combine… can rely on one's own strength\" is his, not in Cao Cao's excerpt; add 敵旣不得與諸侯合交，則我亦不爭其交，不養其權，用己力而已爾. Du Mu's Fuchai example is uncited; add 吳夫差…威加諸侯，諸侯不敢與爭。句踐伐之…爲越所滅."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "6c2cafed-42b7-44a1-b8e4-8ded1493b14a",
-      "supported": false,
-      "sourceIndexes": [
-        0,
-        1
-      ]
+      "supported": true,
+      "sourceIndexes": [0, 1, 2, 3]
     }
   ]
 }

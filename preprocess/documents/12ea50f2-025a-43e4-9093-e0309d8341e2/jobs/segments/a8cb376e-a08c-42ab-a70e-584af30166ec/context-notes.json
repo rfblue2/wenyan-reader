@@ -7,10 +7,27 @@
     {
       "id": "2c3c77f0-a7cf-4310-a572-8d87aa60bad9",
       "anchorTokenIds": [
-        "fb2e7ba4-bfc6-4f9d-98bf-8d59db9895bf"
+        "0756ecf4-a3c3-4e77-9b94-e26456dd6465",
+        "7845dafe-371c-4cdb-8739-259c241cc20f",
+        "005e90a5-67be-41f6-b1f4-643fa7db4186",
+        "ee70b106-e27b-4bde-b21f-d9a57397cc61",
+        "35274961-1477-456d-a565-8d8f7e71ff7c",
+        "c4779cae-e4ad-4373-9c59-0199599c2dbd"
       ],
-      "body": "This sentence repeats one in chapter 7 (Military Contention, 軍爭) word for word. Mei Yaochen says it was already explained there, and Wang Xi says it is repeated as a warning. Zhang Yu says these three points must be known before one can judge the advantages and dangers of the nine grounds.",
+      "body": "This sentence repeats one in chapter 7 (Military Contention, 軍爭) almost word for word. Cao Cao notes that these three points were already set out and are repeated here; Mei Yaochen says they were already explained there, and Wang Xi says they are repeated as a warning. Zhang Yu says these three points must be known before one can judge the advantages and dangers of the nine grounds.",
       "sources": [
+        {
+          "label": "十一家注孫子 · 軍爭篇 (Wikisource)",
+          "excerpt": "故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "上已陳此三事，而復云者，力惡不能用兵，故復言之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-21"
+        },
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
           "excerpt": "已解《軍爭篇》中。重陳此三者，蓋言敵之情狀、地之利害，當預知焉。",
