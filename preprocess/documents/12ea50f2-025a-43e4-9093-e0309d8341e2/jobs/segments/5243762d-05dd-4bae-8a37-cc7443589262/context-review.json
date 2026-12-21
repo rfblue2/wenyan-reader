@@ -1,13 +1,8 @@
 {
   "segmentId": "5243762d-05dd-4bae-8a37-cc7443589262",
   "model": "editor",
-  "inputHash": "sha256:58e5c2ee28555a7481913388e6df7b7b50afdd9d6ead97d8e6aaf720cc0cef45",
+  "inputHash": "sha256:db8bda733038ff25a6d4ae30ef66383ef340c17b48764d714aedbeb82b46f91f",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "6977d400-d114-40ee-a547-c557a6025b9d",
-      "reason": "Misattribution. Mei Yaochen does not quote the Sima fa; he only paraphrases it (「梅堯臣曰︰瞻功行賞，法不預設；臨敵作誓，政不先懸。」). The commentators who quote 《司馬法》 are Wang Xi, citing Cao Cao (「王晳曰︰杜姦媮也。曹公曰︰『軍法令不預施懸之。《司馬法》曰︰「見敵作誓，瞻功行賞。」』」), and Zhang Yu. Fix the attribution and cite the excerpt (十一家注孫子/九地篇)."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }

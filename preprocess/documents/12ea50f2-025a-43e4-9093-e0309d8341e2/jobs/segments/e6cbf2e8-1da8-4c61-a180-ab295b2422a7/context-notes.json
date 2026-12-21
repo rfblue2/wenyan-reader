@@ -9,8 +9,38 @@
       "anchorTokenIds": [
         "593b1c49-d050-437c-a7f6-0051bea5d02a"
       ],
-      "body": "This is the line Han Xin cited to justify his famous \"back to the river\" (背水) formation at the Battle of Jingxing (204 BCE). He drew up his troops with a river behind them, so they could not run and fought to the death, and he defeated Zhao. When his officers asked why he had broken the rule against fighting with water behind you, Han Xin quoted this passage. The battle is the source of the idiom 背水一戰 \"fight with one's back to the river.\"",
+      "body": "This is the line Han Xin cited to justify his famous \"back to the river\" (背水) formation at Jingxing (井陘). He drew up his troops with a river behind them, so they could not run and fought to the death, and he routed Zhao. When his officers asked why he had broken the rule that an army should keep hills behind it and water in front, Han Xin quoted this passage.",
       "sources": [
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "未至井陘口三十里，止舍，夜半傳發",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "信乃使萬人先行，出，背水陳。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "信已入水上軍，軍皆殊死戰，不可敗。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "於是漢兵夾擊，大破虜趙軍，斬陳餘泜水上，擒趙王。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "諸將因問信曰︰「《兵法》︰右背山陵，前左水澤。今者，將軍令臣等反背水陳，曰『破趙會食』，臣等不服，然竟以勝，此何術也？」",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-13"
+        },
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
           "excerpt": "信曰︰「此在《兵法》，顧諸君不察耳。《兵法》不曰︰『陷之死地而後生，置之亡地而後存』乎？",

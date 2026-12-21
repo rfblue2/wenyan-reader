@@ -1,13 +1,8 @@
 {
   "segmentId": "6105e12b-3aa3-4ea1-829f-7f96facf1d14",
   "model": "editor",
-  "inputHash": "sha256:2fc105a88fed09f1c6764220e4254ac688b8545fc0fd52fa98d720e5ad6c8b93",
+  "inputHash": "sha256:69fe5febe9fedc454b62a824178ec0972c14535ea5bbebb1f696166d1781b062",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "9208fcf9-bab8-45ed-866c-6922cb9dacdd",
-      "reason": "Two claims lack a citation. (1) 'soldiers who know it start to doubt' comes from Zhang Yu, whose line is not cited: 「張預曰︰任用之於戰鬬，勿諭之以權謀；人知謀則疑也。」 (2) The claim that this continues the chapter's earlier advice needs the earlier main-text line quoted: 「能愚士卒之耳目，使之無知」 (same page)."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }
