@@ -1,17 +1,8 @@
 {
   "segmentId": "219aa095-6995-4aee-bf1c-7e566dda54ab",
   "model": "editor",
-  "inputHash": "sha256:e76e7a41ae35e174bb02433eb727c1af400652fceee9959a6454c66ab5ffd66a",
+  "inputHash": "sha256:446d857ad0d4f356ce919b12c761cdcf6194af0c05e1a26c53d5b5c4ef2dd6af",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "b8e9fb75-776b-41d4-a0f6-6daad3de5f6b",
-      "reason": "Two claims lack a citation. (1) Meng shi's reading of 開闔 as spies is not cited; 十一家注孫子/九地篇 has 「孟氏曰︰開闔，間者也。有間來，則疾內之。」 (2) The link back to the previous sentence about refusing envoys is not cited; Zhang Yu's commentary on 無通其使 makes it: 「彼有使來，則當納之，故下文云︰『敵人開闔，必亟入之。』」"
-    },
-    {
-      "noteId": "4ac4f4ba-323b-4758-af29-4984eceb55cc",
-      "reason": "The main reading is not cited. The excerpt covers only the 剗墨 variant and Jia Lin, but not the claim that 墨 is the ink line and that 踐墨 means keeping to rules while following the enemy. 十一家注孫子/九地篇 supports it: 「張預曰︰循守法度，踐履規矩，隨敵變化……墨，繩墨也。」 or 「杜牧曰︰墨，規矩也。言我常須踐履規矩，深守法制，隨敵人之形」."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }

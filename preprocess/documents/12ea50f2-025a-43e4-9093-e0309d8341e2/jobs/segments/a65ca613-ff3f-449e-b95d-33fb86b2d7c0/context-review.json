@@ -1,17 +1,8 @@
 {
   "segmentId": "a65ca613-ff3f-449e-b95d-33fb86b2d7c0",
   "model": "editor",
-  "inputHash": "sha256:499f0853e6c12cea817372929aa0b62a8400eff5e24169c2613a841f7a85aaea",
+  "inputHash": "sha256:63d8bde074ececbeb03a83054361aff7d60ff3589095f16da399419905d62ce3",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "323582d0-3202-4a34-ad67-d843c678eeee",
-      "reason": "Three claims lack a citation. (1) Du Mu on refusing envoys who might read one's real strength is not in the excerpt; 十一家注孫子/九地篇 has 「無通其使者，敵人若有使來聘，亦不可受之，恐有智能之士，如張孟談、婁敬之屬，見其微而知著，測我虛實也。」 (2) 'once war is decided' needs 「曹操曰︰謀定，則閉關以絶其符信，勿通其使。」 (3) The definition of 符 as split tallies whose halves must match has no source. The commentary page does not give it, so cite a lexical source (e.g. 說文 符 entry) or cut the detail."
-    },
-    {
-      "noteId": "52878214-a3c5-4343-a64b-ddb12f8e09e6",
-      "reason": "Two claims lack a citation. (1) Zhang Yu's stress on secrecy is not in the excerpt; 十一家注孫子/九地篇 has 「張預曰︰兵者大事，不可輕議，當惕厲於廟堂之上，密治其事，貴謀不外泄也。」 (2) The link to the temple calculations (廟算) of chapter 1 is not cited; quote Zhang Yu on the previous line, 「廟算已定，軍謀已成」, or 「何氏曰︰磨厲廟勝之策」, or the ch1 main text 「夫未戰而廟算勝者」."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }
