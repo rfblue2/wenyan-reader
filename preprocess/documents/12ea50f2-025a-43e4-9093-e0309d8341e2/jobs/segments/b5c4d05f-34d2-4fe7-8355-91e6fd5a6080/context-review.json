@@ -1,17 +1,8 @@
 {
   "segmentId": "b5c4d05f-34d2-4fe7-8355-91e6fd5a6080",
   "model": "editor",
-  "inputHash": "sha256:4df9a7d79743cc9ee96efe86cc08698f8c2adf45914901b18a0d611c78aa5cd8",
+  "inputHash": "sha256:345e0212db2065eb6e90d9c7b83dcd454c82b973d978abdf26bf3ebf4284d8c1",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "a91483c1-4c8e-487d-9231-624beadd3d2a",
-      "reason": "Missing citation: '(its crossroads clause is 固其結, in the previous segment)' is not supported by any excerpt. Cite 「衢地，吾將固其結」 from the same page."
-    },
-    {
-      "noteId": "aa98b56c-24cd-4170-9063-7dffc8ea344c",
-      "reason": "Unsupported claims. (1) 'Gao Huan (later honoured as Emperor Shenwu of Northern Qi)': the page says only 齊神武. Cite an external source such as 北齊書·神武紀 for the identification, or just say 'Shenwu of Qi (齊神武)'. (2) 'outnumbered' and 'won' are not in either cited excerpt (Zhang Yu says only 士卒死戰). Du Mu tells the story in full, so cite: 「時神武馬二千，步軍不滿三萬。兆等設圍不合，神武連繫牛驢自塞之。於是將士死戰，四面奮擊，大破兆等四將也。」 (3) 'Sunzi turns his own rule on its head': Du Mu attributes 圍師必闕 only to 《兵法》. Cite the 軍爭篇 line 「圍師必闕」 (https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇) or rephrase."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }

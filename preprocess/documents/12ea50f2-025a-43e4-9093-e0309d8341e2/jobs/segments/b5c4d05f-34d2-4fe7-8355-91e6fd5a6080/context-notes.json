@@ -33,6 +33,12 @@
           "excerpt": "無所依，當速過。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
           "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "衢地，吾將固其結",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-21"
         }
       ]
     },
@@ -66,7 +72,7 @@
         "95c035ad-3f60-4b6d-9410-5c09e9a7f606",
         "f5b38ed9-3d02-404c-8873-9d59ad267050"
       ],
-      "body": "Here Sunzi turns his own rule on its head. Du Mu: the military rule 'leave a gap when you surround an army' offers the enemy a way out so they stop fighting to the death; when we are the ones surrounded, we block that gap ourselves. Zhang Yu's example is Gao Huan (later honoured as Emperor Shenwu of Northern Qi), who tied oxen and horses across the road, after which his outnumbered men fought to the death and won.",
+      "body": "This reverses the rule 'leave a gap when you surround an army' from the Military Contention chapter. Du Mu: that rule offers the enemy a way out so they stop fighting to the death; when we are the ones surrounded, we block the gap ourselves. His example is Shenwu of Qi (齊神武): with two thousand horse and under thirty thousand foot, he tied oxen and donkeys across the gap the enemy left, and his men fought to the death and crushed the four enemy generals. Zhang Yu cites the same case.",
       "sources": [
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
@@ -76,9 +82,21 @@
         },
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "時神武馬二千，步軍不滿三萬。兆等設圍不合，神武連繫牛驢自塞之。於是將士死戰，四面奮擊，大破兆等四將也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
           "excerpt": "吾在敵圍，敵開生路，當自塞之，以一士心。齊神武繫牛馬以塞路，而士卒死戰是也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
           "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 軍爭篇 (Wikisource)",
+          "excerpt": "圍師必闕",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
+          "accessedAt": "2026-12-21"
         }
       ]
     }
