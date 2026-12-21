@@ -1,19 +1,14 @@
 {
   "segmentId": "1cc9ae1d-6226-4410-ba6a-f2205dd99b9f",
   "model": "editor",
-  "inputHash": "sha256:a125c65e6be0e3ca82022530f045a2d57bbe4e80c48e988728ec61466a541a3c",
+  "inputHash": "sha256:9305b8756cd26334258cfaf4e2f7376a8094e9b66d85ec1ee1bbb1710887bb73",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "7cd14127-64ea-4cde-870d-615d6a8bff50",
-      "reason": "The cited excerpt is Chen Hao's only. Zhang Yu's mention of Wang Jian is uncited; add 王翦伐荊，常用此術."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "7cd14127-64ea-4cde-870d-615d6a8bff50",
-      "supported": false,
+      "supported": true,
       "sourceIndexes": [
         0
       ]

@@ -27,13 +27,19 @@
         "0a583cfd-4d26-4caa-87ca-021f54a6eec1",
         "4a72243b-1762-4f59-9df0-cf4fd04606d2"
       ],
-      "body": "諸 is Zhuan Zhu, the assassin whom Prince Guang of Wu sent to kill King Liao of Wu. Zhang Yu says 劌 should be 沫: Cao Mo of Lu, famous for his strength, who seized Duke Huan of Qi with a dagger to force the return of Lu's lost land. Some modern scholars think Cao Mo and Cao Gui were the same man.",
+      "body": "諸 is Zhuan Zhu, the assassin whom Prince Guang of Wu sent to kill King Liao of Wu. Zhang Yu says 劌 should be 沫: Cao Mo of Lu, famous for his strength, who seized Duke Huan of Qi with a dagger. The Shiji says Duke Huan then agreed to return all the land Qi had taken from Lu.",
       "sources": [
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
           "excerpt": "專諸，吳公子光使刺殺吳王僚者。劌當爲沫。曹沫以勇力事魯莊公，嘗執匕首刼齊桓公。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
           "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "史記 · 卷086 刺客列傳 (Wikisource)",
+          "excerpt": "曹沫執匕首劫齊桓公，桓公左右莫敢動，而問曰：「子將何欲？」……桓公乃許盡歸魯之侵地。",
+          "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷086",
+          "accessedAt": "2026-12-21"
         }
       ]
     }
