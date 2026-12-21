@@ -1,22 +1,8 @@
 {
   "segmentId": "7084da68-5208-499b-955f-3783cf1bfff4",
   "model": "editor",
-  "inputHash": "sha256:15645437585f17067703a2589a44809a1b57fbd364fd39b389df65d178617ffd",
+  "inputHash": "sha256:949db99fe2ee80c6e41b01540eea12870b4e7967506425433483350713bb525a",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "94559222-de7a-4779-aab0-64816dfaec02",
-      "reason": "\"227 CE\" is not in any cited source (He Shi gives no date; the eight-day march and Meng Da's fall are usually dated to early 228). The excerpts do not name the actors: add 如蜀將孟達之降魏 and 司馬宣王…乃潛軍進討 for Meng Da the defector and Sima Yi, and 李靖征蕭銑 for Li Jing. \"which became proverbial\" is unsupported; cite a source or drop it."
-    }
-  ],
-  "sourceGrounding": [
-    {
-      "noteId": "94559222-de7a-4779-aab0-64816dfaec02",
-      "supported": false,
-      "sourceIndexes": [
-        0
-      ]
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }
