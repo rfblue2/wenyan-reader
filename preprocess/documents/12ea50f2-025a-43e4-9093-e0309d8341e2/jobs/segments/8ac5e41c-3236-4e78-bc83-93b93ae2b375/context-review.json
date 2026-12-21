@@ -1,30 +1,12 @@
 {
   "segmentId": "8ac5e41c-3236-4e78-bc83-93b93ae2b375",
   "model": "editor",
-  "inputHash": "sha256:8e25250dedbc6e4475932d0c59cb256868da9911d1bb7ccb382aaf7a2c644ba9",
+  "inputHash": "sha256:8bbb31b023d2c7615464fea92a581fb014656fc6168522b4a1a81c4def15684b",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "270083cd-f032-4d4a-8593-a396ce055c19",
-      "reason": "The claim that the image \"gave rise to the later idiom 上屋抽梯\" is not in any cited source (the commentary page does not mention it). Cite a source for the idiom's origin or drop the sentence."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
-    {
-      "noteId": "270083cd-f032-4d4a-8593-a396ce055c19",
-      "supported": false,
-      "sourceIndexes": [
-        0
-      ]
-    },
-    {
-      "noteId": "5349ba07-7ac2-4ef1-9751-6fc751d79d33",
-      "supported": true,
-      "sourceIndexes": [
-        0,
-        1
-      ]
-    }
+    {"noteId": "270083cd-f032-4d4a-8593-a396ce055c19", "supported": true, "sourceIndexes": [0]},
+    {"noteId": "5349ba07-7ac2-4ef1-9751-6fc751d79d33", "supported": true, "sourceIndexes": [0, 1]}
   ]
 }

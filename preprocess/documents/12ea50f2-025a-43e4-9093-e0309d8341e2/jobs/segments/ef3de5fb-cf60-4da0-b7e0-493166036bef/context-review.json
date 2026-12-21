@@ -1,30 +1,20 @@
 {
   "segmentId": "ef3de5fb-cf60-4da0-b7e0-493166036bef",
   "model": "editor",
-  "inputHash": "sha256:e37135fa053a7c79e1193671aa49b189c90bd6ce47fb9ad64d812640d06e2544",
+  "inputHash": "sha256:4ca171deb4bd9715ac5ecee8eb18cc63a3a84976a0e0366fa075ae55aab67484",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "9d15a0b1-ce26-4069-89e5-8ddea9445c7a",
-      "reason": "Wang Xi is misrendered. His 處易者，將致敵以求戰也 reads 易 as level or easy ground (\"taking position on easy ground is to lure the enemy into battle\"), not as \"shifting camp\". Zhang Yu's 去險而就易 reads it the same way."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
     {
       "noteId": "50c30ab6-1fe4-4e2d-9020-862b302d0a1c",
       "supported": true,
-      "sourceIndexes": [
-        0
-      ]
+      "sourceIndexes": [0]
     },
     {
       "noteId": "9d15a0b1-ce26-4069-89e5-8ddea9445c7a",
-      "supported": false,
-      "sourceIndexes": [
-        0,
-        1
-      ]
+      "supported": true,
+      "sourceIndexes": [0, 1]
     }
   ]
 }

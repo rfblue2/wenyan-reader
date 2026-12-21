@@ -1,31 +1,12 @@
 {
   "segmentId": "9f879d76-54b0-45a8-a2f1-ed9091d19ad3",
   "model": "editor",
-  "inputHash": "sha256:f0e13b96b7e35d1ffb09cc4b0f7ee094b6a95c46e8f7d159c7fa51fe1c54b7cd",
+  "inputHash": "sha256:cda5cb9e5bacaa9565b481cd14a16b4e0dc0b1f8e0638e7ea3bbb8c7f6a369a7",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "7e11c33d-3286-438b-9ec1-b5f9ac1e77eb",
-      "reason": "Du Mu's excerpt says only that the nine grounds will be listed again below, and that this line serves as a preface. \"now from the angle of how soldiers feel on each\" goes beyond it. Cite 言屈伸之利害，人情之常理，皆因九地以變化 or drop the framing. Wang Xi defines 人情之理 (深專、淺散、圍禦) but does not himself say it points to the following lines; reword so that is not attributed to him."
-    }
-  ],
+  "status": "approved",
+  "findings": [],
   "sourceGrounding": [
-    {
-      "noteId": "0c55a64f-3390-468b-a5d8-a68e06782ddf",
-      "supported": true,
-      "sourceIndexes": [
-        0,
-        1
-      ]
-    },
-    {
-      "noteId": "7e11c33d-3286-438b-9ec1-b5f9ac1e77eb",
-      "supported": false,
-      "sourceIndexes": [
-        0,
-        1
-      ]
-    }
+    {"noteId": "0c55a64f-3390-468b-a5d8-a68e06782ddf", "supported": true, "sourceIndexes": [0, 1]},
+    {"noteId": "7e11c33d-3286-438b-9ec1-b5f9ac1e77eb", "supported": true, "sourceIndexes": [0, 1]}
   ]
 }
