@@ -38,7 +38,7 @@
         "9a1bc36d-b8ac-4cae-8a98-a154caa6face",
         "7594ed57-fe59-4b8a-af82-b58941f6ec5c"
       ],
-      "body": "The Eleven Commentaries text reads 四達 'open on four sides' for 四徹; both describe crossroads ground. Mei Yaochen: roads run out in four directions and the enemy faces only one side, leaving the other states around it to be won over.",
+      "body": "The Eleven Commentaries text reads 四達 'open on four sides' for 四徹; both describe crossroads ground. Mei Yaochen: roads run out in four directions and the enemy faces only one side. Zhang Yu adds that the neighbouring states border it on all four sides.",
       "sources": [
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
@@ -51,6 +51,12 @@
           "excerpt": "馳道四出，敵當一面。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
           "accessedAt": "2026-12-14"
+        },
+        {
+          "label": "十一家注孫子 · 九地篇 (Wikisource)",
+          "excerpt": "敵當一面，旁國四屬。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
+          "accessedAt": "2026-12-21"
         }
       ]
     }

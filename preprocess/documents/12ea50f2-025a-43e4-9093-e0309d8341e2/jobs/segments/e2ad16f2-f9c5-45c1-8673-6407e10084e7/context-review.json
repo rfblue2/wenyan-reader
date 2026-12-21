@@ -1,13 +1,8 @@
 {
   "segmentId": "e2ad16f2-f9c5-45c1-8673-6407e10084e7",
   "model": "editor",
-  "inputHash": "sha256:9e214876193d3603d361fdbc6d8fcf4d72c7bdf10e5d222d235c75df92621780",
+  "inputHash": "sha256:894f6fd9a3857ea973f8bdcf786d380629375a7f44d6f4c5224d0adc7edf8725",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "9f67d17c-4946-4339-923a-3ec4e6822706",
-      "reason": "Misattribution and missing citation: 'leaving the other states around it to be won over' is not Mei Yaochen, who says only 「馳道四出，敵當一面」. The neighbouring-states point is Zhang Yu's, in the same block: 「張預曰︰敵當一面，旁國四屬。」 Attribute it to Zhang Yu, cite that excerpt, and keep the paraphrase close to 旁國四屬 ('the neighbouring states border it on all four sides'); 'to be won over' is an extrapolation that the excerpt does not state."
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }
