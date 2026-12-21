@@ -1,17 +1,8 @@
 {
   "segmentId": "2ef9d0ec-f00d-4044-b864-a40806d09df3",
   "model": "editor",
-  "inputHash": "sha256:b1d90498c396cc6d99ebf7ed124e8678c765b8f407496820b058c13c86d42c03",
+  "inputHash": "sha256:2fce1e4456fd2afabe1adf9b96bd1f534c4d5e6e427f721cda0488cd2a0c5e6a",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
-    {
-      "noteId": "bee8cead-3b52-4493-b9ac-0da8251f015e",
-      "reason": "Unsupported claim: 'neighbouring states in the lower Yangzi region' is not supported by any cited excerpt, and the 九地篇 page does not give Wu and Yue's location. Either drop the geography (Zhang Yu's 「吳、越，仇讎也」 already supports 'bitter enemies') or add an external source, such as a reference entry on the states of Wu and Yue, with an excerpt that states it."
-    },
-    {
-      "noteId": "487d0a5a-6aff-4936-a621-3f789b8e3f21",
-      "reason": "Missing citation: the second half, 'put men where they must fight together and they will save each other whatever they feel', goes beyond both excerpts, which say only 勢使之然. Chen Hao says it in the next sentences, so cite them: 「夫用兵之道，若陷在必戰之地，使懷俱死之憂，則首尾前後不得不相救也。有吳越之惡，猶如兩手相救，況無吳越之惡乎？」"
-    }
-  ]
+  "status": "approved",
+  "findings": []
 }
