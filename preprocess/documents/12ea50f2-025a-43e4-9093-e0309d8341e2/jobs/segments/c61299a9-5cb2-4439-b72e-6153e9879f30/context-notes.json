@@ -1,0 +1,29 @@
+{
+  "segmentId": "c61299a9-5cb2-4439-b72e-6153e9879f30",
+  "model": "editor",
+  "inputHash": "sha256:ac254868e37bfc2db44997d9e0837428cacae65161358f0fe8aca7b6bc6e2295",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7ddb8d18-411a-4631-966e-3bc0805efc1a",
+      "anchorTokenIds": [
+        "ae64bf10-47a7-4b14-9ab9-8c603449cccd"
+      ],
+      "body": "Zhang Yu (張預) says 因間 here should read 鄉間 \"local spy\", because a later line of the chapter says 鄉間可得而使. Jia Lin (賈林) also reads 因間 as 鄉間.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "「因間」當爲「鄉間」，故下文云「鄉間可得而使」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "讀「因間」爲「鄉間」。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

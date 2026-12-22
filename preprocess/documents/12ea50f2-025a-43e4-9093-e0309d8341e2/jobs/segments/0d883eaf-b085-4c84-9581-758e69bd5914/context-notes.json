@@ -1,0 +1,65 @@
+{
+  "segmentId": "0d883eaf-b085-4c84-9581-758e69bd5914",
+  "model": "editor",
+  "inputHash": "sha256:a2f4b6ee4eadc3a67662decedd0844bfb827d4b398d57f1fa100ebc98afc0c02",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "41fc166a-a6fb-471b-b7e7-297db2e36192",
+      "anchorTokenIds": [
+        "2d1261af-d416-466d-ba29-763cef8553c0"
+      ],
+      "body": "Du Mu (杜牧) explains: treat people of the enemy's home country generously and make them spies. His example is Zu Ti (祖逖), a Jin governor stationed at Yongqiu, who was courteous even to distant acquaintances and the lowly. The grateful chiefs of the local forts secretly told him whenever the Hu (胡) were plotting something.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "因敵鄉國之人而厚撫之，使爲間也。晉豫州刺史祖逖之鎮雍丘，愛人下士，雖踈交賤隸，皆恩禮而遇之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "諸塢主感戴，胡有異圖，輒密以聞，前後剋獲，蓋由於此。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "0536344b-8f49-48b3-af45-471a219e40cc",
+      "anchorTokenIds": [
+        "14f5abe9-f42c-4c76-ba9c-9cf164c2a44c"
+      ],
+      "body": "Du Mu (杜牧) lists the kinds of enemy official worth approaching, among them able men who have lost their posts, men punished for an offence, favourites greedy for wealth, men stuck in low positions, and double-dealers who always keep a foot in both camps.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "敵之官人，有賢而失職者，有過而被刑者，亦有寵嬖而貪財者，有屈在下位者",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "有翻覆變詐、常持兩端之心者。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "f59e7620-6703-4e0c-9b2a-f86065910557",
+      "anchorTokenIds": [
+        "6518c9ff-7a2c-46e4-8963-830f6cd45764"
+      ],
+      "body": "Du Mu (杜牧) describes two ways to turn an enemy spy: bribe him heavily so that he works for us, or pretend not to notice him, show him false information and let him go. In the second case the spy serves us without knowing it.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "敵有間來窺我，我必先知之，或厚賂誘之，反爲我用，或佯爲不覺，示以僞情而縱之，則敵人之間反爲我用也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

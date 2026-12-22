@@ -1,0 +1,57 @@
+{
+  "segmentId": "a051e47e-c9d7-483c-afb0-86a357e7659c",
+  "model": "editor",
+  "inputHash": "sha256:4fa05bc81d4f8df9d8123372a3117e56d250754b814128f38b2c1fce7f1892d4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "534daba2-bc10-4b94-b7ce-c433ae4d8ab5",
+      "anchorTokenIds": [
+        "8149c0d3-6bfd-4ad6-a9a9-a424dcca979e",
+        "23366e25-8479-4919-a109-7f634eddbf33"
+      ],
+      "body": "Cao Cao (曹操) takes this as using all five kinds of spy at the same time. Zhang Yu (張預) pictures them instead as used in rotation, so that no one can fathom the pattern.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "同時任用五間也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "五間循環而用，人莫能測其理",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "d576c277-0bd9-4e68-8275-81a8714866ec",
+      "anchorTokenIds": [
+        "59067fb6-cb99-4b36-ae58-65b23dd4d37a"
+      ],
+      "body": "Commentators differ on this phrase. Du Mu (杜牧) reads 神 as spirits: \"the guiding principles of gods and ghosts\". Mei Yaochen (梅堯臣) reads it as \"marvellous\": \"marvellous guiding principles\". Jia Lin (賈林) glosses 紀 as 理 \"pattern, principle\": the enemy cannot tell what method we use, as if we were in touch with a divine principle.",
+      "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "乃神鬼之綱紀，人君之重寶也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "是曰神妙之綱紀，人君之所貴也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "紀，理也。言敵人但莫知我以何道，如通神理也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

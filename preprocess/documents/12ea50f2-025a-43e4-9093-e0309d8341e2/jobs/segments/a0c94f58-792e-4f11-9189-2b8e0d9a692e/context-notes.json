@@ -9,19 +9,28 @@
       "anchorTokenIds": [
         "a4d497a8-324a-4089-b3ff-a9ebc875f1c1"
       ],
-      "body": "Why a \"dead\" spy: Du Mu explains that the spy, believing the staged story, carries it to the enemy in good faith; when our real moves contradict it, he cannot escape and is killed. Du Mu compares the Han envoy Li Yiji (酈生), who persuaded Qi to stand down its defences just before Han Xin attacked, and was boiled alive by the furious Tian Heng. The Eleven Commentators text reads 令吾間知之 (\"let our spies learn it\") where this edition has 令吾聞知之.",
+      "body": "Why a \"dead\" spy: Du Mu explains that the spy, believing the staged story, carries it to the enemy in good faith; when our real moves contradict it, he cannot escape and is killed. Du Mu compares the Han envoy Li Yiji (酈生), who persuaded Qi to stand down its defences just before Han Xin attacked, and was boiled alive by the furious Tian Heng.",
       "sources": [
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
-          "excerpt": "若我進取，與詐跡不同，間者不能脫，則爲敵所殺，故曰死間也。漢王使酈生說齊，下之；齊罷守備，韓信因而襲之；田橫怒，烹酈生。此事相近。",
+          "excerpt": "言吾間在敵，未知事情，我則詐立事跡，令吾間憑其詐迹，以輸誠於敵，而得敵信也。若我進取，與詐跡不同，間者不能脫，則爲敵所殺，故曰死間也。漢王使酈生說齊，下之；齊罷守備，韓信因而襲之；田橫怒，烹酈生。此事相近。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
-        },
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "6d1147f3-144e-440c-a576-9d0575fa95f9",
+      "anchorTokenIds": [
+        "7714cb0f-636a-4c95-b6c8-bab448efeb7b"
+      ],
+      "body": "The Eleven Commentators text reads 令吾間知之 (\"let our spies learn it\") where this edition has 令吾聞知之.",
+      "sources": [
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "死間者，爲誑事於外，令吾間知之，而傳於敵間也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         }
       ]
     },
