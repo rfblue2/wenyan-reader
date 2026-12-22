@@ -1,0 +1,18 @@
+{
+  "segmentId": "7bc2b30e-4767-4014-a28d-fbe86878b7ff",
+  "model": "editor",
+  "inputHash": "sha256:c7f3933484fe326f51853fe88e2681a7b59f2c0afd7c5f8459e72bafb71bac20",
+  "attempts": 1,
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
+    {
+      "noteId": "642f4ce8-f0d4-41a9-b189-e7eaa27315fc",
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ]
+}

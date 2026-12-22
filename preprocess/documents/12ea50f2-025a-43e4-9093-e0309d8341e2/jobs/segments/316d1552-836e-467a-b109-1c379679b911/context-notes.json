@@ -27,13 +27,25 @@
       "anchorTokenIds": [
         "91d18598-e512-41e0-8da1-8b97dcf37976"
       ],
-      "body": "Why the names matter: an agent who can call people by name can talk his way in. Commentators cite Hua Yuan (華元) of Song, who slipped into the Chu camp at night and climbed onto the commander Zifan's bed to negotiate.",
+      "body": "Why the names matter: Zhang Yu says that to slip into an enemy army one goes in calling people by name, as Hua Yuan (華元) of Song did when he climbed onto Zifan's (子反) bed at night. He Shi (何氏) tells the story: Chu was attacking Song, and the frightened people of Song sent Hua Yuan into the Chu camp by night; Zifan, alarmed, made a pact with him, and Chu withdrew thirty li.",
       "sources": [
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "何氏曰︰如春秋時，楚師伐宋，九月不服，將去宋，楚大夫申叔時曰︰「築室反耕者，宋必聽命。」楚子從之。宋人懼，使華元夜入楚師，登子反之牀",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "子反懼，與之盟，而告楚子，退三十里，宋及楚平。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "欲潛入其軍，則呼其姓名而往，若華元夜登子反之床，以告宋病。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         }
       ]
     }

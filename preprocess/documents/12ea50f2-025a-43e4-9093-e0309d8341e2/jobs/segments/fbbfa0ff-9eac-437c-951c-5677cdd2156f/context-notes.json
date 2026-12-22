@@ -13,25 +13,37 @@
         "8ac1cc1e-e84e-4ed9-bb03-2bc94d5d0ac0",
         "0acd29e6-43f0-4139-a602-a0abb7223196"
       ],
-      "body": "Commentators disagree on what 是 'this' points back to. Du Mu takes it as the lure of profit: if even an enemy spy can be turned with gifts, generous rewards will also secure local and inside spies. Chen Hao calls this reading careless (疏), and Du You, Mei Yaochen and Zhang Yu all read 是 as the converted spy (反間) just described: by questioning him, one learns which of the enemy's townspeople are greedy and which officials are disaffected, and so can recruit them.",
+      "body": "Commentators disagree on what 是 'this' points back to. Du Mu takes it as the lure of profit: if even an enemy spy can be turned with gifts, generous rewards will also secure local and inside spies. Chen Hao calls this reading careless (踈). Du You, Mei Yaochen and Zhang Yu all explain the line through the converted spy (反間) just described. In Zhang Yu's words, through the converted spy one learns which of the enemy's local people are greedy and which officials are disaffected, and so can entice and use them.",
       "sources": [
         {
-          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "杜牧曰︰若敵間，以利導之，尚可使爲我反間，因此乃知，厚利亦可使鄉間、內間也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-21"
         },
         {
-          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "陳皥曰︰此說踈也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-21"
         },
         {
-          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "杜佑曰︰因反敵間而知敵情，鄉間、內間者皆可得使。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰其國人之可使者，其官人之可用者，皆因反間而知之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "張預曰︰因是反間，知彼鄉人之貪利者，官人之有隙者，誘而使之。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-21"
         }
       ]
     }

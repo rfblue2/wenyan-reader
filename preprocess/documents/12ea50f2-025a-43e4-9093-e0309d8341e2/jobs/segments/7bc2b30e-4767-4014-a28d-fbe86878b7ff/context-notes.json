@@ -7,25 +7,27 @@
     {
       "id": "642f4ce8-f0d4-41a9-b189-e7eaa27315fc",
       "anchorTokenIds": [
+        "ae8ff2ed-3b64-4f11-877c-f8a12cf56eeb",
         "5b670606-e0f8-4f53-8fa2-4d022c897536",
         "2ae4a6aa-26bb-4884-8218-f4ddc0eca9db",
         "57b4e8e2-69a6-4b60-a7f2-974d0ec4c38f",
+        "05f927b6-c23d-47fa-8286-0ee508f58481",
         "a7b3cc54-8d1f-4623-a6cb-c6a53d90f758",
         "f10c4761-8e93-4522-8152-7cba48ec93f8"
       ],
-      "body": "As in the previous clause, commentators take 是 to be the converted spy. Zhang Yu: through him one learns which false stories the enemy will believe, and the doomed spy carries them over. Mei Yaochen: through him one also learns where the enemy's watch is tight or slack, so the surviving spy can get in, gather real intelligence, and come back on schedule (如期).",
+      "body": "Zhang Yu and Mei Yaochen explain 是 here as the converted spy (反間). Zhang Yu on the doomed spy: through the converted spy one learns on what matters the enemy can be deceived, and the doomed spy is sent to tell them the false story. Mei Yaochen on the surviving spy: through the converted spy one learns where the enemy is lax or tight, so the surviving spy can go, get the facts, and come back on schedule (如期).",
       "sources": [
         {
-          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "張預曰︰因是反間，知彼可誑之事，使死間往告之。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-21"
         },
         {
-          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "梅堯臣曰︰令吾間以誑告敵者，須因反間而知敵之可誑也。生間以利害覘敵情，須因反間而知其踈密，則可往得實而歸如期也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-13"
+          "accessedAt": "2026-12-21"
         }
       ]
     }
