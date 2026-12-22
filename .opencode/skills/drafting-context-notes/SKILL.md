@@ -81,6 +81,10 @@ Glosses and grammar are **not** required to draft context notes; read them when 
 - `contextNotes: []` when nothing beyond the segment text is needed (common for bare titles).
 - Do not duplicate `paragraphContextNotes` from the paragraph draft.
 - Factual or interpretive claims beyond the segment text need non-empty `sources`.
+- Every claim needs an excerpt that says it. Check each excerpt against the cited page itself, without wiki markup.
+- Credit each commentator only with what their own excerpt says; do not merge two views into one attribution.
+- Anchor to every token the note discusses, and no others. Recheck anchors whenever the body changes.
+- If a character looks like a source error, stop and report it to the editor instead of writing a note that explains it away.
 
 ## Step 4 — Write `context-notes.json`
 

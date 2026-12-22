@@ -48,6 +48,8 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | G-W7 | Merge segment reviews | P3 | One review call per segment with per-component verdicts instead of three. |
 | G-W8 | `prune` gaps | P3 | Does not report removed assembly dirs; never removes assembly dirs for deleted paragraphs. |
 | G-W9 | Batch writes not atomic | P3 | Multi-file promotion can leave partial sets; `.tmp` leftovers never cleaned. [Proposal](proposals/artifact-graph-integrity.md). |
+| G-W10 | No source comparison tool | P2 | Script that diffs a source against received editions, ignoring glyph variants and commentary, and reports where all of them disagree with it. Done by hand for sunzi-bingfa; see [preparing-source-structure](../.opencode/skills/preparing-source-structure/SKILL.md). |
+| G-W11 | No source correction command | P3 | Patch annotated segments after a source fix (text, offsets, token surfaces, hashes) and leave only the reviews stale. Manual steps: [orchestrating-agent-preprocessing](../.opencode/skills/orchestrating-agent-preprocessing/SKILL.md). |
 
 ## Housekeeping
 

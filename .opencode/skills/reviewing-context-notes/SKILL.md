@@ -46,8 +46,10 @@ If `context-notes.json` is missing: stop and run drafting skill first.
 
 ## Step 2 — Review checklist
 
-- Useful, correctly anchored to `anchorTokenIds`
+- Useful, and anchored to every token the note discusses and no others
 - Factual claims have adequate `sources` (`label` + `excerpt`; `url` when web-based)
+- Each excerpt appears on the cited page (check the page itself) and supports the claim it backs
+- Each commentator is credited only with what their own excerpt says
 - Reject unsupported historical / literary / biographical claims
 - No duplication of paragraph-level context notes
 - If glosses exist: no conflict with gloss senses
@@ -65,7 +67,7 @@ Path: `preprocess/documents/<documentId>/jobs/segments/<segmentId>/context-revie
 | `attempts` | `1` |
 | `status` | `"approved"` or `"rejected"` |
 | `findings` | `[]` if approved; else `{ "noteId", "reason" }` |
-| `sourceGrounding` | Optional; `sourceIndexes` are 0-based into each note's `sources` |
+| `sourceGrounding` | Optional; one `{ "noteId", "supported": true/false, "sourceIndexes" }` per note. `supported` is required; `sourceIndexes` are 0-based into the note's `sources` |
 
 On **reject**: editor re-runs drafting skill (or edits JSON), then this skill again.
 

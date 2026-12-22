@@ -35,7 +35,7 @@ Copy and track progress:
 - [ ] 1. Source directory and registry entry exist
 - [ ] 2. document.yaml metadata is complete
 - [ ] 3. Normalized artifacts produced (ingest)
-- [ ] 4. Editor reviewed normalized text sample
+- [ ] 4. Source compared with received editions; editor reviewed corrections and a text sample
 - [ ] 5. Chapter boundaries drafted collaboratively
 - [ ] 6. chapter-proposal.json written
 - [ ] 7. Span validation passes
@@ -74,6 +74,15 @@ preprocess/documents/<document-id>/
 Record the assigned `documentId` in the registry if ingest added one.
 
 ### Step 4: Review normalization with the editor
+
+Compare the source with received editions **before any annotation**; correcting it later means patching and re-reviewing every affected segment.
+
+- Diff the whole text by script, Han characters only, against two or three independent editions (e.g. Wikisource `?action=raw`). Fold plain glyph variants (衆/眾, 爲/為) and strip commentary first. Print only the differences.
+- Expect simplified-to-traditional conversion errors (里 as 裏, 谷 as 穀, 復 as 複) and look-alike or sound-alike characters (殆 as 貽).
+- Propose a correction only where every edition disagrees with the source. Where editions differ among themselves, list the readings and let the editor decide.
+- After approval, edit `source.txt` and rerun ingest with `--force`.
+
+Then review the result:
 
 - Read **samples** from `normalized-text.txt` (start, middle, end, and any flagged regions). For large documents, use slice reads — never load the full file into context at once.
 - Compare against `source.txt` only where the editor asks or where normalization policy is unclear.
@@ -132,7 +141,7 @@ Downstream preprocessing (paragraphs, segments, tokenization) stays on the CLI.
 - **Never** propose automated chapter-discovery CLI commands — chapter structure is interactive only.
 - **Always** get explicit editor approval before writing `chapter-proposal.json`.
 - **Preserve** stable chapter UUIDs when revising boundaries unless the editor requests a reset.
-- **Do not** change Classical Chinese characters during normalization unless the editor requests it and `document.yaml` records the policy.
+- **Do not** change Classical Chinese characters without the editor's approval. Corrections go in `source.txt`; record any standing policy in `document.yaml`.
 
 ## Reference
 

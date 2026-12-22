@@ -50,7 +50,7 @@ Repeat until every target segment is complete or blocked:
    ```shell
    uv run wenyan preprocess agent-requests --json
    ```
-4. **Dispatch subagents** (Agent tool, `model: "opus"`), in parallel, one per request, with the prompt below. **Exception — glosses:** dispatch `segment-gloss` and `segment-gloss-review` only for the earliest segment in document order that has one. Approved glosses become candidates for later segments, so glossing in order keeps the glossary free of duplicate senses.
+4. **Dispatch subagents** (Agent tool, `model: "opus"`) with the prompt below. Starting an agent costs about 40k tokens however small the task, so give one agent all waiting reviews of the same kind (24 tokenization reviews cost about as much as 2). List the request paths, and tell it to judge each on its own and write each response as soon as it is judged, so an interruption loses nothing. Never let one agent both draft and review the same segment. Review grammar only once the segment's glosses are final: the request includes them. **Exception — glosses:** dispatch `segment-gloss` and `segment-gloss-review` only for the earliest segment in document order that has one. Approved glosses become candidates for later segments, so glossing in order keeps the glossary free of duplicate senses.
 5. Wait for all subagents, then go back to step 1.
 
 ### Subagent prompt (requests)
@@ -58,6 +58,8 @@ Repeat until every target segment is complete or blocked:
 > Read the request file `<requestPath>`. It has `system` (rules), `prompt` (the task), `schema` (JSON Schema of the answer), `responsePath`, and maybe `previousError` (why the last answer was rejected; fix that). Do the task as an expert in Classical Chinese. Write exactly one JSON object that validates against `schema` to `responsePath`, using the schema's camelCase property names, and nothing else to that file. For reviews, judge strictly and independently; approve only if the checklist in the prompt is fully met. Do not run wenyan CLI commands or edit any other file. Reply with one line saying what you wrote.
 
 Do not tell review subagents what a draft subagent "intended"; each review is a fresh judgment.
+
+For context notes, use one drafter and one reviewer per paragraph and list its segment ids, not one pair per segment.
 
 ## Handling exit 1
 
@@ -68,6 +70,21 @@ Do not tell review subagents what a draft subagent "intended"; each review is a 
 | `review-rejected` | Read the `*-review.json` findings. Drop the cached draft answer, `agent-requests --forget <segment-id> --template <draft template>` (e.g. `segment-tokenization`), then rerun the draft with `--force` (e.g. `tokenize-segment --segment <id> --force`) and add the findings to that subagent's prompt. Then continue the loop. After two rejections of the same component, stop and report it to the user. |
 | `validation-failed` | The answer broke a deterministic check (bad offsets, gloss coverage). `--forget` it as above, rerun the command, and give the subagent the message. |
 | `blocked-upstream` | Fix the upstream component first. |
+
+## Suspected source errors
+
+If a subagent calls a character a miswriting, or a note has to explain one away, stop that paragraph and show the editor the reading, the received reading, and the edition. Do not annotate around it or save it for the final report.
+
+### Correcting the source after annotation
+
+Rerunning the pipeline would redraft the affected segments. Patch them by script instead and redo only the reviews. Do not use `run` on them until step 4 is done. Hash formulas: [Artifacts — Input hashes](../../../docs/spec/artifacts.md#input-hashes).
+
+1. With the editor's approval, edit `source.txt` and run `ingest-document --force`.
+2. Update the text and hashes in the chapter and paragraph proposals, paragraph `draft.json`, and segment `input.json`. If the length changed, shift the later offsets too.
+3. Patch `tokenization.json`, `glosses.json`, the glossary draft, and any grammar or context note that mentions the old reading. Keep token ids. Check which other segments reuse a gloss before changing it. Delete `context-review.json` where the notes changed.
+4. Redo tokenization reviews, then set the `inputHash` of glosses, grammar notes, and context notes to the new tokenization review.
+5. Redo gloss, grammar, and context reviews, then `run --paragraph` to assemble.
+6. Search the packaged content for the old reading; only quotes and notes about variants should remain.
 
 ## Finishing
 
