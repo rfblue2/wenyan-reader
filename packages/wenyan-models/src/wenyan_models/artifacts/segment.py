@@ -30,6 +30,18 @@ class NoteItem(BaseModel):
     body: str
 
 
+class GrammarNoteItem(NoteItem):
+    """`constructions` are the keys this note is first to explain. Omitted from JSON when empty, so older hashes hold."""
+
+    constructions: tuple[str, ...] = Field(default=(), exclude_if=lambda keys: not keys)
+
+
+class GrammarNoteDraft(NoteItem):
+    """A grammar note as the LLM returns it; `constructions` must be given, even if empty."""
+
+    constructions: tuple[str, ...]
+
+
 class NoteCitation(BaseModel):
     model_config = DEFAULT_ARTIFACT_CONFIG
 
@@ -174,7 +186,7 @@ class GlossResponse(BaseModel):
 
 
 class GrammarNotesArtifact(SegmentArtifact):
-    grammar_notes: tuple[NoteItem, ...] = Field(default=(), alias="grammarNotes")
+    grammar_notes: tuple[GrammarNoteItem, ...] = Field(default=(), alias="grammarNotes")
 
 
 class GrammarNotesResponse(BaseModel):
@@ -182,7 +194,7 @@ class GrammarNotesResponse(BaseModel):
 
     model_config = DEFAULT_ARTIFACT_CONFIG
 
-    grammar_notes: tuple[NoteItem, ...] = Field(default=(), alias="grammarNotes")
+    grammar_notes: tuple[GrammarNoteDraft, ...] = Field(default=(), alias="grammarNotes")
 
 
 class ContextNotesArtifact(SegmentArtifact):

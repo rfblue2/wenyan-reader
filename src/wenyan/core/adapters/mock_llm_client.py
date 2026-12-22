@@ -124,12 +124,14 @@ class MockLLMClient(LLMClient):
         tokenization = json.loads(prompt.context_value("tokenization_json"))
         grammar_notes: list[dict[str, object]] = []
         zhi_tokens = [token for token in tokenization["tokens"] if token["surface"] == "之"]
-        if zhi_tokens:
+        explained = json.loads(prompt.context_value("explained_constructions_json"))
+        if zhi_tokens and "之-modifier" not in explained:
             grammar_notes.append(
                 {
                     "id": str(uuid.uuid4()),
                     "anchorTokenIds": [zhi_tokens[0]["id"]],
                     "body": "之 links the modifier to its head noun.",
+                    "constructions": ["之-modifier"],
                 },
             )
         return _fit(model, {"grammarNotes": grammar_notes})

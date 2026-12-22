@@ -92,13 +92,15 @@ On approved gloss review, new glosses are merged into `indexes/glossary-draft.js
 
 Segment-scoped notes on salient Classical Chinese constructions, anchored to token ids. Written only when useful to comprehension. No sources.
 
+Each construction is explained once per document, where it first occurs; readers are assumed to read in order. A note lists the **construction keys** it is first to explain, e.g. `凡-general-rule`. The prompts show the keys and notes from earlier segments whose Chinese characters (before the key's first hyphen) all occur in this segment; keys without any are always shown. The drafter sees approved notes only, the reviewer all earlier notes. The index is derived from the notes on each call, so it is not stored, and documents never share one. Draft grammar in document order, or later segments cannot see what is already explained.
+
 ## Context notes
 
 Segment-local notes on people, places, historical setting, literary references, and interpretation an English-speaking learner is unlikely to know. Drafted and reviewed with agent skills because they need web research and citations. Rules: [Quality Gates — Context notes](quality-gates.md#context-notes).
 
 ## Reviews
 
-Each LLM review sees the draft it reviews plus the segment text (gloss review also gets candidates; grammar review also gets glosses). It returns `approved` or `rejected` with findings. Rejection blocks the component until the editor reruns or deletes artifacts. Details: [Quality Gates](quality-gates.md).
+Each LLM review sees the draft it reviews plus the segment text (gloss review also gets candidates; grammar review also gets glosses and explained constructions). It returns `approved` or `rejected` with findings. Rejection blocks the component until the editor reruns or deletes artifacts. Details: [Quality Gates](quality-gates.md).
 
 ## Assembly and packaging
 

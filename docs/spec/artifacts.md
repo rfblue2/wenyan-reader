@@ -183,7 +183,7 @@ Offsets index into `text`. Punctuation tokens are dropped after the model call, 
 
 ```json
 {"segmentId": "…", "model": "…", "inputHash": "…", "attempts": 1,
- "grammarNotes": [{"id": "…", "anchorTokenIds": ["…"], "body": "…"}]}
+ "grammarNotes": [{"id": "…", "anchorTokenIds": ["…"], "body": "…", "constructions": ["凡-general-rule"]}]}
 ```
 
 ```json
@@ -191,6 +191,8 @@ Offsets index into `text`. Punctuation tokens are dropped after the model call, 
  "contextNotes": [{"id": "…", "anchorTokenIds": ["…"], "body": "…",
    "sources": [{"label": "…", "excerpt": "…", "url": "", "accessedAt": ""}]}]}
 ```
+
+`constructions` lists the keys the note is first to explain; it is omitted when empty. See [Pipeline — Grammar notes](pipeline.md#grammar-notes).
 
 Grammar notes are normalized after the model call: notes with unknown anchors, empty bodies, or duplicate ids are dropped. Citation rules: [Quality Gates — Context notes](quality-gates.md#context-notes).
 

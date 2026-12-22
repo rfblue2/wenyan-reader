@@ -1,13 +1,13 @@
-from wenyan_models.artifacts.segment import NoteItem, TokenizationArtifact
+from wenyan_models.artifacts.segment import GrammarNoteDraft, GrammarNoteItem, TokenizationArtifact
 
 
 def normalize_grammar_notes(
-    notes: tuple[NoteItem, ...],
+    notes: tuple[GrammarNoteDraft, ...],
     tokenization: TokenizationArtifact,
-) -> tuple[NoteItem, ...]:
+) -> tuple[GrammarNoteItem, ...]:
     token_ids = {token.id for token in tokenization.tokens}
     seen_note_ids: set[str] = set()
-    normalized: list[NoteItem] = []
+    normalized: list[GrammarNoteItem] = []
     for note in notes:
         if not note.body.strip() or not note.anchor_token_ids:
             continue
@@ -16,5 +16,5 @@ def normalize_grammar_notes(
         if note.id in seen_note_ids:
             continue
         seen_note_ids.add(note.id)
-        normalized.append(note)
+        normalized.append(GrammarNoteItem.model_validate(note.model_dump()))
     return tuple(normalized)

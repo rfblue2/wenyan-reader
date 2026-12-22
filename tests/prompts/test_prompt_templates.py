@@ -38,7 +38,7 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
     ),
     (
         "segment-grammar",
-        ("segment_text", "tokenization_json", "local_context_json"),
+        ("segment_text", "tokenization_json", "explained_constructions_json", "local_context_json"),
     ),
     (
         "segment-grammar-review",
@@ -47,6 +47,7 @@ _LLM_PROMPTS: tuple[tuple[str, tuple[str, ...]], ...] = (
             "segment_text",
             "tokenization_json",
             "glosses_json",
+            "explained_constructions_json",
             "local_context_json",
         ),
     ),

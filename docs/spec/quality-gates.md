@@ -47,10 +47,11 @@ On approval, merges new glosses into `indexes/glossary-draft.json`.
 
 ### Grammar (`review-segment-grammar`)
 
-Input: segment text, tokenization, grammar notes, glosses (if present).
+Input: segment text, tokenization, grammar notes, glosses (if present), constructions explained in earlier segments.
 
 - Notes describe constructions actually present, anchored to the right tokens.
 - Useful, not generic filler; no conflict with selected gloss senses.
+- No repeat of an already explained construction unless this sentence needs the help; construction keys are correct.
 - An empty note list is acceptable.
 
 ### Context notes

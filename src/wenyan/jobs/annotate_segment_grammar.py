@@ -1,4 +1,7 @@
+import json
+
 from wenyan.core.hashing import sha256_text
+from wenyan.core.notes.construction_index import explained_constructions
 from wenyan.core.notes.normalize_notes import normalize_grammar_notes
 from wenyan.core.ports.artifact_ref import SegmentArtifactKind, SegmentRef
 from wenyan.core.run.segment_pipeline import GRAMMAR_STAGE
@@ -42,9 +45,13 @@ def _prepare_grammar(
         return JobFailure(code="missing-input", message="segment input is missing")
     segment_input = ctx.artifacts.read(input_ref, SegmentInput)
     input_hash = sha256_text(tokenization_review.model_dump_json(by_alias=True))
+    explained = explained_constructions(
+        ctx.artifacts, document_id, segment_id_value, tokenization.text, approved_only=True
+    )
     context = {
         "segment_text": tokenization.text,
         "tokenization_json": content_json(tokenization),
+        "explained_constructions_json": json.dumps(explained, ensure_ascii=False),
         "local_context_json": segment_input.local_context.model_dump_json(by_alias=True),
     }
     return Prepared(input_hash, context)

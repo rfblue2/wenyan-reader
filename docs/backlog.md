@@ -19,7 +19,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | F8 | **Lexicon lookup** | P3 | Use deterministic dictionaries before LLM gloss calls. [Proposal](proposals/model-routing.md). |
 | F10 | **Reader polish** | P3 | Open questions in [Reader UX](product/reader-ux.md); JS tests if the app grows past one page. |
 | F9 | **Document consistency review** | P3 | Check recurring names, gloss duplication, and first-occurrence order across the document at package time. |
-| F11 | **Note index** | P2 | Show note drafters and reviewers which constructions are already explained, so each is explained once per book. [Proposal](proposals/note-index.md). |
+| F11 | **Context topic index** | P3 | Show context note drafters and reviewers which people, texts, and events are already explained. [Proposal](proposals/note-index.md). |
 
 ## Correctness gaps
 
