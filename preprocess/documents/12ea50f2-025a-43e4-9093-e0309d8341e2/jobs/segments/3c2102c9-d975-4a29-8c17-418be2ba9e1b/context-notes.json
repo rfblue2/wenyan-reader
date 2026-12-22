@@ -10,36 +10,38 @@
         "76ca34f1-bbae-4575-ac96-10ae4a6f56c8",
         "2155627e-4b8d-45a7-9813-4d7ec78ac78d"
       ],
-      "body": "The Eleven Commentators text reads 皆死 (\"all die\") for 兼死; the sense is the same. Mei Yaochen gives the logic: the spy is killed for leaking, the informant to silence him.",
+      "body": "The Eleven Commentators text reads 皆死 (\"all die\") for 兼死; the sense is the same. Mei Yaochen explains the two deaths: the spy is killed for the leak, and the other person to silence them. For that second person Mei writes 告者, the one who reports the matter, where the text has 所告者, the one told.",
       "sources": [
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "間事未發而先聞者，間與所告者皆死。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         },
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
           "excerpt": "殺間者，惡其泄；殺告者，滅其言。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         }
       ]
     },
     {
       "id": "99dd6215-cb36-4ab4-96ae-5c5810705e04",
       "anchorTokenIds": [
-        "e2379897-a6ae-4dec-9622-f9d1f6882c86",
-        "8f7ffb59-5b38-4c3f-867f-acf7a2da9637",
-        "5474048f-1959-4f3c-8f36-922bee8ce6e1"
+        "4bb7fec8-c545-410f-8845-ff60dce861c5",
+        "fa0a0301-28ab-4ed6-b4f2-54de04062401",
+        "147cca10-88cb-44cd-85a3-8edfa25a3a15",
+        "687ae209-6d27-4b98-82dc-52a788e60f76",
+        "fb4e6363-2abe-4e4e-94ce-c109df2ee8ab"
       ],
-      "body": "Zhang Yu's example of such secrecy: after Qin's spies got Zhao to replace Lian Po, Qin secretly made Bai Qi its commander and ordered death for anyone who revealed it.",
+      "body": "Zhang Yu illustrates the need for secrecy with a plan already in motion: after Qin's spies had got Zhao to stop using Lian Po, Qin made Bai Qi (Lord Wu'an) its commander and ordered death for anyone in the army who leaked it. If a leak was forbidden even then, Zhang argues, how much more before the plan is launched (未發).",
       "sources": [
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",
-          "excerpt": "秦已間趙不用廉頗，秦乃以白起爲將，令軍中曰︰「有泄武安君將者，斬！」",
+          "excerpt": "秦已間趙不用廉頗，秦乃以白起爲將，令軍中曰︰「有泄武安君將者，斬！」此是已發其事，尚不欲泄，況未發乎？",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         }
       ]
     }
