@@ -1,0 +1,42 @@
+{
+  "segmentId": "fd38c101-dbc9-4875-9d73-c7f36387cc76",
+  "model": "editor",
+  "inputHash": "sha256:b5c1fcd067a3ee21c4bbce0d875abecb4c60a2a56c0824217f39a4697f55f58f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "157855fb-abcf-4c57-9ced-cb790b224943",
+      "anchorTokenIds": [
+        "78cccb71-727e-45df-bcff-ec2f25ed4aa7",
+        "8be56a31-0856-4b1a-862f-ecc4d51217f3"
+      ],
+      "body": "The *Shiyijia zhu Sunzi* (十一家注孫子) reads 明君 here, not 明主; both mean 'enlightened ruler'. Du Mu (杜牧) glosses 警 as 戒 'be on guard against', and Mei Yaochen (梅堯臣) as 警懼 'wary and fearful': the general is himself on guard, not warning others.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "故明君慎之，良將警之，此安國全軍之道也。……杜牧曰︰警，言戒之也。○梅堯臣曰︰主當慎重，將當警懼。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "f13b1639-ccb3-4681-851f-eeaef973cff5",
+      "anchorTokenIds": [
+        "3a1a80b5-cc1b-4e0d-b2f4-62819195f063",
+        "f998d5fb-e28a-49c8-8c83-cea45e7eee81",
+        "452c3f1f-8a72-4648-ad30-c9c423ad8045",
+        "5f27110c-6976-4acd-9adc-1c5cf4560b14"
+      ],
+      "body": "Zhang Yu (張預) matches the two results to the two people: a ruler who is always cautious about using troops can keep the state secure (安國), and a general who is always wary of fighting lightly can keep the army whole (全軍).",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "張預曰︰君常慎於用兵，則可以安國；將常戒於輕戰，則可以全軍。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

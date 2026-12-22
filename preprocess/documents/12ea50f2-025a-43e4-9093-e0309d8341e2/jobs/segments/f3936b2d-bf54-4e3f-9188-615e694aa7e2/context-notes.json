@@ -16,7 +16,23 @@
           "label": "十一家注孫子, 火攻篇 (Wikisource)",
           "excerpt": "故曰︰明主慮之，良將修之，……梅堯臣曰︰始則君發其慮，終則將修其功。○張預曰︰君當謀慮攻戰之事，將當修舉剋捷之功。",
           "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "d5fceebc-4c1c-4971-beb4-4d9044d4a62c",
+      "anchorTokenIds": [
+        "e0933743-f803-4c78-b34e-dece7a98ad7c",
+        "17fe38cd-7846-4b83-8c8f-424a8af36ed1"
+      ],
+      "body": "Mei Yaochen (梅堯臣) takes 利 as benefit to the people: troops are not raised unless the people gain by it. He also records a variant reading, 非利不起, for 非利不動.",
+      "sources": [
+        {
+          "label": "十一家注孫子, 火攻篇 (Wikisource)",
+          "excerpt": "非利不動，……梅堯臣曰︰凡兵非利於民，不興也。一作「非利不起」也。",
+          "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
+          "accessedAt": "2026-12-21"
         }
       ]
     },
@@ -26,13 +42,13 @@
         "8e8e7b37-7187-4b66-96ea-069e8d3206ca",
         "dd5e7639-3d88-40a2-b6bd-ffce66f1f940"
       ],
-      "body": "Commentators read 非危不戰 as 'fight only when there is no other choice'. Cao Cao (曹操) says one uses troops only when it cannot be avoided, and Zhang Yu (張預) cites the common saying that weapons are 'instruments of ill omen' and battle a dangerous affair. Mei Yaochen (梅堯臣) notes a variant reading 非利不起 for 非利不動.",
+      "body": "Commentators read 非危不戰 as 'fight only when there is no other choice'. Cao Cao (曹操) says one uses troops only when it cannot be avoided, and Zhang Yu (張預) cites the common saying that weapons are 'instruments of ill omen' and battle a dangerous affair.",
       "sources": [
         {
           "label": "十一家注孫子, 火攻篇 (Wikisource)",
-          "excerpt": "曹操曰︰不得已而用兵。……梅堯臣曰︰凡兵非利於民，不興也。一作「非利不起」也。……張預曰︰兵，凶器；戰，危事。須防禍敗，不可輕舉，不得已而後用。",
+          "excerpt": "曹操曰︰不得已而用兵。……張預曰︰兵，凶器；戰，危事。須防禍敗，不可輕舉，不得已而後用。",
           "url": "https://zh.wikisource.org/wiki/%E5%8D%81%E4%B8%80%E5%AE%B6%E6%B3%A8%E5%AD%AB%E5%AD%90/%E7%81%AB%E6%94%BB%E7%AF%87",
-          "accessedAt": "2026-12-14"
+          "accessedAt": "2026-12-21"
         }
       ]
     }
