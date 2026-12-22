@@ -1,0 +1,37 @@
+{
+  "segmentId": "cfebdcfb-072e-4c57-9f39-516ab5769f8b",
+  "model": "editor",
+  "inputHash": "sha256:808c7e913a9822c17ff200aa09568512a06768f14779c886f3dd79bfa0792e5d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b73871a5-5b26-4f70-aebf-dccd915e1247",
+      "anchorTokenIds": [
+        "a46d5eb9-82e1-4d31-979a-b785eea412f3",
+        "f2f1fc91-7bd1-4309-bd64-f6262c209b9b",
+        "fff6e696-3421-4128-b6fe-5d4765b180b9"
+      ],
+      "body": "This is a legend told in the Records of the Grand Historian (史記). Liu Bang, drunk and walking through a marsh at night, cut in two a great snake that blocked the path. Later an old woman was found weeping there. She said that the snake was her son, the son of the White Emperor (白帝子), and that the son of the Red Emperor (赤帝子) had killed him. When Liu Bang was made Lord of Pei at the start of his revolt, his banners were red for this reason.",
+      "sources": [
+        {
+          "label": "史記 卷8 高祖本紀 (Wikisource)",
+          "excerpt": "高祖被酒，夜徑澤中，令一人行前。行前者還報曰：「前有大蛇當徑，願還。」高祖醉，曰：「壯士行，何畏！」乃前，拔劍擊斬蛇。蛇遂分為兩，徑開。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷008",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "史記 卷8 高祖本紀 (Wikisource)",
+          "excerpt": "有一老嫗夜哭。……嫗曰：「吾子，白帝子也，化為蛇，當道，今為赤帝子斬之，故哭。」",
+          "url": "https://zh.wikisource.org/wiki/史記/卷008",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "史記 卷8 高祖本紀 (Wikisource)",
+          "excerpt": "乃立季為沛公。祠黃帝，祭蚩尤於沛庭，而釁鼓旗，幟皆赤。由所殺蛇白帝子，殺者赤帝子，故上赤。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷008",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

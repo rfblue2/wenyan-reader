@@ -1,0 +1,37 @@
+{
+  "segmentId": "6be82d67-7c7b-4f2a-b55d-5497e3713b04",
+  "model": "editor",
+  "inputHash": "sha256:7f3afbac7746a8b13ba82caa503b8e37bb5c5a1c1b9b2a9ed7e24852daee9a9b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c6ecbe82-e39e-4203-8b2c-3928d3c1a6a0",
+      "anchorTokenIds": [
+        "08aa3e19-946e-4664-85db-3298f6a31ff1",
+        "88e51a08-93cb-4567-9eaa-bb5a6721625e",
+        "b4acb310-8c64-4a5f-ab68-929fab53467b"
+      ],
+      "body": "Emperor Ling was only twelve, by the traditional count, when he came to the throne. Emperor Huan had left no heir, so his widow, Empress Dowager Dou, held court as regent and chose the new emperor. Dou Wu was her father.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "庚子，即皇帝位，年十二。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷10下 皇后紀 (Wikisource)",
+          "excerpt": "桓思竇皇后諱妙，章德皇后從祖弟之孫女也。父諱武。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷10下 皇后紀 (Wikisource)",
+          "excerpt": "及崩，無嗣，后爲皇太后。太后臨朝定策，立解犢亭侯宏，是爲靈帝。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

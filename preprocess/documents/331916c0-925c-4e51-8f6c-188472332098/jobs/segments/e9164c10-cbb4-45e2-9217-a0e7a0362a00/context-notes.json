@@ -1,0 +1,42 @@
+{
+  "segmentId": "e9164c10-cbb4-45e2-9217-a0e7a0362a00",
+  "model": "editor",
+  "inputHash": "sha256:58ce855c0929f0898b435758cf825a920c7e8fe658178ff16d8d17f34dfaafae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7f3c8cec-2c20-4c4b-85c2-cb6f0e5290d6",
+      "anchorTokenIds": [
+        "7bafff71-ede0-444a-80df-ef15740beb0e",
+        "f9e32279-f470-42b2-a176-a9903252179a"
+      ],
+      "body": "The Han had to be restored because it had been interrupted. In 8 CE the minister Wang Mang 王莽 took the throne and proclaimed his own dynasty, Xin 新, which lasted until he was killed in a great rebellion in 23 CE. Guangwu, a member of the Han imperial family, reigned from 25 to 57 CE.",
+      "sources": [
+        {
+          "label": "Wang Mang 王莽 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Wang Mang 王莽 (45 BCE-23 CE) was a high minister",
+          "url": "http://www.chinaknowledge.de/History/Han/personswangmang.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Wang Mang 王莽 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "in 8 CE usurped the throne, proclaiming his own Xin dynasty 新 (8-23 CE). After unsuccessful attempts at reform he met resistance by large parts of the officialdom and the population and was killed in the course of a vast rebellion.",
+          "url": "http://www.chinaknowledge.de/History/Han/personswangmang.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Han Dynasty: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "a member of the old Han dynasty, Liu Xuan 劉玄. Other members of the Liu family like Liu Yin 劉縯 and Liu Xiu 劉秀 sent their own armies out",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Han Dynasty: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Liu Xiu, the refounder of the Han Dynasty, was posthumously called Emperor Guangwu 漢光武帝 (r. r. 25-57 CE).",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

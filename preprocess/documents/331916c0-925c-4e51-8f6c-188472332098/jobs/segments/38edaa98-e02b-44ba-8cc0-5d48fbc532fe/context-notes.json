@@ -1,0 +1,48 @@
+{
+  "segmentId": "38edaa98-e02b-44ba-8cc0-5d48fbc532fe",
+  "model": "editor",
+  "inputHash": "sha256:67be6ae95fe874b873ecba3c5fb6dd7a849f8b4862d0ea99247c2b718327fd8c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "65587b6f-42c6-41e1-b51f-55afc09f5560",
+      "anchorTokenIds": [
+        "45a2a2b3-5237-47ad-91eb-6258992414f7",
+        "0daef805-d057-4960-9f56-ea0a498626d3"
+      ],
+      "body": "This refers to the Partisan Prohibitions (黨錮), which lasted from 166 to 184 CE. The official Li Ying 李膺 had executed Zhang Cheng 張成, a man with ties to the eunuchs. Zhang's follower then accused Li Ying and others of forming a faction with the students of the Imperial Academy and slandering the court. More than two hundred men were jailed as partisans (黨人). The next year they were sent home, but barred from office for life.",
+      "sources": [
+        {
+          "label": "Danggu 黨錮 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "The age of prohibition lasted from 166 to 184.",
+          "url": "http://www.chinaknowledge.de/History/Terms/danggu.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "膺愈懷憤疾，竟案殺之。初，成以方伎交通宦官",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "成弟子牢修因上書誣告膺等養太學游士，交結諸郡生徒，更相驅馳，共爲部黨，誹訕朝廷，疑亂風俗。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷7 孝桓帝紀 (Wikisource)",
+          "excerpt": "司隷校尉李膺等二百餘人受誣爲黨人，並坐下獄，書名王府。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "明年，尚書霍諝、城門校尉竇武並表爲請，帝意稍解，乃皆赦歸田裡，禁錮終身。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

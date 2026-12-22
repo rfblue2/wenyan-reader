@@ -1,0 +1,66 @@
+{
+  "segmentId": "2c75e213-a463-43d9-afe0-92cafa07c1fd",
+  "model": "editor",
+  "inputHash": "sha256:90924c76ad16b4cec90fc59c78c854f148ae1c00ce37fce2c0731685de519b9b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "04d49a3a-dbc5-4484-abd5-b7daab964548",
+      "anchorTokenIds": [
+        "8fcd89d6-5ebd-4b14-b794-2f0a60045dd6",
+        "114f6c8a-eb74-4e18-98b2-4997f50dcf01",
+        "287e997c-0690-47e5-a41a-976c66db8558",
+        "2fc19605-bd68-4289-b814-9174cd8b1ac6",
+        "f7d17940-ce3c-490e-b360-5f004a5cab6b",
+        "fab78719-fd7d-4028-84d7-13ad00d422c5",
+        "a5b8adbe-fd1a-47e4-bd26-259240e37be5",
+        "3f3d1b3d-a07d-408e-8174-c8020a28387c"
+      ],
+      "body": "This happened in 168 CE. Dou Wu had repeatedly asked the empress dowager to have Cao Jie and others executed, but she hesitated, and the matter dragged on. When a memorial calling for their arrest was at last sent in, Zhu Yu 朱瑀 secretly opened it, and that night he and seventeen others swore to kill Dou Wu. Cao Jie and his allies forged an imperial edict against the plotters. Dou Wu was surrounded and killed himself. Chen Fan was seized and put to death in prison.",
+      "sources": [
+        {
+          "label": "Han Dynasty: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "in 168 the acting regents Chen Fan 陳蕃, Dou Wu 窦武 and Zhang Jian 張儉 tried to annihilate the powerful eunuch fraction at the court, but without success.",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷69 竇武傳 (Wikisource)",
+          "excerpt": "武復數白誅曹節等，太后冘豫未忍，故事久不發。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷69 竇武傳 (Wikisource)",
+          "excerpt": "勳、冰即奏收節等，使劉瑜內奏。……典中書者先以告長樂五官史朱瑀。瑀盜發武奏",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷69 竇武傳 (Wikisource)",
+          "excerpt": "乃夜召素所親壯健者長樂從官史共普、張亮等十七人，喢血共盟誅武等。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷66 陳蕃傳 (Wikisource)",
+          "excerpt": "及事洩，曹節等矯詔誅武等。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷66",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷69 竇武傳 (Wikisource)",
+          "excerpt": "武、紹走，諸軍追圍之，皆自殺",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷66 陳蕃傳 (Wikisource)",
+          "excerpt": "遂執蕃送黃門北寺獄。……即日害之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷66",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
