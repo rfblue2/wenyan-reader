@@ -1,0 +1,31 @@
+{
+  "segmentId": "0ff032df-99c8-4f68-ace6-8a7a6eb31ab5",
+  "model": "editor",
+  "inputHash": "sha256:ea44f5cb30174a758892d51873794065f63dc0e82d6fd03e18984541954da7fd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f9790987-814b-44bc-944e-42b45e347c9c",
+      "anchorTokenIds": [
+        "ca4b9aec-6b6c-4069-9ccf-c0ab414f4ac2",
+        "dc617898-c0a2-47d4-93b9-97c9a83ec27c",
+        "45821727-1027-475f-9150-cbea1d08f8c1"
+      ],
+      "body": "The ranks, salaries and gold are rewards for spies: Li Quan (李筌) explains the phrase as grudging rewards and not giving them to agents who could watch the enemy. Mei Yaochen (梅堯臣) stresses the false economy: after years of stalemate 700,000 households have spent heavily, yet the general begrudges a trifling hundred in gold.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "李筌曰︰惜爵賞，不與間諜，令窺敵之動靜，是爲不仁之至也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰相守數年，則七十萬家所費多矣；而乃惜爵禄百金之微，不以遺間釣情取勝，是不仁之極也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

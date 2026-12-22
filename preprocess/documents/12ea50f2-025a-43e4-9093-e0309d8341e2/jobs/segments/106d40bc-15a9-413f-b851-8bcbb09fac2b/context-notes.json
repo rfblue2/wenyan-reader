@@ -1,0 +1,23 @@
+{
+  "segmentId": "106d40bc-15a9-413f-b851-8bcbb09fac2b",
+  "model": "editor",
+  "inputHash": "sha256:5954e8b47c0296f61e42a0827e59893a3b066c5c028e17d018beff98630cea8d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "544f165c-b092-4bb7-a5cf-746c4ab62bd8",
+      "anchorTokenIds": [
+        "dd47721e-5189-488c-a4d6-fa7536134025"
+      ],
+      "body": "用間 is using spies. Cao Cao (曹操) and Li Quan (李筌) explain why war needs them: to know the enemy's real situation. Zhang Yu (張預) says the chapter follows 'Attack by Fire' because the use of spies calls for special subtlety and secrecy.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "曹操、李筌曰︰戰者，必用間諜，以知敵之情實也。○張預曰︰欲素知敵情者，非間不可也。然用間之道，尤須微密，故次《火攻》也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "segmentId": "6c242bcb-7c55-4a4c-915e-cd9a31aee104",
+  "model": "editor",
+  "inputHash": "sha256:c5e7da1cd1fbb4642f0c2b9eb14159e75aa1c5067c62785d0954c454ea9cf750",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ded52cdc-7a9e-471e-a00b-b62d53f8368a",
+      "anchorTokenIds": [
+        "9ed3b119-e570-42bd-98e3-f934ea4ede20",
+        "67f974e5-2d99-495e-9225-e9ab5672b597",
+        "49253ffa-315b-49a5-afa0-151e43014fd1"
+      ],
+      "body": "Zhang Yu (張預) hears regret in the threefold 'not': such a man cannot lead people, assist a ruler or master victory, and Sunzi says so with such insistence because he is sighing over it.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "張預曰︰不可以將人，不可以佐主，不可以主勝。勤勤而言者，嘆惜之也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "e9961333-931d-4601-82c1-c19aff443c11",
+      "anchorTokenIds": [
+        "f9fbed55-a4f1-44d0-aeda-df342eff6145",
+        "6a1b6c2b-8823-4e13-b945-24a8fedb5ccc",
+        "71f03182-1340-46fd-83bd-ce4ce1df9912"
+      ],
+      "body": "The Eleven Commentators edition records a variant, 非仁之佐, with 仁 'humaneness' in place of 主 'ruler'. Mei Yaochen (梅堯臣) explains the phrase in that sense: not one who assists the state with humaneness.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "一本作「非仁之佐」也。○梅堯臣曰︰非以仁佐國者也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

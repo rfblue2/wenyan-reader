@@ -1,0 +1,32 @@
+{
+  "segmentId": "8ca577e0-5a8e-482b-8f6b-54fe9a629e82",
+  "model": "editor",
+  "inputHash": "sha256:4962e96279b06ee2291cbdd04561f74187d78c033fed5184eadc1186426505d7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "679b8090-5e70-4a27-bd6d-c44716500866",
+      "anchorTokenIds": [
+        "422a4df1-b0c3-4a91-8d14-510c9dd6379a",
+        "d08ac9bb-6c28-4461-94dc-0a07a23b35d2",
+        "4d51e13a-dbbf-494a-b891-333e66032f0a",
+        "52f34f51-3bed-475d-be7f-574f71b293b3"
+      ],
+      "body": "This repeats the reckoning of chapter 2 (作戰), where a thousand in gold a day is also the price of putting 100,000 men in the field. There it leads to a warning that a long campaign drains the state; here it opens the case for spies.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 作戰篇 (Wikisource)",
+          "excerpt": "日費千金，然後十萬之師舉矣。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 作戰篇 (Wikisource)",
+          "excerpt": "久暴師則國用不足。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/作戰篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

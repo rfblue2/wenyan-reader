@@ -1,0 +1,59 @@
+{
+  "segmentId": "30c7ea07-998e-4814-bb50-e5f29ba779ea",
+  "model": "editor",
+  "inputHash": "sha256:14b03fd34cde228a5afaeecaca300c16305b9d90b830c9549aa15a44ae783e0a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0c5777a8-783d-4d3e-bf62-ce3d8722fe5f",
+      "anchorTokenIds": [
+        "0d66e2c8-bcc9-44ed-b1aa-691621b7dfd0",
+        "8863c8f7-2076-49ce-837e-9f35d26f0b24",
+        "3defcb70-f2dd-4c96-afc6-2aad9b561743"
+      ],
+      "body": "Zhang Yu (張預) raises an objection: if an army deep in enemy land is supposed to plunder its food, why are people worn out hauling supplies? He answers that the transport carries equipment as well as grain, and that some barren, salty country has no grain to take.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "或問曰︰重地則掠，疲於道路而轉輸，何也？曰︰非止運糧，亦供器用也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "亦有磧鹵之地，無糧可因，得不餉乎？",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "18ef0442-0a62-4c2d-852a-ea1c1b092cef",
+      "anchorTokenIds": [
+        "3fb1e6be-46f2-405d-8bdf-952e24a5968e",
+        "59365dfb-fa23-40e4-a5b9-5848f06b0a09"
+      ],
+      "body": "Cao Cao (曹操) explains the figure by an old system in which eight households formed a neighbourhood: one sent a man to the army and the other seven supported him. An army of 100,000 therefore took 700,000 households from their farming. Du Mu (杜牧) and Zhang Yu (張預) connect this with the well-field system (井田), in which eight households shared one block of land.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "曹操曰︰古者，八家爲鄰，一家從軍，七家奉之。言十萬之師舉，不事耕稼者七十萬家。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "夫九頃之地，中心一頃，鑿井樹廬，八家居之，是爲井田。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "張預曰︰井田之法︰八家爲鄰，一家從軍，七家奉之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

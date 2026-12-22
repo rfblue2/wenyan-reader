@@ -1,0 +1,76 @@
+{
+  "segmentId": "08fcdf74-b230-41da-9f3d-1acc322d331d",
+  "model": "editor",
+  "inputHash": "sha256:df719f5b2861fc9182d7d2c2f0788ae9df88713e2ab401952dc1418d53755646",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a474a02e-e833-4ccb-80be-0aae64ad0f8d",
+      "anchorTokenIds": [
+        "956f8c4d-7340-4d0a-a9df-c8faadf87b90",
+        "ca1d5a3e-e67c-4843-bec3-4af67d2fa4f8",
+        "97ce6c37-40bb-45f9-ba1c-73bbdc418028"
+      ],
+      "body": "Zhang Yu (張預) takes this as seeking knowledge through prayer and sacrifice: spirits cannot be seen or heard, so foreknowledge cannot be had from them that way.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "張預曰︰視之不見，聽之不聞，不可以禱祀而取。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "3c38a49e-b546-4830-b8fe-b29b5b146b87",
+      "anchorTokenIds": [
+        "1708925e-65a8-4ff9-8f13-d78ad086a38a",
+        "6df119a9-0399-4da9-a971-580ab6b2ccc9",
+        "da5b3d79-ccd2-4e32-9577-9bf002a18ce3"
+      ],
+      "body": "Du Mu (杜牧) glosses 象 as 類 'kind, likeness': one cannot find out the enemy's situation by comparing it with other, similar affairs.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "杜牧曰︰象者，類也。言不可以他事比類而求。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "6502277f-0f35-4693-bf9e-bd05920117f3",
+      "anchorTokenIds": [
+        "09c5a1e7-6bce-4af7-bbf7-900be7250297",
+        "dfc652b6-b582-4a6f-82fd-8373747f7d0c",
+        "fd5ab505-b476-41bd-a5d7-5fcdb811f6bf"
+      ],
+      "body": "Li Quan (李筌) glosses 度 as 數 'number, measure'. Length, width, distance and size can be checked by measurement, he says, but whether people are truthful or false cannot.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "李筌曰︰度，數也。夫長短、闊狹、遠近、小大，卽可驗之於度數；人之情僞，度不能知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "d13748e3-1e89-493d-bae4-28b431efb906",
+      "anchorTokenIds": [
+        "130d2880-74ee-4c71-85c7-85463156153a",
+        "822bdd09-250a-4539-a48a-e0c1060df4ba",
+        "6cb8ae3e-ce36-41c2-aeb7-dfd2e5f255a2"
+      ],
+      "body": "Li Quan (李筌) says the 'people' here are spies. Mei Yaochen (梅堯臣) gives each rejected method its proper use: divination for spirits, analogy for physical things, calculation for the patterns of heaven and earth. Only the enemy's situation has to be learned through spies.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "李筌曰︰因間人也。○梅堯臣曰︰鬼神之情，可以卜筮知；形氣之物，可以象類求；天地之理，可以度數驗。唯敵之情，必由間者而後知也。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}

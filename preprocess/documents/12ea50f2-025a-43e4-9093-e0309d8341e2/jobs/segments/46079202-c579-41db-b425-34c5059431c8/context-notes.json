@@ -1,0 +1,59 @@
+{
+  "segmentId": "46079202-c579-41db-b425-34c5059431c8",
+  "model": "editor",
+  "inputHash": "sha256:7f5209b8a422462539a56c80b24dd4078a39c0addea80c6fcde0685e9f304bab",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d8823741-24a4-4bf7-95b1-d83a6108f0a8",
+      "anchorTokenIds": [
+        "2d34625d-ed20-4978-99fb-51e1d67912ce",
+        "ec805c09-8784-4b67-925f-a32eed2e2a82",
+        "ac00db14-be5a-4260-8477-a950165f05f1",
+        "8a9c01c6-f6f6-4a43-b1d4-9406328ce2e1",
+        "0956f776-98f9-49a3-afde-4bb2fb793ce6",
+        "08cc94f0-d45f-4e18-80b2-269898304c8d",
+        "38542cae-dc7a-4ee7-b513-42fa79a9825f",
+        "fd98cdda-2dcc-4b12-85be-816f0f62ebc5",
+        "46dd90f2-cc7d-4c4e-9eb9-610dd6522513"
+      ],
+      "body": "Mei Yaochen (梅堯臣) divides the two results between the two people: the ruler does not move rashly, so when he moves he defeats others; the general does not seek success carelessly, so his success surpasses the many.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "梅堯臣曰︰主不妄動，動必勝人；將不苟功，功必出衆。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "0e450927-5c18-41ae-8f6d-52f2933e3571",
+      "anchorTokenIds": [
+        "0905edc1-711a-44c2-bf9b-45b3e278faf5",
+        "c1004959-09b8-4d30-9680-f8cd7c3bb607"
+      ],
+      "body": "He shi (何氏) illustrates foreknowledge with Wei Xiaokuan (韋孝寬), a 6th-century general of Western Wei and Northern Zhou stationed at Yubi (玉壁). The spies he sent into the state of Qi served him with all their strength, and some people of Qi took his gold and sent him letters, so his court knew Qi's movements in advance.",
+      "sources": [
+        {
+          "label": "十一家注孫子 · 用間篇 (Wikisource)",
+          "excerpt": "韋孝寬爲驃騎大將軍，鎮玉壁。孝寬善於撫御，能得人心。所遣間諜入齊者，皆爲盡力；亦有齊人得孝寬金貨，遙通書疏。故齊之動靜，朝廷皆先知之。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/用間篇",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "Wei Xiaokuan (Wikipedia)",
+          "excerpt": "Wei Xiaokuan (韋孝寬) (509 – 17 December 580)",
+          "url": "https://en.wikipedia.org/wiki/Wei_Xiaokuan",
+          "accessedAt": "2026-12-21"
+        },
+        {
+          "label": "Wei Xiaokuan (Wikipedia)",
+          "excerpt": "was a general of the Xianbei-led Western Wei and Northern Zhou dynasties of China.",
+          "url": "https://en.wikipedia.org/wiki/Wei_Xiaokuan",
+          "accessedAt": "2026-12-21"
+        }
+      ]
+    }
+  ]
+}
