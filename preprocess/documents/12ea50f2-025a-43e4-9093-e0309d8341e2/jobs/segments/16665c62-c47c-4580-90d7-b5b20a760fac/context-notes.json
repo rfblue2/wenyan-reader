@@ -1,7 +1,7 @@
 {
   "segmentId": "16665c62-c47c-4580-90d7-b5b20a760fac",
   "model": "editor",
-  "inputHash": "sha256:c2f69bf4a352917597441255e97a4e1ec75ef6dbafc741240c814bef5c735cfe",
+  "inputHash": "sha256:e3f8e1ee25f220a7077694f59e348459738ceb410a3fa13f4f6e7ae6051e25e3",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,10 +9,14 @@
       "anchorTokenIds": [
         "c0b84dee-8505-48a6-a978-2bcd88ad7375",
         "82edc5f4-0365-45f4-927c-704c59da04c7",
+        "bd59b73b-ec11-4c26-a5cb-53b015836cca",
+        "d3e73e83-5ffc-4dd5-975d-d4fd6deafe2c",
         "24d01f93-9c57-4182-972b-15f8e527d8d5",
-        "d8206686-c376-45d1-afbf-d6b52100beaf"
+        "d8206686-c376-45d1-afbf-d6b52100beaf",
+        "0159e6bf-2d72-4691-9483-9c4fa0104346",
+        "899ef173-ad78-4a75-92e9-a8512a725652"
       ],
-      "body": "The *Shiyi jia zhu* text reads 破車 'broken chariots' where this text has 破軍, and 蔽櫓 'screens and large shields' where it has 矛櫓. Zhang Yu (張預) reads the list as moving from the attack chariots (破車罷馬) to the baggage wagons (丘牛大車).",
+      "body": "Zhang Yu (張預) reads the list as moving from the attack chariots (破車罷馬) to the baggage wagons (丘牛大車). The *Shiyi jia zhu* text reads 蔽櫓 'screens and large shields' where this text has 矛櫓.",
       "sources": [
         {
           "label": "十一家注孫子, 作戰篇 (Wikisource)",

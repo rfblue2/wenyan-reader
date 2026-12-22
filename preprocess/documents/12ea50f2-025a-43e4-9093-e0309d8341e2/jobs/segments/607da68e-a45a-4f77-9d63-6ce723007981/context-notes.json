@@ -1,16 +1,17 @@
 {
   "segmentId": "607da68e-a45a-4f77-9d63-6ce723007981",
   "model": "editor",
-  "inputHash": "sha256:e1328bfce01de7afdd453f51276824f1390a1623784455b189b15dbbf6b399b2",
+  "inputHash": "sha256:cea784d901f5b7d169728b4eef203535903acd371859acfda2cf5bf84bd1fafb",
   "attempts": 1,
   "contextNotes": [
     {
       "id": "c0c236b1-002a-4410-ad1d-b535aa5e374b",
       "anchorTokenIds": [
         "5d8c2305-d3ff-40a5-b992-34fb6b69b2b5",
-        "e8b82481-5cbe-4442-9158-9892b8951c25"
+        "e8b82481-5cbe-4442-9158-9892b8951c25",
+        "3b590edf-eba6-4f71-aac8-3f3e59513daa"
       ],
-      "body": "The *Shiyi jia zhu* text reads 分合 'dividing and combining' where this text has 分和. Cao Cao (曹操) explains that troops now split up, now join together, changing according to the enemy; Zhang Yu (張預) adds that some read 變 as the interchange of 奇 and 正 (the unorthodox and the orthodox) so that the enemy cannot predict it.",
+      "body": "Cao Cao (曹操) explains 分合 'dividing and combining': troops now split up, now join together, changing according to the enemy. Zhang Yu (張預) adds that some read 變 as the interchange of 奇 and 正 (the unorthodox and the orthodox) so that the enemy cannot predict it.",
       "sources": [
         {
           "label": "十一家注孫子, 軍爭篇 (Wikisource)",
