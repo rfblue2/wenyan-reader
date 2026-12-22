@@ -11,13 +11,19 @@
         "2095917d-5f9d-43a8-96cd-56922a5d46bc",
         "5c90b182-491b-4339-b39d-2f2448ffd1fe"
       ],
-      "body": "Cao Cao glosses each terrain word: 險 is ground that rises and falls, 阻 is ground with much water, 潢 is a pond, 井 is low-lying ground, and 蘙薈 is any place that offers cover. He adds that this line ends Sunzi's discussion of terrain, and what follows is about reading the enemy's situation.",
+      "body": "Cao Cao glosses each terrain word: 險 is ground that rises and falls, 阻 is ground with much water, 潢 is a pond, 井 is low-lying ground, and 蘙薈 is any place that offers cover. (In chapter 7 he defined 險 as pits and ditches and 阻 as ground alternately high and low.) He adds that this line ends Sunzi's discussion of terrain, and what follows is about reading the enemy's situation.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",
           "excerpt": "曹操曰︰險者，一高一下之地；阻者，多水也；潢者，池也；井者，下也；葭葦者，衆草所聚；山林者，衆木所居也；蘙薈者，可屏蔽之處也。此以上論地形也，以下相敵情也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/行軍篇",
           "accessedAt": "2026-12-13"
+        },
+        {
+          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
+          "excerpt": "坑壍者爲險，一髙一下者爲阻，水草漸洳者爲沮，衆水所歸而不流者爲澤。",
+          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
+          "accessedAt": "2026-12-14"
         }
       ]
     },
@@ -40,6 +46,7 @@
     {
       "id": "314f5e77-2b32-419d-833c-a7cd9fc4d757",
       "anchorTokenIds": [
+        "28834128-e7e8-48b5-b1ed-09ed32b81bc4",
         "324b9bfe-03f0-4f5d-8f5e-1eeb0fbdea28",
         "b57cb7c8-464c-4361-8d30-6cff6d630e4b",
         "0c7f4d78-bc94-46ba-9738-5f9f05221b7b",

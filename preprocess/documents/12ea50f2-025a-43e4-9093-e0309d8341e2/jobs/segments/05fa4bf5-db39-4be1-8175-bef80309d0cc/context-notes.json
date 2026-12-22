@@ -5,36 +5,6 @@
   "attempts": 1,
   "contextNotes": [
     {
-      "id": "e7b1c341-e4c3-496f-be76-63b2571dfd6b",
-      "anchorTokenIds": [
-        "44144cfd-f80f-490a-ad98-78092866d6f0",
-        "fc5b485c-9859-4811-bc74-935710fbc10d",
-        "888a74ad-feb4-47e8-be61-1711143c2c7f",
-        "499dff13-faf1-4f88-abfc-6d6fde53e2e5"
-      ],
-      "body": "銳氣 and 惰歸 pick up the line just before: 朝氣銳，晝氣惰，暮氣歸 'morning spirit is keen, midday spirit flags, evening spirit turns homeward'. Commentators read morning, midday and evening as the beginning, middle and end of a campaign or battle, not literal times of day, and tie the idea to Cao Gui's remark at the battle of Changshao (Zuozhuan) that courage peaks at the first drum and is exhausted by the third.",
-      "sources": [
-        {
-          "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "張預曰︰朝喻始，晝喻中，暮喻末，非以早晚爲辭也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
-        },
-        {
-          "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "杜佑曰︰避其精銳之氣，擊其懈惰、欲歸，此理氣者也。曹劌之說是也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
-        },
-        {
-          "label": "Eleven Commentators on Sunzi, 軍爭篇",
-          "excerpt": "一鼓作氣，再而衰，三而竭。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/軍爭篇",
-          "accessedAt": "2026-12-14"
-        }
-      ]
-    },
-    {
       "id": "c5b1df6c-c9d0-4ff5-95d4-595ce4bf6807",
       "anchorTokenIds": [
         "9573bc48-e3d2-4da0-b8a4-137a722b52f0",

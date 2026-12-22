@@ -3,34 +3,5 @@
   "model": "editor",
   "inputHash": "sha256:c08b38cabf50e4162be28ae37abb363283ef64488f37b2efe2f390340a3c8f6c",
   "attempts": 1,
-  "contextNotes": [
-    {
-      "id": "61730afe-b6c4-4779-b3ec-8167e6b8276f",
-      "anchorTokenIds": [
-        "af4bf610-546a-4d31-a60e-57e4260f019e",
-        "c76c1bac-bbdd-4eee-8151-d3b0ed958a37"
-      ],
-      "body": "率然 is the snake of Mount Chang (常山) that Sunzi has just described, which answers any blow with head or tail. Zhang Yu glosses 率 as 'swift'. Mei Yaochen paraphrases the question as whether troops can be made to respond like one body, head and tail.",
-      "sources": [
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "率然者，常山之蛇也，擊其首則尾至，擊其尾則首至，擊其中則首尾俱至。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        },
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "張預曰︰率，猶速也。擊之則速然相應，此喻陳法也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        },
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "梅堯臣曰︰可使兵首尾率然相應如一體乎？",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        }
-      ]
-    }
-  ]
+  "contextNotes": []
 }

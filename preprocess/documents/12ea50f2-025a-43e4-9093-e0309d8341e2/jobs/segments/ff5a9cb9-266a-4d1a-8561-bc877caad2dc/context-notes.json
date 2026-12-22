@@ -5,21 +5,6 @@
   "attempts": 1,
   "contextNotes": [
     {
-      "id": "f43eba29-26f4-4a7a-b9d8-db57d1118b44",
-      "anchorTokenIds": [
-        "179dfeb0-c606-4d3e-b0bd-a79abc429ac1"
-      ],
-      "body": "軍爭 names the chapter. Zhang Yu (張預) explains it as two armies facing each other and contending for advantage, and says the chapter follows 虛實 'Weak Points and Strong' because one must first know the weak and strong points of both sides before contending.",
-      "sources": [
-        {
-          "label": "孫子集註, 卷之七 軍爭篇 (Wikisource)",
-          "excerpt": "張預曰：以軍爭爲名者，謂兩軍相對而爭利也。先知彼我之虚實，然後能與人爭勝，故次虚實。",
-          "url": "https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E9%9B%86%E8%A8%BB",
-          "accessedAt": "2026-12-14"
-        }
-      ]
-    },
-    {
       "id": "4297bf11-dbf8-410c-8d0f-9174a516c6bb",
       "anchorTokenIds": [
         "fc2726c3-7bbc-4aeb-a418-ee7ea34414c4",

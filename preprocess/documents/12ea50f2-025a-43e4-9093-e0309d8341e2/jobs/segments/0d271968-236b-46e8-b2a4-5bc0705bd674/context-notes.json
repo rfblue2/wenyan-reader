@@ -3,21 +3,5 @@
   "model": "editor",
   "inputHash": "sha256:464d5c8ab52c81e1e22822c1e0fb990e6f5d9b73dd7ccdfbbd0d3edb2b41e69e",
   "attempts": 1,
-  "contextNotes": [
-    {
-      "id": "3c670553-2e45-433d-a730-00d836358f45",
-      "anchorTokenIds": [
-        "cc12d686-8627-4232-846d-516f65af31ce"
-      ],
-      "body": "Jia Lin (賈林) explains 圮 as ground ruined by water, where an army should not linger.",
-      "sources": [
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "賈林曰︰經水所毁曰圮。沮洳圮地，不得久留，宜速去也。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        }
-      ]
-    }
-  ]
+  "contextNotes": []
 }

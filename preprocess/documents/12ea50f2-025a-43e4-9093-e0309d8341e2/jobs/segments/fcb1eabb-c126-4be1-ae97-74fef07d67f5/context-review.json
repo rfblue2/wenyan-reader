@@ -1,8 +1,9 @@
 {
   "segmentId": "fcb1eabb-c126-4be1-ae97-74fef07d67f5",
   "model": "editor",
-  "inputHash": "sha256:bfd45b58c99540abe49154b09335ed01da9ba2da68e03967c35662eff86fbfa2",
+  "inputHash": "sha256:4d9cd98d63dd5b3002550da88229487a257a53f8b5dc633166f6f983bede1088",
   "attempts": 1,
   "status": "approved",
-  "findings": []
+  "findings": [],
+  "sourceGrounding": []
 }

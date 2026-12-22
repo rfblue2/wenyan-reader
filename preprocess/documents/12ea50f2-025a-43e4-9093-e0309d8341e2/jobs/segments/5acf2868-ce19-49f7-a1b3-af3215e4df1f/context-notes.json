@@ -12,7 +12,7 @@
         "1d4ebf56-35c1-4377-ad7c-ab335242ee8b",
         "cb5a3534-a4c9-471c-ac50-d58eb6a80c46"
       ],
-      "body": "Commentators differ on 不敗之地. Li Quan (李筌) takes 地 literally as strategically vital ground, citing Qin defeating Zhao by first seizing the northern hill. Du Mu reads it as making plans so the enemy cannot defeat you. Zhang Yu reads it as internal readiness: well-examined laws, clear rewards and punishments, good equipment, and trained courage.",
+      "body": "Commentators differ on 不敗之地. Li Quan (李筌) takes 地 literally as strategically vital ground, citing a battle won by first seizing the northern hill. (His comment says Qin beat Zhao there, but in the story of Yuyu 閼與, quoted in chapter 6, Zhao held the hill and won.) Du Mu reads it as making plans so the enemy cannot defeat you. Zhang Yu reads it as internal readiness: well-examined laws, clear rewards and punishments, good equipment, and trained courage.",
       "sources": [
         {
           "label": "十一家注孫子, 形篇 (Wikisource)",
@@ -31,12 +31,19 @@
           "excerpt": "審吾法令，明吾賞罰，便吾器用，養吾武勇，是立於不敗之地也。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/形篇",
           "accessedAt": "2026-12-15"
+        },
+        {
+          "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",
+          "excerpt": "又曰︰「先據北山者勝，後至者敗。」趙奢卽發萬人趨之。秦兵後至，爭山，不得上。趙奢縱兵擊之，大破秦軍，遂解閼與之圍。",
+          "url": "https://zh.wikisource.org/wiki/十一家注孫子/虛實篇",
+          "accessedAt": "2026-12-14"
         }
       ]
     },
     {
       "id": "fb28d85a-ec6e-4385-af87-df5ad6c04dcf",
       "anchorTokenIds": [
+        "a699503c-bfec-4a2f-a4be-7bfc400e639d",
         "c4262d70-dfdd-41bd-9c41-ef1d5e142d54",
         "f5846e30-e1fc-441d-89de-17af31c622c2",
         "6081600b-c72a-44e1-afbb-a6632a08feed",
