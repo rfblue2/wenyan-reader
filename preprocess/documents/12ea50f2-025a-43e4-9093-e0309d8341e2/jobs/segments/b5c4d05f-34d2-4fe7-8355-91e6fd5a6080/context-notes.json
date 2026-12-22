@@ -1,20 +1,17 @@
 {
   "segmentId": "b5c4d05f-34d2-4fe7-8355-91e6fd5a6080",
   "model": "editor",
-  "inputHash": "sha256:5707afb3ea884a1f2fc9647b36e639d0fab02bb841d2c4cfa7aa08bd0eedba6a",
+  "inputHash": "sha256:0130afbb88619233f6920aa1cf63c17c187c891dca3225db7e33b1686f99164b",
   "attempts": 1,
   "contextNotes": [
     {
       "id": "a91483c1-4c8e-487d-9231-624beadd3d2a",
       "anchorTokenIds": [
-        "4f0e7fd8-cd7a-4fec-ad6c-883c62e5ecd6",
-        "2c714f6c-3025-4b46-aa01-2e1b6dcda563",
-        "ba90c3bd-d863-48ed-b022-37c1ac685646",
         "de6a66b9-12c4-4840-9086-a6e80d6fa69c",
         "e9d9c51a-cebe-444d-9fab-c50f85f842b1",
         "09258828-6e40-4f82-baa6-f0aaec2215c8"
       ],
-      "body": "This text differs from the Eleven Commentaries text, which has no clause 衢地吾將謹其恃 (its crossroads clause is 固其結, in the previous segment) and reads 圮地 'difficult ground' instead of 泛地, and 塗 for 途. Commentators explain it as ground with nothing to hold on to, to be crossed quickly.",
+      "body": "The Eleven Commentaries text writes 塗 for 途. Commentators explain 圮地 as ground with nothing to hold on to, to be crossed quickly.",
       "sources": [
         {
           "label": "十一家注孫子 · 九地篇 (Wikisource)",
@@ -33,12 +30,6 @@
           "excerpt": "無所依，當速過。",
           "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
           "accessedAt": "2026-12-14"
-        },
-        {
-          "label": "十一家注孫子 · 九地篇 (Wikisource)",
-          "excerpt": "衢地，吾將固其結",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-21"
         }
       ]
     },

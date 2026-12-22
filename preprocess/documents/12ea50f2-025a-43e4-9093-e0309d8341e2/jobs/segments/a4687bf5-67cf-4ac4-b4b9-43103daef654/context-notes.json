@@ -1,7 +1,7 @@
 {
   "segmentId": "a4687bf5-67cf-4ac4-b4b9-43103daef654",
   "model": "editor",
-  "inputHash": "sha256:9c0d3560cadc3c140830b632196f177be14541c8d454908203cc5079f4c4ed00",
+  "inputHash": "sha256:8db9b6e16d40c0faeaf07878ab3133e4f41d6f15ca0b93a3b8bce5244beb2284",
   "attempts": 1,
   "contextNotes": [
     {
@@ -10,7 +10,7 @@
         "8331eac3-f3b3-4a5d-b338-ea66d3198fdd",
         "7ac75bf3-823f-4507-8d50-94185fee2315"
       ],
-      "body": "Editions differ here. The base text of the Eleven Commentators edition reads 出其所不趨 'go out where he cannot hasten (to meet you)'. This reader's text has 必趨 'must hasten', which matches Cao Cao's gloss on the previous sentence. The two readings point opposite ways: strike where he cannot come to help, or appear where he is forced to rush.",
+      "body": "The Eleven Commentators edition reads 出其所不趨 'go out where he does not hasten', as here, but Cao Cao's gloss on the previous sentence has 出其所必趨 'appear where he must hasten'. The two wordings point opposite ways: strike where he does not come to help, or appear where he is forced to rush.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 虛實篇 (Wikisource)",

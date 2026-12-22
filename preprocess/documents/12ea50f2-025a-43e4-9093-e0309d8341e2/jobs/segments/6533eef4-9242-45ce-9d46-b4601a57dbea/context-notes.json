@@ -1,7 +1,7 @@
 {
   "segmentId": "6533eef4-9242-45ce-9d46-b4601a57dbea",
   "model": "editor",
-  "inputHash": "sha256:889b920a3146e30af66a5d42a13662bd3408b9dc826a56527cfd125a8a84dd96",
+  "inputHash": "sha256:e77688e6325b924aeb88f6082e28e470ad8f2253775ba143409bf7a8bcba4481",
   "attempts": 1,
   "contextNotes": [
     {
@@ -10,7 +10,7 @@
         "08371115-95a2-49e3-aa66-7ffbc7fac386",
         "11d11a2a-bafb-4c28-851d-843233e334da"
       ],
-      "body": "The *Shiyi jia zhu* text reads 孰 'who' where this text has 熟, and has no final 哉. Zhang Yu (張預) paraphrases the question with 誰 'who'.",
+      "body": "The *Shiyi jia zhu* text has no final 哉. Zhang Yu (張預) paraphrases the question with 誰 'who' for 孰.",
       "sources": [
         {
           "label": "十一家注孫子, 勢篇 (Wikisource)",

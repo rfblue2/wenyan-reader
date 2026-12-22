@@ -1,16 +1,17 @@
 {
   "segmentId": "5f160cc5-ec28-473d-ab9c-710ad21d5b06",
   "model": "editor",
-  "inputHash": "sha256:670ed2e1853dd84337345a926830b56ed1d3fbaa4f540657e3014e145c6efcf7",
+  "inputHash": "sha256:a9c6dbc0de364098c644e28bcda8cc8db72c0245c1b644c96057b58d7651afb5",
   "attempts": 1,
   "contextNotes": [
     {
       "id": "739835e1-3778-4602-bd03-ed1ac82e7244",
       "anchorTokenIds": [
-        "a7c00f34-7ac8-49d8-8163-4d173d121054",
-        "8fe757ab-968b-4f2c-a137-a0df2b8d42dd"
+        "b156a6aa-8dbb-4ccb-9dcd-b70a931ae3ec",
+        "8fe757ab-968b-4f2c-a137-a0df2b8d42dd",
+        "a7c00f34-7ac8-49d8-8163-4d173d121054"
       ],
-      "body": "The received text ends 不合於利而止 'if it does not accord with advantage, stop'; 上 here is a copying error for 止. It also reads 致戰 'bring on battle' where this text has 攻戰. Zhang Yu (張預) quotes the *Weiliaozi* (尉繚子) to the same effect: troops are not raised in anger; advance when you see victory, stop when you do not.",
+      "body": "The Eleven Commentators text reads 致戰 'bring on battle' where this text has 攻戰. Zhang Yu (張預) quotes the *Weiliaozi* (尉繚子) to the same effect: troops are not raised in anger; advance when you see victory, stop when you do not.",
       "sources": [
         {
           "label": "十一家注孫子, 火攻篇 (Wikisource)",

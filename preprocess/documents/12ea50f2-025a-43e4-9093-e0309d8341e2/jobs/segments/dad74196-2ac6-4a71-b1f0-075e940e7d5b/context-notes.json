@@ -1,7 +1,7 @@
 {
   "segmentId": "dad74196-2ac6-4a71-b1f0-075e940e7d5b",
   "model": "editor",
-  "inputHash": "sha256:b93bbe52f07114da99a326e965ebba40087ef2dd3b9b8c0d4142084cfa397f0b",
+  "inputHash": "sha256:5f5e1719349e22ebf8ec2c22348ea8d6fe83d617218e7c48d7bcc1490e44c534",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,14 +9,8 @@
       "anchorTokenIds": [
         "2be151a9-7d0b-458b-9c85-de91331742f6"
       ],
-      "body": "The *Shiyi jia zhu* text names this ground 圮地. Cao Cao calls it ground with little that is solid; He Shi (何氏) says no walls or moats can be built there and it should be left quickly.",
+      "body": "Cao Cao calls 圮地 ground with little that is solid; He Shi (何氏) says no walls or moats can be built there and it should be left quickly.",
       "sources": [
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "行山林、險阻、沮澤，凡難行之道者，爲圮地。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        },
         {
           "label": "十一家注孫子, 九地篇 (Wikisource)",
           "excerpt": "曹操曰︰少固也。",

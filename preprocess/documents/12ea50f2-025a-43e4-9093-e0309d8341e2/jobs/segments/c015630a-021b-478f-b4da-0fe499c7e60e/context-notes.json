@@ -1,7 +1,7 @@
 {
   "segmentId": "c015630a-021b-478f-b4da-0fe499c7e60e",
   "model": "editor",
-  "inputHash": "sha256:a5321cc37d6a6dd712d0da9d64c7bd7554c8c59df1eeb22563d31e84deb99721",
+  "inputHash": "sha256:c429391f2d086b8f2d20d27a95affc0ce4b0de4db49d8ac1fb19ded781993844",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,7 +9,7 @@
       "anchorTokenIds": [
         "e0959e4b-110b-4535-a432-5d59957a2008"
       ],
-      "body": "The 孫子集註 text has 弛 'slack' here instead of 馳 'gallop', and the line that defines it reads 卒强吏弱曰弛 'strong soldiers and weak officers is called slack'. Cao Cao explains: the officers cannot control the men, so discipline goes slack and breaks down.",
+      "body": "Cao Cao explains 弛 'slack': the officers cannot control the men, so discipline goes slack and breaks down.",
       "sources": [
         {
           "label": "孫子集註, 卷之十 地形篇 (Wikisource)",

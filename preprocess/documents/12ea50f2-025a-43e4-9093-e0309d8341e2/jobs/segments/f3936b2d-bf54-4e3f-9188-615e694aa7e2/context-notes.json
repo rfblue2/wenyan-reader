@@ -1,7 +1,7 @@
 {
   "segmentId": "f3936b2d-bf54-4e3f-9188-615e694aa7e2",
   "model": "editor",
-  "inputHash": "sha256:88e78ceb801761b15028956b8f0fc4127a7ed5805d33c3f16f81025ff3ad13e0",
+  "inputHash": "sha256:65dabebc4a3c159cf78153f868574e071712514f59c47ef22b2347961e3a4cf6",
   "attempts": 1,
   "contextNotes": [
     {
@@ -10,7 +10,7 @@
         "22b0c92c-8dca-477e-a9fc-fcc3496dfebc",
         "9f35658b-18e2-445b-9db4-6472eeb20cc8"
       ],
-      "body": "The received text reads 良將修之, not 惰之, matching 不修其功 in the previous sentence. Mei Yaochen (梅堯臣) and Zhang Yu (張預) divide the labor: the ruler plans the campaign at the start, and the general follows through by consolidating the achievement.",
+      "body": "Mei Yaochen (梅堯臣) and Zhang Yu (張預) divide the labor: the ruler plans the campaign at the start, and the general follows through by consolidating the achievement.",
       "sources": [
         {
           "label": "十一家注孫子, 火攻篇 (Wikisource)",

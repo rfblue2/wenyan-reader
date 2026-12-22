@@ -1,7 +1,7 @@
 {
   "segmentId": "4abe7012-2291-48cc-ad56-bbfc6bdd0222",
   "model": "editor",
-  "inputHash": "sha256:c51e1eb2287ddceca97e6d5c56f8a4623e6fba6b933ce2388cde7a0fb4ffb2a5",
+  "inputHash": "sha256:9f9de6180135621f76fd728eada91b41e30063e7e70538e5d042fe17bd8c2905",
   "attempts": 1,
   "contextNotes": [
     {
@@ -17,7 +17,7 @@
         "3ee5bba6-349a-4efb-9f46-efc60c7fef05",
         "56947e05-c819-43f8-95d9-13f3a4929b12"
       ],
-      "body": "This opening repeats almost word for word the first line of chapter 7 (軍爭). The Eleven Commentators text reads 合軍聚衆 both there and here, where this text has 合軍聚合. Zhang Yu (張預) only remarks that it was already explained there. In chapter 7, Wang Xi (王晳) says 合軍聚衆 means raising a state's levies into an army: a large state's three armies came to 37,500 men, or 75,000 if every levy was raised.",
+      "body": "This opening repeats almost word for word the first line of chapter 7 (軍爭). Zhang Yu (張預) only remarks that it was already explained there. In chapter 7, Wang Xi (王晳) says 合軍聚衆 means raising a state's levies into an army: a large state's three armies came to 37,500 men, or 75,000 if every levy was raised.",
       "sources": [
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",

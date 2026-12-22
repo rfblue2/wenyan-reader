@@ -1,7 +1,7 @@
 {
   "segmentId": "c61299a9-5cb2-4439-b72e-6153e9879f30",
   "model": "editor",
-  "inputHash": "sha256:ac254868e37bfc2db44997d9e0837428cacae65161358f0fe8aca7b6bc6e2295",
+  "inputHash": "sha256:193dbdd39bcbf9474430796f7f34baf8baf2fece95cfb387440784b3954559d2",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,7 +9,7 @@
       "anchorTokenIds": [
         "ae64bf10-47a7-4b14-9ab9-8c603449cccd"
       ],
-      "body": "Zhang Yu (張預) says 因間 here should read 鄉間 \"local spy\", because a later line of the chapter says 鄉間可得而使. Jia Lin (賈林) also reads 因間 as 鄉間.",
+      "body": "The Eleven Commentators text reads 因間 here. Zhang Yu (張預) says that should read 鄉間 \"local spy\", as in this text, because a later line of the chapter says 鄉間可得而使. Jia Lin (賈林) also reads 因間 as 鄉間.",
       "sources": [
         {
           "label": "十一家注孫子·用間篇 (Wikisource)",

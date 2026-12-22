@@ -1,7 +1,7 @@
 {
   "segmentId": "f421f923-4578-4512-b005-0b99ef16a0d1",
   "model": "editor",
-  "inputHash": "sha256:06e6142932afb5b7c679999269f51fb54644e24b1dd7fb4422f03ee3898e1f3f",
+  "inputHash": "sha256:82f2c0ee881183ddc42820bc53e280c4eabf6ec338b660965d3d550d391d9e50",
   "attempts": 1,
   "contextNotes": [
     {
@@ -13,7 +13,7 @@
         "2228aca5-451d-4d30-a439-66571fc006ac",
         "073ff0cb-e1ae-49a0-8ffd-3c5940bf372d"
       ],
-      "body": "The *Eleven Commentaries* base text reads 粟馬肉食，軍無懸缻 'feeding grain to the horses and eating meat, the army has no hanging pots'. A variant it records (一云) matches this segment's first clause, 殺馬肉食者，軍無糧也, but both readings have 懸缻 where this segment has 懸甀. Li Quan reads the variant as killing the horses to eat their meat. Du Mu, on the base text, reads it as spending grain on the horses, slaughtering livestock to feast the men, and smashing the cooking pots to show the army will not cook again.",
+      "body": "The *Eleven Commentaries* base text reads 粟馬肉食，軍無懸缻 'feeding grain to the horses and eating meat, the army has no hanging pots'. A variant it records (一云) matches this segment's first clause, 殺馬肉食者，軍無糧也, but both readings have 軍無懸缻 where this segment has only 懸缻. Li Quan reads the variant as killing the horses to eat their meat. Du Mu, on the base text, reads it as spending grain on the horses, slaughtering livestock to feast the men, and smashing the cooking pots to show the army will not cook again.",
       "sources": [
         {
           "label": "十一家注孫子 · 卷中 · 行軍篇 (Wikisource)",

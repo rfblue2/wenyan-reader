@@ -1,16 +1,16 @@
 {
   "segmentId": "e28c435b-f20c-4b6e-b8fb-f8d71fa8e673",
   "model": "editor",
-  "inputHash": "sha256:e91bcd5d5350ccf24eef1e44654c0a15fef5ca11da76ba735cc2ed67577d99db",
+  "inputHash": "sha256:cc215c3d0b598bd190687c26967657544aa4759bc1f0c872894ce624a6b55583",
   "attempts": 1,
   "contextNotes": [
     {
       "id": "05816ea0-4cee-4b03-a1fd-cfd3cda168bc",
       "anchorTokenIds": [
-        "485d34ce-7470-4356-ab4c-c731d095d54a",
+        "9d7eb6d0-255f-413f-8221-eca882cc15ef",
         "603b3546-21f9-4e7a-95db-7cb903d1e98b"
       ],
-      "body": "The received text writes 復 'again' (not 複) and 悅 'pleased' (here 說, its common loan form). Zhang Yu (張預) distinguishes the two moods: joy that shows on the face is 喜, and contentment felt in the heart is 悅.",
+      "body": "The Eleven Commentators text writes 悅 'pleased' where this text has 說, its common loan form. Zhang Yu (張預) distinguishes the two moods: joy that shows on the face is 喜, and contentment felt in the heart is 悅.",
       "sources": [
         {
           "label": "十一家注孫子, 火攻篇 (Wikisource)",

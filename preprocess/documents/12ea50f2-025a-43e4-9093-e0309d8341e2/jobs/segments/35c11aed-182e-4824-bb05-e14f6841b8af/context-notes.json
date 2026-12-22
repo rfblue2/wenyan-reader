@@ -1,7 +1,7 @@
 {
   "segmentId": "35c11aed-182e-4824-bb05-e14f6841b8af",
   "model": "editor",
-  "inputHash": "sha256:8eb01c0c72424f7b5f8982ef8a9ccd695ff6d5ddb5dfdcfee5fbf26b5103a680",
+  "inputHash": "sha256:50f01618096d665c0d0cff2cbef7b0419622fbca1b8af8a891835b1a78aafcdd",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,7 +9,7 @@
       "anchorTokenIds": [
         "c7fc5e2f-3f85-4242-bee8-e82b25832e63"
       ],
-      "body": "The received text reads 圮地 'ruined ground' here. Cao Cao (曹操) explains it as ground with nothing to rely on, ruined by water; Li Quan (李筌) as low ground where marching means being flooded, which is close to the sense of 泛 'flooded'. Zhang Yu (張預) describes it as mountain forest, passes and marshes, where an army should not camp.",
+      "body": "Cao Cao (曹操) explains 圮地 'ruined ground' as ground with nothing to rely on, ruined by water; Li Quan (李筌) as low ground where marching means being flooded. Zhang Yu (張預) describes it as mountain forest, passes and marshes, where an army should not camp.",
       "sources": [
         {
           "label": "十一家注孫子 · 九變篇 (Wikisource)",

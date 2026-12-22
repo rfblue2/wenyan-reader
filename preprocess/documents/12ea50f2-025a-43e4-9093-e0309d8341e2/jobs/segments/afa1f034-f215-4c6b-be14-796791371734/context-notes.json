@@ -1,7 +1,7 @@
 {
   "segmentId": "afa1f034-f215-4c6b-be14-796791371734",
   "model": "editor",
-  "inputHash": "sha256:b5770b22ec874784695d1597420ed97dce6e11cd81f810f85f63d18172b5f69f",
+  "inputHash": "sha256:81723c494b2cf005eca6d8e87bc4bfb4f8be6536cd592de5bbc67bfb0c6803a1",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,7 +9,7 @@
       "anchorTokenIds": [
         "65b01a76-b42e-4cfc-bf6f-6395293ed77b"
       ],
-      "body": "The received text, as in the *Shiyijia zhu Sunzi* (十一家注孫子), reads 修 here, not 惰: 'win battles and take [cities] but fail to 修 (consolidate, reward) the achievement'. Du Mu (杜牧) glosses 修 as 舉 'raise up', meaning to single out the meritorious and reward them; if this is not done, the troops will not obey orders.",
+      "body": "Du Mu (杜牧) glosses 修 as 舉 'raise up', meaning to single out the meritorious and reward them; if this is not done, the troops will not obey orders.",
       "sources": [
         {
           "label": "十一家注孫子, 火攻篇 (Wikisource)",

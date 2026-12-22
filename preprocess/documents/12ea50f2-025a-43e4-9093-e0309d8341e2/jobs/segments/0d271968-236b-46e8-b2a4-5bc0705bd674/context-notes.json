@@ -1,7 +1,7 @@
 {
   "segmentId": "0d271968-236b-46e8-b2a4-5bc0705bd674",
   "model": "editor",
-  "inputHash": "sha256:928be2b0023f3c035ee5b55d4e1e55065dd688411f130221e1f68ec5ab5b4341",
+  "inputHash": "sha256:464d5c8ab52c81e1e22822c1e0fb990e6f5d9b73dd7ccdfbbd0d3edb2b41e69e",
   "attempts": 1,
   "contextNotes": [
     {
@@ -9,14 +9,8 @@
       "anchorTokenIds": [
         "cc12d686-8627-4232-846d-516f65af31ce"
       ],
-      "body": "Where this text has 泛地, the *Shiyi jia zhu* text reads 圮地. Jia Lin (賈林) explains 圮 as ground ruined by water, where an army should not linger.",
+      "body": "Jia Lin (賈林) explains 圮 as ground ruined by water, where an army should not linger.",
       "sources": [
-        {
-          "label": "十一家注孫子, 九地篇 (Wikisource)",
-          "excerpt": "孫子曰︰用兵之法︰有散地，有輕地，有爭地，有交地，有衢地，有重地，有圮地，有圍地，有死地。",
-          "url": "https://zh.wikisource.org/wiki/十一家注孫子/九地篇",
-          "accessedAt": "2026-12-17"
-        },
         {
           "label": "十一家注孫子, 九地篇 (Wikisource)",
           "excerpt": "賈林曰︰經水所毁曰圮。沮洳圮地，不得久留，宜速去也。",
