@@ -9,19 +9,19 @@
       "anchorTokenIds": [
         "da58bd4d-ab46-4a5c-ae5e-fda311a0fdc4"
       ],
-      "body": "This lyric, to the tune 臨江仙 (\"Immortal by the River\"), is not by Luo Guanzhong. The Ming scholar Yang Shen (楊慎) wrote it as the opening lyric of the third section, 說秦漢, of his 歷代史略十段錦詞話 (also called 二十一史彈詞). Mao Lun and Mao Zonggang (毛綸、毛宗崗) used it in their annotated edition of the novel. That made it widely known, and led some readers to credit it to Luo Guanzhong.",
+      "body": "Yang Shen (楊慎) wrote this lyric, 臨江仙, to open the section on the Qin and Han dynasties (說秦漢) in his 廿一史彈詞.",
       "sources": [
         {
-          "label": "維基百科：二十一史彈詞",
-          "excerpt": "《二十一史彈詞》，原名《歷代史略十段錦詞話》，凡兩卷，明代楊慎所作彈詞。……第三章《說秦漢》開場詞《臨江仙》有“滾滾長江東逝水，浪花淘盡英雄。是非成敗轉頭空。青山依舊在，幾度夕陽紅。”之句，乃千古絕唱。之后毛綸、毛宗崗父子批注《三国演义》引用这段词，使之广为传颂的同时，被一些人误认为是罗贯中所作。",
-          "url": "https://zh.wikipedia.org/wiki/廿一史彈詞",
-          "accessedAt": "2026-12-15"
+          "label": "张仲谋《一代有一代之词》",
+          "excerpt": "杨慎为通俗文艺形式《廿一史弹词》中“说秦汉”一段作的开场词",
+          "url": "https://www.nopss.gov.cn/n1/2026/0909/c461624-40795331.html",
+          "accessedAt": "2026-12-17"
         },
         {
-          "label": "Wikipedia: Yang Shen",
-          "excerpt": "Particularly well known are the Linjiangxian or The Immortals by the River (臨江仙) (later known as the introductory poem to the Romance of the Three Kingdoms and was employed as the lyrics of the opening theme of the namesake TV series).",
-          "url": "https://en.wikipedia.org/wiki/Yang_Shen",
-          "accessedAt": "2026-12-15"
+          "label": "崔唯航《回望“典籍里的中国”，走进“方志里的中国”》",
+          "excerpt": "大家认识杨慎大多是因为《临江仙·滚滚长江东逝水》，这首词是他所写《廿一史弹词》中的“说秦汉”",
+          "url": "https://dfz.jl.gov.cn/fzlt/202302/t20230221_8671242.html",
+          "accessedAt": "2026-12-17"
         }
       ]
     }

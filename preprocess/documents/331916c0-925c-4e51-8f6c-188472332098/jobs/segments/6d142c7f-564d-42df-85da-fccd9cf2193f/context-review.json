@@ -1,13 +1,18 @@
 {
   "segmentId": "6d142c7f-564d-42df-85da-fccd9cf2193f",
   "model": "editor",
-  "inputHash": "sha256:7ec48a17ae9d7eb61d3fb70da0f89fa7e4fb4c1f7a29328180a6540453525176",
+  "inputHash": "sha256:a9d74456717771a5284b7228d7ebff980e12dd33bdf080828096618d02eea395",
   "attempts": 1,
-  "status": "rejected",
-  "findings": [
+  "status": "approved",
+  "findings": [],
+  "sourceGrounding": [
     {
       "noteId": "263b8ef8-029c-4180-9683-70c52811d4b3",
-      "reason": "Both excerpts match their pages word for word, and the anchor and content are fine. But neither source is reliable support for the claims. The zh.wikipedia 廿一史彈詞 article has carried an {{unreferenced}} tag since 2015, and it is the only support for the section (第三章《說秦漢》) and for the claim that the Mao Lun and Mao Zonggang edition spread the lyric and caused it to be credited to Luo Guanzhong. In the en.wikipedia Yang Shen sentence, the 臨江仙 clause cites no reference; the sentence's <ref>s support the Diancang essay, and the only link on the poem goes to a personal site (vincentpoon.com). Replace them with a reliable source, such as the 楊慎 text of 歷代史略十段錦詞話/廿一史彈詞 (Wikisource or ctext) showing 說秦漢 opening with this 臨江仙, and a scholarly or edition note (for example, a published 三國演義 edition's annotation or a journal article) for the Mao-edition transmission and misattribution. Or cut the note back to only what a reliable source supports."
+      "supported": true,
+      "sourceIndexes": [
+        0,
+        1
+      ]
     }
   ]
 }
