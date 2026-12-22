@@ -1,0 +1,43 @@
+{
+ "segmentId": "5c1924af-f596-49f3-b103-37dbbeb312f8",
+ "model": "editor",
+ "inputHash": "sha256:2793472eb599cb7a0a8708d78e516d0b51da682e13ca23464ebd328e7480790d",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "b1978e55-04df-47ec-a180-4b016486b04a",
+   "anchorTokenIds": [
+    "2dccc84c-4588-4067-b69e-b5a31ec3b734",
+    "b5cc6bd8-d2ef-4b80-9c2e-e6642a06dbf8",
+    "4413f881-6804-4805-a42f-881e2e31dc71"
+   ],
+   "body": "Years were counted within a reign period (年號), a title, often with an auspicious meaning, that the emperor proclaimed and might change every few years. Jianning was proclaimed in 168 CE, when Emperor Ling came to the throne, so its second year is 169 CE.",
+   "sources": [
+    {
+     "label": "Names and titles: The reign motto 年號 (ChinaKnowledge.de, Ulrich Theobald)",
+     "excerpt": "Reign mottos were adopted by almost all emperors from the early Former Han period on. These mottos had often an auspicious or positive character or expressed the majesty of the ruler's ambitions.",
+     "url": "http://www.chinaknowledge.de/History/Terms/titles.html",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "Names and titles: The reign motto 年號 (ChinaKnowledge.de, Ulrich Theobald)",
+     "excerpt": "Reign mottos might change every few years",
+     "url": "http://www.chinaknowledge.de/History/Terms/titles.html",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+     "excerpt": "庚子，即皇帝位，年十二。改元建寧。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "Rulers of the Han Dynasty (ChinaKnowledge.de, Ulrich Theobald)",
+     "excerpt": "Jianning 建寧 (168-171)",
+     "url": "http://www.chinaknowledge.de/History/Han/han-rulers.html",
+     "accessedAt": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}

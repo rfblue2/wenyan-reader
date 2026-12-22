@@ -1,0 +1,42 @@
+{
+ "segmentId": "3348eef5-85a3-46e8-8f9d-b95fd4b8800f",
+ "model": "editor",
+ "inputHash": "sha256:c97773d4a3e55bc8585724a6d5330c2d58c731e848f1a85654b7d586664125a0",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "b66b3541-1971-4fb2-a4bb-65f65fe369a3",
+   "anchorTokenIds": [
+    "811a51e1-567e-4989-a203-e1402266326b",
+    "c72b769d-31e8-454a-bd22-9787626919b8"
+   ],
+   "body": "Strange events were taken as Heaven’s warning to a ruler who governed badly. The Book of the Later Han (後漢書) also records a green snake by the throne this summer, and says that the emperor ordered his officials to explain what the signs meant. One of them, Zhang Huan 張奐, answered that they had come because Dou Wu and Chen Fan had been loyal, yet their names had still not been cleared.",
+   "sources": [
+    {
+     "label": "後漢書 卷57 謝弼傳 (Wikisource)",
+     "excerpt": "臣聞和氣應於有德，妖異生乎失政。上天告譴，則王者思其愆",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷57",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "後漢書 卷107 五行志五, commentary (Wikisource)",
+     "excerpt": "案張奐傳，建寧二年夏，青蛇見御坐軒前。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷107",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "後漢書 卷65 張奐傳 (Wikisource)",
+     "excerpt": "青蛇見於御坐軒前，又大風雨雹，霹靂拔樹，詔使百僚各言災應。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷65",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "後漢書 卷65 張奐傳 (Wikisource)",
+     "excerpt": "今武、蕃忠貞，未被明宥，妖眚之來，皆為此也。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷65",
+     "accessedAt": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}
