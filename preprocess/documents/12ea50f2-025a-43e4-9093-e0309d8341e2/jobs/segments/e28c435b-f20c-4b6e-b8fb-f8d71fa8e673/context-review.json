@@ -1,0 +1,17 @@
+{
+  "segmentId": "e28c435b-f20c-4b6e-b8fb-f8d71fa8e673",
+  "model": "editor",
+  "inputHash": "sha256:c7e1d2efe5023287416e35a8f07f27c14b3a94d985c456197a380110b658237d",
+  "attempts": 1,
+  "status": "rejected",
+  "findings": [
+    {
+      "noteId": "05816ea0-4cee-4b03-a1fd-cfd3cda168bc",
+      "reason": "The claims are supported, but the excerpt contains raw wiki markup '{{*|' that is not in the text of the cited page and would be shown to readers. Remove it: '怒可以復喜，慍可以復悅，……張預曰︰見於色者，謂之喜；得於心者，謂之悅。' No change to the body is needed."
+    }
+  ],
+  "sourceGrounding": [
+    {"noteId": "05816ea0-4cee-4b03-a1fd-cfd3cda168bc", "supported": true, "sourceIndexes": [0]},
+    {"noteId": "e567490c-7c4c-49eb-83be-f322f3dc799a", "supported": true, "sourceIndexes": [0]}
+  ]
+}
