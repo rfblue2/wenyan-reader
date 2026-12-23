@@ -40,7 +40,7 @@ header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);borde
 header button{flex:none}
 #toc{margin-inline-start:auto}
 
-/* Contents: every chapter and paragraph. A column on wide screens, a drawer on narrow ones,
+/* Contents: every chapter and paragraph. A column on wide screens (the Contents button folds it away), a drawer on narrow ones,
    always on the side opposite the commentary pane so it never hides notes or new words */
 #tocd{inset:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink);overflow:auto}
 :root[data-flow=h] #tocd{border-inline-start:0;border-inline-end:1px solid var(--rule)}
@@ -58,7 +58,7 @@ header button{flex:none}
 #toclist .gap{padding:6px 0;font-size:15px;line-height:1.5}
 #toclist .empty{border:0;padding:6px 0 12px}
 @media(min-width:1100px){
-  #toc,#tocd .top button{display:none}
+  #tocd .top button{display:none}
   body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
   :root[data-flow=v] body:has(#tocd:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(14em,19em)}
   body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
@@ -106,7 +106,8 @@ main.reader:not(:has(#side)){grid-template-columns:minmax(0,1fr);grid-template-a
 .card b{display:block;font:400 26px/1.3 var(--hand)}
 .card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
 .card span{display:block;margin-top:2px}
-#panel h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
+#side section+section{margin-top:28px}
+#side h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
 .w{display:grid;grid-template-columns:3.6em 6em minmax(0,1fr);gap:10px;padding:8px 0;align-items:baseline;border-top:1px solid var(--rule)}
 .w b{font:400 24px/1.3 var(--hand)}.w i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
 .note{padding:12px 8px;margin:0 -8px;border-top:1px solid var(--rule);cursor:pointer}.note p{margin:0}
@@ -203,15 +204,19 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const cache = new Map();
 const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
 let base = 'content/';
-const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, words: false, notes: false, tok: null, note: null, common: new Set()};
+const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, toc: true, words: false, notes: false, tok: null, note: null, common: new Set()};
 const commonKey = g => `${g.surface}|${g.pinyin}`;
+// Same breakpoints as the CSS: contents is a column when wide; the commentary pane is under the text when narrow.
+const wide = matchMedia('(min-width:1100px)'), narrow = matchMedia('(max-width:900px)');
 const vertical = () => document.documentElement.dataset.flow === 'v';
 
 const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' : '../content/', () => '../content/');
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('toc').hidden = $('tocd').hidden = !reading; $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = $('flow').hidden = !reading;
+  $('tocd').hidden = !reading || (wide.matches && !S.toc);
+  if (wide.matches) $('toc').setAttribute('aria-expanded', S.toc); else $('toc').removeAttribute('aria-expanded');
   $('title').textContent = title;
 }
 
@@ -281,11 +286,12 @@ function render(turned = false) {
     open = next;
   });
   html += esc(open);
+  const scroll = turned ? 0 : $('side')?.scrollTop ?? 0;
   chrome(true, S.doc.title);
   markContents();
-  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>${S.words || S.notes ? '<aside id="side" aria-label="New words and notes"><section id="panel"></section></aside>' : ''}${glossCard(seg)}`;
-  if (S.words) wordsPanel(seg);
-  else if (S.notes) notesPanel(seg);
+  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>${S.words || S.notes ? '<aside id="side" aria-label="New words and notes">' + (S.words ? wordsPanel(seg) : '') + (S.notes ? notesPanel(seg) : '') + '</aside>' : ''}${glossCard(seg)}`;
+  if ($('side')) $('side').scrollTop = scroll;
+  document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
   placeCard();
 
   const total = S.paras.length, n = S.para.segments.length, here = S.paras[S.pi];
@@ -316,11 +322,12 @@ function buildContents() {
 }
 
 function markContents() {
-  $('toclist').querySelector('[aria-current]')?.removeAttribute('aria-current');
+  const was = $('toclist').querySelector('[aria-current]');
+  was?.removeAttribute('aria-current');
   const a = $('toclist').querySelector(`a[data-pi="${S.pi}"]`);
   a?.setAttribute('aria-current', 'true');
   const d = a?.closest('details');
-  if (d && !d.open) d.open = true;
+  if (d && d !== was?.closest('details')) d.open = true; // only on entering a chapter, so folding it sticks
   a?.scrollIntoView({block: 'nearest'});
 }
 
@@ -335,15 +342,14 @@ const entry = id => S.gloss.get(id);
 
 function wordsPanel(seg) {
   const rows = seg.newGlossIds.map(entry).filter(Boolean);
-  $('panel').innerHTML = `<h2>New words</h2>${rows.map(g =>
-    `<div class="w"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`).join('') || '<p class="empty">Every word here has appeared earlier.</p>'}`;
+  return `<section><h2>New words</h2>${rows.map(g =>
+    `<div class="w"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span></div>`).join('') || '<p class="empty">Every word here has appeared earlier.</p>'}</section>`;
 }
 
 function notesPanel(seg) {
-  $('panel').innerHTML = `<h2>Notes</h2>${seg.notes.map((n, i) =>
+  return `<section><h2>Notes</h2>${seg.notes.map((n, i) =>
     `<div class="note${i === S.note ? ' sel' : ''}" data-n="${i}"><p><span class="k" lang="zh-Hant">${n.type === 'grammar' ? '文法' : '注'}</span>${esc(n.body)}</p>${(n.sources || []).map(s =>
-      `<small>${esc(s.label)}${s.detail ? ', ' + esc(s.detail) : ''}</small>`).join('')}</div>`).join('') || '<p class="empty">This segment has no notes.</p>'}`;
-  document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
+      `<small>${esc(s.label)}${s.detail ? ', ' + esc(s.detail) : ''}</small>`).join('')}</div>`).join('') || '<p class="empty">This segment has no notes.</p>'}</section>`;
 }
 
 function isCommon(t) {
@@ -438,7 +444,7 @@ async function route() {
 $('main').addEventListener('click', e => {
   if (!S.para || $('bar').hidden) return;
   const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note');
-  if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; S.notes = true; S.words = false; render(); }
+  if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; render(); }
   else if (t) { S.tok = t.dataset.t === S.tok ? null : t.dataset.t; render(); }
   else if (S.tok && !e.target.closest('.card')) { S.tok = null; render(); }
 });
@@ -446,8 +452,15 @@ $('main').addEventListener('scroll', placeCard, true);
 addEventListener('resize', placeCard);
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
-$('words').onclick = () => { S.words = !S.words; if (S.words) S.notes = false; render(); };
-$('notes').onclick = () => { S.notes = !S.notes; if (S.notes) S.words = false; render(); };
+$('words').onclick = () => { S.words = !S.words; if (S.words && narrow.matches) S.notes = false; render(); };
+$('notes').onclick = () => { S.notes = !S.notes; if (S.notes && narrow.matches) S.words = false; render(); };
+// On wide screens Contents folds the column instead of opening the drawer.
+$('toc').onclick = e => { if (wide.matches) { e.preventDefault(); S.toc = !S.toc; render(); } };
+wide.onchange = narrow.onchange = () => {
+  if (!S.para || $('bar').hidden) return;
+  if (narrow.matches && S.notes) S.words = false;
+  render();
+};
 $('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
 $('toclist').addEventListener('toggle', e => e.target.open && previews(e.target), true);
 $('toclist').onclick = e => { if (e.target.closest('a') && $('tocd').matches(':popover-open')) $('tocd').hidePopover(); };
