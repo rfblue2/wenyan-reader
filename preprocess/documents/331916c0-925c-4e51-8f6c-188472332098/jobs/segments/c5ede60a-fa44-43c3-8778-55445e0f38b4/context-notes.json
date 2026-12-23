@@ -1,0 +1,36 @@
+{
+  "segmentId": "c5ede60a-fa44-43c3-8778-55445e0f38b4",
+  "model": "editor",
+  "inputHash": "sha256:dddd4605fe50ac43b82f3cbab6ccf29c2eb0cc5ced1a5d9c8fbe522b2adf6726",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8f050b35-6753-4b79-a6fd-4ae305130045",
+      "anchorTokenIds": [
+        "334d37d6-33e8-4b89-b855-1167805807cd",
+        "4f32639f-8243-433a-9757-246322c2f701"
+      ],
+      "body": "Loose hair had long been linked with peoples outside the Chinese world. In the Analects (論語), Confucius says that without the minister Guan Zhong 管仲 “we” would be wearing our hair loose (被髮) and closing our robes on the left. One commentary explains 被髮 as hair that is not tied up. Another says that this was how the Yi and Di 夷狄, foreign peoples, wore their hair and robes.",
+      "sources": [
+        {
+          "label": "論語 (Analects), 憲問",
+          "excerpt": "子曰：「管仲相桓公，霸諸侯，一匡天下，民到于今受其賜；微管仲，吾其被髮左衽矣！",
+          "url": "https://zh.wikisource.org/wiki/論語/憲問第十四",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "論語集解義疏 (Huang Kan’s subcommentary on the Analects), scroll 7",
+          "excerpt": "被髮不結也左衽衣前從右來向左也孔子言若無管仲則今我亦為",
+          "url": "https://zh.wikisource.org/wiki/論語集解義疏_(四庫全書本)/卷07",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "論語注疏 (subcommentary on the Analects), scroll 14",
+          "excerpt": "衽謂衣衿，衣衿向左謂之左衽。夷狄之人被髮左衽，言無管仲，則君不君，臣不臣，中國皆為夷狄",
+          "url": "https://zh.wikisource.org/wiki/論語注疏_(阮元校刻本)/卷十四",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
