@@ -1,0 +1,28 @@
+{
+  "segmentId": "864ca82a-1bca-43f8-adc4-6230c878be3a",
+  "model": "editor",
+  "inputHash": "sha256:1aa0a67a71ef3f119472705532658bf0ab2d92f16408f05d9fdfc0b65f18ced8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9af68438-4e7d-40a5-8b26-4bc4186754fd",
+      "anchorTokenIds": [
+        "328b358d-a440-4dda-9daf-35427598ff1b",
+        "27bd4579-00d0-4597-9b35-428af563e715",
+        "ab2c9838-44f0-4219-a2f2-b6257933b077",
+        "d960c7c6-d193-4129-a61f-235e4ddfb21e",
+        "eb60ff5b-f371-49b9-9474-8ba39b3aaed5",
+        "a62988d8-299c-4cca-b964-100c9f6f2352"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) this praise has nothing to do with the tree. Yuanqi is the father of Liu Deran 劉德然, a boy of the same clan, and regularly supports Liu Bei just as he does his own son. When his wife objects, he answers that this boy of their clan is no ordinary person.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主姓劉，諱備，字玄德……與同宗劉德然、遼西公孫瓚俱事故九江太守同郡盧植。德然父元起常資給先主，與德然等。元起妻曰：「各自一家，何能常爾邪！」起曰：「吾宗中有此兒，非常人也。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

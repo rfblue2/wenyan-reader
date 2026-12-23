@@ -1,0 +1,30 @@
+{
+  "segmentId": "3cbc8510-34bb-4864-982e-a6a5a35d3f94",
+  "model": "editor",
+  "inputHash": "sha256:a68b4ceea66f6791255e5b691c31f8074e68d8ff17551966e6d39ecefc4c0080",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b80140de-ce49-465e-b260-3d3460fff679",
+      "anchorTokenIds": [
+        "7a980024-1ce3-4091-b172-0b7c99ae65de",
+        "e017882b-83a0-4d0f-8b7f-2808ee386eda",
+        "5128c096-1acf-4f5f-92a1-e28b8fcf9483",
+        "3bd0d7ad-2cdf-41ea-92ce-9e22d3f2cb6f",
+        "0627d3e0-9ceb-447e-8204-aeeaa7859cf3",
+        "b1e30b16-5dab-44bd-969a-c3b9c6185ddc",
+        "1b2fdace-8a31-4034-8b15-1129b30d6b83",
+        "8ac0a21c-3a73-4586-b3f0-dc2dd878589a"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) names only Lu Zhi, not Zheng Xuan, when it tells how Liu Bei was sent to study at fifteen. Gongsun Zan was a fellow student there. The two became close friends, and because Zan was older, Liu Bei treated him as an elder brother.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主姓劉，諱備，字玄德……年十五，母使行學，與同宗劉德然、遼西公孫瓚俱事故九江太守同郡盧植。……而瓚深與先主相友。瓚年長，先主以兄事之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

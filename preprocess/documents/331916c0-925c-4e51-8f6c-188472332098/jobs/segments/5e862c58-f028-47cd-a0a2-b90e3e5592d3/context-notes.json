@@ -1,0 +1,35 @@
+{
+  "segmentId": "5e862c58-f028-47cd-a0a2-b90e3e5592d3",
+  "model": "editor",
+  "inputHash": "sha256:b5d729662acbeec97d5c5e227af52037fb03e50f975b65d93b210edb8db62888",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ff5440f5-537f-443b-85fd-e6bbd434d9b4",
+      "anchorTokenIds": [
+        "f21e7599-8939-4236-a661-950344c394b2",
+        "4dd19a6b-580d-43bd-920b-8d89b19ea9dd",
+        "74fb90fb-2c7a-47c7-92b5-df51fb651d56",
+        "ab7dd9f8-48ce-4fab-bca0-bb18e5189949",
+        "a89cb90c-f5b0-4bd8-80f2-6d159f9a9714",
+        "6db1bd1f-f07d-4181-876d-0064288ea127",
+        "d748af62-e7b5-4750-9737-4cae9f4f13c7"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) also has this boast, but there Liu Bei does not say “when I am emperor”. He says he will surely ride in a carriage with a feather canopy (羽葆蓋車). The Book of the Later Han (後漢書) gives a feather canopy to the emperor’s carriages. An uncle, Zijing 子敬, scolds him: “Don’t talk wildly! You will destroy our family!”",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主姓劉，諱備，字玄德……先主少時，與宗中諸小兒於樹下戲，言：「吾必當乘此羽葆蓋車。」叔父子敬謂曰：「汝勿妄語，滅吾門也！」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷119 輿服志上 (Wikisource)",
+          "excerpt": "漢承秦制，御為乘輿，所謂孔子乘殷之路者也。……乘輿、金根、安車、立車，輪皆朱班重牙，貳轂兩轄，金薄繆龍，為輿倚較，文虎伏軾，龍首銜軛，左右吉陽筩，鸞雀立衡，𣝛文畫輈，羽蓋華蚤",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷119",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "segmentId": "1a019259-269b-479f-8495-ea2d2628f380",
+  "model": "editor",
+  "inputHash": "sha256:9698a81db38c667fba9959e0390f624937dab4c3e5a68d585001436b4e8a2323",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "78bfb582-714b-4f19-86b0-5d4c171362a0",
+      "anchorTokenIds": [
+        "c45d130e-ab2f-4c82-84bb-3f8a5814410c",
+        "db5219db-c084-4dac-afc8-743ddb62eab5",
+        "35bafe4d-0dab-461c-b762-c4d578cba163"
+      ],
+      "body": "The novel makes him older than he was. Liu Bei was born in 161 CE and the Yellow Turbans rose in 184, so he was twenty-four by the traditional count.",
+      "sources": [
+        {
+          "label": "Liu Bei 劉備 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Liu Bei 劉備 (161-222), courtesy name Xuande 玄德",
+          "url": "http://www.chinaknowledge.de/History/Division/personsliubei.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Han Dynasty: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "led the rebellion of the Yellow Turbans (Huangjin 黃巾) - their name is derived from the yellow clothing their wound around their heads. From 184 CE on the rebellion took serious dimensions.",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
