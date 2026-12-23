@@ -1,0 +1,43 @@
+{
+  "segmentId": "23810ca3-4dac-44e6-8518-781901b84570",
+  "model": "editor",
+  "inputHash": "sha256:c7f17c1dea2dbe06c45daadcd1367168146e3d32f4ec747e33d143d7520de4dd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e62f0785-38a9-4d1f-baf1-2775be93d626",
+      "anchorTokenIds": [
+        "cfd0443f-12bf-4c4f-a17c-6b57035d6c19",
+        "86d976bf-11ef-4d7d-88f7-13ee258d973b",
+        "c96c2ca5-0cca-489c-95ef-7e1567ad0ca4"
+      ],
+      "body": "In the Book of the Later Han (後漢書), a 太守 governs a commandery (郡), while a province (州) has an inspector (刺史). It names an inspector of You, Guo Xun 郭勳, whom the Yellow Turbans killed. Its biography of Liu Yan makes him 太守 of Nanyang 南陽 and then a minister at court (宗正, 太常), but gives him no post in You.",
+      "sources": [
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "外十二州，毎州刺史一人，六百石。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "毎郡置太守一人，二千石，丞一人。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "廣陽黃巾殺幽州刺史郭勳及太守劉衞。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷75 劉焉傳 (Wikisource)",
+          "excerpt": "劉焉字君郎，江夏竟陵人也，魯恭王後也。肅宗時，徙竟陵。焉少任州郡，以宗室拜郎中。去官居陽城山，精學教授。舉賢良方正，稍遷南陽太守、宗正、太常。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
