@@ -1,0 +1,29 @@
+{
+  "segmentId": "fa7a65a2-ca8e-4320-90e9-5e0f01efe123",
+  "model": "editor",
+  "inputHash": "sha256:7de468134d4ae67f14af29b8e32afe288ce7bd429bec29acd939ef30bba87c34",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "81a71e5b-ae1d-4836-8c9d-17aa011517d2",
+      "anchorTokenIds": [
+        "a6317469-ba52-4900-aee9-efa8d6f10151"
+      ],
+      "body": "The same 穎 is in a story in the Records of the Grand Historian (史記). The Lord of Pingyuan 平原君, a prince of Zhao, tells Mao Sui 毛遂 that a worthy man is like an awl in a bag: its tip shows at once. Mao Sui answers that, had he been put in the bag earlier, the point would have come right out (穎脫而出).",
+      "sources": [
+        {
+          "label": "史記 (Records of the Grand Historian), 卷76, biography of the Lord of Pingyuan (Wikisource)",
+          "excerpt": "平原君趙勝者，趙之諸公子也。",
+          "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷076",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "史記 (Records of the Grand Historian), 卷76, biography of the Lord of Pingyuan (Wikisource)",
+          "excerpt": "平原君曰：「夫賢士之處世也，譬若錐之處囊中，其末立見。今先生處勝之門下三年於此矣，左右未有所稱誦，勝未有所聞，是先生無所有也。先生不能，先生留。」毛遂曰：「臣乃今日請處囊中耳。使遂蚤得處囊中，乃穎脫而出，非特其末見而已。」平原君竟與毛遂偕。",
+          "url": "https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷076",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
