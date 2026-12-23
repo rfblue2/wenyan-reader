@@ -1,0 +1,36 @@
+{
+  "segmentId": "4163d061-92b8-4209-89d5-cc7bdc5107ab",
+  "model": "editor",
+  "inputHash": "sha256:7b4f139db877f13955cd77d2a42da2c9a24d70080100a9aca0795ef586008111",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3aba0db1-1cad-4c72-b889-f696dd5bb51b",
+      "anchorTokenIds": [
+        "ac510747-d59e-43d0-8437-251af05a00af",
+        "3cf11374-070e-43b9-a7c3-702ebf423259"
+      ],
+      "body": "When Zhang Fei had his spear made, the novel called it 丈八點鋼矛. The name used here already appears in the Book of Jin (晉書), a history finished in 648. There a warrior named Chen An 陳安, defeated and pursued, fights with a great seven-chi blade (七尺大刀) in his left hand and a 丈八蛇矛 in his right.",
+      "sources": [
+        {
+          "label": "三國演義 第一回 (Wikisource)",
+          "excerpt": "張飛造丈八點鋼矛",
+          "url": "https://zh.wikisource.org/wiki/三國演義/第001回",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Jinshu 晉書 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Jinshu 晉書 \"Book of the Jin\" is the official dynastic history (zhengshi 正史) of the Jin dynasty 晉 (265-420). A such was long overdue when the 130-juan long Jinshu was finished in 648.",
+          "url": "http://www.chinaknowledge.de/Literature/Historiography/jinshu.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "樂府詩集 卷85 隴上歌, quoting 晉書 載記 (Wikisource)",
+          "excerpt": "《晉書•載記》曰：「劉曜圍陳安於隴城，安敗，南走陝中。曜使將軍平先、丘中伯率勁騎追安。安與壯士十餘騎於陝中格戰，安左手奮七尺大刀，右手執丈八蛇矛",
+          "url": "https://zh.wikisource.org/wiki/樂府詩集/085卷",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
