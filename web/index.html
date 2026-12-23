@@ -31,7 +31,6 @@ try { document.documentElement.style.colorScheme = localStorage.getItem('theme')
   --hand:"LXGW WenKai TC","Kaiti TC","STKaiti",var(--print);
   --ui:system-ui,"PingFang TC","Noto Sans TC",sans-serif;
   --edge:max(40px,3vw); /* desk showing at each side of the book; the tabs live in it */
-  --pad:clamp(20px,3vw,48px);
   --turn:clamp(44px,4vw,64px); /* page margin, kept wide enough to click */
 }
 *{box-sizing:border-box;min-width:0}
@@ -59,7 +58,7 @@ header{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto)
 #tocd{inset:0;margin:0 auto 0 0;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-end:1px solid var(--rule);background:var(--column);color:var(--ink);overflow:auto}
 #tocd::backdrop{background:rgb(0 0 0/.3)}
 #tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--column)}
-#tocd h2{font:700 20px/1.3 var(--ui);margin:0}
+:is(#tocd,#side,#foot) h2{font:700 18px/1.3 var(--ui);color:var(--ink);margin:0}
 #toclist{padding:0 20px 28px}
 #toclist summary{font:600 19px/1.4 var(--print);padding:12px 0;cursor:pointer;border-bottom:1px solid var(--rule)}
 #toclist summary:hover{color:var(--qing)}
@@ -72,10 +71,7 @@ header{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto)
 #toclist .empty{border:0;padding:6px 0 12px}
 @media(min-width:1100px){
   #toc,#tocd .top button{display:none}
-  body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
-  body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
-  body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:2}
-  #tocd{display:block;position:static;grid-row:1/-1;grid-column:1;width:auto;height:auto;margin:0}
+  #tocd{display:block;position:static;grid-area:toc;width:clamp(14em,22vw,19em);height:auto;margin:0}
   #tocd .top{min-height:60px}
   #toclist summary{font-size:17px}#toclist a{font-size:16px}
 }
@@ -83,27 +79,30 @@ header{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto)
 main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(12px,3vh,32px) max(16px,5vw) 48px}
 main>*{flex:none}
 
-/* Reader: an open book. The text is one page, new words the facing page, notes the foot of the text page; nothing covers the text */
-main.reader{display:grid;align-items:stretch;overflow:visible;padding:2px var(--edge) 32px;grid-template:"page side" minmax(0,1fr) "foot side" auto/minmax(0,1fr) auto}
-main.reader::before{content:"";grid-area:1/1/-1/-1;background:var(--page);border-radius:4px;box-shadow:var(--lift)}
-main.reader>*{position:relative}
-/* The text page's half of the gutter; the facing page draws its own */
-main.reader:has(#side)::after{content:"";grid-row:1/-1;grid-column:page;justify-self:end;width:44px;background:linear-gradient(to left,var(--shade),transparent);pointer-events:none}
+/* Reader: the page alone on the desk, with a panel on each side of it: Contents, New words, Notes.
+   main has no box of its own here, so its panels line up with Contents and the header; a hidden panel leaves no gap */
+@media(min-width:901px){
+  body:has(main.reader){grid-template:"toc head side" auto "toc page side" minmax(0,1fr) "toc foot side" auto/auto minmax(0,1fr) auto}
+  body:has(main.reader)>header{grid-area:head}
+  main.reader{display:contents}
+}
+.sheet{grid-area:page;min-height:0;margin:2px var(--edge) 34px;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);background:var(--page);border-radius:4px;box-shadow:var(--lift)}
+.sheet>*{grid-area:1/1;position:relative}
 
-/* Tabs that hide and show a pane, standing out into the desk: Contents from its column, the others from the outer edge
-   of the book like index tabs. A closed tab also names its pane. */
-main.reader>.tab{z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;padding:0;border:1px solid var(--rule);background:var(--page);color:var(--mute);font-size:13px;line-height:1}
-main.reader>.tab:hover{color:var(--qing)}
+/* Tabs that hide and show a panel, standing out from its edge into the desk; the -1px covers the panel's border
+   so the two read as one piece. A closed tab sits at the window's edge and also names its panel. */
+.tab{grid-area:page;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;padding:0;border:1px solid var(--rule);background:var(--column);color:var(--mute);font-size:13px;line-height:1}
+.tab:hover{background:var(--column);color:var(--qing)}
 .tab i{flex:none;width:8px;height:8px;border:solid;border-width:2px 2px 0 0}
-main.reader>:is(.left,.right){grid-area:1/1/-1/-1;flex-direction:column;width:26px;min-height:72px;padding:12px 0;border-left:0;border-radius:0 9px 9px 0}
+.tab.left,.tab.right{flex-direction:column;width:26px;min-height:72px;padding:12px 0}
+.tab.left{place-self:center start;margin-left:-1px;border-left:0;border-radius:0 9px 9px 0}
+.tab.right{place-self:center end;margin-right:-1px;border-right:0;border-radius:9px 0 0 9px}
+.tab.bottom{place-self:end center;height:26px;min-width:72px;padding:0 14px;margin-bottom:-1px;border-bottom:0;border-radius:9px 9px 0 0}
 :is(.left,.right)>span{writing-mode:vertical-rl}
-main.reader>#tab-toc{background:var(--column);place-self:center start;margin-left:calc(-1px - var(--edge))}
-#tab-words{place-self:center end;margin-right:-26px}
-main.reader>.bottom{grid-row:1/-1;grid-column:page;place-self:end center;height:26px;min-width:72px;padding:0 14px;margin-bottom:-26px;border-top:0;border-radius:0 0 9px 9px}
 
 /* The page. Each half of it is a button that turns the page; only the text itself sits above them */
-.page{grid-area:page;z-index:1;min-height:0;margin:clamp(18px,4vh,44px) var(--turn);overflow:auto;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0;pointer-events:none}
-.turn{grid-area:page;width:50%;min-height:0;padding:0 14px;border-radius:4px;color:var(--mute);display:flex;align-items:center}
+.page{z-index:1;min-height:0;margin:clamp(18px,4vh,44px) var(--turn);overflow:auto;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0;pointer-events:none}
+.turn{width:50%;min-height:0;padding:0 14px;border-radius:4px;color:var(--mute);display:flex;align-items:center}
 .turn::before{content:"";width:11px;height:11px;border:solid;border-width:2px 2px 0 0;rotate:45deg}
 #prev::before{rotate:225deg}
 #next{justify-self:end;justify-content:flex-end}
@@ -124,20 +123,19 @@ main.reader>.bottom{grid-row:1/-1;grid-column:page;place-self:end center;height:
 .mark:hover,.mark:focus-visible,.mark.sel{background:var(--qing);color:var(--page)}
 
 /* Commentary: everything added to the text is in the hand face and blue ink */
-#side,#foot{min-height:0;overflow:auto}
-#side{grid-area:side;width:clamp(17em,26vw,24em);padding:clamp(18px,4vh,36px) var(--pad) 20px;background:linear-gradient(to right,var(--shade),transparent) left/44px 100% no-repeat}
-/* A footnote's short rule */
-#foot{grid-area:foot;max-height:34dvh;margin:0 var(--pad) 16px;padding:14px 8px 0;background:linear-gradient(var(--mute),var(--mute)) 8px 0/7em 1px no-repeat}
-#foot section{columns:22em;column-gap:36px}
-#foot h2{column-span:all}
-#foot .note{break-inside:avoid}
-#foot .note:first-of-type{border-top-color:transparent}
-.card{position:fixed!important;z-index:3;pointer-events:none;background:var(--page);border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 32px light-dark(rgb(40 32 20/.24),rgb(0 0 0/.6));padding:10px 18px 13px;min-width:8em;max-width:min(22em,90vw)}
+#side,#foot{min-height:0;overflow:auto;background:var(--column)}
+#side{grid-area:side;width:clamp(17em,26vw,24em);padding:18px 20px 28px;border-left:1px solid var(--rule)}
+#foot{grid-area:foot;max-height:34dvh;padding:14px var(--edge) 18px;border-top:1px solid var(--rule)}
+/* As many side by side as fit; each row fills the width */
+#foot section{display:flex;flex-wrap:wrap;column-gap:44px}
+#foot h2{width:100%}
+#foot .note{flex:1 1 22em}
+.card{position:fixed;z-index:3;pointer-events:none;background:var(--page);border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 32px light-dark(rgb(40 32 20/.24),rgb(0 0 0/.6));padding:10px 18px 13px;min-width:8em;max-width:min(22em,90vw)}
 .card b{display:block;font:400 26px/1.3 var(--hand)}
 .card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
 .card span{display:block;margin-top:2px}
 .card small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
-:is(#side,#foot) h2{font:600 14px/1 var(--ui);color:var(--mute);margin:0 0 8px}
+:is(#side,#foot) h2{margin-bottom:8px}
 .w{display:grid;grid-template-columns:3.6em 6em minmax(0,1fr);gap:10px;padding:8px 0;align-items:baseline;border-top:1px solid var(--rule)}
 .w:first-of-type{border-top-color:transparent}
 .w b{font:400 24px/1.3 var(--hand)}.w i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
@@ -205,17 +203,17 @@ main h1{font:700 clamp(28px,4vw,36px)/1.2 var(--ui);margin:0 0 8px}
 .bar i{display:block;height:100%;background:var(--qing)}
 
 @media(min-width:901px){footer{display:none}}
-@media(max-width:1099px){#tab-toc{display:none!important}}
+@media(max-width:1099px){#tab-toc{display:none}}
 /* Small screens: the page fills the screen, with no desk around it */
 @media(max-width:900px){
   :root{--edge:max(16px,4vw)}
   body:has(main.reader){background:var(--page)}
-  main.reader{overflow:hidden;padding-block:clamp(8px,2vh,24px);gap:16px;grid-template:"page" minmax(0,1fr) "side" auto/minmax(0,1fr)}
+  main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(8px,2vh,24px) var(--edge);gap:16px;grid-template:"page" minmax(0,1fr) "side" auto/minmax(0,1fr)}
   main.reader:not(:has(#side,#foot)){row-gap:0}
-  main.reader::before,main.reader::after{display:none}
+  .sheet{margin:0;background:none;box-shadow:none}
   .page{margin:0 32px}
   .turn{padding:0 4px}
-  main.reader>.tab{display:none}
+  .tab{display:none}
   #side,#foot{grid-area:side;width:auto;max-height:42dvh;margin:0;padding:14px 8px 0;background:linear-gradient(var(--mute),var(--mute)) 8px 0/7em 1px no-repeat}
 }
 @media(max-width:600px){
@@ -342,7 +340,7 @@ function render(turned = false) {
   const total = S.paras.length, n = S.para.segments.length, here = S.paras[S.pi];
   chrome(true, `${S.doc.title}\u3000${here.chapter.title}`);
   markContents();
-  $('main').innerHTML = turner('prev', 'Previous', S.pi === 0 && S.si === 0) + `<div class="page" id="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' fresh' : ''}" lang="zh-Hant">${html}</div></div>` + turner('next', 'Next', S.pi === total - 1 && S.si === n - 1)
+  $('main').innerHTML = '<div class="sheet">' + turner('prev', 'Previous', S.pi === 0 && S.si === 0) + `<div class="page" id="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' fresh' : ''}" lang="zh-Hant">${html}</div></div>` + turner('next', 'Next', S.pi === total - 1 && S.si === n - 1) + '</div>'
     + tab('toc', 'left', 'Contents') + tab('words', 'right', 'New words') + tab('notes', 'bottom', 'Notes')
     + (S.words ? `<aside id="side" aria-label="New words">${wordsPanel(seg)}</aside>` : '')
     + (S.notes ? `<aside id="foot" aria-label="Notes">${notesPanel(seg)}</aside>` : '');

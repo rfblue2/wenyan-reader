@@ -80,7 +80,7 @@ The gloss comes from the occurrence's `glossId`, not a lookup by surface, becaus
 
 **New Words** reveals the segment's `newGlossIds`: glosses whose first occurrence in document order is this segment (content-defined, not per-user).
 
-The gloss appears in a small box next to its token. On large screens new words appear beside the text and notes under it, each in a pane that an arrow tab on its edge hides and shows. Small screens have a button for each and show one at a time below the text. Both start hidden and never cover the text. Selecting a note highlights the tokens it anchors.
+The gloss appears in a small box next to its token. On large screens new words appear to the right of the page and notes below it, in panels outside the page like Contents, each hidden and shown by an arrow tab on its edge. Small screens have a button for each and show one at a time below the text. Both start hidden and never cover the text. Selecting a note highlights the tokens it anchors.
 
 New glosses for current segment:
 
