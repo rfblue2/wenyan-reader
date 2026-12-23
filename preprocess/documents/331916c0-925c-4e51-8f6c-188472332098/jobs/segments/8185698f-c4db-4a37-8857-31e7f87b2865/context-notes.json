@@ -1,0 +1,38 @@
+{
+  "segmentId": "8185698f-c4db-4a37-8857-31e7f87b2865",
+  "model": "editor",
+  "inputHash": "sha256:05ee3acc80de08f1b0fb4cb232d50eb53aa448b9605478bc37bf0c0dfb2465c4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0878c3c6-0a19-4858-93a3-2928d6cf2af0",
+      "anchorTokenIds": [
+        "aae2d81a-d7d8-401a-bb06-259828c2ceea",
+        "d97732b5-aa34-4e48-8a6b-ba4f95299bdf",
+        "8512ed14-8e73-47a1-94e3-433141235bac",
+        "5c33675a-7a69-4d2d-9238-4c56a09b23a3"
+      ],
+      "body": "By the standard of the Eastern Han, 82 jin is about 18 kg; by that of the Ming, about 48 kg. The Ming writer Mao Yuanyi 茅元儀, in his military encyclopedia 武備志, says that a 偃月刀 was for drill and for making a show of strength, and could not really be used in battle.",
+      "sources": [
+        {
+          "label": "ChinaKnowledge.de, Weights and measures",
+          "excerpt": "Eastern Han 1 jin = 220 g; 1 liang = 13.8 g … Ming 1 jin = 590 g; 1 qian = 3.69 g",
+          "url": "http://www.chinaknowledge.de/History/Terms/duliangheng.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "皇朝禮器圖式 卷15, quoting Mao Yuanyi (Wikisource)",
+          "excerpt": "茅元儀武備志偃月刀以之操習示雄實不可施於戰陳也",
+          "url": "https://zh.wikisource.org/wiki/皇朝禮器圖式_(四庫全書本)/卷15",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "ChinaKnowledge.de, Wubeizhi",
+          "excerpt": "Wubeizhi 武備志 \"On military preparedness\" is a military encyclopaedia compiled during the Ming period 明 (1368-1644) by Mao Yuanyi 茅元儀 (1594-1640)",
+          "url": "http://www.chinaknowledge.de/Literature/Diverse/wubeizhi.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

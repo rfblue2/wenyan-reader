@@ -1,0 +1,25 @@
+{
+  "segmentId": "5450bc67-6b9a-4c36-a2b2-e2c4943dd514",
+  "model": "editor",
+  "inputHash": "sha256:802c9813e7869bf455fc520a32a0ab8d88fd4855c25ab079030cc8ab4de0bbf5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "813c7ffd-efc0-4c97-b046-501f307e6b34",
+      "anchorTokenIds": [
+        "f659b98c-fe02-4080-bcc9-2f0621f8815b",
+        "bd17fa27-cbb8-4131-bd91-601711e7e780",
+        "0b08fd78-a023-4236-a0da-65b0f9c11fac"
+      ],
+      "body": "Zou Jing is also in the Records of the Three Kingdoms (三國志). There, when the provinces and commanderies raise volunteers against the Yellow Turbans at the end of Emperor Ling’s reign, Liu Bei brings his followers to serve under this colonel. The sentence that tells of it does not mention Liu Yan.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳, biography of Liu Bei 劉備 (Wikisource)",
+          "excerpt": "先主姓劉，諱備，字玄德……靈帝末，黃巾起，州郡各舉義兵，先主率其屬從校尉鄒靖討黃巾賊",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "segmentId": "ed946f99-b6ac-4870-aaf9-4befe21b4567",
+  "model": "editor",
+  "inputHash": "sha256:4fda255b292bf45ed2dfc46e7396229cce339f5be91e8d14bcdc71e391ec598c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c83be757-6ac3-490b-a492-aa62a1ccaaad",
+      "anchorTokenIds": [
+        "91b1e372-6176-4922-87ef-b312e27e6ad3",
+        "eda9c039-676f-4184-8146-e466e5ca084e",
+        "b8e81854-b11b-4b95-9d16-a9a258f38450",
+        "448cfb6a-8ee4-4dd3-883c-86204a869e10",
+        "23323ffb-8234-43cf-81bd-b0547179bde9"
+      ],
+      "body": "Both men trace their descent to sons of Emperor Jing of the Han: Liu Yan to Liu Yu 劉餘, King Gong of Lu, and Liu Bei to Liu Sheng 劉勝, King Jing of Zhongshan. They belong to one clan, but the link between them is as old as those two brothers.",
+      "sources": [
+        {
+          "label": "三國志 卷31 劉二牧傳 (Wikisource)",
+          "excerpt": "劉焉字君郎，江夏竟陵人也，漢魯恭王之後裔",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷31",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 卷32 先主傳, biography of Liu Bei 劉備 (Wikisource)",
+          "excerpt": "先主姓劉，諱備，字玄德，涿郡涿縣人，漢景帝子中山靖王勝之後也。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "漢書 卷53 景十三王傳 (Wikisource)",
+          "excerpt": "孝景皇帝十四男。……程姬生魯共王餘……賈夫人生趙敬肅王彭祖、中山靖王勝。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷053",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

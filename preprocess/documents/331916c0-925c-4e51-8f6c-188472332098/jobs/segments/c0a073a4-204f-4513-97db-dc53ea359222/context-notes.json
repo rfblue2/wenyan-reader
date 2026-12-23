@@ -1,0 +1,26 @@
+{
+  "segmentId": "c0a073a4-204f-4513-97db-dc53ea359222",
+  "model": "editor",
+  "inputHash": "sha256:02d10058ace628e96826b6883c0d1a599e323a69888a2c7479e51a78d4ee46a0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "401ebbbe-4b32-4b14-aa6c-5709ef305fee",
+      "anchorTokenIds": [
+        "eccd35d5-aee0-4555-a62a-26320828009d",
+        "99431fa6-b04c-424e-bc3d-df0d9204d8e6",
+        "9fdfe9cc-7469-4668-be1d-db70aa965492",
+        "46e37613-9561-462d-b9bc-163830026edd"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) also tells of these two, “great merchants of Zhongshan” who traded in horses around Zhuo Commandery and were worth a thousand in gold. They met Liu Bei, thought him remarkable, and gave him a great deal of money, which allowed him to gather followers. It mentions no gift of horses or iron.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳, biography of Liu Bei 劉備 (Wikisource)",
+          "excerpt": "先主姓劉，諱備，字玄德……中山大商張世平、蘇雙等貲累千金，販馬周旋於涿郡，見而異之，乃多與之金財。先主由是得用合徒眾。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
