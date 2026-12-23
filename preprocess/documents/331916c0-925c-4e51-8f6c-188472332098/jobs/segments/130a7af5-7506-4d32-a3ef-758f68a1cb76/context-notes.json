@@ -1,0 +1,31 @@
+{
+ "segmentId": "130a7af5-7506-4d32-a3ef-758f68a1cb76",
+ "model": "editor",
+ "inputHash": "sha256:de454f7b4551612a2066e2745dffbf02d9900d02d92b19b897543fb831dbe116",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "bf636c5e-28f5-4cf3-b8f0-029a27c67bdb",
+   "anchorTokenIds": [
+    "007d4642-6da1-4cfb-981e-da9c66c9eae7",
+    "e6d35d71-6d4a-4379-a86a-49b04f82eae5",
+    "36be1f6b-11aa-46d4-9fa0-451d3a9edfbc"
+   ],
+   "body": "Here the gong is the signal for action. An older rule gives metal the opposite use. In the Xunzi (荀子), a book of the late Warring States period, soldiers are to “advance when they hear the sound of the drum and retreat when they hear the sound of metal” (聞鼓聲而進，聞金聲而退).",
+   "sources": [
+    {
+     "label": "荀子 (Xunzi), 議兵篇 (Wikisource)",
+     "excerpt": "孫卿子曰：將死鼓，御死轡，百吏死職，士大夫死行列。聞鼓聲而進，聞金聲而退，順命為上，有功次之",
+     "url": "https://zh.wikisource.org/wiki/荀子/議兵篇",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "Xunzi 荀子 (ChinaKnowledge.de, Ulrich Theobald)",
+     "excerpt": "The book Xunzi 荀子 \"Master Xun\", also called Sunqingzi 孫卿子 or Xunqingzi 荀卿子, is a philosophical book of the late Warring States period 戰國 (5th cent-221 BCE).",
+     "url": "http://www.chinaknowledge.de/Literature/Classics/xunzi.html",
+     "accessedAt": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}

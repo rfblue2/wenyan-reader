@@ -1,0 +1,29 @@
+{
+ "segmentId": "069373be-6f93-49e3-9d42-eab367c102a9",
+ "model": "editor",
+ "inputHash": "sha256:f73d89351620054ecec94af899ab3a70ffc772284791798e1212406a69e59bdf",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "72223c53-2c53-405f-9eb5-36664aab85ba",
+   "anchorTokenIds": [
+    "a62c670d-ab9c-478f-b4cd-46f57214b31e"
+   ],
+   "body": "The Art of War (孫子) pairs 奇, the “unorthodox”, with 正, the “orthodox”. The orthodox formation is the one the enemy mainly expects and meets first; the unorthodox then makes victory sure by a surprise attack. The book’s own words are: “In battle one engages with the 正 and wins with the 奇” (以正合，以奇勝).",
+   "sources": [
+    {
+     "label": "孫子兵法 (The Art of War), 兵勢 (Wikisource)",
+     "excerpt": "孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。凡戰者，以正合，以奇勝。",
+     "url": "https://zh.wikisource.org/wiki/孫子兵法",
+     "accessedAt": "2026-12-22"
+    },
+    {
+     "label": "Sunzi bingfa 孫子兵法 (ChinaKnowledge.de, Ulrich Theobald)",
+     "excerpt": "A widespread tactic to obtain victory was to attack the enemy first with the central phalanx (zheng 正 \"orthodox\" formations), which he mainly expected, and then to make victory sure by surprise attacks with spontaneously arranged units (qi 奇 \"unorthodox\" formations). The number of the troops also played a role in Sunzi's considerations (massed against dispersed, fenshu 分數)",
+     "url": "http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html",
+     "accessedAt": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}
