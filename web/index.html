@@ -57,36 +57,39 @@ header button{flex:none}
 #toclist a[aria-current]{color:var(--qing);font-weight:600}
 #toclist .gap{padding:6px 0;font-size:15px;line-height:1.5}
 #toclist .empty{border:0;padding:6px 0 12px}
-#fold{display:none}
 @media(min-width:1100px){
   #toc,#tocd .top button{display:none}
   body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
   :root[data-flow=v] body:has(#tocd:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(14em,19em)}
-  body>:is(header,main,footer,#fold){grid-column:1}
   body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
-  body:has(#tocd:not([hidden]))>:is(header,main,footer,#fold){grid-column:2}
-  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer,#fold){grid-column:1}
+  body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:2}
+  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:1}
   #tocd{display:block;position:static;grid-row:1/-1;grid-column:1;width:auto;height:auto;margin:0}
   :root[data-flow=v] #tocd{grid-column:2;border-inline-end:0;border-inline-start:1px solid var(--rule)}
   #tocd .top{min-height:65px}
-  /* Lies in the page's side padding; the -1px covers the column's border so the two read as one piece */
-  #fold{display:grid;place-items:center;grid-row:2;place-self:center start;z-index:1;width:26px;height:72px;padding:0 0 3px;margin-left:-1px;background:var(--leaf);border-left:0;border-radius:0 10px 10px 0;color:var(--mute);font-size:22px;line-height:1}
-  :root[data-flow=v] #fold{justify-self:end;margin:0 -1px 0 0;border-left:1px solid var(--rule);border-right:0;border-radius:10px 0 0 10px}
-  #fold:hover{color:var(--qing)}
   #toclist summary{font-size:17px}#toclist a{font-size:16px}
 }
 
 main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
 main>*{flex:none}
 
-/* Reader: the page and the commentary pane sit side by side and never overlap */
-main.reader{display:grid;align-items:stretch;overflow:hidden;padding:clamp(16px,4vh,44px) max(16px,4vw);gap:clamp(20px,3vw,48px);
-  grid-template-columns:minmax(17em,24em) minmax(0,1fr);grid-template-rows:minmax(0,1fr);grid-template-areas:"side page"}
-:root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr) minmax(17em,24em);grid-template-areas:"page side"}
-main.reader:not(:has(#side)){grid-template-columns:minmax(0,1fr);grid-template-areas:"page"}
+/* Reader: new words beside the page, notes under it; nothing covers the text */
+main.reader{display:grid;align-items:stretch;overflow:visible;padding:0;grid-template:"page side" minmax(0,1fr) "foot side" auto/minmax(0,1fr) auto}
+:root[data-flow=v] main.reader{grid-template:"side page" minmax(0,1fr) "side foot" auto/auto minmax(0,1fr)}
+
+/* Tabs that hide and show a pane. They lie in the page's margin, against whichever pane or window edge is there;
+   the -1px covers the pane's border so the two read as one piece. A closed tab also names its pane. */
+.tab{grid-area:page;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;padding:0;background:var(--leaf);color:var(--mute);font-size:14px;line-height:1}
+.tab:hover{color:var(--qing)}
+.tab i{flex:none;width:8px;height:8px;border:solid;border-width:2px 2px 0 0}
+.tab.left,.tab.right{flex-direction:column;width:26px;min-height:72px;padding:12px 0}
+.tab.left{place-self:center start;margin-left:-1px;border-left:0;border-radius:0 10px 10px 0}
+.tab.right{place-self:center end;margin-right:-1px;border-right:0;border-radius:10px 0 0 10px}
+.tab.bottom{place-self:end center;height:26px;min-width:72px;padding:0 14px;margin-bottom:-1px;border-bottom:0;border-radius:10px 10px 0 0}
+:is(.left,.right)>span{writing-mode:vertical-rl}
 
 /* The page: ruled columns, read top-to-bottom, right-to-left */
-.page{grid-area:page;min-height:0;overflow:auto;direction:rtl;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0}
+.page{grid-area:page;min-height:0;margin:clamp(16px,4vh,44px) max(32px,4vw) max(34px,4vh);overflow:auto;direction:rtl;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0}
 .g{white-space:nowrap}
 #text{writing-mode:vertical-rl;direction:ltr;flex:none;--size:clamp(28px,4vw,44px);font:400 var(--size)/2.1 var(--print);letter-spacing:.14em;line-break:strict;
   height:min(11.5em,100%);min-height:6em;padding-inline:.4em;
@@ -105,15 +108,19 @@ main.reader:not(:has(#side)){grid-template-columns:minmax(0,1fr);grid-template-a
 .mark{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:1.25em;height:1.25em;margin:.15em;border:1px solid var(--qing);border-radius:50%;color:var(--qing);font:400 calc(var(--size) * .4)/1 var(--hand);letter-spacing:0;vertical-align:middle}
 .mark:hover,.mark:focus-visible,.mark.sel{background:var(--qing);color:var(--paper)}
 
-/* Commentary pane: everything added to the text is in the hand face and blue ink */
-#side{grid-area:side;min-height:0;overflow:auto;padding-inline-end:clamp(16px,2vw,28px);border-inline-end:1px solid var(--rule)}
-:root[data-flow=h] #side{padding-inline:clamp(16px,2vw,28px) 0;border-inline-end:0;border-inline-start:1px solid var(--rule)}
+/* Commentary panes: everything added to the text is in the hand face and blue ink */
+#side,#foot{min-height:0;overflow:auto;background:var(--leaf);padding:20px clamp(16px,2vw,28px)}
+#side{grid-area:side;width:clamp(17em,26vw,24em);border-inline-end:1px solid var(--rule)}
+:root[data-flow=h] #side{border-inline-end:0;border-inline-start:1px solid var(--rule)}
+#foot{grid-area:foot;max-height:34dvh;padding-inline:max(32px,4vw);border-top:1px solid var(--rule)}
+#foot section{columns:22em;column-gap:36px}
+#foot h2{column-span:all}
+#foot .note{break-inside:avoid}
 .card{position:fixed;z-index:3;background:var(--leaf);border:1px solid var(--rule);border-inline-start:3px solid var(--qing);padding:8px 14px 10px;min-width:8em;max-width:min(22em,90vw)}
 .card b{display:block;font:400 26px/1.3 var(--hand)}
 .card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
 .card span{display:block;margin-top:2px}
-#side section+section{margin-top:28px}
-#side h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
+:is(#side,#foot) h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
 .w{display:grid;grid-template-columns:3.6em 6em minmax(0,1fr);gap:10px;padding:8px 0;align-items:baseline;border-top:1px solid var(--rule)}
 .w b{font:400 24px/1.3 var(--hand)}.w i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
 .note{padding:12px 8px;margin:0 -8px;border-top:1px solid var(--rule);cursor:pointer}.note p{margin:0}
@@ -171,10 +178,14 @@ footer .mid{display:flex;gap:8px}
 .bar{display:inline-block;width:6em;height:5px;background:var(--rule);vertical-align:middle;margin-right:8px}
 .bar i{display:block;height:100%;background:var(--qing)}
 
+@media(min-width:901px){footer .mid{display:none}}
+@media(max-width:1099px){#tab-toc{display:none}}
 @media(max-width:900px){
-  main.reader,:root[data-flow=h] main.reader{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"page" "side";gap:16px}
-  #side,:root[data-flow=h] #side{max-height:42dvh;padding:14px 0 0;border:0;border-top:1px solid var(--rule)}
-  main.reader:not(:has(#side)){grid-template-rows:minmax(0,1fr)}
+  main.reader,:root[data-flow=v] main.reader{overflow:hidden;padding:clamp(16px,4vh,44px) max(16px,4vw);gap:16px;grid-template:"page" minmax(0,1fr) "side" auto/minmax(0,1fr)}
+  main.reader:not(:has(#side,#foot)){row-gap:0}
+  .page{margin:0}
+  .tab{display:none}
+  #side,#foot,:root[data-flow=h] #side{grid-area:side;width:auto;max-height:42dvh;padding:14px 0 0;background:none;border:0;border-top:1px solid var(--rule)}
 }
 @media(max-width:600px){
   header{gap:10px}#title{display:none}
@@ -182,7 +193,7 @@ footer .mid{display:flex;gap:8px}
   .lbl{display:none}#prev,#next{font-size:20px;padding:0 16px}
 }
 @media(prefers-reduced-motion:reduce){.tok{transition:none}#text.turn{animation:none}}
-@media(min-width:901px) and (max-width:1100px){.w{grid-template-columns:3.6em minmax(0,1fr)}.w span{grid-column:2}}
+@media(min-width:901px) and (max-width:1400px){.w{grid-template-columns:3.6em minmax(0,1fr)}.w span{grid-column:2}}
 </style>
 </head>
 <body>
@@ -192,7 +203,6 @@ footer .mid{display:flex;gap:8px}
   <button id="toc" type="button" popovertarget="tocd" hidden>Contents</button>
   <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
 </header>
-<button id="fold" type="button" aria-label="Contents" aria-controls="tocd" hidden></button>
 <nav id="tocd" aria-labelledby="toch" popover hidden>
   <div class="top"><h2 id="toch">Contents</h2><button type="button" popovertarget="tocd" popovertargetaction="hide">Close</button></div>
   <div id="toclist"></div>
@@ -213,7 +223,7 @@ const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (
 let base = 'content/';
 const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, toc: true, words: false, notes: false, tok: null, note: null, common: new Set()};
 const commonKey = g => `${g.surface}|${g.pinyin}`;
-// Same breakpoints as the CSS: contents is a column when wide; the commentary pane is under the text when narrow.
+// Same breakpoints as the CSS: contents is a column when wide; when narrow, words and notes share one pane.
 const wide = matchMedia('(min-width:1100px)'), narrow = matchMedia('(max-width:900px)');
 const vertical = () => document.documentElement.dataset.flow === 'v';
 
@@ -221,11 +231,8 @@ const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' :
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('toc').hidden = $('fold').hidden = $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = $('flow').hidden = !reading;
   $('tocd').hidden = !reading || (wide.matches && !S.toc);
-  $('fold').setAttribute('aria-expanded', S.toc);
-  $('fold').title = S.toc ? 'Hide contents' : 'Show contents';
-  $('fold').textContent = S.toc === vertical() ? '›' : '‹'; // points the way the column will move
   $('title').textContent = title;
 }
 
@@ -278,7 +285,11 @@ async function show(pi, si) {
   render(true);
 }
 
+// Button on the edge of a pane; `key` is the S flag it flips. The arrow points the way the pane will move.
+const tab = (key, edge, name) => `<button id="tab-${key}" class="tab ${edge}" data-key="${key}" type="button" aria-expanded="${S[key]}" aria-label="${name}" title="${S[key] ? 'Hide' : 'Show'} ${name.toLowerCase()}">${S[key] ? '' : `<span>${name}</span>`}<i style="rotate:${{left: 225, right: 45, bottom: 135}[edge] + (S[key] ? 0 : 180)}deg"></i></button>`;
+
 function render(turned = false) {
+  if (!S.notes) S.note = null;
   const seg = S.para.segments[S.si];
   const anchors = new Set(seg.notes.flatMap(n => n.anchorTokenIds));
   const lit = new Set(S.note === null ? [] : seg.notes[S.note]?.anchorTokenIds);
@@ -295,11 +306,17 @@ function render(turned = false) {
     open = next;
   });
   html += esc(open);
-  const scroll = turned ? 0 : $('side')?.scrollTop ?? 0;
+  // Everything in main is rebuilt, so carry over scroll positions and the focused tab.
+  const scrolls = turned ? [] : ['page', 'side', 'foot'].map(id => [id, $(id)?.scrollLeft, $(id)?.scrollTop]);
+  const focused = document.activeElement?.closest('.tab')?.id;
   chrome(true, S.doc.title);
   markContents();
-  $('main').innerHTML = `<div class="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>${S.words || S.notes ? '<aside id="side" aria-label="New words and notes">' + (S.words ? wordsPanel(seg) : '') + (S.notes ? notesPanel(seg) : '') + '</aside>' : ''}${glossCard(seg)}`;
-  if ($('side')) $('side').scrollTop = scroll;
+  $('main').innerHTML = `<div class="page" id="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>`
+    + tab('toc', vertical() ? 'right' : 'left', 'Contents') + tab('words', vertical() ? 'left' : 'right', 'New words') + tab('notes', 'bottom', 'Notes')
+    + (S.words ? `<aside id="side" aria-label="New words">${wordsPanel(seg)}</aside>` : '')
+    + (S.notes ? `<aside id="foot" aria-label="Notes">${notesPanel(seg)}</aside>` : '') + glossCard(seg);
+  for (const [id, x, y] of scrolls) if (x || y) $(id)?.scrollTo(x, y);
+  if (focused) $(focused).focus({preventScroll: true});
   document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
   placeCard();
 
@@ -310,8 +327,6 @@ function render(turned = false) {
   $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
   $('next').innerHTML = vertical() ? '‹<span class="lbl"> Next</span>' : '<span class="lbl">Next </span>›';
   $('flow').setAttribute('aria-pressed', vertical());
-  $('words').hidden = !narrow.matches;
-  $('notes').textContent = narrow.matches ? 'Notes' : 'New words and notes';
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
   document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
@@ -454,8 +469,9 @@ async function route() {
 
 $('main').addEventListener('click', e => {
   if (!S.para || $('bar').hidden) return;
-  const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note');
-  if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; render(); }
+  const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note'), key = e.target.closest('.tab')?.dataset.key;
+  if (key) { S[key] = !S[key]; render(); }
+  else if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; render(); }
   else if (t) { S.tok = t.dataset.t === S.tok ? null : t.dataset.t; render(); }
   else if (S.tok && !e.target.closest('.card')) { S.tok = null; render(); }
 });
@@ -463,13 +479,11 @@ $('main').addEventListener('scroll', placeCard, true);
 addEventListener('resize', placeCard);
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
-// Narrow: two buttons, one list at a time. Otherwise one button shows both lists.
+// Footer buttons, on narrow screens only: one list at a time. Wider screens use the tabs.
 $('words').onclick = () => { S.words = !S.words; S.notes = false; render(); };
-$('notes').onclick = () => { S.notes = !S.notes; S.words = S.notes && !narrow.matches; render(); };
-$('fold').onclick = () => { S.toc = !S.toc; render(); };
+$('notes').onclick = () => { S.notes = !S.notes; S.words = false; render(); };
 wide.onchange = narrow.onchange = () => {
-  if (!narrow.matches) S.words = S.notes = S.words || S.notes;
-  else if (S.notes) S.words = false;
+  if (narrow.matches && S.notes) S.words = false;
   if (S.para && !$('bar').hidden) render();
 };
 $('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
