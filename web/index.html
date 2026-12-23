@@ -40,7 +40,7 @@ header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);borde
 header button{flex:none}
 #toc{margin-inline-start:auto}
 
-/* Contents: every chapter and paragraph. A column on wide screens (the Contents button folds it away), a drawer on narrow ones,
+/* Contents: every chapter and paragraph. A column on wide screens (the arrow tab on its edge hides and shows it), a drawer on narrow ones,
    always on the side opposite the commentary pane so it never hides notes or new words */
 #tocd{inset:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink);overflow:auto}
 :root[data-flow=h] #tocd{border-inline-start:0;border-inline-end:1px solid var(--rule)}
@@ -57,16 +57,22 @@ header button{flex:none}
 #toclist a[aria-current]{color:var(--qing);font-weight:600}
 #toclist .gap{padding:6px 0;font-size:15px;line-height:1.5}
 #toclist .empty{border:0;padding:6px 0 12px}
+#fold{display:none}
 @media(min-width:1100px){
-  #tocd .top button{display:none}
+  #toc,#tocd .top button{display:none}
   body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
   :root[data-flow=v] body:has(#tocd:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(14em,19em)}
+  body>:is(header,main,footer,#fold){grid-column:1}
   body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
-  body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:2}
-  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:1}
+  body:has(#tocd:not([hidden]))>:is(header,main,footer,#fold){grid-column:2}
+  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer,#fold){grid-column:1}
   #tocd{display:block;position:static;grid-row:1/-1;grid-column:1;width:auto;height:auto;margin:0}
   :root[data-flow=v] #tocd{grid-column:2;border-inline-end:0;border-inline-start:1px solid var(--rule)}
   #tocd .top{min-height:65px}
+  /* Lies in the page's side padding; the -1px covers the column's border so the two read as one piece */
+  #fold{display:grid;place-items:center;grid-row:2;place-self:center start;z-index:1;width:26px;height:72px;padding:0 0 3px;margin-left:-1px;background:var(--leaf);border-left:0;border-radius:0 10px 10px 0;color:var(--mute);font-size:22px;line-height:1}
+  :root[data-flow=v] #fold{justify-self:end;margin:0 -1px 0 0;border-left:1px solid var(--rule);border-right:0;border-radius:10px 0 0 10px}
+  #fold:hover{color:var(--qing)}
   #toclist summary{font-size:17px}#toclist a{font-size:16px}
 }
 
@@ -186,6 +192,7 @@ footer .mid{display:flex;gap:8px}
   <button id="toc" type="button" popovertarget="tocd" hidden>Contents</button>
   <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
 </header>
+<button id="fold" type="button" aria-label="Contents" aria-controls="tocd" hidden></button>
 <nav id="tocd" aria-labelledby="toch" popover hidden>
   <div class="top"><h2 id="toch">Contents</h2><button type="button" popovertarget="tocd" popovertargetaction="hide">Close</button></div>
   <div id="toclist"></div>
@@ -214,9 +221,11 @@ const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' :
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('toc').hidden = $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = $('fold').hidden = $('flow').hidden = !reading;
   $('tocd').hidden = !reading || (wide.matches && !S.toc);
-  if (wide.matches) $('toc').setAttribute('aria-expanded', S.toc); else $('toc').removeAttribute('aria-expanded');
+  $('fold').setAttribute('aria-expanded', S.toc);
+  $('fold').title = S.toc ? 'Hide contents' : 'Show contents';
+  $('fold').textContent = S.toc === vertical() ? '›' : '‹'; // points the way the column will move
   $('title').textContent = title;
 }
 
@@ -301,6 +310,8 @@ function render(turned = false) {
   $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
   $('next').innerHTML = vertical() ? '‹<span class="lbl"> Next</span>' : '<span class="lbl">Next </span>›';
   $('flow').setAttribute('aria-pressed', vertical());
+  $('words').hidden = !narrow.matches;
+  $('notes').textContent = narrow.matches ? 'Notes' : 'New words and notes';
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
   document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
@@ -452,14 +463,14 @@ $('main').addEventListener('scroll', placeCard, true);
 addEventListener('resize', placeCard);
 $('prev').onclick = () => step(-1);
 $('next').onclick = () => step(1);
-$('words').onclick = () => { S.words = !S.words; if (S.words && narrow.matches) S.notes = false; render(); };
-$('notes').onclick = () => { S.notes = !S.notes; if (S.notes && narrow.matches) S.words = false; render(); };
-// On wide screens Contents folds the column instead of opening the drawer.
-$('toc').onclick = e => { if (wide.matches) { e.preventDefault(); S.toc = !S.toc; render(); } };
+// Narrow: two buttons, one list at a time. Otherwise one button shows both lists.
+$('words').onclick = () => { S.words = !S.words; S.notes = false; render(); };
+$('notes').onclick = () => { S.notes = !S.notes; S.words = S.notes && !narrow.matches; render(); };
+$('fold').onclick = () => { S.toc = !S.toc; render(); };
 wide.onchange = narrow.onchange = () => {
-  if (!S.para || $('bar').hidden) return;
-  if (narrow.matches && S.notes) S.words = false;
-  render();
+  if (!narrow.matches) S.words = S.notes = S.words || S.notes;
+  else if (S.notes) S.words = false;
+  if (S.para && !$('bar').hidden) render();
 };
 $('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
 $('toclist').addEventListener('toggle', e => e.target.open && previews(e.target), true);
