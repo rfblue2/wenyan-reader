@@ -1,0 +1,55 @@
+{
+  "segmentId": "a02dc784-2550-47f1-8f1f-38d9cbb09807",
+  "model": "editor",
+  "inputHash": "sha256:fd66a91867620f1ddf761954b52d558c124a20e2670944c9ff1db5dbe7bf9348",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9dc6b112-5421-4ad5-b9ae-013af991ef87",
+      "anchorTokenIds": [
+        "5c6a5fdb-d937-4320-96c9-92f4bd3019f0",
+        "4e2a4944-9820-4777-b544-741f2ec8ef23",
+        "47d38727-1628-4481-84cd-843435c739f2"
+      ],
+      "body": "The three had very different backgrounds. Lu Zhi was a Confucian scholar who had studied under Ma Rong 馬融 together with Zheng Xuan 鄭玄. Huangfu Song was the nephew of a general, Huangfu Gui 皇甫規. Zhu Jun lost his father young, and his mother sold silk for a living. As a provincial inspector (刺史) he had already put down one revolt.",
+      "sources": [
+        {
+          "label": "Lu Zhi 盧植 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Lu Zhi 盧植 (died 192 CE), courtesy name Zigan 子幹, was a high minister and Confucian scholar at the end of the Later Han period",
+          "url": "http://www.chinaknowledge.de/History/Han/personsluzhi.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷64 盧植傳 (Wikisource)",
+          "excerpt": "盧植字子幹，涿郡涿人也。身長八尺二寸，音聲如鐘。少與鄭玄俱事馬融",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "皇甫嵩字義真，安定朝那人，度遼將軍規之兄子也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "朱儁，字公偉，會稽上虞人也。少孤，母嘗販繒為業。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "又交址賊梁龍等萬餘人，與南海太守孔芝反叛，攻破郡縣。光和元年，即拜儁交址刺史，令過本郡簡募家兵及所調，〈家兵，僮僕之屬。調謂調發之。〉合五千人，分從兩道而入。既到州界，按甲不前，先遣使詣郡，觀賊虛實，宣揚威德，以震動其心；既而與七郡兵俱進逼之，遂斬梁龍，降者數萬人，旬月盡定。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "及黃巾起，公卿多薦儁有才略，拜為右中郎將",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

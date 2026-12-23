@@ -1,0 +1,31 @@
+{
+  "segmentId": "805e8a88-bf21-4522-973f-902fe33d630c",
+  "model": "editor",
+  "inputHash": "sha256:892055b65d33193292a7c28034d349a5b4a634268035ba36d137f265c154aa8b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c18e9581-ebc9-44d9-bfe5-de6e8d2c0140",
+      "anchorTokenIds": [
+        "29906875-787d-4728-9d6a-5de30c14f39d",
+        "8a9d96e7-445b-42d0-a917-923d4c559558",
+        "02b5913a-c7e2-455a-9928-b9ff9c45ed41"
+      ],
+      "body": "The Book of the Later Han (後漢書) records the same three titles. Together they name Heaven, Earth and Man, which the Book of Changes (易) groups as the three powers (三材).",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "角稱「天公將軍」，角弟寶稱「地公將軍」，寶弟梁稱「人公將軍」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "周易 繫辭下 (Wikisource)",
+          "excerpt": "《易》之為書也，廣大悉備：有天道焉，有人道焉，有地道焉，兼三材而兩之，故六。",
+          "url": "https://zh.wikisource.org/wiki/周易/繫辭下",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

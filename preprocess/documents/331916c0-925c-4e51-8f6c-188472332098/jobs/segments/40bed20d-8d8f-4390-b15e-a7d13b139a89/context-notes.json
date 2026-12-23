@@ -1,0 +1,23 @@
+{
+  "segmentId": "40bed20d-8d8f-4390-b15e-a7d13b139a89",
+  "model": "editor",
+  "inputHash": "sha256:063222eb764cff4485379bed946894129615b64f9e9f7853cbc72d4e399f2372",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1230c35a-2c25-42e2-b23e-470f7423ed7e",
+      "anchorTokenIds": [
+        "b72d6621-7f32-45d5-9630-b54b572aae33"
+      ],
+      "body": "The Book of the Later Han (後漢書) says that the rebels all wore the yellow cloth as a badge when Zhang Jue called them to rise. It adds that people of the time also called them 蛾賊. The commentary reads 蛾 as 蟻, “ant”, so the name means “ant bandits”, and explains that it was a comparison for their great numbers.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource), with commentary",
+          "excerpt": "角等知事已露，晨夜馳勑諸方，一時俱起。皆著黃巾為摽幟，〈幟音尺志反，又音試。〉時人謂之「黃巾」，亦名為「蛾賊」。〈蛾音魚綺反，即「蟻」字也。諭賊衆多，故以為名。〉",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
