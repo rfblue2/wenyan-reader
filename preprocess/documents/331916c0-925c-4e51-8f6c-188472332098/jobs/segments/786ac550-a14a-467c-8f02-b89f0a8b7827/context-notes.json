@@ -1,0 +1,38 @@
+{
+  "segmentId": "786ac550-a14a-467c-8f02-b89f0a8b7827",
+  "model": "editor",
+  "inputHash": "sha256:063e984a2d48f7f2493da91c1c0a0d637c54f8544b13590e3931d344491171ea",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7c1c97df-17c0-4692-8822-b0af09a65251",
+      "anchorTokenIds": [
+        "fcb11e92-a910-4095-bf99-200c6e798091",
+        "cce66470-f908-4017-a71b-3c724bd646be",
+        "af73ea05-da3e-4362-a289-4a5fbabf6f05",
+        "c5a0ccba-12ba-49d4-a68d-97580ae3ff3e"
+      ],
+      "body": "The founder of the Han, Liu Bang, also swore over a white horse. In the Records of the Grand Historian (史記), Wang Ling 王陵 recalls that he (高帝, “Emperor Gao”) killed one and made a pact: if anyone not of the Liu family became king, all the realm should attack him. In the 三國志平話, the three brothers kill a white horse for Heaven and a black ox for Earth.",
+      "sources": [
+        {
+          "label": "Emperor Han Gaozu 漢高祖 Liu Bang 劉邦 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Han Gaozu 漢高祖 (r. 206-195 BCE), personal name Liu Bang 劉邦, courtesy name Ji 季, was the founder of the Former Han dynasty 前漢",
+          "url": "http://www.chinaknowledge.de/History/Han/personshangaozu.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "史記 卷9 呂太后本紀 (Wikisource)",
+          "excerpt": "王陵曰：「高帝刑白馬盟曰『非劉氏而王，天下共擊之』。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷009",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "德公最長，關公為次，飛最小。以此大者為兄，小者為弟。宰白馬祭天，殺烏牛祭地。",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

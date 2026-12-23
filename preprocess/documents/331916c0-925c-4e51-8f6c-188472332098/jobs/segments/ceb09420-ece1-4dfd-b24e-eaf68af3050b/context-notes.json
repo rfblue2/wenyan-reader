@@ -1,0 +1,40 @@
+{
+  "segmentId": "ceb09420-ece1-4dfd-b24e-eaf68af3050b",
+  "model": "editor",
+  "inputHash": "sha256:9b1c5a6041f24b978afb6c024df6fe81f7770bc50ed8a9b6883272549c852e85",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f28d5b0d-6f8b-40da-8446-dabe79044cb9",
+      "anchorTokenIds": [
+        "c20e0ed5-3667-4ac4-940d-85dcf2869320",
+        "9299cd8e-e880-4a0c-a944-79352aeaa3a6",
+        "5990a16f-e2e7-4e6a-bd1e-80f7c1240778",
+        "83b37b51-0969-4ebd-99e6-b1c9ece43819",
+        "ef44394f-c04b-492b-a3d9-e471c59c27a1",
+        "d410dc38-204a-4bf5-a95e-0db38d5335a5"
+      ],
+      "body": "In the 三國志平話 the three first compare ages: Liu Bei is the eldest, Guan Yu the second and Zhang Fei the youngest, and they rank themselves as brothers in that order. The Records of the Three Kingdoms (三國志) says that Guan Yu was several years older than Zhang Fei, who treated him as an elder brother.",
+      "sources": [
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "姓劉名備，字玄德……德公不甚樂讀書",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "三人各序年甲：德公最長，關公為次，飛最小。以此大者為兄，小者為弟。",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Zhang Fei",
+          "excerpt": "張飛字益德，涿郡人也，少與關羽俱事先主。羽年長數歲，飛兄事之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
