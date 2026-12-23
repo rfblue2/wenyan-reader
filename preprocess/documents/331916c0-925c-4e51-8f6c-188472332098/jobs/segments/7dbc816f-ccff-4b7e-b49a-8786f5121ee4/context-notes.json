@@ -1,0 +1,31 @@
+{
+  "segmentId": "7dbc816f-ccff-4b7e-b49a-8786f5121ee4",
+  "model": "editor",
+  "inputHash": "sha256:8914ab728ad26ff49fd1837b7baba31d9266ee1bc2f15a98941b2be986c9cab6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d59a6962-bae8-4031-be08-99f6c1c8dcf0",
+      "anchorTokenIds": [
+        "e3ebc0ef-21e6-43f8-9f35-d431a477f794",
+        "f80e1db5-fcc1-4a9d-9119-7ab3d8fabae3",
+        "45492fac-73db-4c46-b046-702938108bdc"
+      ],
+      "body": "The Book of the Later Han (後漢書) tells how the fighting came to Guangzong. Lu Zhi beat Zhang Jue in one battle after another and killed or captured more than ten thousand men. Zhang Jue and those with him fled to Guangzong and held out there, and Lu Zhi built siege works around them.",
+      "sources": [
+        {
+          "label": "後漢書 (Book of the Later Han), 卷64, biography of Lu Zhi",
+          "excerpt": "盧植字子幹，涿郡涿人也",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "label": "後漢書 (Book of the Later Han), 卷64, biography of Lu Zhi",
+          "excerpt": "連戰破賊帥張角，斬獲萬餘人。角等走保廣宗，植築圍",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
