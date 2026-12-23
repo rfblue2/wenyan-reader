@@ -1,0 +1,23 @@
+{
+  "segmentId": "04b2cc37-48f5-40d7-9b83-cdb7874e7acf",
+  "model": "editor",
+  "inputHash": "sha256:a9aaa95f15b06ff9ac4ff16f72144db7b21d490d425276c61eff615d3b509340",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "322ce468-ced1-403f-881f-6af7e5117ea9",
+      "anchorTokenIds": [
+        "9ecf15f6-9b93-4e22-b576-954ee05c4a72"
+      ],
+      "body": "The Book of the Later Han (後漢書) also connects Zhang Jue with a book of Great Peace (太平). Under Emperor Shun, a man named Gong Chong 宮崇 came to the palace and presented a “divine book” of 170 scrolls, which his teacher had obtained by a spring. It was called the 太平清領書. Officials reported that it was uncanny and unorthodox, and it was put away in storage. Later, the history says, Zhang Jue had much of this book.",
+      "sources": [
+        {
+          "label": "後漢書 卷30下 襄楷傳 (Wikisource)",
+          "excerpt": "順帝時，瑯邪宮崇詣闕，上其師干吉於曲陽泉水上所得神書百七十卷，皆縹白素朱介青首朱目，號《太平清領書》。其言以陰陽五行為家，而多巫覡雜語。有司奏崇所上妖妄不經，乃收臧之。後張角頗有其書焉。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷30下",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

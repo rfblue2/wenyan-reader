@@ -1,0 +1,30 @@
+{
+  "segmentId": "1bbc7636-4b73-43bb-ad80-9fec0ce44248",
+  "model": "editor",
+  "inputHash": "sha256:9ee540bca5015d22a6f48f0a582d9435f97cf529c58701252d609f19cf18149e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f7e7889a-a2cd-427a-88ac-cabc18bae075",
+      "anchorTokenIds": [
+        "c3ce313d-ee68-4dc7-88a5-b399f180098a",
+        "ff431dc1-3066-4bc3-825e-150ed9fea15e"
+      ],
+      "body": "The examinations he fails belong to a later age than the story. The state examination system that gave out the title 秀才 was created under the Sui (581–618) and the Tang (618–907). In the Han, a 秀才 was a man presented by his province, one a year from each, to be examined and appointed to office. By Zhang Jue’s time, in the Later Han, even the word had changed to 茂才, to avoid the personal name of the founder, Liu Xiu 劉秀.",
+      "sources": [
+        {
+          "label": "ChinaKnowledge.de, “xiucai 秀才”",
+          "excerpt": "Xiucai 秀才 \"cultivated talent\" was a title bestowed on graduates of a certain examination in the state examination system that was created during the Sui 隋 (581-618) and Tang 唐 (618-907) periods.",
+          "url": "http://www.chinaknowledge.de/History/Terms/xiucai.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "ChinaKnowledge.de, “xiucai 秀才”",
+          "excerpt": "Emperor Wu 漢武帝 (r. 141-87 BCE) decreed that in each province (zhou 州) one \"cultivated talent\" was to be presented annually which was then to be examined and appointed to a post in the state administration. In the Later Han period 後漢 (25-220 CE) the title was called maocai 茂才 \"flourishing talent\", in order to avoid the personal name of the dynastic founder, Liu Xiu 劉秀 (Emperor Guangwu 光武帝, r. 25-57 CE).",
+          "url": "http://www.chinaknowledge.de/History/Terms/xiucai.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

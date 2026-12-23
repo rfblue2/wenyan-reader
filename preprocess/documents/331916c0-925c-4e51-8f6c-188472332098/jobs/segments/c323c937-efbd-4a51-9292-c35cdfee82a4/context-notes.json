@@ -1,0 +1,47 @@
+{
+  "segmentId": "c323c937-efbd-4a51-9292-c35cdfee82a4",
+  "model": "editor",
+  "inputHash": "sha256:3b2efe00347fe0868c4471cd2e7bf9058d09158a6d584e9e7c9cb4acca3eec77",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1d049482-3a52-4ea7-acbe-e5791385355b",
+      "anchorTokenIds": [
+        "e4f3af6d-8b55-4fc4-af5e-8211c99e92a8"
+      ],
+      "body": "南華 points to Zhuangzi 莊子, the Daoist philosopher of the Warring States period, and an English translation of the novel names him outright here. The name comes from a title given long after the Han: in 742 CE, under Emperor Xuanzong of Tang, Zhuangzi was granted the title 南華真人, “Perfected Man of Nanhua”, and his book became the 南華真經.",
+      "sources": [
+        {
+          "label": "Luo Guanzhong, Three Kingdoms (University of California Press), preview on Perlego",
+          "excerpt": "Zhang Jue asked the old man’s name, and he replied, “The Old Hermit From Mount Hua Summit—Zhuangzi, the Taoist sage.”",
+          "url": "https://www.perlego.com/book/1455460/three-kingdoms-a-historical-novel-pdf",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "唐會要 卷50 (Wikisource)",
+          "excerpt": "天寶元年二月二十二日敕文。追贈莊子南華真人。所著書為南華真經。",
+          "url": "https://zh.wikisource.org/zh-hant/唐會要/卷050",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "ChinaKnowledge.de, Tang dynasty event history",
+          "excerpt": "The fourty years long rule of Emperor Xuanzong was a period of glory for the ruling house of Li, especially during his reign-periods Kaiyuan 開元 \"Opening the Origin\" (713-741) and Tianbao 天寶 \"Heavenly Treasure\" (742-755)",
+          "url": "http://www.chinaknowledge.de/History/Tang/tang-event.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "ChinaKnowledge.de, “Zhuangzi 莊子”",
+          "excerpt": "Zhuangzi 莊子 \"Master Zhuang\" is one of the two basic writings of Daoist philosophy from the Warring States period 戰國 (5th cent.-221 BCE).",
+          "url": "http://www.chinaknowledge.de/Literature/Daoists/zhuangzi.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "ChinaKnowledge.de, “Zhuangzi 莊子”",
+          "excerpt": "Traditionally the authorship of the Zhuangzi is ascribed to Zhuang Zhou 莊周 (trad. 369-286 BCE), called Zhuangzi, who lived during the late 4th century in the state of Song 宋.",
+          "url": "http://www.chinaknowledge.de/Literature/Daoists/zhuangzi.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
