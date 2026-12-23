@@ -1,0 +1,40 @@
+{
+  "segmentId": "90aa102f-04b0-45a3-953f-593d3f7f8fb9",
+  "model": "editor",
+  "inputHash": "sha256:8f4543591e79dca5d8c7d0cb12b3f442aad1019c2f6cc0b2d75971248d6303ae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f83f05ad-af2d-4190-8f0d-955a86ddd40f",
+      "anchorTokenIds": [
+        "151c2942-8e3c-4f1a-8b8b-28d64fe415d9",
+        "cf58acc7-f489-4722-bed7-1bf85b55b570",
+        "58b47df8-418c-4cea-acfa-2340e50181f1",
+        "57fcbafd-fcc8-46a7-afad-6ab883ea5486",
+        "f3b65ca0-e691-4023-a198-6c7f759d6876",
+        "278c0ae0-58d9-485b-853c-df12b930aea8"
+      ],
+      "body": "Each year a marquis offered gold at a Han temple rite where a wine called 酎 was drunk. If the gold was underweight or poor in color, he lost his fief. The histories confirm that Liu Zhen fell this way, but give other titles: the Records of the Three Kingdoms (三國志) has 陸城亭侯, the Book of Han (漢書) 陸城侯.",
+      "sources": [
+        {
+          "label": "史記三家註 卷30 平準書 (Wikisource)",
+          "excerpt": "漢儀注王子爲侯，侯歲以戶口酎黃金於漢廟，皇帝臨受獻金以助祭。大祀日飲酎，飲酎受金。金少不如斤兩，色惡，王削縣，侯免國。",
+          "url": "https://zh.wikisource.org/wiki/史記三家註/卷030",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "漢景帝子中山靖王勝之後也。勝子貞，元狩六年封涿縣陸城亭侯，坐酎金失侯，因家焉。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "漢書 卷15 王子侯表 (Wikisource)",
+          "excerpt": "陸城侯貞 中山靖王子。 六月甲午封，十五年，元鼎五年，坐酎金免。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷015",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

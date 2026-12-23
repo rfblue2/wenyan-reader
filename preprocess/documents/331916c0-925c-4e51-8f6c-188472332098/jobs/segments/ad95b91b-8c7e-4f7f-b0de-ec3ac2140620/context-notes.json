@@ -1,0 +1,38 @@
+{
+  "segmentId": "ad95b91b-8c7e-4f7f-b0de-ec3ac2140620",
+  "model": "editor",
+  "inputHash": "sha256:d86f2048a7e1f7f94384c3b9414e9818e15fe74cadbf44af7830b4f95f40ef6e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9de15836-cfbd-45f4-b39d-a0c3b093788a",
+      "anchorTokenIds": [
+        "a8007b7c-3f28-461f-895f-768da19b664e",
+        "3ff716f0-80ad-408e-acd8-23484a817cdf",
+        "2473cd86-83d5-4d8b-bf75-807b653f08f3",
+        "8ef30c82-55e2-4fbb-b111-1a63b4b5e620"
+      ],
+      "body": "The descent is remote. Emperor Jing reigned until 141 BCE, and Liu Bei was born in 161 CE, about three hundred years later, so 玄孫 cannot have its strict sense of great-great-grandson. The line was also a large one: the Book of Han (漢書) says that Liu Sheng had more than 120 sons.",
+      "sources": [
+        {
+          "label": "Emperor Han Jingdi 漢景帝 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Emperor Jingdi 漢景帝 (188-141, r. 157-141 BCE)",
+          "url": "http://www.chinaknowledge.de/History/Han/personshanjingdi.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Liu Bei 劉備 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Liu Bei 劉備 (161-222), courtesy name Xuande 玄德",
+          "url": "http://www.chinaknowledge.de/History/Division/personsliubei.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "漢書 卷53 景十三王傳 (Wikisource)",
+          "excerpt": "中山靖王勝以孝景前三年立。……勝為人樂酒好內，有子百二十餘人。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷053",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

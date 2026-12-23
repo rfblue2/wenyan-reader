@@ -1,0 +1,41 @@
+{
+  "segmentId": "4df02bf4-a0cc-4b62-bac9-e01ffef299f3",
+  "model": "editor",
+  "inputHash": "sha256:1c8be4f360b50da37c5d17213eab0141e5817b97e73e6e82149c9d40e35846e2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b2cd539e-8e23-4e49-8a71-c01f05100e90",
+      "anchorTokenIds": [
+        "2833b2ee-75d8-4dba-be76-d4ef78aa06d0",
+        "271307c8-61e8-4918-a443-836e161f7b60",
+        "b70bdd4a-7583-446a-a371-43c54c089687",
+        "81c490c0-09cd-4d56-b4ad-31f563755802",
+        "0afe1ded-9ad9-40a4-b336-52f4562e813b",
+        "df4ccb05-443e-482d-9f00-9c4841c7c1ab",
+        "34b4a92e-c8b0-42e4-a4ec-703ed2a72842"
+      ],
+      "body": "Recommendation as 孝廉 was a common way into office under the Han. One rule in the Book of the Later Han (後漢書) allowed a commandery one man a year for every 200,000 people. In the Records of the Three Kingdoms (三國志) the man recommended is not Liu Hong but the grandfather, Liu Xiong, who rose to be magistrate of Fan 范.",
+      "sources": [
+        {
+          "label": "chajuzhi 察舉制 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "In 134, Emperor Wu ordered a corresponding edict to present one filial (xiaozhe 孝者) and one incorrupt person (lianzhe 廉者) per commandery (jun 郡). This system became the common form of recruitment during the Han period.",
+          "url": "http://www.chinaknowledge.de/History/Terms/chajuzhi.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷37 桓榮丁鴻列傳 (Wikisource)",
+          "excerpt": "鴻與司空劉方上言：「凡口率之科，宜有階品，蠻夷錯雜，不得爲數。自今郡國率二十萬口歲舉孝廉一人……帝從之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷37",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主祖雄，父弘，世仕州郡。雄舉孝廉，官至東郡范令。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

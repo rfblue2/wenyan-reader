@@ -1,0 +1,57 @@
+{
+  "segmentId": "0be5a230-1843-40b7-9fd5-f5eaa508e81f",
+  "model": "editor",
+  "inputHash": "sha256:90791a17911413b80fa79eeea1d22c98d0bf0e3586d2bb7f9eaf3c1cd6458f13",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "416f7a9f-0308-4645-ad51-70d68c2768ab",
+      "anchorTokenIds": [
+        "acd58ad4-ecce-444c-9038-875a2fadc3a1",
+        "6a1162d5-2908-4e3c-b8f6-c0554c0a93a5",
+        "fd1ee218-f045-4623-b213-f1d3ff9e65bd",
+        "698b700e-02ba-4b69-954f-1858d38efad7",
+        "f759597a-2557-4e3a-ad7b-e3b7e11ed364",
+        "fc4e521e-b865-4370-88b6-16f0acd8ca4c",
+        "7da706a2-439e-463e-bf14-ddcd0e5fedf1",
+        "292b46e4-fa80-45dc-a286-a591339ab957",
+        "137b3fc4-7fa0-4ab0-a1c5-c1e1ba971c2c",
+        "681115eb-ac26-4f94-9a6c-2e3cff6133b6",
+        "ecd3662e-39a2-45e6-8046-85004dadf9c4",
+        "8189777c-7353-4c94-bb56-635243679e27",
+        "e0fdc667-657b-439c-a0b6-ea5273516f24",
+        "8c2d8623-c1af-489b-96c8-53f9c5fc08b0",
+        "a2a51fcc-eb64-41eb-b9ab-c310ec5eeca9",
+        "257b5223-164c-4364-be3d-8a1faa5ecde1",
+        "4cf17a23-71b9-46f7-b702-13bfc53ec6f6",
+        "61a2af49-eed2-4eea-baa0-a16156a62a41",
+        "bfc1f05a-a86b-4795-91e3-281b0367043d",
+        "e0936bc1-32f9-4dcf-82ef-9508458682c4",
+        "4806d2e6-e553-4d2a-bd61-c63e18c5166a",
+        "a8bd5fa7-ee4c-485f-b9e1-bf4d281af8fa",
+        "9d98769c-00c6-4080-9486-43514f704500"
+      ],
+      "body": "Foot measures that survive from the Han are about 23 cm long, so 七尺五寸 is a little over 170 cm. The Records of the Three Kingdoms (三國志) describes Liu Bei with the same height, the hands that hang below the knees, and the ability to see his own ears. The jade-like face and rouged lips are not in that description.",
+      "sources": [
+        {
+          "label": "Electrotype replica, of former Han Dynasty ‘Foot’ measure (Science Museum Group)",
+          "excerpt": "Electrotype replica of Chinese bronze \"Foot\" measure, 9\" long (228.5 mm) inscribed for B. C.11, \"Former Han\" dynasty.",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co57907/electrotype-replica-of-former-han-dynasty-foot-measure",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "An Incised Jade Ruler (J. J. Lally & Co.)",
+          "excerpt": "AN INCISED JADE RULER Eastern Han Dynasty/ Three Kingdoms Period, circa A.D. 3rd Century Length 9 1⁄16 inches (23 cm)",
+          "url": "https://www.jjlally.com/exhibitions/ancient-chinese-jade-neolithic-to-han/an-incised-jade-ruler",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主姓劉，諱備，字玄德……身長七尺五寸，垂手下膝，顧自見其耳。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

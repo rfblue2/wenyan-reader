@@ -1,0 +1,36 @@
+{
+  "segmentId": "64928d24-4ff4-4ccf-a16b-afaf2ccabb33",
+  "model": "editor",
+  "inputHash": "sha256:adaddd0cb81871f91ea0a4eae3963138d2261b7e5d496d91bc258807306a158c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0e6a41bf-0b86-46fe-bea3-9623b2a0e69c",
+      "anchorTokenIds": [
+        "55cf42b6-a3c0-449c-a1b7-dbb2c0eadbb8",
+        "710c2056-cba4-4e12-979f-a9a1312db0bb",
+        "8f355d8a-5ea9-4567-8228-2223ca59f4fa",
+        "a977fb6d-d91b-4363-9d21-afcfcb13a7e7",
+        "4c2d9393-eb13-41b4-9ff1-0d6405e41c70",
+        "ebb0c935-8019-433d-aeef-03838d064ad3",
+        "6266906d-0f5e-4f89-82d0-ea65a4b4e464",
+        "62ebca5d-b869-418b-9bdb-2e357af01440"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) mentions no fortune-teller. It says that people passing by all marveled at Liu Bei’s mulberry tree, and that some said it meant a man of high rank would come from there. The Annals of Han and Jin (漢晉春秋), quoted in the commentary, gives the words 此家必出貴人 to a man of Zhuo named Li Ding 李定.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "先主少孤，與母販履織蓆為業。舍東南角籬上有桑樹生高五丈餘，遙望見童童如小車蓋，往來者皆怪此樹非凡，或謂當出貴人。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource), with commentary",
+          "excerpt": "《漢晉春秋》曰：涿人李定云：「此家必出貴人。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
