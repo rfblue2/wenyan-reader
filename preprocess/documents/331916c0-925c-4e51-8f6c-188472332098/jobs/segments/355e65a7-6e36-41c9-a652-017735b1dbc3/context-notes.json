@@ -1,0 +1,38 @@
+{
+  "segmentId": "355e65a7-6e36-41c9-a652-017735b1dbc3",
+  "model": "editor",
+  "inputHash": "sha256:4b3f3cce0d1be43e51922abec304fd0b9ed029205426c37fdd7ecb5d60faa110",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3150cf1c-f007-4b02-a7bc-78053045b7ce",
+      "anchorTokenIds": [
+        "fe911fbb-0e9a-4be9-a491-70e02c9a3f96",
+        "e78e1586-005d-4e2d-86fb-f04fc4b15972",
+        "d10786a2-27c5-4055-abe3-2f0b4ce85fc2",
+        "94170810-20c8-4d7d-a03b-0b9d40d3a231"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) gives the same two courtesy names, with 長生 as the original one. It also places his home in Hedong, but calls it 解, not 解良. The form 解良 is already in the 三國志平話, a storyteller’s version that preceded the novel.",
+      "sources": [
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Guan Yu",
+          "excerpt": "關羽字雲長，本字長生，河東解人也。亡命奔涿郡。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "話說一人，姓關名羽，字雲長，乃平陽蒲州解良人也",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Sanguo yanyi (ChinaKnowledge.de)",
+          "excerpt": "The novel had precursors in the shape of tale collections (pinghua 平話) based on orally transmitted stories like Sanguozhi pinghua 三國志平話",
+          "url": "http://www.chinaknowledge.de/Literature/Novels/sanguoyanyi.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

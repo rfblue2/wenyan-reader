@@ -1,0 +1,32 @@
+{
+  "segmentId": "15ac25d3-cd73-4192-a7d8-4568f1c37fcf",
+  "model": "editor",
+  "inputHash": "sha256:c597b303d0f88d8c7332a5e105fa41e94e47d45a697bf83538e73699762482c4",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1a6605c2-95fd-45c8-9b1c-7d4c8b473954",
+      "anchorTokenIds": [
+        "32f81c26-ae5f-4af0-8685-ec4aee2fca29",
+        "90d0eac6-965b-4bde-8944-9b3203a41f0b",
+        "f9107479-cf9c-4263-9187-199831a258c3",
+        "cb0ecf86-6c6d-4b0f-aeed-dca0741011e9"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) says only that Guan Yu “fled as a fugitive to Zhuo Commandery” (亡命奔涿郡). It gives no reason and mentions no killing. In the 三國志平話 he does flee after a killing, but the dead man is the magistrate of his county, where the officials were greedy and cruel to the people.",
+      "sources": [
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Guan Yu",
+          "excerpt": "關羽字雲長，本字長生，河東解人也。亡命奔涿郡。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "姓關名羽，字雲長，乃平陽蒲州解良人也，生得神眉鳳目，虯髯，面如紫玉，身長九尺二寸，喜看「春秋左傳」。觀亂臣賊子傳，便生怒惡。因本縣官員貪財好賄，酷害黎民，將縣令殺了，亡命逃遁，前往涿郡。",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

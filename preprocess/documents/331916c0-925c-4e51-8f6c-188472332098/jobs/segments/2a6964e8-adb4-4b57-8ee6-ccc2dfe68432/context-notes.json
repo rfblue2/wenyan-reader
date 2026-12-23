@@ -1,0 +1,29 @@
+{
+  "segmentId": "2a6964e8-adb4-4b57-8ee6-ccc2dfe68432",
+  "model": "editor",
+  "inputHash": "sha256:daedd0cdd93f7550037e9706b201b7c4a124fcc841399541c6cdde904c362a74",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "be1f87f0-42ae-483f-8c16-0eee75a17d17",
+      "anchorTokenIds": [
+        "fe061f02-659e-487d-9fd5-524e791fc1d9"
+      ],
+      "body": "The beard comes from history. This man, who gives his name just below, is Guan Yu 關羽. The Records of the Three Kingdoms (三國志) says that he had a fine beard, and that Zhuge Liang 諸葛亮 for this reason called him simply 髯, “the Beard”, when answering a letter from him.",
+      "sources": [
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Guan Yu",
+          "excerpt": "羽書與諸葛亮，問超人才可誰比類。亮知羽護前，乃答之曰：「孟起兼資文武，雄烈過人，一世之傑，黥、彭之徒，當與益德並驅爭先，猶未及髯之絕倫逸群也。」羽美鬚髯，故亮謂之髯。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Guan Yu",
+          "excerpt": "關羽字雲長，本字長生，河東解人也。亡命奔涿郡。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
