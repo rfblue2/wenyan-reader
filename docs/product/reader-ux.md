@@ -24,7 +24,8 @@ Lists available documents by title.
 Shows the current segment and reading controls:
 
 - Current segment text.
-- Previous and next navigation.
+- Previous and next by clicking the left or right of the page, or with the arrow keys.
+- Chapter and position in the header.
 - Collapsible contents beside the text (a drawer on narrow screens) to jump to any chapter or paragraph.
 - Controls for revealing new glosses or notes.
 
@@ -43,7 +44,7 @@ Default quiet reading layout:
 |                                                      |
 |                                                      |
 +------------------------------------------------------+
-|  < Previous        New Words   Notes        Next >    |
+|                  New Words   Notes                   |
 +------------------------------------------------------+
 ```
 
@@ -51,7 +52,7 @@ The default state shows no glosses, translations, note text, or annotation marks
 
 ### Segment Text
 
-Renders the segment `text` exactly. Each token is clickable; punctuation renders as text but is not clickable.
+Renders the segment `text` exactly. Each token shows its gloss on hover, focus, or tap; punctuation renders as plain text.
 
 Token interaction model:
 
@@ -60,7 +61,7 @@ Displayed text:
 
   [孟子] [見] [梁惠王] 。 [王] [曰] ： [叟] ， [不遠] [千里] [而] [來] ...
 
-Clickable tokens:
+Tokens:
 
   [孟子]    token -> glossId
   [見]      token -> glossId
@@ -68,18 +69,18 @@ Clickable tokens:
 
 Punctuation:
 
-  。 ： ，   rendered as text, not clickable tokens
+  。 ： ，   rendered as text, not tokens
 ```
 
 ## Gloss Behavior
 
-Clicking a token opens the gloss for that specific token occurrence.
+Pointing at a token shows the gloss for that specific token occurrence; moving away hides it. On touch screens, tap.
 
 The gloss comes from the occurrence's `glossId`, not a lookup by surface, because one character can have several senses.
 
 **New Words** reveals the segment's `newGlossIds`: glosses whose first occurrence in document order is this segment (content-defined, not per-user).
 
-The selected gloss appears in a small box next to its token. On large screens new words appear beside the text and notes under it, each in a pane that an arrow tab on its edge hides and shows. Small screens have a button for each and show one at a time below the text. Both start hidden and never cover the text. Selecting a note highlights the tokens it anchors.
+The gloss appears in a small box next to its token. On large screens new words appear beside the text and notes under it, each in a pane that an arrow tab on its edge hides and shows. Small screens have a button for each and show one at a time below the text. Both start hidden and never cover the text. Selecting a note highlights the tokens it anchors.
 
 New glosses for current segment:
 
@@ -97,7 +98,7 @@ New glosses for current segment:
 | 梁惠王    Liang Huiwang King Hui of Liang             |
 | 叟        sou          old man; elder                 |
 +------------------------------------------------------+
-|  < Previous        Hide Words  Notes        Next >     |
+|                  Hide Words  Notes                   |
 +------------------------------------------------------+
 ```
 
@@ -119,7 +120,7 @@ Notes-enabled layout:
 |                         ^ grammar                    |
 |                                                      |
 +------------------------------------------------------+
-|  < Previous        New Words   Hide Notes   Next >     |
+|                  New Words   Hide Notes              |
 +------------------------------------------------------+
 ```
 
@@ -139,13 +140,13 @@ Selected note layout:
 | setting up Mencius' response about benevolence and   |
 | righteousness.                                      |
 +------------------------------------------------------+
-|  < Previous        New Words   Hide Notes   Next >     |
+|                  New Words   Hide Notes              |
 +------------------------------------------------------+
 ```
 
 ## Local User State
 
-None in the first stage: no reading progress, last position, opened glosses or notes, or per-user "seen" state. The current position lives in the URL; without one, open the document or chapter start.
+None in the first stage beyond the light or dark choice: no reading progress, last position, opened glosses or notes, or per-user "seen" state. The current position lives in the URL; without one, open the document or chapter start.
 
 ## Open Questions For Later
 

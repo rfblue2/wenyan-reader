@@ -1,56 +1,69 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-flow="h">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenyan reader</title>
-<meta name="claude:search" content="A quiet reader for Classical Chinese texts that shows one segment at a time, set in vertical ruled columns like a printed classical book. Tap a word to see its pinyin and English gloss, reveal the new words a segment introduces, or show grammar and context notes. Works like an e-reader with previous and next buttons and arrow-key navigation.">
+<script>
+// Before the first paint: the reader's own choice of light or dark, else the system's. Storage may be blocked.
+try { document.documentElement.style.colorScheme = localStorage.getItem('theme') ?? ''; } catch {}
+</script>
+<meta name="claude:search" content="A quiet reader for Classical Chinese texts that shows one segment at a time, laid out like a printed book. Point at a word to see its pinyin and English gloss, reveal the new words a segment introduces, or show grammar and context notes. Works like an e-reader: click the left or right of the page, or use the arrow keys, to turn it.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC&family=Noto+Serif+TC:wght@400;600;700&display=swap">
 <style>
 :root{
-  color-scheme:light dark;
-  /* 竹紙 paper, 松煙 ink, 界欄 rules, 石青 commentary blue, 朱 seal */
-  --paper:light-dark(#eceee4,#1d2125);
-  --leaf:light-dark(#f4f5ee,#24292e);
-  --ink:light-dark(#25292c,#e2e4da);
-  --mute:light-dark(#646b62,#9aa196);
-  --rule:light-dark(#c5cab9,#3a4046);
-  --qing:light-dark(#2c5a86,#8fb6dc);
-  --wash:light-dark(#dbe4ea,#2c3a47);
+  color-scheme:light dark; /* follows the system unless #theme sets it */
+  /* A printed page on a desk. Commentary is 石青 blue, the seal 朱; covers are 磁青 indigo and 栗殼 chestnut */
+  --desk:light-dark(#dedddA,#1c1c1e);
+  --column:light-dark(#eae9e6,#252527);
+  --page:light-dark(#fffefb,#2d2c2a);
+  --ink:light-dark(#1f1d1a,#dfdbd2);
+  --mute:light-dark(#5d5a55,#a8a49b);
+  --rule:light-dark(#d3d0c8,#4a4845);
+  --qing:light-dark(#2c5a86,#93b9de);
+  --wash:light-dark(#dde7ef,#36475a);
+  --shade:light-dark(rgb(40 32 20/.1),rgb(0 0 0/.34));
+  --lift:0 1px 0 var(--rule),0 2px 0 var(--page),0 3px 0 var(--rule),0 1px 4px var(--shade),0 18px 36px -14px light-dark(rgb(40 32 20/.32),rgb(0 0 0/.7));
   --seal:#b8321f;
   --print:"Noto Serif TC","Songti TC","Noto Serif CJK TC",serif;
   --hand:"LXGW WenKai TC","Kaiti TC","STKaiti",var(--print);
+  --ui:system-ui,"PingFang TC","Noto Sans TC",sans-serif;
+  --edge:max(40px,3vw); /* desk showing at each side of the book; the tabs live in it */
+  --pad:clamp(20px,3vw,48px);
+  --turn:clamp(44px,4vw,64px); /* page margin, kept wide enough to click */
 }
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html,body{height:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 var(--print);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);overflow-x:clip}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.6 var(--print);display:grid;grid-template-rows:auto minmax(0,1fr) auto;grid-template-columns:minmax(0,1fr);overflow-x:clip}
 a{color:inherit}
-button,select{font:inherit;font-size:15px;color:inherit;background:none;border:1px solid var(--rule);border-radius:3px;min-height:44px;padding:0 14px;cursor:pointer}
-button:hover,select:hover{border-color:var(--mute)}
-button[aria-pressed=true]{background:var(--qing);border-color:var(--qing);color:var(--paper)}
-button:disabled{opacity:.3;cursor:default}
+button{font:500 15px/1.2 var(--ui);color:inherit;background:none;border:0;border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+button[aria-pressed=true]{background:var(--wash);color:var(--qing)}
+button:disabled{opacity:.3;cursor:default;background:none}
 :focus-visible{outline:2px solid var(--qing);outline-offset:2px}
 
-header{display:flex;align-items:center;gap:14px;padding:10px max(16px,4vw);border-bottom:1px solid var(--rule)}
-.seal{display:grid;place-items:center;width:44px;height:44px;background:var(--seal);color:#f6efe6;border-radius:4px;text-decoration:none;font:700 15px/1.05 var(--print);writing-mode:vertical-rl;letter-spacing:.05em}
-#title{font:600 18px/1.3 var(--print);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-header button{flex:none}
-#toc{margin-inline-start:auto}
+header{display:grid;grid-template-columns:minmax(max-content,1fr) minmax(0,auto) minmax(max-content,1fr);align-items:center;gap:14px;padding:10px var(--edge)}
+.seal{display:grid;place-items:center;width:40px;height:40px;background:var(--seal);color:#f9f3ec;border-radius:5px;text-decoration:none;font:700 14px/1.05 var(--print);writing-mode:vertical-rl;letter-spacing:.05em}
+.head{display:grid;justify-items:center}
+#title{max-width:100%;font:400 15px/1.4 var(--print);color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tools{grid-column:3;justify-self:end;display:flex;gap:4px;margin-inline-end:-14px}
+#theme{background:none;color:var(--mute);display:grid;place-items:center;min-width:44px}
+#theme:hover{color:var(--qing)}
+#theme i{width:18px;height:18px;border:2px solid;border-radius:50%;background:linear-gradient(to right,currentColor 50%,transparent 50%)}
 
 /* Contents: every chapter and paragraph. A column on wide screens (the arrow tab on its edge hides and shows it), a drawer on narrow ones,
-   always on the side opposite the commentary pane so it never hides notes or new words */
-#tocd{inset:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-start:1px solid var(--rule);background:var(--leaf);color:var(--ink);overflow:auto}
-:root[data-flow=h] #tocd{border-inline-start:0;border-inline-end:1px solid var(--rule)}
-@media(max-width:1099px){:root[data-flow=h] #tocd{margin:0 auto 0 0}}
+   always on the side opposite the new words so it never hides them */
+#tocd{inset:0;margin:0 auto 0 0;height:100dvh;max-height:none;width:min(26em,100vw);padding:0;border:0;border-inline-end:1px solid var(--rule);background:var(--column);color:var(--ink);overflow:auto}
 #tocd::backdrop{background:rgb(0 0 0/.3)}
-#tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:10px 20px;border-bottom:1px solid var(--rule);background:var(--leaf)}
-#tocd h2{font:600 18px/1.3 var(--print);margin:0}
-#toclist{padding:4px 20px 28px}
+#tocd .top{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;background:var(--column)}
+#tocd h2{font:700 20px/1.3 var(--ui);margin:0}
+#toclist{padding:0 20px 28px}
 #toclist summary{font:600 19px/1.4 var(--print);padding:12px 0;cursor:pointer;border-bottom:1px solid var(--rule)}
 #toclist summary:hover{color:var(--qing)}
+#toclist summary::marker{color:var(--mute);font-size:.7em}
 #toclist ol{margin:6px 0 14px;padding-inline-start:2.4em;color:var(--mute);font-size:14px}
 #toclist a{display:block;padding:6px 0;font:400 18px/1.5 var(--print);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #toclist a:hover{color:var(--qing)}
@@ -60,148 +73,166 @@ header button{flex:none}
 @media(min-width:1100px){
   #toc,#tocd .top button{display:none}
   body:has(#tocd:not([hidden])){grid-template-columns:minmax(14em,19em) minmax(0,1fr)}
-  :root[data-flow=v] body:has(#tocd:not([hidden])){grid-template-columns:minmax(0,1fr) minmax(14em,19em)}
   body>header{grid-row:1}body>main{grid-row:2}body>footer{grid-row:3}
   body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:2}
-  :root[data-flow=v] body:has(#tocd:not([hidden]))>:is(header,main,footer){grid-column:1}
   #tocd{display:block;position:static;grid-row:1/-1;grid-column:1;width:auto;height:auto;margin:0}
-  :root[data-flow=v] #tocd{grid-column:2;border-inline-end:0;border-inline-start:1px solid var(--rule)}
-  #tocd .top{min-height:65px}
+  #tocd .top{min-height:60px}
   #toclist summary{font-size:17px}#toclist a{font-size:16px}
 }
 
-main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(20px,6vh,72px) max(16px,5vw) 28px}
+main{overflow:auto;display:flex;flex-direction:column;align-items:center;padding:clamp(12px,3vh,32px) max(16px,5vw) 48px}
 main>*{flex:none}
 
-/* Reader: new words beside the page, notes under it; nothing covers the text */
-main.reader{display:grid;align-items:stretch;overflow:visible;padding:0;grid-template:"page side" minmax(0,1fr) "foot side" auto/minmax(0,1fr) auto}
-:root[data-flow=v] main.reader{grid-template:"side page" minmax(0,1fr) "side foot" auto/auto minmax(0,1fr)}
+/* Reader: an open book. The text is one page, new words the facing page, notes the foot of the text page; nothing covers the text */
+main.reader{display:grid;align-items:stretch;overflow:visible;padding:2px var(--edge) 32px;grid-template:"page side" minmax(0,1fr) "foot side" auto/minmax(0,1fr) auto}
+main.reader::before{content:"";grid-area:1/1/-1/-1;background:var(--page);border-radius:4px;box-shadow:var(--lift)}
+main.reader>*{position:relative}
+/* The text page's half of the gutter; the facing page draws its own */
+main.reader:has(#side)::after{content:"";grid-row:1/-1;grid-column:page;justify-self:end;width:44px;background:linear-gradient(to left,var(--shade),transparent);pointer-events:none}
 
-/* Tabs that hide and show a pane. They lie in the page's margin, against whichever pane or window edge is there;
-   the -1px covers the pane's border so the two read as one piece. A closed tab also names its pane. */
-.tab{grid-area:page;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;padding:0;background:var(--leaf);color:var(--mute);font-size:14px;line-height:1}
-.tab:hover{color:var(--qing)}
+/* Tabs that hide and show a pane, standing out into the desk: Contents from its column, the others from the outer edge
+   of the book like index tabs. A closed tab also names its pane. */
+main.reader>.tab{z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:0;padding:0;border:1px solid var(--rule);background:var(--page);color:var(--mute);font-size:13px;line-height:1}
+main.reader>.tab:hover{color:var(--qing)}
 .tab i{flex:none;width:8px;height:8px;border:solid;border-width:2px 2px 0 0}
-.tab.left,.tab.right{flex-direction:column;width:26px;min-height:72px;padding:12px 0}
-.tab.left{place-self:center start;margin-left:-1px;border-left:0;border-radius:0 10px 10px 0}
-.tab.right{place-self:center end;margin-right:-1px;border-right:0;border-radius:10px 0 0 10px}
-.tab.bottom{place-self:end center;height:26px;min-width:72px;padding:0 14px;margin-bottom:-1px;border-bottom:0;border-radius:10px 10px 0 0}
+main.reader>:is(.left,.right){grid-area:1/1/-1/-1;flex-direction:column;width:26px;min-height:72px;padding:12px 0;border-left:0;border-radius:0 9px 9px 0}
 :is(.left,.right)>span{writing-mode:vertical-rl}
+main.reader>#tab-toc{background:var(--column);place-self:center start;margin-left:calc(-1px - var(--edge))}
+#tab-words{place-self:center end;margin-right:-26px}
+main.reader>.bottom{grid-row:1/-1;grid-column:page;place-self:end center;height:26px;min-width:72px;padding:0 14px;margin-bottom:-26px;border-top:0;border-radius:0 0 9px 9px}
 
-/* The page: ruled columns, read top-to-bottom, right-to-left */
-.page{grid-area:page;min-height:0;margin:clamp(16px,4vh,44px) max(32px,4vw) max(34px,4vh);overflow:auto;direction:rtl;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0}
+/* The page. Each half of it is a button that turns the page; only the text itself sits above them */
+.page{grid-area:page;z-index:1;min-height:0;margin:clamp(18px,4vh,44px) var(--turn);overflow:auto;display:flex;justify-content:safe center;align-items:safe center;padding:4px 0;pointer-events:none}
+.turn{grid-area:page;width:50%;min-height:0;padding:0 14px;border-radius:4px;color:var(--mute);display:flex;align-items:center}
+.turn::before{content:"";width:11px;height:11px;border:solid;border-width:2px 2px 0 0;rotate:45deg}
+#prev::before{rotate:225deg}
+#next{justify-self:end;justify-content:flex-end}
+.turn:hover{background:none;color:var(--qing)}
+.turn:disabled{opacity:0}
+.turn:focus-visible{outline-offset:-4px}
 .g{white-space:nowrap}
-#text{writing-mode:vertical-rl;direction:ltr;flex:none;--size:clamp(28px,4vw,44px);font:400 var(--size)/2.1 var(--print);letter-spacing:.14em;line-break:strict;
-  height:min(11.5em,100%);min-height:6em;padding-inline:.4em;
-  border-block:1px solid var(--rule);border-inline:3px double var(--rule);
-  background:repeating-linear-gradient(to left,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh);background-origin:content-box;background-clip:padding-box}
-:root[data-flow=h] .page{direction:ltr}
-:root[data-flow=h] #text{writing-mode:horizontal-tb;height:auto;min-height:0;width:min(16em,100%);background:repeating-linear-gradient(to bottom,transparent 0 calc(1lh - 1px),var(--rule) calc(1lh - 1px) 1lh)}
-#text.turn{animation:turn .32s ease-out}
+#text{pointer-events:auto;flex:none;--size:clamp(28px,3.4vw,42px);font:400 var(--size)/2 var(--print);letter-spacing:.14em;line-break:strict;width:min(16em,100%)}
+#text.fresh{animation:turn .32s ease-out}
 @keyframes turn{from{opacity:0}to{opacity:1}}
 
-.tok{all:unset;cursor:pointer;border-radius:2px;transition:background-color .15s}
+.tok{all:unset;cursor:pointer;border-radius:3px;transition:background-color .15s}
 .tok:hover,.tok.on,.tok.hl{background:var(--wash)}
-.tok.on,.tok[aria-pressed=true]{background:var(--wash);color:inherit;box-shadow:inset 0 0 0 1px var(--qing)}
+.tok.common{color:var(--mute)}
 .tok:focus-visible{outline:2px solid var(--qing)}
 .notes .tok.anc{text-emphasis:filled dot var(--qing);text-emphasis-position:under right}
 .mark{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:1.25em;height:1.25em;margin:.15em;border:1px solid var(--qing);border-radius:50%;color:var(--qing);font:400 calc(var(--size) * .4)/1 var(--hand);letter-spacing:0;vertical-align:middle}
-.mark:hover,.mark:focus-visible,.mark.sel{background:var(--qing);color:var(--paper)}
+.mark:hover,.mark:focus-visible,.mark.sel{background:var(--qing);color:var(--page)}
 
-/* Commentary panes: everything added to the text is in the hand face and blue ink */
-#side,#foot{min-height:0;overflow:auto;background:var(--leaf);padding:20px clamp(16px,2vw,28px)}
-#side{grid-area:side;width:clamp(17em,26vw,24em);border-inline-end:1px solid var(--rule)}
-:root[data-flow=h] #side{border-inline-end:0;border-inline-start:1px solid var(--rule)}
-#foot{grid-area:foot;max-height:34dvh;padding-inline:max(32px,4vw);border-top:1px solid var(--rule)}
+/* Commentary: everything added to the text is in the hand face and blue ink */
+#side,#foot{min-height:0;overflow:auto}
+#side{grid-area:side;width:clamp(17em,26vw,24em);padding:clamp(18px,4vh,36px) var(--pad) 20px;background:linear-gradient(to right,var(--shade),transparent) left/44px 100% no-repeat}
+/* A footnote's short rule */
+#foot{grid-area:foot;max-height:34dvh;margin:0 var(--pad) 16px;padding:14px 8px 0;background:linear-gradient(var(--mute),var(--mute)) 8px 0/7em 1px no-repeat}
 #foot section{columns:22em;column-gap:36px}
 #foot h2{column-span:all}
 #foot .note{break-inside:avoid}
-.card{position:fixed;z-index:3;background:var(--leaf);border:1px solid var(--rule);border-inline-start:3px solid var(--qing);padding:8px 14px 10px;min-width:8em;max-width:min(22em,90vw)}
+#foot .note:first-of-type{border-top-color:transparent}
+.card{position:fixed!important;z-index:3;pointer-events:none;background:var(--page);border:1px solid var(--rule);border-radius:12px;box-shadow:0 10px 32px light-dark(rgb(40 32 20/.24),rgb(0 0 0/.6));padding:10px 18px 13px;min-width:8em;max-width:min(22em,90vw)}
 .card b{display:block;font:400 26px/1.3 var(--hand)}
 .card i{display:block;font:400 17px/1.4 var(--hand);color:var(--qing);font-style:normal}
 .card span{display:block;margin-top:2px}
-:is(#side,#foot) h2{font:600 15px/1 var(--print);color:var(--mute);margin:0 0 6px}
+.card small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
+:is(#side,#foot) h2{font:600 14px/1 var(--ui);color:var(--mute);margin:0 0 8px}
 .w{display:grid;grid-template-columns:3.6em 6em minmax(0,1fr);gap:10px;padding:8px 0;align-items:baseline;border-top:1px solid var(--rule)}
+.w:first-of-type{border-top-color:transparent}
 .w b{font:400 24px/1.3 var(--hand)}.w i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
-.note{padding:12px 8px;margin:0 -8px;border-top:1px solid var(--rule);cursor:pointer}.note p{margin:0}
-.note.sel{background:var(--wash);border-top-color:var(--qing)}
+.note{padding:10px 8px;margin:0 -8px;border-top:1px solid var(--rule);border-radius:3px;font-size:16px;cursor:pointer}.note p{margin:0}
+.note.sel{background:var(--wash)}
 .note .k{font:400 17px/1 var(--hand);color:var(--qing);margin-inline-end:10px}
 .note small{display:block;color:var(--mute);margin-top:6px;font-size:14px}
-.empty{color:var(--mute);margin:0;padding-top:8px;border-top:1px solid var(--rule)}
+.empty{color:var(--mute);margin:0;padding-top:8px}
 
-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px max(16px,4vw);border-top:1px solid var(--rule)}
-footer .mid{display:flex;gap:8px}
-:root[data-flow=v] #next{order:-1}:root[data-flow=v] #prev{order:9}
-#pos{display:flex;align-items:center;gap:10px;color:var(--mute);font-size:14px}
-.pips{display:flex;gap:4px}.pips i{width:6px;height:6px;border-radius:50%;border:1px solid var(--mute)}.pips i.on{background:var(--ink);border-color:var(--ink)}
+footer{display:flex;justify-content:center;gap:4px;padding:0 var(--edge) 10px}
+#pos{display:flex;align-items:center;gap:10px;color:var(--mute);font:400 13px/1.4 var(--ui)}
+.pips{display:flex;gap:4px}.pips i{width:6px;height:6px;border-radius:50%;border:1px solid var(--mute)}.pips i.on{background:var(--mute)}
 
-/* Library: each text as a 題簽 title slip */
-.lib{width:min(100%,44em)}
-.lib h1{font:600 22px/1.2 var(--print);margin:0 0 28px}
-.shelf{display:flex;flex-wrap:wrap;gap:28px}
-.book{display:flex;flex-direction:column;align-items:center;gap:12px}
-.slip{display:block;writing-mode:vertical-rl;text-decoration:none;background:var(--leaf);border:1px solid var(--rule);outline:3px double var(--rule);outline-offset:-7px;padding:22px 14px;min-inline-size:7em;font:600 26px/1.2 var(--print);letter-spacing:.2em}
-.slip:hover{border-color:var(--qing);color:var(--qing)}
-.book .st{font-size:14px;color:var(--mute)}
-.msg{color:var(--mute);max-width:36em}
-.start{max-width:36em;margin:0 0 32px;padding:12px 16px;background:var(--leaf);border-inline-start:3px solid var(--qing)}
+/* Library: thread-bound books, cloth covers stitched at the right with a pasted 題簽 title slip */
+main h1{font:700 clamp(28px,4vw,36px)/1.2 var(--ui);margin:0 0 8px}
+.lib{width:min(100%,60em)}
+.start{max-width:36em;margin:0;color:var(--mute)}
 .start a{color:var(--qing)}
-.tok.common{color:var(--mute)}
-.card small{display:block;margin-top:6px;font-size:14px;color:var(--mute)}
-/* Common words */
-.cw{width:min(100%,44em)}
-.cw h1{font:600 22px/1.2 var(--print);margin:0 0 6px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,176px));gap:44px 36px;margin-top:36px}
+.book{display:flex;flex-direction:column;gap:14px}
+.cover{--cloth:#2a4461;--thread:rgb(245 238 222/.72);position:relative;aspect-ratio:5/7;padding:14px;border-radius:2px 3px 3px 2px;text-decoration:none;
+  background:
+    linear-gradient(var(--thread),var(--thread)) right 18px top 0/1.5px 100% no-repeat,
+    linear-gradient(var(--thread),var(--thread)) right 0 top 7%/18px 1.5px no-repeat,
+    linear-gradient(var(--thread),var(--thread)) right 0 top 35.7%/18px 1.5px no-repeat,
+    linear-gradient(var(--thread),var(--thread)) right 0 top 64.3%/18px 1.5px no-repeat,
+    linear-gradient(var(--thread),var(--thread)) right 0 top 93%/18px 1.5px no-repeat,
+    repeating-linear-gradient(0deg,rgb(255 255 255/.05) 0 1px,transparent 1px 3px),
+    repeating-linear-gradient(90deg,rgb(0 0 0/.09) 0 1px,transparent 1px 3px),var(--cloth);
+  box-shadow:0 1px 3px rgb(0 0 0/.35),0 16px 26px -10px rgb(0 0 0/.45);transition:translate .2s}
+.book:nth-child(even) .cover{--cloth:#6a4634}
+.cover:hover{translate:0 -4px}
+.cover span{display:block;width:max-content;max-width:70%;max-height:100%;overflow:hidden;writing-mode:vertical-rl;padding:14px 7px;background:#f7f2e4;color:#1f1d1a;outline:1px solid #1f1d1a;outline-offset:-4px;font:600 22px/1.3 var(--print);letter-spacing:.16em}
+.book .st{align-self:start;font:400 14px/1.4 var(--ui);color:var(--mute)}
+.msg{color:var(--mute);max-width:36em}
+.msg code{font-size:14px;background:var(--page);padding:1px 5px;border-radius:3px}
+
+/* Common words and progress: a single printed page */
+.cw,.stat{background:var(--page);border-radius:4px;box-shadow:var(--lift);padding:clamp(20px,5vw,56px)}
+:is(.cw,.stat) nav{font:400 14px/1.4 var(--ui);color:var(--mute);margin-bottom:14px}
+:is(.cw,.stat) h1{font-family:var(--print)}
+.cw{width:min(100%,46em)}
 .cw>p{color:var(--mute);margin:0 0 24px;max-width:40em}
-.cw nav{font-size:14px;color:var(--mute);margin-bottom:10px}
 .cw section{display:grid;grid-template-columns:3em minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
 .cw section>b{font:400 36px/1.1 var(--hand)}
 .cw ul{list-style:none;margin:0;padding:0}
 .cw li{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;padding:3px 0}
 .cw li i{font:400 16px var(--hand);color:var(--qing);font-style:normal}
-.msg code{font-size:14px;background:var(--leaf);padding:1px 5px;border-radius:3px}
 
 /* Status */
-.stat{width:min(100%,48em)}
-.stat nav{font-size:14px;color:var(--mute);margin-bottom:10px}
-.stat h1{font:600 clamp(24px,3.6vw,32px)/1.25 var(--print);margin:0 0 6px}
+.stat{width:min(100%,52em)}
 .stat .sum{color:var(--mute);margin:0 0 20px}
 .stat table{width:100%;border-collapse:collapse}
 .stat td,.stat th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
-.stat th{font-size:14px;font-weight:600;color:var(--mute)}
+.stat :is(td,th):first-child{padding-left:0}
+.stat th{font:600 14px/1.4 var(--ui);color:var(--mute)}
 .stat td.han{font-size:20px}
 .stat td a{text-decoration:none}.stat td a:hover{color:var(--qing)}
 .stat .seg{font:400 clamp(24px,4vw,34px)/1.8 var(--print);margin:0 0 20px}
 .stat ul{margin:4px 0 0;padding-left:18px;font-size:14px}
-.pill{display:inline-block;font-size:13px;line-height:1;padding:5px 8px;border-radius:3px;border:1px solid var(--rule);color:var(--mute);white-space:nowrap}
+.pill{display:inline-block;font:400 13px/1 var(--ui);padding:5px 8px;border-radius:5px;border:1px solid var(--rule);color:var(--mute);white-space:nowrap}
 .pill.complete{color:var(--qing);border-color:var(--qing)}.pill.in-progress{color:var(--ink);border-color:var(--ink)}
-.pill.blocked,.pill.failed{color:var(--seal);border-color:var(--seal)}.pill.stale{border-style:dashed}
-.bar{display:inline-block;width:6em;height:5px;background:var(--rule);vertical-align:middle;margin-right:8px}
+.pill.blocked,.pill.failed{color:light-dark(var(--seal),#ee8a78);border-color:currentColor}.pill.stale{border-style:dashed}
+.bar{display:inline-block;width:6em;height:5px;border-radius:3px;overflow:hidden;background:var(--rule);vertical-align:middle;margin-right:8px}
 .bar i{display:block;height:100%;background:var(--qing)}
 
-@media(min-width:901px){footer .mid{display:none}}
-@media(max-width:1099px){#tab-toc{display:none}}
+@media(min-width:901px){footer{display:none}}
+@media(max-width:1099px){#tab-toc{display:none!important}}
+/* Small screens: the page fills the screen, with no desk around it */
 @media(max-width:900px){
-  main.reader,:root[data-flow=v] main.reader{overflow:hidden;padding:clamp(16px,4vh,44px) max(16px,4vw);gap:16px;grid-template:"page" minmax(0,1fr) "side" auto/minmax(0,1fr)}
+  :root{--edge:max(16px,4vw)}
+  body:has(main.reader){background:var(--page)}
+  main.reader{overflow:hidden;padding-block:clamp(8px,2vh,24px);gap:16px;grid-template:"page" minmax(0,1fr) "side" auto/minmax(0,1fr)}
   main.reader:not(:has(#side,#foot)){row-gap:0}
-  .page{margin:0}
-  .tab{display:none}
-  #side,#foot,:root[data-flow=h] #side{grid-area:side;width:auto;max-height:42dvh;padding:14px 0 0;background:none;border:0;border-top:1px solid var(--rule)}
+  main.reader::before,main.reader::after{display:none}
+  .page{margin:0 32px}
+  .turn{padding:0 4px}
+  main.reader>.tab{display:none}
+  #side,#foot{grid-area:side;width:auto;max-height:42dvh;margin:0;padding:14px 8px 0;background:linear-gradient(var(--mute),var(--mute)) 8px 0/7em 1px no-repeat}
 }
 @media(max-width:600px){
-  header{gap:10px}#title{display:none}
-  footer #pos{order:-2;width:100%;justify-content:center}
-  .lbl{display:none}#prev,#next{font-size:20px;padding:0 16px}
+  .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
 }
-@media(prefers-reduced-motion:reduce){.tok{transition:none}#text.turn{animation:none}}
-@media(min-width:901px) and (max-width:1400px){.w{grid-template-columns:3.6em minmax(0,1fr)}.w span{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.tok,.cover{transition:none}#text.fresh{animation:none}}
+@media(min-width:901px) and (max-width:1400px){.w{grid-template-columns:3.6em minmax(0,1fr);row-gap:0}.w span{grid-column:2}}
 </style>
 </head>
 <body>
 <header>
   <a href="#" class="seal" aria-label="Library">文言</a>
-  <span id="title"></span>
-  <button id="toc" type="button" popovertarget="tocd" hidden>Contents</button>
-  <button id="flow" type="button" aria-pressed="false" hidden>Vertical</button>
+  <div class="head"><span id="title"></span><span id="pos"></span></div>
+  <div class="tools">
+    <button id="toc" type="button" popovertarget="tocd" hidden>Contents</button>
+    <button id="theme" type="button" aria-label="Dark mode"><i></i></button>
+  </div>
 </header>
 <nav id="tocd" aria-labelledby="toch" popover hidden>
   <div class="top"><h2 id="toch">Contents</h2><button type="button" popovertarget="tocd" popovertargetaction="hide">Close</button></div>
@@ -209,10 +240,8 @@ footer .mid{display:flex;gap:8px}
 </nav>
 <main id="main"><p class="msg">Loading…</p></main>
 <footer id="bar" hidden>
-  <button id="prev" type="button" aria-label="Previous"></button>
-  <span class="mid"><button id="words" type="button" aria-pressed="false">New words</button><button id="notes" type="button" aria-pressed="false">Notes</button></span>
-  <span id="pos"></span>
-  <button id="next" type="button" aria-label="Next"></button>
+  <button id="words" type="button" aria-pressed="false">New words</button>
+  <button id="notes" type="button" aria-pressed="false">Notes</button>
 </footer>
 <script>
 {
@@ -221,17 +250,16 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const cache = new Map();
 const json = url => cache.get(url) ?? cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); })).get(url);
 let base = 'content/';
-const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, toc: true, words: false, notes: false, tok: null, note: null, common: new Set()};
+const S = {doc: null, chapters: [], paras: [], gloss: new Map(), pi: 0, si: 0, para: null, toc: false, words: false, notes: false, note: null, common: new Set()};
 const commonKey = g => `${g.surface}|${g.pinyin}`;
 // Same breakpoints as the CSS: contents is a column when wide; when narrow, words and notes share one pane.
 const wide = matchMedia('(min-width:1100px)'), narrow = matchMedia('(max-width:900px)');
-const vertical = () => document.documentElement.dataset.flow === 'v';
 
 const findBase = () => fetch('content/index.json').then(r => r.ok ? 'content/' : '../content/', () => '../content/');
 
 function chrome(reading, title = '') {
   $('main').className = reading ? 'reader' : '';
-  $('bar').hidden = !reading; $('toc').hidden = $('flow').hidden = !reading;
+  $('bar').hidden = !reading; $('toc').hidden = $('pos').hidden = !reading;
   $('tocd').hidden = !reading || (wide.matches && !S.toc);
   $('title').textContent = title;
 }
@@ -241,8 +269,8 @@ async function library() {
   document.title = 'Wenyan reader';
   const lib = await json(base + 'index.json');
   const start = lib.commonWordsPath ? '<p class="start">New to Classical Chinese? Learn the <a href="#w">common words</a> first. They appear on almost every page, and the reader marks them in lighter ink.</p>' : '';
-  $('main').innerHTML = `<div class="lib"><h1>Texts</h1>${start}${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
-    `<div class="book"><a class="slip" href="#r-${esc(d.id)}" lang="zh-Hant">${esc(d.title)}</a><a class="st" href="#s-${esc(d.id)}">Progress</a></div>`).join('')}</div>`
+  $('main').innerHTML = `<div class="lib"><h1>Library</h1>${start}${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
+    `<div class="book"><a class="cover" href="#r-${esc(d.id)}" lang="zh-Hant"><span>${esc(d.title)}</span></a><a class="st" href="#s-${esc(d.id)}">Progress</a></div>`).join('')}</div>`
     : '<p class="msg">No texts are packaged yet. Run <code>uv run wenyan preprocess package-document &lt;slug&gt;</code> to add one.</p>'}</div>`;
 }
 
@@ -257,7 +285,7 @@ async function commonPage() {
   chrome(false);
   document.title = 'Common words';
   const words = await commonWords();
-  $('main').innerHTML = `<div class="cw"><nav><a href="#">Texts</a></nav><h1>Common words</h1><p>The ${words.length} words that appear most across classical texts, most frequent first. Many have several senses; the reader shows which one applies in each passage.</p>${words.map(w =>
+  $('main').innerHTML = `<div class="cw"><nav><a href="#">Library</a></nav><h1>Common words</h1><p>The ${words.length} words that appear most across classical texts, most frequent first. Many have several senses; the reader shows which one applies in each passage.</p>${words.map(w =>
     `<section><b lang="zh-Hant">${esc(w.surface)}</b><ul>${w.senses.map(x => `<li><i>${esc(x.pinyin)}</i><span>${esc(x.gloss)}</span></li>`).join('')}</ul></section>`).join('') || '<p class="msg">The common word list hasn\'t been packaged yet.</p>'}</div>`;
 }
 
@@ -279,7 +307,7 @@ async function openDoc(id) {
 async function show(pi, si) {
   S.pi = pi; S.para = await json(S.paras[pi].url);
   S.si = si < 0 ? S.para.segments.length - 1 : Math.min(si, S.para.segments.length - 1);
-  S.tok = null; S.note = null;
+  S.note = null;
   const hash = `#r-${S.doc.id}-${S.paras[pi].id}-${S.si + 1}`;
   if (location.hash !== hash) history.replaceState(null, '', hash);
   render(true);
@@ -287,6 +315,8 @@ async function show(pi, si) {
 
 // Button on the edge of a pane; `key` is the S flag it flips. The arrow points the way the pane will move.
 const tab = (key, edge, name) => `<button id="tab-${key}" class="tab ${edge}" data-key="${key}" type="button" aria-expanded="${S[key]}" aria-label="${name}" title="${S[key] ? 'Hide' : 'Show'} ${name.toLowerCase()}">${S[key] ? '' : `<span>${name}</span>`}<i style="rotate:${{left: 225, right: 45, bottom: 135}[edge] + (S[key] ? 0 : 180)}deg"></i></button>`;
+
+const turner = (id, name, end) => `<button id="${id}" class="turn" type="button" aria-label="${name}"${end ? ' disabled' : ''}></button>`;
 
 function render(turned = false) {
   if (!S.notes) S.note = null;
@@ -302,31 +332,25 @@ function render(turned = false) {
     const [, close, next] = gap.match(/^(.*?)([「『（《〈“‘]*)$/s);
     let marks = '';
     if (S.notes) seg.notes.forEach((n, ni) => { if (n.anchorTokenIds.at(-1) === t.id) marks += `<button class="mark${ni === S.note ? ' sel' : ''}" data-n="${ni}" type="button" aria-label="${n.type === 'grammar' ? 'Grammar' : 'Context'} note">${n.type === 'grammar' ? '文' : '注'}</button>`; });
-    html += `<span class="g">${esc(open)}<button class="tok${anchors.has(t.id) ? ' anc' : ''}${isCommon(t) ? ' common' : ''}${lit.has(t.id) ? ' hl' : ''}${t.id === S.tok ? ' on' : ''}" aria-pressed="${t.id === S.tok}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>${marks}${esc(close)}</span>`;
+    html += `<span class="g">${esc(open)}<button class="tok${anchors.has(t.id) ? ' anc' : ''}${isCommon(t) ? ' common' : ''}${lit.has(t.id) ? ' hl' : ''}" data-t="${esc(t.id)}" type="button">${esc(seg.text.slice(t.start, t.end))}</button>${marks}${esc(close)}</span>`;
     open = next;
   });
   html += esc(open);
-  // Everything in main is rebuilt, so carry over scroll positions and the focused tab.
+  // Everything in main is rebuilt, so carry over scroll positions and the focused button.
   const scrolls = turned ? [] : ['page', 'side', 'foot'].map(id => [id, $(id)?.scrollLeft, $(id)?.scrollTop]);
-  const focused = document.activeElement?.closest('.tab')?.id;
-  chrome(true, S.doc.title);
+  const focused = document.activeElement?.closest('.tab, .turn')?.id;
+  const total = S.paras.length, n = S.para.segments.length, here = S.paras[S.pi];
+  chrome(true, `${S.doc.title}\u3000${here.chapter.title}`);
   markContents();
-  $('main').innerHTML = `<div class="page" id="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' turn' : ''}" lang="zh-Hant">${html}</div></div>`
-    + tab('toc', vertical() ? 'right' : 'left', 'Contents') + tab('words', vertical() ? 'left' : 'right', 'New words') + tab('notes', 'bottom', 'Notes')
+  $('main').innerHTML = turner('prev', 'Previous', S.pi === 0 && S.si === 0) + `<div class="page" id="page"><div id="text" class="${S.notes ? 'notes' : ''}${turned ? ' fresh' : ''}" lang="zh-Hant">${html}</div></div>` + turner('next', 'Next', S.pi === total - 1 && S.si === n - 1)
+    + tab('toc', 'left', 'Contents') + tab('words', 'right', 'New words') + tab('notes', 'bottom', 'Notes')
     + (S.words ? `<aside id="side" aria-label="New words">${wordsPanel(seg)}</aside>` : '')
-    + (S.notes ? `<aside id="foot" aria-label="Notes">${notesPanel(seg)}</aside>` : '') + glossCard(seg);
+    + (S.notes ? `<aside id="foot" aria-label="Notes">${notesPanel(seg)}</aside>` : '');
   for (const [id, x, y] of scrolls) if (x || y) $(id)?.scrollTo(x, y);
   if (focused) $(focused).focus({preventScroll: true});
   document.querySelector('.note.sel')?.scrollIntoView({block: 'nearest'});
-  placeCard();
 
-  const total = S.paras.length, n = S.para.segments.length, here = S.paras[S.pi];
   $('pos').innerHTML = `<span>Paragraph ${here.n} of ${here.chapter.paragraphCount ?? here.chapter.paragraphs.length}</span>${n > 1 ? `<span class="pips" aria-label="Part ${S.si + 1} of ${n}">${Array.from({length: n}, (_, i) => `<i class="${i === S.si ? 'on' : ''}"></i>`).join('')}</span>` : ''}`;
-  $('prev').disabled = S.pi === 0 && S.si === 0;
-  $('next').disabled = S.pi === total - 1 && S.si === n - 1;
-  $('prev').innerHTML = vertical() ? '<span class="lbl">Previous </span>›' : '‹<span class="lbl"> Previous</span>';
-  $('next').innerHTML = vertical() ? '‹<span class="lbl"> Next</span>' : '<span class="lbl">Next </span>›';
-  $('flow').setAttribute('aria-pressed', vertical());
   $('words').setAttribute('aria-pressed', S.words);
   $('notes').setAttribute('aria-pressed', S.notes);
   document.title = `${S.paras[S.pi].chapter.title} · ${S.doc.title}`;
@@ -383,25 +407,27 @@ function isCommon(t) {
   return !!g && S.common.has(commonKey(g));
 }
 
-function glossCard(seg) {
-  const g = entry(seg.tokens.find(t => t.id === S.tok)?.glossId);
-  return g ? `<div class="card" role="dialog" aria-label="${esc(g.surface)}"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span>${S.common.has(commonKey(g)) ? '<small>Common word</small>' : ''}</div>` : '';
+// Shows the definition of a token's occurrence, or hides it when `btn` is null.
+function define(btn) {
+  const old = document.querySelector('.tok.on');
+  if (btn === old && $('gloss')) return;
+  $('gloss')?.remove();
+  old?.classList.remove('on'); old?.removeAttribute('aria-describedby');
+  const g = btn && entry(S.para.segments[S.si].tokens.find(t => t.id === btn.dataset.t)?.glossId);
+  if (!g) return;
+  btn.classList.add('on'); btn.setAttribute('aria-describedby', 'gloss');
+  $('main').insertAdjacentHTML('beforeend', `<div class="card" id="gloss" role="tooltip"><b lang="zh-Hant">${esc(g.surface)}</b><i>${esc(g.pinyin)}</i><span>${esc(g.gloss)}</span>${S.common.has(commonKey(g)) ? '<small>Common word</small>' : ''}</div>`);
+  placeCard();
 }
 
-// The word box sits next to its token, on the side away from the text still to be read where it fits.
+// The word box sits under its token, or above it where it doesn't fit.
 function placeCard() {
   const card = document.querySelector('.card'), btn = document.querySelector('.tok.on');
   if (!card || !btn) return;
   const r = btn.getBoundingClientRect(), w = card.offsetWidth, h = card.offsetHeight, gap = 8;
-  let x, y;
-  if (vertical()) {
-    x = r.right + gap + w <= innerWidth ? r.right + gap : r.left - gap - w;
-    y = r.top;
-  } else {
-    x = r.left; y = r.bottom + gap;
-    if (y + h > innerHeight - 70) y = r.top - gap - h;
-  }
-  card.style.left = `${Math.max(8, Math.min(x, innerWidth - w - 8))}px`;
+  let y = r.bottom + gap;
+  if (y + h > innerHeight - 70) y = r.top - gap - h;
+  card.style.left = `${Math.max(8, Math.min(r.left, innerWidth - w - 8))}px`;
   card.style.top = `${Math.max(8, Math.min(y, innerHeight - h - 8))}px`;
 }
 
@@ -447,7 +473,7 @@ async function statusPage(ids) {
     body = `<p class="seg" lang="zh-Hant">${esc(p.text)}</p><table><tr><th>Step</th><th>Status</th><th>Detail</th></tr>${p.components.map(c =>
       `<tr><td>${esc(c.kind)}</td><td>${pill(c.status)}</td><td>${c.blockedReason ? esc(c.blockedReason) : ''}${c.requiredFixes.length ? `<ul>${c.requiredFixes.map(f => `<li>${f.surface ? `<b lang="zh-Hant">${esc(f.surface)}</b> ` : ''}${esc(f.message || f.problem || f.finding || f.reason || f.detail || '')}</li>`).join('')}</ul>` : ''}</td></tr>`).join('')}</table>`;
   }
-  $('main').innerHTML = `<div class="stat"><nav>${['<a href="#">Texts</a>', ...crumbs].join(' › ')}</nav><h1>${title}</h1>${body}</div>`;
+  $('main').innerHTML = `<div class="stat"><nav>${['<a href="#">Library</a>', ...crumbs].join(' › ')}</nav><h1>${title}</h1>${body}</div>`;
   document.title = `Progress: ${d.title}`;
 }
 
@@ -470,32 +496,44 @@ async function route() {
 $('main').addEventListener('click', e => {
   if (!S.para || $('bar').hidden) return;
   const t = e.target.closest('.tok'), n = e.target.closest('.mark, .note'), key = e.target.closest('.tab')?.dataset.key;
-  if (key) { S[key] = !S[key]; render(); }
+  const turn = e.target.closest('.turn');
+  if (turn) step(turn.id === 'next' ? 1 : -1);
+  else if (key) { S[key] = !S[key]; render(); }
   else if (n) { S.note = +n.dataset.n === S.note ? null : +n.dataset.n; render(); }
-  else if (t) { S.tok = t.dataset.t === S.tok ? null : t.dataset.t; render(); }
-  else if (S.tok && !e.target.closest('.card')) { S.tok = null; render(); }
+  else if (t) define(t); // touch: a tap, where there is no hover
 });
+// Definitions follow the mouse and the keyboard focus.
+for (const type of ['mouseover', 'focusin']) $('main').addEventListener(type, e => S.para && define(e.target.closest('.tok')));
+for (const type of ['mouseleave', 'focusout']) $('main').addEventListener(type, () => define(null));
 $('main').addEventListener('scroll', placeCard, true);
 addEventListener('resize', placeCard);
-$('prev').onclick = () => step(-1);
-$('next').onclick = () => step(1);
 // Footer buttons, on narrow screens only: one list at a time. Wider screens use the tabs.
 $('words').onclick = () => { S.words = !S.words; S.notes = false; render(); };
 $('notes').onclick = () => { S.notes = !S.notes; S.words = false; render(); };
+// Choosing what the system already uses goes back to following it.
+const system = matchMedia('(prefers-color-scheme:dark)'), root = document.documentElement;
+const isDark = () => root.style.colorScheme ? root.style.colorScheme === 'dark' : system.matches;
+const markTheme = () => { $('theme').setAttribute('aria-pressed', isDark()); $('theme').title = isDark() ? 'Switch to light' : 'Switch to dark'; };
+$('theme').onclick = () => {
+  const dark = !isDark(), pick = dark === system.matches ? '' : dark ? 'dark' : 'light';
+  root.style.colorScheme = pick;
+  try { if (pick) localStorage.setItem('theme', pick); else localStorage.removeItem('theme'); } catch {}
+  markTheme();
+};
+system.onchange = markTheme;
+markTheme();
 wide.onchange = narrow.onchange = () => {
   if (narrow.matches && S.notes) S.words = false;
   if (S.para && !$('bar').hidden) render();
 };
-$('flow').onclick = () => { document.documentElement.dataset.flow = vertical() ? 'h' : 'v'; render(); };
 $('toclist').addEventListener('toggle', e => e.target.open && previews(e.target), true);
 $('toclist').onclick = e => { if (e.target.closest('a') && $('tocd').matches(':popover-open')) $('tocd').hidePopover(); };
 $('tocd').addEventListener('toggle', e => e.newState === 'open' && $('toclist').querySelector('[aria-current]')?.scrollIntoView({block: 'center'}));
 document.addEventListener('keydown', e => {
   if (!S.para || $('tocd').matches(':popover-open') || $('bar').hidden) return;
-  const fwd = vertical() ? 'ArrowLeft' : 'ArrowRight', back = vertical() ? 'ArrowRight' : 'ArrowLeft';
-  if (e.key === 'Escape' && (S.tok || S.note !== null)) { S.tok = null; S.note = null; render(); }
-  else if (e.key === fwd) step(1);
-  else if (e.key === back) step(-1);
+  if (e.key === 'Escape') { define(null); if (S.note !== null) { S.note = null; render(); } }
+  else if (e.key === 'ArrowRight') step(1);
+  else if (e.key === 'ArrowLeft') step(-1);
 });
 addEventListener('hashchange', route);
 findBase().then(b => { base = b; route(); });
