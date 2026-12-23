@@ -6,6 +6,8 @@ provenance: >-
   public domain). Gutenberg header/footer removed; hard-wrapped lines joined
   into one line per paragraph; leading full-width indent removed; chapter 90
   heading split off the end of chapter 89, where the eBook had joined them.
+  Clear eBook misprints are corrected chapter by chapter against two other
+  online editions, with the editor's approval (done: chapter 1).
 normalization:
   encoding: utf-8
   punctuationPolicy: preserve-source
