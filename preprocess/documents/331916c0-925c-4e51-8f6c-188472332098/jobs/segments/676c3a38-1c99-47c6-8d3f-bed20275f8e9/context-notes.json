@@ -1,0 +1,38 @@
+{
+  "segmentId": "676c3a38-1c99-47c6-8d3f-bed20275f8e9",
+  "model": "editor",
+  "inputHash": "sha256:e6f04dcfaa66152867ada225e50d6c2b0a835bc0cdc2e1727758b26b9f3e0287",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "40312ef7-b928-4e22-be89-b0a94cdc8cf5",
+      "anchorTokenIds": [
+        "46556cf5-4793-4d73-98c9-e2d1c9abdabc",
+        "2b7c159b-c40f-4a33-a0a1-a5c16a5eb817",
+        "dd4892c8-dcb3-452c-a43f-b868c008541c",
+        "5bf858d6-684b-452a-96ab-6147066d04b8"
+      ],
+      "body": "方 usually means a direction or a region, and what it means here is not certain. The Book of the Later Han (後漢書) has the same thirty-six 方 and explains the word as “like the title of a general”. Yet it goes straight on to give the 方 their numbers of followers and their chiefs, as the novel does, so there they look like units. Modern descriptions vary too: ChinaKnowledge.de calls them “36 divisions” of an army in one article and “36 parishes” of a “church” in another.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "鉅鹿張角自稱「大賢良師」……遂置三十六方。方猶將軍號也。大方萬餘人，小方六七千，各立渠帥。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Zhang Jiao 張角 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Zhang Jiao created a huge army with 36 divisions (fang 方) that were each led by a supreme commander",
+          "url": "http://www.chinaknowledge.de/History/Han/personszhangjiao.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "The Yellow Turban Uprising (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "One leader called Zhang Jiao hailed from Julu……He began establishing his own \"church\" in eight provinces of China, with 36 parishes",
+          "url": "http://www.chinaknowledge.de/History/Terms/huangjin.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

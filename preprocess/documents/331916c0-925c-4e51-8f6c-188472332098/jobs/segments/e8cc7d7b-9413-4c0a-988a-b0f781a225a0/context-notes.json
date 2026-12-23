@@ -1,0 +1,25 @@
+{
+  "segmentId": "e8cc7d7b-9413-4c0a-988a-b0f781a225a0",
+  "model": "editor",
+  "inputHash": "sha256:5eb0a93865440501427e790c951f61746e1d02b47e94ff8d8a6cb237fef9838f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9ff7026a-8989-438c-97a4-e2a6cf713039",
+      "anchorTokenIds": [
+        "8865b862-5f05-4cdc-bbb8-f2633439a312",
+        "eb384b9f-0607-40ac-821f-d560b6de7773",
+        "68b2db56-b392-459c-9a79-5d5a825c4494"
+      ],
+      "body": "The Book of the Later Han (後漢書) gives the date. In the first year of Zhongping, Ma Yuanyi and the others agreed to rise on the fifth day of the third month, “inside and outside” (內外) at the same time.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "中平元年，大方馬元義等先收荊、楊數萬人，期會發於鄴。元義數往來京師，以中常侍封諝、徐奉等為內應，約以三月五日內外俱起。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

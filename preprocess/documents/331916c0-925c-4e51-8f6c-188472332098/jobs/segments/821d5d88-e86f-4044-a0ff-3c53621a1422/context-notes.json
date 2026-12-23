@@ -1,0 +1,38 @@
+{
+  "segmentId": "821d5d88-e86f-4044-a0ff-3c53621a1422",
+  "model": "editor",
+  "inputHash": "sha256:73635a3032781cc5117e03e7fd25d0bc51707d825d4afb16964cebbd05d0c21d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5412b7ac-e795-4568-b1b6-f347dd1ed74c",
+      "anchorTokenIds": [
+        "04a636fc-42ef-4393-9c89-24bae9cc5610",
+        "bfc7c7b1-169c-4f66-b34f-8180524477ac",
+        "48ab4e79-df9a-4b76-b011-4605d9e0503d",
+        "57c1d50d-89cc-441e-bc3f-c6a79649c73a"
+      ],
+      "body": "He Jin’s younger half-sister was Emperor Ling’s empress. The Book of the Later Han (後漢書) credits him with exposing Ma Yuanyi’s plot, but says he was made General-in-Chief only when Zhang Jue’s rebels rose. Ma Yuanyi was not beheaded but pulled apart by carts (車裂) in Luoyang.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高，南陽宛人也。異母女弟選入掖庭為貴人，有寵於靈帝，拜進郎中，再遷虎賁中郎將，出為潁川太守。光和二年，貴人立為皇后",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高……中平元年，黃巾賊張角等起，以進為大將軍，率左右羽林五營士屯都亭，修理器械，以鎮京師。張角別黨馬元義謀起洛陽，進發其姦，以功封慎侯。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "大方馬元義等先收荊、楊數萬人……未及作亂，而張角弟子濟南唐周上書告之，於是車裂元義於洛陽。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

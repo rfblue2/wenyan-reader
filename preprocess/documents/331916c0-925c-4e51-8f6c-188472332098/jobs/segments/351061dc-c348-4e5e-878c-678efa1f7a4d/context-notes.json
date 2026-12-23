@@ -1,0 +1,25 @@
+{
+  "segmentId": "351061dc-c348-4e5e-878c-678efa1f7a4d",
+  "model": "editor",
+  "inputHash": "sha256:696b0c2d26a68f197e22d8e6c950d829ad90875385c0b3c55fc56d6d7b746428",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c11c91df-15ea-47e2-a72d-0b266686af47",
+      "anchorTokenIds": [
+        "b79fe4b3-63a9-421d-bf16-84ea4bf1b0dc",
+        "d2353823-06a3-4171-a2e9-b81dfe7ee217",
+        "b000d972-5271-40b8-a3c6-8e5bbc6ff54d"
+      ],
+      "body": "The Book of the Later Han (後漢書) also has this plot. It says that Ma Yuanyi went to the capital several times, and it names two Regular Attendants (中常侍) as his helpers inside: Feng Xu and a second man, Xu Feng 徐奉, whom the novel leaves out here.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "中平元年，大方馬元義等先收荊、楊數萬人，期會發於鄴。元義數往來京師，以中常侍封諝、徐奉等為內應",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

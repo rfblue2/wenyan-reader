@@ -1,0 +1,32 @@
+{
+  "segmentId": "32716589-9275-42d4-a03d-1df9de2d3b61",
+  "model": "editor",
+  "inputHash": "sha256:c2de35de63a82491d89f145924748ca282730af0f9ac61a526f045bad998ba74",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e906915d-ba9f-4484-a343-48995a7d601d",
+      "anchorTokenIds": [
+        "51b3b9df-fcdb-4474-8f06-f4ab334c882b",
+        "6fe60318-a0f0-4320-849b-f6f81ae0c0c2",
+        "dba48b6f-9724-4c9b-8f34-d81c77a5d81c",
+        "9bbc279c-5d7f-4ccc-b81a-6ce18508c788"
+      ],
+      "body": "The histories describe how this healing worked. The Dianlüe (典略), quoted in the commentary to the Records of the Three Kingdoms (三國志), says that in Zhang Jue’s Way of Great Peace the teacher held a nine-jointed staff while making charms and prayers. He told the sick to knock their heads on the ground and think over their faults, and then gave them charm water to drink. Those who soon got better were said to believe in the Way, and those who did not were said not to believe. The Book of the Later Han (後漢書) also mentions the confession of faults. It adds that quite a few of the sick recovered, and that the common people trusted Zhang Jue.",
+      "sources": [
+        {
+          "label": "三國志 卷8 張魯傳, commentary quoting 典略 (Wikisource)",
+          "excerpt": "光和中，東方有張角，漢中有張脩。駱曜教民緬匿法，角為太平道，脩為五斗米道。太平道者，師持九節杖為符祝，教病人叩頭思過，因以符水飲之，得病或日淺而癒者，則云此人信道，其或不愈，則為不信道。",
+          "url": "https://zh.wikisource.org/wiki/三國志_(維基文庫點校本)/卷08",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "鉅鹿張角自稱「大賢良師」……奉事黃老道，畜養弟子，跪拜首過……符水呪說以療病，病者頗愈，百姓信向之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

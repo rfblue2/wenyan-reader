@@ -1,0 +1,46 @@
+{
+  "segmentId": "c363acf8-55f6-4be9-9ff9-ee1f2d813fcd",
+  "model": "editor",
+  "inputHash": "sha256:038c8bf37f43e6ebedeaa68ff3920c261213e84a975c2f8894fb664b0a036e34",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ec39e56e-541a-47cf-81e1-9b06e5ddcd4f",
+      "anchorTokenIds": [
+        "d222c925-96fb-4828-9244-e1fa3ac646c2",
+        "f8edb503-30fe-4e55-bf3f-219e20e7e4a3",
+        "36752653-9542-4875-8924-339ad278076a",
+        "577c5bfc-9a90-427d-bbb8-d8de448773a2",
+        "343cce56-d1ae-48d4-9582-2161ee0cf4f2",
+        "8f817e70-09e4-4cf5-8cb5-c4f38e2e0cad"
+      ],
+      "body": "甲子 is the first of the sixty names that count years in a repeating cycle, so a 甲子 year is a new beginning. This one was 184 CE. The slogan is often read politically: the Blue Heaven is the Han, and the Yellow Heaven is the new order that will take its place. The colors are a puzzle, though, because the Later Han had claimed the power of fire and honored red, not blue. Many scholars still see the theory of the five phases behind it, with yellow earth replacing the red fire of the Han. Feng Yujie 冯渝杰 objects that blue and yellow do not fully fit any order of the phases, and puts the weight on the last words, 天下大吉, as a call for Great Peace.",
+      "sources": [
+        {
+          "label": "Zhang Jiao 張角 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "The three Zhang brothers proclaimed their will to overthrow the Han dynasty with the assumption that the \"Blue Heaven\" (cangtian 蒼天) was already death (i.e. the Heavenly Mandate of the Han), and it was time for the Yellow Heaven (huangtian 黄天) to take over the reign of the empire. Accidentally it was the first year (jiazi 甲子, 184 CE) of a new sexagenary cycle",
+          "url": "http://www.chinaknowledge.de/History/Han/personszhangjiao.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷1上 光武帝紀上 (Wikisource)",
+          "excerpt": "立郊兆于城南，始正火德，色尚赤。……光武都洛陽",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "冯渝杰, “致太平”思潮与黄巾初起动机考, 学术月刊 2018 (reposted on Sohu)",
+          "excerpt": "已有不少研究者指出黄巾口号的宗教性，认为它受到五德终始说的影响，意欲甲子时日以黄代赤、以土德代替汉家火德，获致大吉。然而，黄巾的口号虽置“苍天”与“黄天”于相对相承之立场，但是“苍”、“黄”却并不构成直接相应于五行的五色生克关系，故该口号与五行相生或相胜说皆难完全吻合",
+          "url": "https://www.sohu.com/a/238949664_649798",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "冯渝杰, “致太平”思潮与黄巾初起动机考, 学术月刊 2018 (reposted on Sohu)",
+          "excerpt": "四句口号文意贯一，其要旨与落脚点应在于最后的呼喊、召唤“太平”（大吉），意为黄天甲子之日，即是天下太平之时",
+          "url": "https://www.sohu.com/a/238949664_649798",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
