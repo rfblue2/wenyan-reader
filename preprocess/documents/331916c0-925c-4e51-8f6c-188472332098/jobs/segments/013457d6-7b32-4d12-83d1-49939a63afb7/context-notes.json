@@ -1,0 +1,59 @@
+{
+  "segmentId": "013457d6-7b32-4d12-83d1-49939a63afb7",
+  "model": "editor",
+  "inputHash": "sha256:d57f39e6d36877b2d36dcf085d67c8d1fddd39d30c360995311cb107b9465f8e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1dab23ad-429c-411b-99d2-138c9d837483",
+      "anchorTokenIds": [
+        "201a3661-13e8-428f-92b5-9ebab8116297",
+        "30c25208-7219-4c97-ac20-97178271366b",
+        "0a853710-e253-4103-bc1f-3a116b9857d6",
+        "1080b8f4-ea5e-4974-8b8a-47a66efffa75",
+        "26898e9a-881e-4fea-9221-27e37ec2b143",
+        "b887452a-b4da-443b-9a58-6cb6158d7a7a",
+        "bbae0c20-ad63-4607-8b2d-7377f8c9e76b"
+      ],
+      "body": "Cai Yong (132–192 CE) was a scholar famous for his learning. The Book of the Later Han (後漢書) shows how he read the two omens. The fallen rainbow is the black vapor that dropped into the palace in the sixth month: he called it a rainbow thrown down by Heaven, and quoted a saying that when a rainbow comes out, empresses and consorts are secretly threatening the ruler. As for the hen, he recalled that another had turned into a cock in the year Empress Wang was installed, and that her nephew Wang Mang later brought disorder. In the history, this line of his memorial blames only women (婦人). The novel’s 婦寺 adds the eunuchs.",
+      "sources": [
+        {
+          "label": "Cai Yong 蔡邕 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Cai Yong 蔡邕 (132-192)",
+          "url": "http://www.chinaknowledge.de/History/Han/personscaiyong.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Cai Yong 蔡邕 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "was famous for his vast knowledge in literature, history and science",
+          "url": "http://www.chinaknowledge.de/History/Han/personscaiyong.html",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷107 五行志五 (Wikisource)",
+          "excerpt": "靈帝光和元年六月丁丑，有黑氣墮北宮溫明殿東庭中……上問蔡邕，對曰：「所謂天投蜺者也。……『虹出，后妃陰脅王者。』",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷107",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷103 五行志一 (Wikisource)",
+          "excerpt": "邕對曰：「貌之不恭，則有雞禍。宣帝黃龍元年，未央宮雌雞化為雄，不鳴無距。是歲元帝初即位，立王皇后。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷103",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷103 五行志一 (Wikisource)",
+          "excerpt": "王莽以后兄子爲大司馬，由是爲亂。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷103",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷60下 蔡邕傳 (Wikisource)",
+          "excerpt": "蜺墮雞化，皆婦人干政之所致也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷60下",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

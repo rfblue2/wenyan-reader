@@ -1,0 +1,26 @@
+{
+  "segmentId": "315fcbf7-a274-4e87-8be4-e432210397f9",
+  "model": "editor",
+  "inputHash": "sha256:9d246cc1991d49f8a549a31adfa63347c19212f99238794c5c3cecf93b2c008b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4fad3725-8733-451a-89f9-f0da02d79b3a",
+      "anchorTokenIds": [
+        "d709d5e5-f3f4-41a2-b694-616c599cd12d",
+        "2905240e-0571-4af9-98ad-4f559396645c",
+        "c0dfe111-6583-4157-a30b-e27772c68d1c",
+        "d827d027-e245-4ef8-8d70-ed861b7cd3f8"
+      ],
+      "body": "The Book of the Later Han (後漢書) reports something very close to this. Emperor Ling used to say: “Regular Attendant Zhang is my father, and Regular Attendant Zhao is my mother.” He meant Zhang Rang and Zhao Zhong.",
+      "sources": [
+        {
+          "label": "後漢書 卷78 張讓趙忠傳 (Wikisource)",
+          "excerpt": "帝本侯家，宿貧……常云：「張常侍是我公，趙常侍是我母。」",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

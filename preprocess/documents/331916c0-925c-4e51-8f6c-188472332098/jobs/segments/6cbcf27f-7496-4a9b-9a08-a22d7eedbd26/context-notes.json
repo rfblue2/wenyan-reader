@@ -1,0 +1,52 @@
+{
+  "segmentId": "6cbcf27f-7496-4a9b-9a08-a22d7eedbd26",
+  "model": "editor",
+  "inputHash": "sha256:f17335579b4b0acf77ca095c55f8f9650c74eb29c87652547c080f02180aa4da",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "234e33ed-eb17-4d88-b233-ee644baf608c",
+      "anchorTokenIds": [
+        "a89ca401-b224-4b60-9003-3c06b42816c3",
+        "b5907894-a796-4ef6-80ed-e97d1ab9aecd",
+        "8dcc77f6-c6e1-41aa-827f-514db0d09df2",
+        "fbaa2d6e-0421-4b12-8281-a230bec15d18",
+        "2548923c-3499-4891-8246-87e0e4cb5f4c",
+        "a876cfa4-f5e1-4f73-ba7a-8c855591dc84"
+      ],
+      "body": "常侍, in full 中常侍, was a palace office. In the Eastern Han, palace posts of this kind went only to eunuchs. The Book of the Later Han (後漢書) lists twelve men who held it together under Emperor Ling, although an official’s memorial of the time calls them “the Ten Regular Attendants”. Only five of the novel’s ten are among the twelve: Zhang Rang, Zhao Zhong, Duan Gui, Xia Yun and Guo Sheng.",
+      "sources": [
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "漢興，仍襲秦制，置中常侍官。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "中興之初，宦官悉用閹人",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "靈帝時，讓、忠並遷中常侍",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "是時，讓、忠及夏惲、郭勝、孫璋、畢嵐、栗嵩、段珪、高望、張恭、韓悝、宋典十二人，皆為中常侍",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：「竊惟張角所以能興兵作亂，萬人所以樂附之者，其源皆由十常侍",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
