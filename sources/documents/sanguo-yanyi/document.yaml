@@ -8,6 +8,7 @@ provenance: >-
   heading split off the end of chapter 89, where the eBook had joined them.
   Clear eBook misprints are corrected chapter by chapter against two other
   online editions, with the editor's approval (done: chapter 1).
+  Box-drawing characters used as dashes become — in the same pass.
 normalization:
   encoding: utf-8
   punctuationPolicy: preserve-source
