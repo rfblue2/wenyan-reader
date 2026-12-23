@@ -1,0 +1,29 @@
+{
+  "segmentId": "3619bb8d-8af4-4ba9-85b4-e459292de315",
+  "model": "editor",
+  "inputHash": "sha256:6c3b7c5a33ba6cc306663c4a18cc260aac5911c7c16427de0151ab4b19eb0528",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d18a116a-39bf-41ab-85cc-da8bc385ec69",
+      "anchorTokenIds": [
+        "758f1cce-0cd8-482d-bd36-3ecc4e65ff55"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) gives his courtesy name as 益德, with a different first character of the same sound. The Jiajing edition (嘉靖本) of this novel has 益德 too.",
+      "sources": [
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Zhang Fei",
+          "excerpt": "張飛字益德，涿郡人也",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "嘉靖本三國志通俗演義 (Jiajing edition of the novel), 第一回",
+          "excerpt": "其人曰：“某姓張，名飛，字益德。",
+          "url": "https://zh.wikisource.org/wiki/嘉靖本三國志通俗演義/第001回",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

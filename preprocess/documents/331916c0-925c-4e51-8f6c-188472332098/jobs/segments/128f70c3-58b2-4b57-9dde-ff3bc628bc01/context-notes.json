@@ -1,0 +1,35 @@
+{
+  "segmentId": "128f70c3-58b2-4b57-9dde-ff3bc628bc01",
+  "model": "editor",
+  "inputHash": "sha256:b1bd276a5d8febddcd16029fdfda83b14efb7a37912c5f627eb474dcb9277b04",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ef165a56-e8e0-43cc-884d-bce2eacb145f",
+      "anchorTokenIds": [
+        "a5b3dc46-ae64-4f2e-a27b-f353e2f6f582"
+      ],
+      "body": "A swallow’s jaw was a promising sign to those who told fortunes from faces. In the Book of the Later Han (後漢書), a fortune-teller finds “a swallow’s jaw and a tiger’s neck” (燕頷虎頸) on Ban Chao 班超, who became an important general of that dynasty. He calls it the look of a marquis with a fief ten thousand li away.",
+      "sources": [
+        {
+          "label": "後漢書 (Book of the Later Han), 卷47, biography of Ban Chao",
+          "excerpt": "班超字仲升，扶風平陵人",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "後漢書 (Book of the Later Han), 卷47, biography of Ban Chao",
+          "excerpt": "超問其狀。相者指曰：「生燕頷虎頸，飛而食肉，此萬里侯相也。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Ban Chao (ChinaKnowledge.de)",
+          "excerpt": "Ban Chao 班超 (32-102 CE), courtesy name Zhongsheng 仲升, was an important general of the early Later Han period 後漢 (25-220 CE).",
+          "url": "http://www.chinaknowledge.de/History/Han/personsbanchao.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}

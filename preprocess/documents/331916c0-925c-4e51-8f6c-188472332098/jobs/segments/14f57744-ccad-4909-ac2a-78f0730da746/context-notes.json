@@ -1,0 +1,41 @@
+{
+  "segmentId": "14f57744-ccad-4909-ac2a-78f0730da746",
+  "model": "editor",
+  "inputHash": "sha256:45a7a6afcc165379416f2e4f6390296985711f4006ced32160807347fdddbe7c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fad5c4de-7f3e-4182-8e64-a7aa1b4c3d12",
+      "anchorTokenIds": [
+        "755a00f5-09c0-4890-8714-443d57e9a4f6",
+        "65635064-91e1-4eff-9262-8560a24f97df",
+        "6e885e8c-addf-42a8-83dd-f50258612eb2",
+        "5dd6f679-60a3-4d26-b8c0-fc13e5323dd1",
+        "f2e7160c-225c-4157-bff6-e1a98ef6d038",
+        "218d9707-e8d4-4aad-a29c-185a3d89c537",
+        "f35a5d9b-d280-4e7a-aa81-2f3c12557db0"
+      ],
+      "body": "Only the home is in the Records of the Three Kingdoms (三國志). Its biography of Zhang Fei calls him a man of Zhuo Commandery and goes straight on to his service under Liu Bei, with no estate, wine-selling or butchering. A storyteller’s version that preceded the novel, the 三國志平話, does make him very rich (家豪大富).",
+      "sources": [
+        {
+          "label": "三國志 (Records of the Three Kingdoms), 卷36, biography of Zhang Fei",
+          "excerpt": "張飛字益德，涿郡人也，少與關羽俱事先主。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "三國志平話 (Records of the Three Kingdoms in Plain Language), 卷上",
+          "excerpt": "卻說有一人，姓張名飛，字翼德，乃燕邦涿郡范陽人也；生得豹頭環眼，燕頷虎鬚，身長九尺餘，聲若巨鐘。家豪大富。",
+          "url": "https://zh.wikisource.org/wiki/全相平話/14",
+          "accessedAt": "2026-12-22"
+        },
+        {
+          "label": "Sanguo yanyi (ChinaKnowledge.de)",
+          "excerpt": "The novel had precursors in the shape of tale collections (pinghua 平話) based on orally transmitted stories like Sanguozhi pinghua 三國志平話",
+          "url": "http://www.chinaknowledge.de/Literature/Novels/sanguoyanyi.html",
+          "accessedAt": "2026-12-22"
+        }
+      ]
+    }
+  ]
+}
