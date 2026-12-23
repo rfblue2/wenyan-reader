@@ -1,0 +1,29 @@
+{
+  "segmentId": "3c83cdc0-d1aa-46e6-bf41-6f123595c45a",
+  "model": "editor",
+  "inputHash": "sha256:5bc75a6614a195c72b370701c10d7b63889e63b2376f01dd1fb11d472fca81e2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0510993a-dad2-4ad6-be0d-775ccbadeedb",
+      "anchorTokenIds": [
+        "310bc95a-a27f-40f8-a61f-c5ea1789306e"
+      ],
+      "body": "A tripod (鼎) stands on three legs. In the Records of the Grand Historian (史記), Kuai Tong 蒯通 uses it as an image of three rival powers. Chu and Han are at war, and the general Han Xin 韓信 can tip the balance. Kuai Tong urges him to let both survive, “divide the realm in three, and stand like the legs of a tripod” (參分天下，鼎足而居).",
+      "sources": [
+        {
+          "label": "說文解字 卷7, entry 鼎 (Wikisource)",
+          "excerpt": "鼎：三足兩耳，和五味之寶器也。",
+          "url": "https://zh.wikisource.org/wiki/說文解字/07",
+          "accessedAt": "2026-12-23"
+        },
+        {
+          "label": "史記 卷92 淮陰侯列傳, biography of Han Xin 韓信 (Wikisource)",
+          "excerpt": "漢王授我上將軍印……齊人蒯通知天下權在韓信，欲爲奇策而感動之……足下爲漢則漢勝，與楚則楚勝。……誠能聽臣之計，莫若兩利而俱存之，參分天下，鼎足而居",
+          "url": "https://zh.wikisource.org/wiki/史記/卷092",
+          "accessedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}

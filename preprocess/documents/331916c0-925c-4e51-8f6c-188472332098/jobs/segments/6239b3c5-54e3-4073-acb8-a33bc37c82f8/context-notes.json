@@ -1,0 +1,24 @@
+{
+  "segmentId": "6239b3c5-54e3-4073-acb8-a33bc37c82f8",
+  "model": "editor",
+  "inputHash": "sha256:75b1a639634b55e552921a3725c036021ec5dd062ab33ea374c4568e938cfde5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "206b10d2-c4be-430e-89b0-8e5f04671972",
+      "anchorTokenIds": [
+        "d87b46da-ed27-4c35-8ca5-92ccf074f254",
+        "06e26755-d526-4304-882b-32a052ca92c4"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) has similar images in a memorial by the general Zhou Yu 周瑜. He warns that Liu Bei has Guan Yu and Zhang Fei, “generals like bears and tigers” (熊虎之將). If these three are left together, he fears, the dragon (蛟龍) will get its clouds and rain, and it was never a creature to stay in a pond.",
+      "sources": [
+        {
+          "label": "三國志 卷54 周瑜傳, biography of Zhou Yu 周瑜 (Wikisource)",
+          "excerpt": "周瑜字公瑾，廬江舒人也。……權拜瑜偏將軍，領南郡太守。……瑜上疏曰：「劉備以梟雄之姿，而有關羽、張飛熊虎之將，必非久屈為人用者。……聚此三人，俱在疆場，恐蛟龍得雲雨，終非池中物也。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+          "accessedAt": "2026-12-23"
+        }
+      ]
+    }
+  ]
+}
