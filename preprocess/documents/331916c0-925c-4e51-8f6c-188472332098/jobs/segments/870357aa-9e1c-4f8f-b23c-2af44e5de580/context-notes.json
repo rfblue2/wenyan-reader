@@ -1,0 +1,38 @@
+{
+  "segmentId": "870357aa-9e1c-4f8f-b23c-2af44e5de580",
+  "model": "editor",
+  "inputHash": "sha256:c4cbf06239e5e9d23e97ee22332ffa2fd7ba3c2507bfbd55baebfe50ce5bd27f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2f68bc37-a164-45ab-9e3c-07d323a897d8",
+      "anchorTokenIds": [
+        "c81c87b3-3918-4cd1-b1e1-5e5a5d015a61",
+        "3c687a16-2d34-46f6-a920-4c0bb98806af",
+        "c92d783a-a77f-4490-8ffa-97b477b401ca",
+        "f37909ae-1b37-4801-aedb-d6f0e02147bd"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) calls him “a man of Qiao in Pei” (沛國譙人). Under the Han, Qiao was a county, not a commandery. The Book of Jin (晉書) says that Cao Cao himself, there called “Wu of Wei” (魏武), made part of Pei into Qiao Commandery (譙郡). The novel uses this later name.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "太祖武皇帝，沛國譙人也，姓曹，諱操，字孟德",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "元和郡縣圖志·亳州",
+          "excerpt": "譙縣，緊。郭下。漢舊縣，屬沛郡，晉屬譙郡。",
+          "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷07",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "晉書·地理志上",
+          "excerpt": "魏武分沛立譙郡",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷014",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

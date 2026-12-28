@@ -1,0 +1,33 @@
+{
+  "segmentId": "452d9dcf-11a7-49bb-8310-ceed6555db82",
+  "model": "editor",
+  "inputHash": "sha256:1400566867cb3f44f0d54e6b1ce3d78c8005d75ac0978332b9b77d6c6fffc7a7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4d92f875-c002-47c9-b7f4-78380ace9cc9",
+      "anchorTokenIds": [
+        "b6403dff-c98e-4aeb-8943-abf5d791b67f",
+        "a6230877-ba2d-4a7f-b043-a0583ea83466",
+        "546da518-2797-4d9e-a704-cbc1e578e90e",
+        "2fbf508d-1158-445b-b7e9-8a5d4c93c8d6",
+        "35af2606-0149-4ab2-8a0b-1cda94bab418"
+      ],
+      "body": "The trick is not the novel’s invention. The 曹瞞傳, quoted in the commentary to the Records of the Three Kingdoms (三國志), tells it too, but there Cao Cao does not fall down. He meets his uncle on the road, pretends that his face is ruined and his mouth twisted, and says that an “evil wind” (惡風) has suddenly struck him.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "《曹瞞傳》云：太祖少好飛鷹走狗，游蕩無度，其叔父數言之於嵩。太祖患之，後逢叔父於路，乃陽敗面喎口；叔父怪而問其故，太祖曰：「卒中惡風。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "太祖武皇帝，沛國譙人也，姓曹，諱操，字孟德",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

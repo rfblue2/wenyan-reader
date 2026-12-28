@@ -1,0 +1,39 @@
+{
+  "segmentId": "3a9896be-ae13-4005-9d5d-85382768d553",
+  "model": "editor",
+  "inputHash": "sha256:3c85db7ce3d81aba084ba8822e38abf4e2ede8ae081004cf6ee2b1d80b332958",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6d7043c1-4c60-43f7-8b56-83c9fad26239",
+      "anchorTokenIds": [
+        "39739898-2836-413c-8b73-df02a27a9231",
+        "b70c39a9-db5e-4534-8d6f-b0aa809d65ce",
+        "259748ef-5cd7-4b53-b760-97fac6e1ecb7",
+        "1215c9ef-7b34-49b4-9376-45b1f29fbccc",
+        "aafc78a5-42a2-43e6-8f2f-2629dc47580d"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) agrees that Cao Song was Cao Teng’s adopted son, but says that no one could establish the facts of his birth (莫能審其生出本末). The Xiahou story is in the commentary, which reports it from two works: the 曹瞞傳, by a man of Wu, and the 世語 of Guo Ban 郭頒. Both call Cao Song a son of the Xiahou family.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "桓帝世，曹騰爲中常侍大長秋，封費亭侯。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "養子嵩嗣，官至太尉，莫能審其生出本末。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "吳人作《曹瞞傳》及郭頒《世語》並云：嵩，夏侯氏之子，夏侯惇之叔父。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

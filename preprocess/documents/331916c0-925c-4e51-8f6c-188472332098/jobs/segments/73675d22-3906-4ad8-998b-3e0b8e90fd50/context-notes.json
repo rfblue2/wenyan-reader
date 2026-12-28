@@ -1,0 +1,37 @@
+{
+  "segmentId": "73675d22-3906-4ad8-998b-3e0b8e90fd50",
+  "model": "editor",
+  "inputHash": "sha256:73b1f09e77ee8ba00263c98673026386326bad53b25c47045a345aa1d58cac12",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "85339da6-67ad-4413-9ead-1b26126b75cd",
+      "anchorTokenIds": [
+        "f926378b-c52e-4ef3-b638-ba72bffedc31",
+        "f9972d86-c05d-4251-8758-5b66e5b7341e",
+        "137b4f39-50ea-467c-ae68-e98e16eaafa9"
+      ],
+      "body": "Neither name is the novel’s invention. The commentary to the Records of the Three Kingdoms (三國志) gives both. The 曹瞞傳, “Life of Cao Man”, is quoted elsewhere for the name 阿瞞, and takes its own title from it.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "太祖一名吉利，小字阿瞞。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "太祖武皇帝，沛國譙人也，姓曹，諱操，字孟德",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "世說新語·假譎, commentary",
+          "excerpt": "曹瞞傳曰：「操小字阿瞞，少好譎詐，遊放無度。」",
+          "url": "https://zh.wikisource.org/wiki/世說新語/假譎",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
