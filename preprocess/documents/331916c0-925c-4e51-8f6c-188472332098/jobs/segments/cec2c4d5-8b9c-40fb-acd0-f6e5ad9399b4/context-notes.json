@@ -1,0 +1,32 @@
+{
+ "segmentId": "cec2c4d5-8b9c-40fb-acd0-f6e5ad9399b4",
+ "model": "editor",
+ "inputHash": "sha256:9c03f8b876f80e7088511a483719d1a276cbd9e09527e7a5dec968da9d456ec3",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "dae8bb68-9be9-406b-b88c-2c6fe97ac549",
+   "anchorTokenIds": [
+    "756ffd79-35b6-4bdf-a220-eb7018cd5860",
+    "fdce0f26-1b7d-46ad-8f24-17ead5564bdd",
+    "bbe725ca-1482-43d0-bf35-451fb92ca7f4",
+    "e4736d2d-9e1c-402d-a258-1eee7f4240c4"
+   ],
+   "body": "Novels in chapters kept this way of closing from the storytellers. The scholar Liu Ts’un-yan calls “If you wish to know what happens next, you are welcome to hear my next exposition” their “classic formula”, and traces its style to Buddhist sermons told in installments. He adds that writers of traditional-style fiction still used it, only slightly altered, in the mid-1940s.",
+   "sources": [
+    {
+     "label": "Liu Ts’un-yan, “Introduction: ‘Middlebrow’ in Perspective”, Renditions 17 & 18 (1982)",
+     "excerpt": "the classic formula of the Chinese story-teller, \"If you wish to know what happens next, you are welcome to hear my next exposition\", coined after the style of the Buddhist serialized sermon, was still reverently followed (with only slight alterations) by writers of traditional-style colloquial fiction active in the mid-forties of this century. This style of fiction is known as the chang-hui t'i",
+     "url": "https://www.cuhk.edu.hk/rct/pdf/e_outputs/b1718/v17&18P001.pdf",
+     "accessedAt": "2026-12-27"
+    },
+    {
+     "label": "Liu Ts’un-yan, “Introduction: ‘Middlebrow’ in Perspective”, Renditions 17 & 18 (1982)",
+     "excerpt": "fiction divided into chapters, in which the beginning of each chapter except the first is obliged",
+     "url": "https://www.cuhk.edu.hk/rct/pdf/e_outputs/b1718/v17&18P001.pdf",
+     "accessedAt": "2026-12-27"
+    }
+   ]
+  }
+ ]
+}

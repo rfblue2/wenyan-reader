@@ -1,0 +1,32 @@
+{
+  "segmentId": "4ab1342e-fd4c-4f95-aa6c-9a7696df1e43",
+  "model": "editor",
+  "inputHash": "sha256:d63b29b3ed1ea9996e5d837ffe94239cb85e3ceb032ad6d2fffd1db6273d5026",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3e18906b-de90-455c-b03b-d59c5b379f5a",
+      "anchorTokenIds": [
+        "44456ca0-1fa3-4b7f-b052-af798f7bd60f",
+        "fb5b465d-23f7-4e9a-a66d-d5785def9082",
+        "06338a6a-46d4-4911-8fcd-519df41b5c6d",
+        "ca4a8451-aceb-4a27-950c-9ef2febf03bd"
+      ],
+      "body": "The Book of the Later Han (後漢書) also has Dong Zhuo lose to Zhang Jue. In the first year of Zhongping (中平), it says, he was made Leader of Court Gentlemen of the East (東中郎將) and attacked Zhang Jue in Lu Zhi’s place, at Xiaquyang 下曲陽. His army was defeated and he was held guilty for it.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "董卓字仲穎……中平元年，拜東中郎將，持節，代盧植擊張角於下曲陽，軍敗抵罪。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩傳 (Wikisource)",
+          "excerpt": "時北中郎將盧植及東中郎將董卓討張角，並無功而還",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
