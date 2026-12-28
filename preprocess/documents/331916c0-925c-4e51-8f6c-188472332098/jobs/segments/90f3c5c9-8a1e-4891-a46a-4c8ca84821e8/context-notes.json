@@ -1,0 +1,32 @@
+{
+  "segmentId": "90f3c5c9-8a1e-4891-a46a-4c8ca84821e8",
+  "model": "editor",
+  "inputHash": "sha256:9a09de6a8d217cf066acb7a7a69b80540e94a2dfb783fdaf4f93258f42033e16",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9b3f67ea-be1e-4866-9b3a-a0a83bed45b6",
+      "anchorTokenIds": [
+        "5686cb01-9ab2-4218-88e1-7a8fdb31c610",
+        "5a9bd1ff-4de5-45c5-b6ad-f9554ede4c1c",
+        "ba22badb-8db2-4e54-8ef1-568afe510720",
+        "7c05c90a-cbb2-4b4c-8b8f-1080ae2ab52e"
+      ],
+      "body": "Figures like these 紙人草馬 are also told of a real rebel. The History of the Ming (明史) records that a woman named Tang Sai’er 唐賽兒 rose in revolt in 1420. She said that she had got a precious book and a divine sword out of a stone box. She commanded spirits, it says, and cut paper into men and horses that fought each other.",
+      "sources": [
+        {
+          "label": "明史 卷175 衛青傳 (Wikisource)",
+          "excerpt": "永樂十八年二月，浦臺妖婦林三妻唐賽兒作亂。自言得石函中寶書神劍，役鬼神，剪紙作人馬相戰鬥。",
+          "url": "https://zh.wikisource.org/wiki/明史/卷175",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "Ming Dynasty Emperors (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "Yongle 永樂 (1403-1424)",
+          "url": "http://www.chinaknowledge.de/History/Ming/ming-rulers.html",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
