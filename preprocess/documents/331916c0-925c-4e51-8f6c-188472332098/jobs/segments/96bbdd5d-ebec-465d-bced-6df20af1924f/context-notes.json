@@ -1,0 +1,37 @@
+{
+  "segmentId": "96bbdd5d-ebec-465d-bced-6df20af1924f",
+  "model": "editor",
+  "inputHash": "sha256:6ee0853f8f0728ca5521d093fd20f0a919540a63651789c04fc43fa1907a3eb7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ed51dbf9-1d00-4529-868a-cbbbd1d9200e",
+      "anchorTokenIds": [
+        "c59b63fa-e6d7-4c81-abd2-db9613ed7fe4",
+        "6cbf1eab-7474-4644-aab6-83a49ec8548a",
+        "4b140037-309b-40b7-ab65-8676f10a96aa",
+        "1af4ab92-3215-4585-bc3c-777cf7fb0962",
+        "11705555-45f1-43b5-951a-37a9f3e1ee3a",
+        "73db7968-0380-4a07-b533-0c22c1be8512",
+        "9cb61cfd-8fb8-45a0-8e01-9aa908209de9",
+        "67515ee6-1c10-4005-a308-f222b2c913ee",
+        "63aff7ca-7644-438b-974a-5830acc36894"
+      ],
+      "body": "In the Book of the Later Han (後漢書) this attack comes out of a besieged town. When a strong wind rose that evening, Huangfu Song had his soldiers mount the walls with reed torches. Picked men slipped out past the besiegers, set fires and shouted, and torches on the walls answered them. Then he charged to the sound of drums, and the rebels fled in panic.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "皇甫嵩字義真……以嵩為左中郎將，持節，與右中郎將朱儁，共發五校、三河騎士及募精勇，合四萬餘人，嵩、儁各統一軍，共討穎川黃巾。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "波才引大衆圍城，嵩兵少……其夕遂大風，嵩乃約勑軍士皆束苣乘城……說文云：「束葦燒之。」……使銳士閒出圍外，縱火大呼，城上舉燎應之，嵩因鼓而奔其陳，賊驚亂奔走。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

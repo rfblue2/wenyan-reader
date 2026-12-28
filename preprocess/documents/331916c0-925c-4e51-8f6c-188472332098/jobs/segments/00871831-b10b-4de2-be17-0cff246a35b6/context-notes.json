@@ -1,0 +1,38 @@
+{
+  "segmentId": "00871831-b10b-4de2-be17-0cff246a35b6",
+  "model": "editor",
+  "inputHash": "sha256:293e55b7b2d6f940f2832ca87d52cd48dc67031a68752ac83c035c7aafac3977",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ad88fb4e-054a-456e-9391-9d7e3b27f88c",
+      "anchorTokenIds": [
+        "02dd4747-c1b7-473d-8e93-dafa2669cec1",
+        "112e1245-2ffb-41c0-90c1-973bdc90ed0f",
+        "2420a99e-1a87-409d-a4ec-e467995f21f9",
+        "ab621234-5aca-4816-92a0-6b696c1a0b59",
+        "0e95a68f-c760-490c-b35e-9630cc994188",
+        "0d9f340d-ec8f-422c-84ae-97ddfb13287b",
+        "4baa754f-a22d-4fc7-a9e5-81dc728e7336",
+        "12142a19-319e-4edb-800c-751ec50f85dd",
+        "27ef8205-4f63-46bf-bf8b-152af38824aa",
+        "02d6f11d-5870-4e96-a728-2c944c42f9a8"
+      ],
+      "body": "In the Book of the Later Han (後漢書) it is the government side that is shut up in this town. Zhu Jun fought the rebel Bo Cai 波才 and lost, so Huangfu Song went into Changshe to hold it, and Bo Cai surrounded the town with a large force. The words 依草結營 are there too: Huangfu Song says them of the rebels.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "皇甫嵩字義真……以嵩為左中郎將，持節，與右中郎將朱儁，共發五校、三河騎士及募精勇，合四萬餘人，嵩、儁各統一軍，共討穎川黃巾。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "儁前與賊波才戰，戰敗，嵩因進保長社。波才引大衆圍城，嵩兵少，軍人皆恐，乃召軍吏謂曰……今賊依草結營，易為風火。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
