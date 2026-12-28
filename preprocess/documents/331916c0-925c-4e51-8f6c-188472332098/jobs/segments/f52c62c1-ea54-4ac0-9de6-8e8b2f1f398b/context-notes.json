@@ -1,0 +1,36 @@
+{
+  "segmentId": "f52c62c1-ea54-4ac0-9de6-8e8b2f1f398b",
+  "model": "editor",
+  "inputHash": "sha256:12336cf6d76c851c7fb2d7c301f278f5261abc3a24544caf1567ca3c522d140f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "94c658bf-b07d-4ad1-bd76-1b7b3ddcca70",
+      "anchorTokenIds": [
+        "f2439e84-20b4-47c2-96b7-c6b67162f72c",
+        "8220ec13-bd9d-4df2-9fcf-aee4f4b1cb40"
+      ],
+      "body": "This is He Jin 何進, the General-in-Chief (大將軍) whom the emperor called on in chapter 1 to seize Ma Yuanyi. He can be called 國舅, a word for the brothers of an emperor’s wives, because his younger half-sister was Emperor Ling’s empress.",
+      "sources": [
+        {
+          "label": "三國演義 第一回 (Wikisource)",
+          "excerpt": "帝召大將軍何進調兵擒馬元義",
+          "url": "https://zh.wikisource.org/wiki/三國演義/第001回",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高，南陽宛人也。異母女弟選入掖庭為貴人，有寵於靈帝，拜進郎中，再遷虎賁中郎將，出為潁川太守。光和二年，貴人立為皇后",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "教育部《重編國語辭典修訂本》〈國舅〉",
+          "excerpt": "古時皇帝后妃的兄弟。《遼史．卷九二．蕭韓家傳》：「蕭韓家，國舅之族。」",
+          "url": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=72296&la=0&powerMode=0",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
