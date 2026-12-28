@@ -1,0 +1,38 @@
+{
+  "segmentId": "db33024b-8302-48be-bf64-50f3ee2fade6",
+  "model": "editor",
+  "inputHash": "sha256:dc5cbf8e050d4fb817c70087a507186de4512efba565e945ad799da76f87df4d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0b59162a-4978-4dff-b4f8-d063c363f510",
+      "anchorTokenIds": [
+        "038470c2-dfc0-4a6c-ad6b-1ad64435619a",
+        "0f142998-ff49-48a2-a851-d3d7fb2a554b",
+        "a1e62c0e-3f9d-4b12-8e8d-9d3ef3cce1df",
+        "5e4a329e-bc4e-4624-b69f-66d2eb819e71",
+        "77852703-697a-4088-8528-6acb9ba1563d",
+        "4a1dad05-b50c-4d35-80ca-59ca051e4439",
+        "95cb3571-aecd-4c0c-94f0-23c7fb67287d",
+        "59f96a9b-22fc-498e-859a-84ca4beb2c6d",
+        "fcb3d41d-5961-4a3c-91dc-885c986d678e",
+        "534f53a3-09cf-4972-b4f4-192cb9374b17"
+      ],
+      "body": "The Book of the Later Han (後漢書) also calls this report a slander. There, Zuo Feng is sent to look at the rebels, and others urge Lu Zhi to bribe him, but he will not. Back at court, Zuo Feng tells the emperor: “The rebels at Guangzong are easy to defeat. Leader of Court Gentlemen Lu strengthens his ramparts and rests his army, waiting for Heaven to punish them.”",
+      "sources": [
+        {
+          "label": "後漢書 卷64 盧植傳 (Wikisource)",
+          "excerpt": "帝遣小黃門左豐詣軍觀賊形埶，或勸植以賂送豐，植不肯。豐還言於帝曰：「廣宗賊易破耳。盧中郎固壘息軍，以待天誅。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "盧植破黃巾，圍張角於廣宗。宦官誣奏植",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
