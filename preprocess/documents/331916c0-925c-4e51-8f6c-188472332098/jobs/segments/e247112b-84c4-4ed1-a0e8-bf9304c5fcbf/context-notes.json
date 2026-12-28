@@ -1,0 +1,25 @@
+{
+  "segmentId": "e247112b-84c4-4ed1-a0e8-bf9304c5fcbf",
+  "model": "editor",
+  "inputHash": "sha256:ea5dbe8c1e10d200288b2e3207cfb01960f008293acd521306ea6527cfb53281",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ddfef913-87f9-427e-bf33-1319f217bc08",
+      "anchorTokenIds": [
+        "ea115a3f-8420-4b65-af8a-938ad652c12f",
+        "20183c2f-a58f-4337-86ea-c13f33a4d84d",
+        "9ed7b7c1-25be-4a73-b1b6-c1358678f4ca"
+      ],
+      "body": "The 曹瞞傳, quoted in the commentary to the Records of the Three Kingdoms (三國志), says that this move was the work of Cao Cao’s enemies. Emperor Ling’s favorites at court all hated him but could not harm him. So together they praised and recommended him, and for that reason he was transferred to be magistrate of Dunqiu.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "《曹瞞傳》曰：太祖初入尉廨……靈帝愛幸小黃門蹇碩叔父夜行，即殺之。京師斂迹，莫敢犯者。近習寵臣咸疾之，然不能傷，於是共稱薦之，故遷爲頓丘令。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

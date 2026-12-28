@@ -1,0 +1,46 @@
+{
+  "segmentId": "b4dd9e45-2087-4938-a2f7-fd4f8691651f",
+  "model": "editor",
+  "inputHash": "sha256:a3cfc50208f9b25bd42887a3b2242f9b0b178a2a372fd6701d9c19b04e4536c9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "40fbd7ae-e063-4d48-8ece-8434e8e8ed33",
+      "anchorTokenIds": [
+        "9c432584-b9b3-4770-a9be-2915f5a09df4",
+        "ecf57879-5a27-4e03-ad11-3fa0e9a58233",
+        "b76149b7-710c-43da-92c6-c25378518545",
+        "8d1c951b-fdf3-43bf-a806-7a5cbcc1945b",
+        "135543c0-258a-43f1-ad77-fdc0eb8ccdf2",
+        "22f1a44d-4664-4a96-867e-532cc1407d96",
+        "c4a5932d-a8cd-443f-8e7c-b352a01271ab",
+        "99fafa5f-b958-48dc-8ab7-8d809e3127e5",
+        "be3bacc0-efd0-4ceb-bafe-9bd277fa859e",
+        "16d540d9-474a-47bb-90ee-07f7e509888f",
+        "45c18d22-5d96-4556-854d-f930bde8c010",
+        "a015c62c-ec27-4d15-8902-5195f811eed6"
+      ],
+      "body": "The Book of the Later Han (後漢書) gives He Yong almost the same words about Cao Cao. It also says that he was a friend of Chen Fan 陳蕃, whose plot against the eunuchs failed at the start of this chapter. After Chen Fan’s ruin the eunuchs framed He Yong too, and he changed his name and went into hiding.",
+      "sources": [
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "何顒字伯求，南陽襄鄉人也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "及陳蕃、李膺之敗，顒以與蕃、膺善，遂爲宦官所陷，乃變姓名，亡匿汝南閒。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷67 黨錮列傳 (Wikisource)",
+          "excerpt": "初，顒見曹操，歎曰：「漢家將亡，安天下者必此人也。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

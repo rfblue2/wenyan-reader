@@ -1,0 +1,30 @@
+{
+  "segmentId": "8f1466c4-519b-4800-8c45-5d8851cd6bd8",
+  "model": "editor",
+  "inputHash": "sha256:59bcf28f8f48f520fa3c92a54563a6514eafca77bba3b8b2889b4cc9ff60b065",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fe1e1bc0-5e56-43bc-a567-0cd2accca58f",
+      "anchorTokenIds": [
+        "6f7be9e4-423b-49ef-9501-06005e5cb033",
+        "a016c5e5-9f30-45cb-a609-7742fa423570"
+      ],
+      "body": "The Book of the Later Han (後漢書) says that Xu Shao and his cousin Xu Jing 許靖 liked to discuss the people of their home district together, and changed their verdicts every month. In Runan this became known as the 月旦評, the “monthly appraisals”.",
+      "sources": [
+        {
+          "label": "後漢書 卷68 許劭傳 (Wikisource)",
+          "excerpt": "初，劭與靖俱有高名，好共覈論鄉黨人物，每月輒更其品題，故汝南俗有「月旦評」焉。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷68",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷68 許劭傳, commentary (Wikisource)",
+          "excerpt": "許靖字文休，少與從弟劭俱知名，並有人倫臧否之稱",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷68",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

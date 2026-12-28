@@ -1,0 +1,54 @@
+{
+  "segmentId": "fedd05e7-1750-44ce-a6ba-5bbb40ac5252",
+  "model": "editor",
+  "inputHash": "sha256:ef0eb9459362c262bfcacbddc675432be4d76eaba5d8f7ceedd0cf17c6ccf32d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0830a149-462f-4ce1-9e9e-f1d104bbfbd7",
+      "anchorTokenIds": [
+        "76eef6f0-7984-4636-a613-f9f836fc3687",
+        "a48ae753-089b-49b0-b701-b8a6cef37814",
+        "5d0c6306-b3c5-4ab7-815a-5a4ba7ac24ee",
+        "64a42714-5ee0-42ba-aab9-7ac093c0b036",
+        "5981a062-76a7-4b97-819e-d24672a90a48",
+        "dca89936-1e77-444b-932d-a38e70e33756",
+        "6cd1de37-ccf9-482d-bee4-0b7d97b02c1f",
+        "5bf3a08f-8762-4c31-a530-728b47523a15",
+        "03bda8ff-43ed-4189-a253-13235aaf9f99",
+        "a16fbfb0-c454-411f-b97c-3e5b406d2bc3",
+        "b8b81858-e1e9-49ea-a3a4-b54759e4d8a8",
+        "a9b2d786-a9bc-4af9-ad3c-edd404c36679",
+        "cf406be3-6a56-4811-9c60-2eb10cc582f4",
+        "729f71e2-85dd-4a30-822b-eabbdb962fd4",
+        "8bb3d49f-d772-4082-9367-dc96c4b01b64",
+        "1916ece4-b14c-4055-9d3a-75fc9338ba20",
+        "b261f247-1c8e-4cde-bb5d-4b7029e2421b",
+        "0585af85-0d54-4f2b-b5a3-ba660ae87353",
+        "470ec91d-f069-4d1a-9f89-6bf4d52635de",
+        "0b94d7dd-f016-4ef9-a48d-50d5b9fe8d6a"
+      ],
+      "body": "These words are in the Records of the Three Kingdoms (三國志) almost unchanged. It says that people in general saw nothing remarkable in the young Cao Cao; only Qiao Xuan and He Yong 何顒 thought him exceptional. Another history, the 魏書, quoted in the commentary, calls Qiao Xuan Grand Commandant (太尉) and says he was known to his age as a judge of people.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "太祖少機警，有權數，而任俠放蕩，不治行業，故世人未之奇也",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "惟梁國橋玄、南陽何顒異焉。玄謂太祖曰：「天下將亂，非命世之才不能濟也，能安之者，其在君乎！」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "《魏書》曰：太尉橋玄，世名知人，覩太祖而異之",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

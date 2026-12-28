@@ -1,0 +1,26 @@
+{
+  "segmentId": "92475b8c-cbdf-41c5-81c1-23390e072258",
+  "model": "editor",
+  "inputHash": "sha256:57782780e612e762766a5c7a8f8ba3ec26ab9af8b43f4fc95edf9adc0923bf1b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f1da42b9-5473-4fe5-9a6e-1104456a5cf2",
+      "anchorTokenIds": [
+        "82b1555a-bdf0-4f0a-a06e-021736bb8f97",
+        "fd78328d-5410-4ee3-9449-2452344dc7c6",
+        "540db4f6-7404-4795-9ef0-874fa85a5c84",
+        "fb7a80e6-0e2f-49d0-b17c-5f977434593e"
+      ],
+      "body": "The clubs come from the 曹瞞傳, quoted in the commentary to the Records of the Three Kingdoms (三國志). There Cao Cao, on first entering the commandant’s office, has “the four gates” repaired, apparently those of the office itself. He then has clubs of five colors made, more than ten for each side of the gate.",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "《曹瞞傳》曰：太祖初入尉廨，繕治四門。造五色棒，縣門左右各十餘枚",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

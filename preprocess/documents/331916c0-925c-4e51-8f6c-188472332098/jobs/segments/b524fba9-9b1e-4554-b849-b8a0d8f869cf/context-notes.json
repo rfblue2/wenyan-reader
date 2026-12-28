@@ -1,0 +1,35 @@
+{
+  "segmentId": "b524fba9-9b1e-4554-b849-b8a0d8f869cf",
+  "model": "editor",
+  "inputHash": "sha256:5fc38ad70895e6df7938f59a83272dd5494a078e27ee72b848a0c4da6213974e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "259448b7-a78f-4d0f-b2b5-b7b52cbfb2fa",
+      "anchorTokenIds": [
+        "278e9c7b-b44f-4ec4-a436-009c7a65ad68",
+        "9e98e1bb-5615-48a6-a103-908a0c771230",
+        "87c8bd32-f92a-4148-a6f4-8c43097723d6",
+        "0b8814cb-5c03-4cfe-99d9-aa0a8de55b5d",
+        "8a3b38c7-ca5a-4604-8430-add9789c5b52",
+        "82c7f03f-6af4-4472-8c5c-ce6d81322806",
+        "9380e440-2c9f-486a-bb1f-616f2ca1f046"
+      ],
+      "body": "Going about at night could itself be an offense. In the Records of the Grand Historian (史記), a commandant stops the Han general Li Guang 李廣 and tells him that not even a serving general may do it (今將軍尚不得夜行). In the 曹瞞傳 the penalty is worse than a beating: Cao Cao kills Jian Shuo’s uncle at once (即殺之).",
+      "sources": [
+        {
+          "label": "史記 卷109 李將軍列傳",
+          "excerpt": "李將軍廣者，隴西成紀人也。……爲漢中郎。……還至霸陵亭，霸陵尉醉，呵止廣。廣騎曰：「故李將軍。」尉曰：「今將軍尚不得夜行，何乃故也！」",
+          "url": "https://zh.wikisource.org/wiki/史記/卷109",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "《曹瞞傳》曰：太祖初入尉廨，繕治四門。造五色棒，縣門左右各十餘枚，有犯禁者，不避豪彊，皆棒殺之。後數月，靈帝愛幸小黃門蹇碩叔父夜行，即殺之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

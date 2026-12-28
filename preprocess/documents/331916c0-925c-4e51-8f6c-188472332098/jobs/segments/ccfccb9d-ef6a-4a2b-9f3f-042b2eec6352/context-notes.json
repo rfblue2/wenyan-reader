@@ -1,0 +1,43 @@
+{
+  "segmentId": "ccfccb9d-ef6a-4a2b-9f3f-042b2eec6352",
+  "model": "editor",
+  "inputHash": "sha256:a9ee81c84b3329ec2f6a74f197e20ba664ffb5a90d166c1cff684d705bab9bb9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2fe77fbd-618b-4d1d-82ee-04c99c0f2cdd",
+      "anchorTokenIds": [
+        "1412806b-e9f5-4ebb-9ecd-34a43835af56",
+        "0ad711f4-a54b-4515-bd0e-b5b56e408184",
+        "1efbc2df-f3b2-45f7-a485-289443a53f5d",
+        "b9d17de9-13a5-4098-801f-cebee0de98cb",
+        "03726352-43bc-4dc6-9855-160ac9546047",
+        "b4c7e31b-2bdb-4517-82a5-e94033e195d2",
+        "0062d092-9447-4794-8608-0d2f2e8eda1c",
+        "3651adba-0447-4322-ae02-320c13cb4610",
+        "5c41e1e8-f690-4053-9ce6-f092e720725e"
+      ],
+      "body": "There are two versions of this verdict. The novel’s is that of a work by Sun Sheng 孫盛, quoted in the commentary to the Records of the Three Kingdoms (三國志). In the Book of the Later Han (後漢書), Xu Shao despises Cao Cao and answers only when threatened: “In a time of peace you are a treacherous villain, in an age of disorder a hero” (清平之姦賊，亂世之英雄).",
+      "sources": [
+        {
+          "label": "三國志·魏書·武帝紀, commentary",
+          "excerpt": "孫盛異同雜語云：太祖甞私入中常侍張讓室，讓覺之；乃舞手戟於庭，踰垣而出。才武絕人，莫之能害。博覽群書，特好兵法，抄集諸家兵法，名曰接要，又注孫武十三篇，皆傳於世。甞問許子將：「我何如人？」子將不荅。固問之，子將曰：「子治世之能臣，亂世之姦雄。」太祖大笑。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷68 許劭傳 (Wikisource)",
+          "excerpt": "許劭字子將，汝南平輿人也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷68",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷68 許劭傳 (Wikisource)",
+          "excerpt": "劭鄙其人而不肯對，操乃伺隙脅劭，劭不得已，曰：「君清平之姦賊，亂世之英雄。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷68",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

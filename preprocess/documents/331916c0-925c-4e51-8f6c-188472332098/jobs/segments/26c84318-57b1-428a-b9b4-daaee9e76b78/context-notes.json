@@ -1,0 +1,32 @@
+{
+  "segmentId": "26c84318-57b1-428a-b9b4-daaee9e76b78",
+  "model": "editor",
+  "inputHash": "sha256:5e70728850f5ff6c921c73e62dd1bedf423815ee9f6c48e2b4cd6da1276f6f45",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9ab4b533-d1f9-4b30-aad6-fd4d7d81caa5",
+      "anchorTokenIds": [
+        "924224ea-5ae8-4049-a93c-ac9b83912f7d",
+        "7737eacc-6724-4e52-92c3-2959f55c7852",
+        "79fd652b-e2ba-41b0-9b0c-d6a92a151edf",
+        "70481d99-4206-4629-b7a6-65008df19292",
+        "73c84715-af4b-4bef-bc52-898bc3dde711",
+        "280d3f88-7d28-4c40-9a20-ad02fd2d88ac",
+        "37bbb23a-4362-4479-bd91-acca6839852a",
+        "2533c5fe-08b0-4ece-8edb-dda8d4cb2b85",
+        "b42fc6de-70c1-4a57-b1d3-a9ba645fa982",
+        "d2624faf-d237-4fd0-8ef1-2a846df192e4"
+      ],
+      "body": "In the Book of the Later Han (後漢書), Cao Cao does not win this fight alone. Sent by the emperor as Commandant of Cavalry, he arrives with his troops just after the fire attack. He, Huangfu Song and Zhu Jun then join forces, fight the rebels again and rout them. The heads cut off number several tens of thousands (數萬級).",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳",
+          "excerpt": "皇甫嵩字義真……縱火大呼，城上舉燎應之，嵩因鼓而奔其陳，賊驚亂奔走。會帝遣騎都尉曹操將兵適至，嵩、操與朱儁合兵更戰，大破之，斬首數萬級。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

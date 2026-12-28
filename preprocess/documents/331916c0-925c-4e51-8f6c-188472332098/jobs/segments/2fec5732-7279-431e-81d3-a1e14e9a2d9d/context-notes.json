@@ -1,0 +1,23 @@
+{
+  "segmentId": "2fec5732-7279-431e-81d3-a1e14e9a2d9d",
+  "model": "editor",
+  "inputHash": "sha256:8ce0ec9a05915df5db3e9c8390509f5ef4f4f83e9bdc43e45a3e5ef44a3fdf7c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "089edada-2bf2-4708-89b1-5719e0b09604",
+      "anchorTokenIds": [
+        "3c98695b-dc60-4672-ae49-54355ee0e7b4"
+      ],
+      "body": "Under the Han, a 尉 in a county dealt with crime. The treatise on officials in the Book of the Later Han (後漢書) puts him in charge of robbers and thieves. When a robbery came to light and no culprit was known, he had to search and investigate until he had a lead.",
+      "sources": [
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "尉大縣二人，小縣一人。本注曰：丞署文書。典知倉獄。尉主盜賊。凡有賊發，主名不立，則推索行尋，案察奸宄，以起端緒。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
