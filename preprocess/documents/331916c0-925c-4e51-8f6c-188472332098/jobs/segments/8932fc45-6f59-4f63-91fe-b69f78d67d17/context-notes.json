@@ -1,0 +1,30 @@
+{
+  "segmentId": "8932fc45-6f59-4f63-91fe-b69f78d67d17",
+  "model": "editor",
+  "inputHash": "sha256:b4674dc86abe34fa95af78efe59664dfbc7eb745cc50eb99aa79892ac0d8c455",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7d6ee55e-f0d3-48bf-9d71-cfa103ae6d07",
+      "anchorTokenIds": [
+        "51624ed4-ae60-47c6-bb6b-8da29fd58b2c",
+        "42247054-0dae-4b29-856a-027feb5285e2"
+      ],
+      "body": "Lintao lay on the border with the Qiang (羌) tribes. The Book of the Later Han (後漢書) says that Dong Zhuo traveled among the Qiang when he was young and made friends with all their chieftains. Late in the reign of Emperor Huan he served as a major under Zhang Huan 張奐 and helped to defeat Qiang rebels in Hanyang 漢陽.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "董卓字仲穎……隴西臨洮人也。性麤猛有謀。少嘗游羌中，盡與豪帥相結。……桓帝末，以六郡良家子為羽林郎，從中郎將張奐為軍司馬，共擊漢陽叛羌，破之",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "Dong Zhuo 董卓 (ChinaKnowledge.de)",
+          "excerpt": "Dong Zhuo 董卓 … Dong hailed from Lintao 臨洮 (modern Minxian 岷縣, Gansu), a region at the border to the Tangut Qiang 羌 tribes.",
+          "url": "http://www.chinaknowledge.de/History/Han/personsdongzhuo.html",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
