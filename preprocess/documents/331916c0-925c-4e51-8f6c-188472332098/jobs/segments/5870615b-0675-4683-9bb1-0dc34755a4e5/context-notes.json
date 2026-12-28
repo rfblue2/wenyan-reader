@@ -1,0 +1,43 @@
+{
+  "segmentId": "5870615b-0675-4683-9bb1-0dc34755a4e5",
+  "model": "editor",
+  "inputHash": "sha256:b5804a49102b7b3b64c59ce1cbddc768a43fbc41752e1b7fb3b5fe20706ed032",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "03333a19-57cc-4dd4-9356-deae3f021da0",
+      "anchorTokenIds": [
+        "6f1fe9aa-32a7-4944-919e-507a6d5484df",
+        "3ab07b60-3fdc-400c-bb24-573eb7674787",
+        "1f50b523-f6ab-43dd-8d29-1aafe2c40a42"
+      ],
+      "body": "Dog’s blood was an old defense against evil. In the Later Han, Ying Shao 應劭 (d. c. 203 CE) wrote in his 風俗通義 that people killed white dogs and marked their doors with the blood to drive off bad luck. In the Ming, Li Shizhen 李時珍 wrote in his 本草綱目 that specialists in magic held the dog able to ward off “all evil spirits and sorcery” (一切邪魅妖術).",
+      "sources": [
+        {
+          "label": "風俗通義 (四庫全書本), 卷八, Wikisource",
+          "excerpt": "風俗通義巻八 漢 應劭 撰 … 今人殺白犬以血題門戸正月白犬血辟除不祥",
+          "url": "https://zh.wikisource.org/wiki/風俗通義_(四庫全書本)/卷08",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "ChinaKnowledge.de, Fengsu tongyi",
+          "excerpt": "\"Comprehensive meaning of customs and habits\" is an encyclopaedical collection of various matters compiled during the Later Han period 後漢 (25-220) by Ying Shao 應劭 (d. c. 203 CE)",
+          "url": "http://www.chinaknowledge.de/Literature/Science/fengsutongyi.html",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "本草綱目 (四庫全書本), 卷五十上, Wikisource",
+          "excerpt": "本草綱目卷五十上 明 李時珍 撰 … 時珍曰術家以犬為地厭能禳辟一切邪魅妖術按史記云秦時殺狗磔四門以禦災殺白犬血題門以辟不祥則自古已然矣",
+          "url": "https://zh.wikisource.org/wiki/本草綱目_(四庫全書本)/卷50上",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "ChinaKnowledge.de, Bencao gangmu",
+          "excerpt": "written by the famous Ming period 明 (1368-1644) herbologist Li Shizhen (1518－1593)",
+          "url": "http://www.chinaknowledge.de/Literature/Science/bencaogangmu.html",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
