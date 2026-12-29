@@ -1,0 +1,40 @@
+{
+  "segmentId": "77139aa0-2ef6-43f0-a43d-8c0332886550",
+  "model": "editor",
+  "inputHash": "sha256:1a8226743c750fb9b8ec2042393df160409f2855efeda61ddd5654b05455205d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1972de2a-a748-453d-bee0-270ea026ef5f",
+      "anchorTokenIds": [
+        "80fceec8-abe3-4b83-a7e9-32fed9ebc553",
+        "5cf65afb-8bbe-4d25-a360-34cf6cb24334",
+        "23908586-52b4-4ad2-bc6b-1fe3862b5874",
+        "5fba909b-7c1e-4017-9e19-b44488701aa2",
+        "86555888-361f-4e6b-9f50-d0772ba1b322",
+        "a201c757-c1bd-4f36-aff0-716c06fe36a2"
+      ],
+      "body": "The Book of the Later Han (後漢書) puts this fight at Guangzong, not Quyang. Huangfu Song could not win at first. The next day he stayed in camp until Zhang Liang’s men relaxed their guard, then moved by night and struck at cockcrow. By late afternoon he had routed them and beheaded Zhang Liang. Zhang Jue, it adds, had already died of illness.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "嵩與角弟梁戰於廣宗。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "梁衆精勇，嵩不能克。明日，乃閉營休士，以觀其變。知賊意稍懈，乃潛夜勒兵，雞鳴馳赴其陳，戰至晡時，大破之，斬梁",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "角先已病死，乃剖棺戮屍，傳首京師。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

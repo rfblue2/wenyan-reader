@@ -1,0 +1,38 @@
+{
+  "segmentId": "0ab48143-90cd-47cf-8e43-47c561ac5233",
+  "model": "editor",
+  "inputHash": "sha256:466aec66ffa84200a145c2bfb415d7ceedf136fb833fd9d1b5848abd1fba74c5",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0895776a-c521-49c0-8f04-635e09a190d9",
+      "anchorTokenIds": [
+        "83a7d0c2-fbad-4823-82e3-2243555c7049",
+        "bbc7b2e3-b2bb-4164-b952-3eb8ed025493",
+        "ffac1ea3-136a-4342-8066-61fd4709faac",
+        "0fa23d82-81a0-4d00-ad56-1761beafa2b2"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Zhang Bao is not killed by one of his own men. After the victory over Zhang Liang, Huangfu Song and Guo Dian 郭典, governor of Julu, attacked Zhang Bao at Xiaquyang 下曲陽 and beheaded him. Yan Zheng is not mentioned in its biography of Huangfu Song.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "嵩復與鉅鹿太守馮翊郭典攻角弟寶於下曲陽，又斬之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "冬十月，皇甫嵩與黃巾賊戰於廣宗，獲張角弟梁。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "十一月，皇甫嵩又破黃巾于下曲陽，斬張角弟寶。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}

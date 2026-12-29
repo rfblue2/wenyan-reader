@@ -1,0 +1,44 @@
+{
+  "segmentId": "d7893f91-1f4b-455d-9bb4-8fc977e10ea9",
+  "model": "editor",
+  "inputHash": "sha256:73acffba11cc92af266c850e1e06eb0d2ec625917aac2732138f1bf7b927a5f2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a9e330db-64a1-40bd-b2ea-e71989839835",
+      "anchorTokenIds": [
+        "ba627044-e2bc-4d31-b3a7-dd8c325db107",
+        "3d00cee7-ca76-4a82-999c-013dd0b9f96d",
+        "83e924c2-762f-4e85-a6ca-95766e5807f6",
+        "5cb54175-e292-408b-b793-81f77a092759"
+      ],
+      "body": "Under the Han, a commandery given to an emperor’s son as his fief was called a kingdom (國). Its 相 was appointed by the court, and his post was like that of the governor (太守) of a commandery. The Records of the Three Kingdoms (三國志) also has Cao Cao made 濟南相 after the campaign against the rebels of Yingchuan.",
+      "sources": [
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "皇子封王，其郡爲國，毎置傅一人，相一人，皆二千石。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "相如太守。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "而王國如故，員職皆朝廷爲署",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "label": "三國志·魏書·武帝紀",
+          "excerpt": "光和末，黃巾起。拜騎都尉，討潁川賊。遷爲濟南相",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-27"
+        }
+      ]
+    }
+  ]
+}
