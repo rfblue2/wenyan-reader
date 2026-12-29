@@ -1,0 +1,35 @@
+{
+  "segmentId": "cd9b1fdf-ea4a-4fce-9c39-9a9eff5e67bd",
+  "model": "editor",
+  "inputHash": "sha256:639a2b314ffaa1a37342b6430d017783dda1d928fa987d041f3f9f48846f1784",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a0110f28-56fa-4af0-809c-f6025a7550f2",
+      "anchorTokenIds": [
+        "56c2bd98-5d9f-4a5a-9a65-567f02774109",
+        "55aa6f3f-89c8-49b3-84b9-7818efeb3c3c",
+        "c6a72007-05b0-43d1-9a5f-3a9167006074",
+        "38e77b18-d06a-4d29-baef-86f406b19acc",
+        "828f3513-c9a9-4111-8f5f-c57480bc80f5",
+        "2bccf2dc-3c38-4fb7-adc0-51125d2f8ecd",
+        "bb5a084e-d922-4637-a1e6-2a167b341399"
+      ],
+      "body": "These words come from the Records of the Three Kingdoms (三國志). Its biography of Guan Yu says that Guan Yu and Zhang Fei stood in attendance on Liu Bei all day (侍立終日) in crowded gatherings (稠人廣坐), followed him wherever he went, and did not shrink from hardship or danger. It tells this of their service in general and does not connect it with Anxi.",
+      "sources": [
+        {
+          "label": "三國志 卷36 關羽傳 (Wikisource)",
+          "excerpt": "先主於鄉里合徒眾，而羽與張飛為之禦侮。……先主與二人寢則同床，恩若兄弟。而稠人廣坐，侍立終日，隨先主周旋，不避艱險。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷36",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource)",
+          "excerpt": "先主姓劉，諱備，字玄德",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

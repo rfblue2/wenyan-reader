@@ -1,0 +1,40 @@
+{
+  "segmentId": "a3799cce-6c80-4286-8699-41c9e40c8f3a",
+  "model": "editor",
+  "inputHash": "sha256:520663ad5945a2b867fa7b7cd15d430aec3baf2038e6da820ae265e3011815f6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "11720fe6-bd3f-4f4c-a552-a5222e5ff9c1",
+      "anchorTokenIds": [
+        "ac42577e-a17c-4dc4-b9c2-0c60c575513c",
+        "718d066a-7bdd-4061-86d9-84e9449c025e",
+        "35ea8390-7549-4686-9790-1fcc50e41e60",
+        "9cd0ca2b-b030-459b-9de9-dd9537519444",
+        "41b4cc1b-cc3f-45db-8372-b6ef2399b311",
+        "99fb9933-c917-4c0c-9740-9d41eac14d50"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) also says that Liu Bei won merit against the Yellow Turbans, under the colonel Zou Jing, and was made commandant of Anxi. 定州 and 中山府 are names from later times, and for one and the same place: the History of Yuan (元史) says that 中山府 was the 定州 of the Tang. In the Later Han, Anxi belonged to the kingdom (國) of Zhongshan.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource)",
+          "excerpt": "先主姓劉，諱備，字玄德……先主率其屬從校尉鄒靖討黃巾賊有功，除安喜尉。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "元史 卷58 地理志一 (Wikisource)",
+          "excerpt": "中山府，唐定州。宋為中山郡。金為中山府。……領三縣：安喜",
+          "url": "https://zh.wikisource.org/wiki/元史/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "後漢書 志第二十 郡國二 (Wikisource)",
+          "excerpt": "中山國，高祖置。……安憙，本安險，章帝更名。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷110",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "segmentId": "5fca17ce-8b2f-48fc-b3a2-8013c59b8cc3",
+  "model": "editor",
+  "inputHash": "sha256:997303a330a2c0d912fead05dcac00b555c29d832786f56b86267520d107726f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "26c00981-5fc2-4c41-b3cc-cf4582ff70b4",
+      "anchorTokenIds": [
+        "3e733b9d-db6b-4e3c-9bb3-d2b33ce3bc80",
+        "5335c2cf-e86b-405f-afbb-038f2d558776",
+        "4901f3b9-222e-4a6c-a605-51d1f675b686",
+        "3a2801c2-a649-41ff-9020-de98d73d8f61",
+        "4e9bc76f-8313-435e-a7f6-3bd7a163204e",
+        "0db32ee8-dace-46f0-8ef9-885873234fdd"
+      ],
+      "body": "In the Book of the Later Han (後漢書), Zhang Jun makes this appeal in a written memorial, and he ends worse than being driven out. The angry emperor called him “truly a madman” (狂子). When he sent it in again, there was no answer. Then censors, following the wishes of Zhang Rang and the others, falsely accused him of studying the Yellow Turban teaching. He was arrested and died in prison.",
+      "sources": [
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：……宜斬十常侍，縣頭南郊，以謝百姓",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：……帝怒鈞曰：「此真狂子也。……」鈞復重上，猶如前章，輒寢不報。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：……御史承讓等旨，遂誣奏鈞學黃巾道，收掠死獄中。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "張讓、趙忠……靈帝時，讓、忠並遷中常侍",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
