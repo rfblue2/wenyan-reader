@@ -1,0 +1,35 @@
+{
+  "segmentId": "e9e38168-eda2-4c6e-aa6b-fc8dfb1d611a",
+  "model": "editor",
+  "inputHash": "sha256:9898b1eadbf951f432b8691ee92561cabfdabc163e1d1ba25482d8512e49c8ca",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8c7e41d4-619b-42eb-9ad0-4582fa2accb4",
+      "anchorTokenIds": [
+        "78aa9adb-6bf5-4c48-b1a2-cdf4764e3c98",
+        "0792a74e-7b1d-4622-b696-fd58edc2513e",
+        "9e44dafd-b289-4e50-af00-d2f5d0e17458",
+        "39d27aca-9721-4929-b4f6-feb1d7533149",
+        "c6220248-ab76-41fb-b721-011f8a4149b4",
+        "570f0423-9410-43e1-b8d2-652709e94b3c",
+        "1dac0e57-c87f-47fe-a39f-e88968b9b5b2",
+        "3dac8c50-9b82-4d8f-9179-7a34751db4d1",
+        "f832ca50-193c-4cbc-a964-9cbb5b44b01b",
+        "c7ca45fd-5421-4f15-85ff-ef6fbd3403fe",
+        "485f0aec-99ce-44d6-ba63-5a0d24d5cb3d",
+        "e861c2b3-034e-482c-af73-7ae85125baea",
+        "63a3db1a-b315-4465-b63c-a8cb751ea19a"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) Sun Jian does not come unasked. Zhu Jun petitions to have him as a major assisting the army (佐軍司馬). The young men of his home district who had followed him to Xiapi all want to go along. He also recruits merchants and picked troops from the Huai and Si, about a thousand men in all.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "漢朝遣車騎將軍皇甫崧、中郎將朱儁將兵討擊之。儁表請堅爲佐軍司馬，鄕里少年隨在下邳者皆願從。堅又募諸商旅及淮泗精兵，合千許人",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

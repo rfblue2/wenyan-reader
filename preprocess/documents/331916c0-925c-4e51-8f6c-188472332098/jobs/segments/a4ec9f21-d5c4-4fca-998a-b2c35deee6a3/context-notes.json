@@ -1,0 +1,34 @@
+{
+  "segmentId": "a4ec9f21-d5c4-4fca-998a-b2c35deee6a3",
+  "model": "editor",
+  "inputHash": "sha256:b0f4e9691aa9e43a860346f84e56c16fdc4c036be84ddf03bf05d2880a3e8dce",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "263426ea-1425-4ab1-b2d8-d62efd010f04",
+      "anchorTokenIds": [
+        "95435d30-eb03-4c73-8d14-fc3932b04c3e",
+        "d13e749b-938b-49c5-a3f1-7421f03304f5",
+        "3d642100-1f8c-4bc4-b00c-c6b80cf65348",
+        "73fd93bc-af4b-476f-b1a9-214540db9ffa",
+        "6e7d1149-a832-4340-85f2-eded917fbc2a",
+        "f4863515-5597-4f59-81d9-1ebc656dcb88"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) is less certain than the novel’s 乃. It says that Sun Jian was “probably” (蓋) a descendant of Sun Wu 孫武. Tradition makes Sun Wu the author of the Art of War (孫子) and says that he presented its thirteen chapters to King Helü of Wu, who reigned from 514 to 496 BCE.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "孫堅字文臺，呉郡富春人，蓋孫武之後也。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "Sunzi bingfa 孫子兵法 (ChinaKnowledge.de)",
+          "excerpt": "The author of the book was believed to be the historical person Sun Wu 孫武, who originated in the regional state of Qi 齊 during the late Spring and Autumn period 春秋 (770-5th cent. BCE). He wrote 13 chapters on military strategy, which he presented to King Helü 闔閭 (r. 514-496) from the state of Wu 吳",
+          "url": "http://www.chinaknowledge.de/Literature/Diverse/sunzibingfa.html",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

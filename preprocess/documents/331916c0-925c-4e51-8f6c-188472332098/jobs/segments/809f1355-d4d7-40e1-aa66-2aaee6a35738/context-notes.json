@@ -1,0 +1,37 @@
+{
+  "segmentId": "809f1355-d4d7-40e1-aa66-2aaee6a35738",
+  "model": "editor",
+  "inputHash": "sha256:81712d6e6c99d7805ed67aedcf9e24d15f8055c3f33afb16a17aa798e672918b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e33b9af8-458b-48b2-87e3-35b09dd7885a",
+      "anchorTokenIds": [
+        "06d59a72-6ef5-4e50-87a7-43bdcf3294e5",
+        "dbc2ac6e-c814-46b5-9d91-391607cd9164",
+        "32355a9d-a474-4d6c-a7b6-a524ee0af419"
+      ],
+      "body": "The histories disagree about the names. The Records of the Three Kingdoms (三國志) also has Xu Chang and his son Shao 韶, in 172 CE. In the Book of the Later Han (後漢書) it is the son who rises that year, and he is called Xu Zhao 許昭. He styles himself “great general” (大將軍) and sets up his father, Sheng 生, as King of Yue (越王).",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "會稽妖賊許昌起於句章，自稱陽明皇帝……與其子韶扇動諸縣，衆以萬數。……是歳，熹平元年也。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷58 臧洪傳 (Wikisource)",
+          "excerpt": "熹平元年，會稽妖賊許昭起兵句章……自稱「大將軍」，立其父生為越王，攻破城邑",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷58",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "資治通鑑 卷57 (Wikisource), year heading",
+          "excerpt": "孝靈皇帝上之下熹平元年（壬子，公元一七二年）",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷057",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

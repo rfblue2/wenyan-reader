@@ -1,0 +1,33 @@
+{
+  "segmentId": "7cc3bb17-35c8-4e98-9e39-71a16b2cb339",
+  "model": "editor",
+  "inputHash": "sha256:7f9432dacfbca46ad8c5fabb872f453679c3f869105ef2cf314a595337e480bc",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "76692257-c111-4417-b4b7-a6494526d93f",
+      "anchorTokenIds": [
+        "27b449bb-cdfe-4ed5-915e-e8dc1385c016",
+        "6e761163-7004-460c-85c1-d29be7ed6122",
+        "28608790-35f5-442e-9549-488dc39a9245",
+        "ba74acc3-3c15-4470-b14c-e0759f00b90b",
+        "f9dc98ee-2448-4fdc-a12b-9f804e93913f",
+        "7becaea6-9341-4ca0-b6c8-0943226a74db",
+        "c87fa97e-7cf7-40a9-b069-e6b0a23a8464",
+        "e579d185-9430-44d5-8eda-064208f4b091",
+        "bceee678-0d88-4e60-8d2f-2dfb6d7d264c",
+        "04aea9cd-f455-4a86-90cf-c66ddc549f43",
+        "d5a62aed-1fd6-4fc6-99a8-64f672a2c618"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) tells this story too, and makes the gestures clearer than 如喚人狀 does. There Sun Jian goes ashore with a blade and points east and west with his hand, “as if he were placing troops in sections to surround and cut off the pirates” (若分部人兵以羅遮賊狀).",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "堅行操刀上岸，以手東西指麾，若分部人兵以羅遮賊狀。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
