@@ -1,0 +1,29 @@
+{
+  "segmentId": "8f46dd3a-101e-463d-a2e3-536126bdce28",
+  "model": "editor",
+  "inputHash": "sha256:694888c58f5b6337bceefd1fb8414553601b0683f6cc663d7ebff8b4a3409563",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e582c0aa-7503-4952-934f-31914a0fe8a7",
+      "anchorTokenIds": [
+        "b96bf391-d3fc-4ea4-bad3-b6831892687f",
+        "a6a0f62c-981d-417d-8d59-5ed91f0f14b4",
+        "ac4138ea-d841-49c7-a035-0d4c96dd5619",
+        "4012a6b2-8fd5-48a7-a248-adcccaecfc81",
+        "e5962aaa-21ff-405e-806f-f0da9225946a",
+        "54e5d1ef-57cf-41c6-bae4-236487ba9ad9",
+        "bc364868-513d-4ce6-a6ef-7a2319756cbd"
+      ],
+      "body": "Here it is the gatekeepers who keep Liu Bei out. In the Dianlüe (典略), quoted in the commentary to the Records of the Three Kingdoms (三國志), it is the inspector himself. Liu Bei knows that he is due to be dismissed. He hears that the inspector is at the relay lodge and wants to see him, but the inspector says that he is ill and will not see him (稱疾不肯見備).",
+      "sources": [
+        {
+          "label": "《三國志》卷三十二 先主傳, 裴松之注引《典略》 (Wikisource)",
+          "excerpt": "督郵至縣，當遣備，備素知之。聞督郵在傳舍，備欲求見督郵，督郵稱疾不肯見備",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

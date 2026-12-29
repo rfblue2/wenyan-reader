@@ -1,0 +1,36 @@
+{
+  "segmentId": "6c2ce192-f539-4cd8-8633-47a5ee4748b5",
+  "model": "editor",
+  "inputHash": "sha256:9e41589d4cad204036282d45da8f2b2b7ffbbbc40d4d8a69196322afe461cf0f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "66663798-d580-4b10-8ef1-4de1861070d9",
+      "anchorTokenIds": [
+        "7df8e8a7-f089-44c4-82a0-0db3bb99d2fb",
+        "208d8a7a-514f-479c-9cd3-6e42a57971a5"
+      ],
+      "body": "部 is a section of a commandery’s counties. The Book of the Later Han (後漢書) lists “inspectors of the five sections” (五部督郵) to supervise them. In the Book of Han (漢書), the twenty-eight counties of Hedong 河東 are split into two such sections, and Yin Wenggui 尹翁歸 has the one south of the Fen River. The charges he brings against county officials are so sound that even those he harms bear no grudge.",
+      "sources": [
+        {
+          "label": "後漢書 卷118 百官志五 (Wikisource)",
+          "excerpt": "其監屬縣，有五部督郵，曹掾一人。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷118",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "漢書 卷76 尹翁歸傳 (Wikisource)",
+          "excerpt": "尹翁歸字子兄，河東平陽人也",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷076",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "漢書 卷76 尹翁歸傳 (Wikisource)",
+          "excerpt": "徙署督郵。河東二十八縣，分為兩部，閎孺部汾北，翁歸部汾南。所舉應法，得其罪辜，屬縣長吏雖中傷，莫有怨者。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷076",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

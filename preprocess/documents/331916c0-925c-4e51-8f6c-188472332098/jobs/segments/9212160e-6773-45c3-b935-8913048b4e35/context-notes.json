@@ -1,0 +1,42 @@
+{
+  "segmentId": "9212160e-6773-45c3-b935-8913048b4e35",
+  "model": "editor",
+  "inputHash": "sha256:a4eca32d204484c5a1b1136268a757b624716ece3298f590fed7bf6b9f84a3b9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "53d1d111-d795-4572-ba19-665c58f6a6c9",
+      "anchorTokenIds": [
+        "dc74c0cf-4fc9-44fc-809d-d43db3c6126b",
+        "44b66a5f-1539-445d-9957-8eb4f8977349",
+        "eee4ace8-bd13-407c-ba64-1e99b7ec8a82",
+        "162076f1-bb37-4236-b170-f973c1b14167",
+        "c631d1d6-51ae-4feb-b752-ccef20df9e32",
+        "8065fe47-35f1-4d25-8d4b-c30fc5f26145",
+        "6f45ce7f-d47b-4e48-8890-8e795708b419",
+        "d95c87c0-2033-413d-a0c2-3d6fd8166b63",
+        "98c84b03-1d01-475b-ba10-e36c619987c1",
+        "2654e9b9-ea47-436f-8b90-73fdbda73b81",
+        "5a6029d6-6e56-4858-8414-27c0b3bfcf7d",
+        "ae2b73e5-b99d-4ce9-80c9-b0d6f2db1bb8",
+        "ec9f4666-a9d2-43a3-af9e-a925d711ce30",
+        "d13025c3-c5ad-4807-b00d-76ba226524f5"
+      ],
+      "body": "The Dianlüe (典略), quoted in the commentary to the Records of the Three Kingdoms (三國志), tells of this edict in nearly the same words, down to Liu Bei’s suspicion that he was one of those to go. His post was a small one, but it fell under the edict: the Book of Han (漢書) counts a county’s assistant magistrate (丞) and commandant (尉) as 長吏.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳, commentary quoting 典略 (Wikisource)",
+          "excerpt": "《典略》曰：其後州郡被詔書，其有軍功為長吏者，當沙汰之，備疑在遣中。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "漢書 卷19上 百官公卿表 (Wikisource)",
+          "excerpt": "縣令、長，皆秦官，掌治其縣。萬戶以上爲令，秩千石至六百石。減萬戶爲長，秩五百石至三百石。皆有丞、尉，秩四百石至二百石，是爲長吏。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷019",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

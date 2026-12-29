@@ -1,0 +1,42 @@
+{
+  "segmentId": "28608229-27fb-4697-a39f-687f122abcc9",
+  "model": "editor",
+  "inputHash": "sha256:3885c2dcf68b5018faf24d06ef4c8d4155239e8276085e96125a84044c0467d7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "89d4f4b2-e721-4bbf-9385-fcf784cdead6",
+      "anchorTokenIds": [
+        "f85c98dc-e59a-47f8-ac05-b05294f443b2",
+        "26dac1e1-479f-48aa-820f-a0d1b88dbb0d"
+      ],
+      "body": "To face south was the position of the one who governs. In the Analects (論語), Confucius says that his disciple Yong 雍 could be made to “face south”. The 論語集注, a commentary, explains this as the position in which a ruler attends to government. The 孔子家語 uses the same words of a gentleman in public office (君子南面臨官). Here the inspector takes that position.",
+      "sources": [
+        {
+          "label": "論語 雍也 (Wikisource)",
+          "excerpt": "子曰：「雍也，可使南面。」",
+          "url": "https://zh.wikisource.org/wiki/論語/雍也第六",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "論語集注 卷三 (Wikisource)",
+          "excerpt": "子曰：「雍也可使南面。」〈南面者，人君聽治之位。言仲弓寬洪簡重，有人君之度也。〉",
+          "url": "https://zh.wikisource.org/wiki/四書章句集註_(維基文庫點校本)/論語集注卷三",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "孔子家語 卷五 入官 (Wikisource)",
+          "excerpt": "子張問入官於孔子。〈入官，謂當官治民之職也。〉",
+          "url": "https://zh.wikisource.org/wiki/孔子家語/卷五",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "孔子家語 卷五 入官 (Wikisource)",
+          "excerpt": "故君子南面臨官，大域之中而公治之",
+          "url": "https://zh.wikisource.org/wiki/孔子家語/卷五",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
