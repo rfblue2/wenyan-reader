@@ -1,0 +1,26 @@
+{
+  "segmentId": "f2de1338-3bde-4321-b7e7-d0a6e79783d3",
+  "model": "editor",
+  "inputHash": "sha256:7b6ce1357d7b5d9c607eec572ac53f32e1aabbb203c64aa66726c604aa9cb412",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2b240078-1380-48e7-8859-00ad816b9e5c",
+      "anchorTokenIds": [
+        "9c5c1c4e-f782-4678-a2d4-6e84539425e5",
+        "88b3b655-dd88-4ef3-b685-6d8d646bc1f0",
+        "5e70deec-ca3f-4d33-8966-35853dd64835",
+        "4db35474-f9a9-4598-8401-b5c655919dcb"
+      ],
+      "body": "This has a basis in the Records of the Three Kingdoms (三國志). There the hard-pressed rebels fall back on Yuan 宛, and Sun Jian himself takes on one side of the city. He climbs the wall and is the first inside. Only then do the other troops swarm up after him “like ants” (蟻附), and the rebels are routed.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "汝穎賊困迫，走保宛城。堅身當一面，登城先入，衆乃蟻附，遂大破之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "segmentId": "1c175cd4-cda0-4e86-9ea1-2f339cd3c946",
+  "model": "editor",
+  "inputHash": "sha256:23808cc46418fe53f6f8096575066a5b5a33d7da7a33c79d529e7b2263fadd9b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "92b5dbe3-dc93-4e6d-8ed7-56c7366469bb",
+      "anchorTokenIds": [
+        "6ab8a70f-ddf1-444d-9864-2db6520541b9",
+        "70566fc3-832b-47e8-b040-caa72d4e7df7",
+        "bf664dff-8c86-42be-aa44-f4510cea04da",
+        "5a8715d8-aef1-4afa-a925-14396b442d8b",
+        "ceed03be-f926-404a-b502-d5f254145360"
+      ],
+      "body": "In the Book of the Later Han (後漢書) this death belongs to Zhu Jun, not to Sun Jian, and it comes earlier. Zhu Jun attacks Zhao Hong hard and beheads him. Only after that does Han Zhong, whom the novel has already killed off, occupy Yuan 宛 again and hold out against Zhu Jun.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "儁因急擊弘，斬之。賊餘帥韓忠復據宛拒儁。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "賊更以趙弘為帥，衆浸盛，遂十餘萬，據宛城。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

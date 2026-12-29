@@ -1,0 +1,29 @@
+{
+  "segmentId": "6eb603b9-63a8-439b-b299-032fc3444957",
+  "model": "editor",
+  "inputHash": "sha256:66cda86f4975adb967983eb2b70ad00703cbe03b0ff87e98701e91b0512091b7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9df42a2b-eddd-4f3c-9891-4ba5c8ecf6cd",
+      "anchorTokenIds": [
+        "8b0fa68c-0e3e-409e-97d2-36c566a62660"
+      ],
+      "body": "Sun Xia 孫夏, the chief whom the Book of the Later Han (後漢書) has in Sun Zhong’s place, does get away from the city. Zhu Jun pursues him to Mount Jing 精山 in Xi’e 西鄂 and defeats him again. That passage does not say how he died, but the annals of Emperor Ling say that Zhu Jun took Yuan 宛 and beheaded him.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "復以孫夏為帥，還屯宛中。儁急攻之。夏走，追至西鄂精山，又破之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "朱儁拔宛城，斬黃巾別帥孫夏。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "segmentId": "1f3a564e-1114-465a-9e70-8ec106547a98",
+  "model": "editor",
+  "inputHash": "sha256:9324f0ca591150bf638592d1aa5d493e1333a4737a018aaebb81e10cd842a2c8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "5dc399bf-6499-4bc4-b61e-37a19a807d45",
+      "anchorTokenIds": [
+        "cf768919-a323-47a4-865f-4dd1bd4d480c",
+        "c6be8993-11e2-4071-86a7-e30f7f032d54",
+        "979fcccb-6dd4-49a3-ba25-f8908fb3e878",
+        "a03f6eeb-ca9f-4c53-8c21-7a20a9815c07"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) mentions no connections here. Zhu Jun reports the facts in full to the throne, and Sun Jian is made 別部司馬, “major of a detached force”, with 部 where the novel has 郡. In the Book of the Later Han (後漢書) such a major leads a separate camp, and the number of his troops varies with the need.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "儁具以狀聞上，拜堅別部司馬。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷114 百官志一 (Wikisource)",
+          "excerpt": "其別營領屬爲別部司馬，其兵多少各隨時宜。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
