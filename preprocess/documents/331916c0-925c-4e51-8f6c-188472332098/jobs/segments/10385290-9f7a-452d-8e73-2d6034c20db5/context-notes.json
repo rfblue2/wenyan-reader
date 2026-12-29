@@ -1,0 +1,31 @@
+{
+  "segmentId": "10385290-9f7a-452d-8e73-2d6034c20db5",
+  "model": "editor",
+  "inputHash": "sha256:2640dcd7f69530bfd4cdde45f20462db35cb1a24745fc1c3283f7ec82416f2ee",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "57710946-47cc-4934-899d-2577b498b5cd",
+      "anchorTokenIds": [
+        "041fc587-4783-4630-9a6e-b86ea29bb665",
+        "795bc834-44f0-48f4-89a3-bfd02e70cfe8",
+        "4c769fef-8de5-4a8d-bb4d-03b8ab5ee30f"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Han Zhong does not die in the fighting. Once the siege is lifted he comes out to give battle, and Zhu Jun routs him and pursues the fleeing rebels for several tens of li. Han Zhong and others then surrender. But Qin Jie 秦頡, the governor, has a long-stored anger against him and kills him.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "賊餘帥韓忠復據宛拒儁……既而解圍，忠果出戰，儁因擊，大破之。乘勝逐北數十里，斬首萬餘級。忠等遂降。而秦頡積忿忠，遂殺之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "後太守秦頡擊殺曼成，賊更以趙弘為帥",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
