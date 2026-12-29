@@ -1,0 +1,35 @@
+{
+  "segmentId": "23f51bea-c209-4015-8bcd-3000c663080f",
+  "model": "editor",
+  "inputHash": "sha256:38c10ac822c2a74cda7bb59f9c5f3f8265ef2b858dcd651aba5b4661909346c0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6caa0e27-60fb-455c-bd58-6a26e3cda94a",
+      "anchorTokenIds": [
+        "896d3468-03d7-4205-91c0-737c4d37f180",
+        "45f5824f-8102-4398-8faa-b743dd82f701",
+        "bf14c86b-6cca-48c6-8be7-67d2ec518a54",
+        "aca787d0-a64d-4494-af93-0c331e863ee8",
+        "40172f61-5793-4723-ae30-45a95fff54dc",
+        "90a897a7-181d-4e1e-a6a2-a1fb7ff7df92",
+        "a55b92fd-c958-472f-b18b-2cef1d6b3aaa"
+      ],
+      "body": "In the Book of the Later Han (後漢書) it is Zhu Jun himself who proposes to loosen the siege. He first refuses the surrender for much the same reasons as in the novel. Later he looks at the rebels from a mound of earth and tells Zhang Chao 張超 that they fight to the death because they can neither surrender nor get out. It would be better, he says, to lift the siege (徹圍).",
+      "sources": [
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "忠乃退保小城，惶懼乞降。司馬張超及徐璆、秦頡皆欲聽之。儁曰：「兵有形同而埶異者。昔秦項之際，民無定主，故賞附以勸來耳。今海內一統，唯黃巾造寇，納降無以勸善，討之足以懲惡。今若受之，更開逆意，賊利則進戰，鈍則乞降，縱敵長寇，非良計也。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "儁登土山望之，顧謂張超曰：「吾知之矣。賊今外圍周固，內營逼急，乞降不受，欲出不得，所以死戰也。萬人一心，猶不可當，況十萬乎！其害甚矣。不如徹圍，並兵入城。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

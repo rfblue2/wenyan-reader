@@ -1,0 +1,60 @@
+{
+  "segmentId": "059b0e51-60cf-4092-8ca2-98d293a7598d",
+  "model": "editor",
+  "inputHash": "sha256:117b14fc7be1f99755ea8aeb244261a4c3f948570777c72ca45d46188618d98e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "484ba5cc-41fd-4e6e-bbe8-387f9ad24d01",
+      "anchorTokenIds": [
+        "b9884299-44ac-466a-95f2-1be897ccb75f",
+        "bb98e1f3-f4e8-4a2a-a0a1-1428a9c23d4e",
+        "5e3f75ba-6ecc-4e0e-9c35-53543870e06a",
+        "ddcbac4a-bf08-477f-9979-01ccef4fb627",
+        "c3ade6a7-c015-45b6-a395-2d780266c178",
+        "e29fe74f-a940-4685-b711-81d462039aa3",
+        "dd0ee998-f7da-4822-be7a-40fbe36dc3c0",
+        "33e2707a-bcf8-4724-9507-1f266abdb572"
+      ],
+      "body": "項 is Xiang Yu 項羽, one of the rebels who brought down the Qin dynasty, and then the most powerful warlord. He divided the empire into kingdoms and gave Han 漢 to Liu Bang, the later Gaozu. Liu Bang went to war with him, won, and proclaimed himself emperor in 202 BCE. The Records of the Grand Historian (史記) says that command of the realm changed hands three times within five years.",
+      "sources": [
+        {
+          "label": "ChinaKnowledge.de: Xiang Yu 項羽",
+          "excerpt": "was one of the rebels causing the downfall of the Qin dynasty 秦 (221-206 BC). He became the most powerful warlord but was finally defeated by his competitor Liu Bang 劉邦, the eventual founder of the Han dynasty 漢 (206 BCE-220 CE).",
+          "url": "http://www.chinaknowledge.de/History/Han/personsxiangyu.html",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "ChinaKnowledge.de: Xiang Yu 項羽",
+          "excerpt": "As the formal victor over the Qin dynasty, Xiang Yu bestowed the title of Yidi 義帝 \"Righteous Emperor\" to the King of Chu and divided the empire into regional states that he distributed among the rebel leaders.",
+          "url": "http://www.chinaknowledge.de/History/Han/personsxiangyu.html",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "ChinaKnowledge.de: Xiang Yu 項羽",
+          "excerpt": "Liu Bang 劉邦 king of Han 漢",
+          "url": "http://www.chinaknowledge.de/History/Han/personsxiangyu.html",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "ChinaKnowledge.de: Han Gaozu 漢高祖, Liu Bang 劉邦",
+          "excerpt": "Nevertheless Liu Bang, the King of Han, immediately started a war against whom he perceived as a usurper. Although Liu Bang was militarily inferior and was often defeated by Xiang Yu in the first years, he disposed of the ability to make use of competent advisors.",
+          "url": "http://www.chinaknowledge.de/History/Han/personshangaozu.html",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "ChinaKnowledge.de: Han Gaozu 漢高祖, Liu Bang 劉邦",
+          "excerpt": "In the second month of 202 Liu Bang proclaimed himself as emperor of the Han dynasty.",
+          "url": "http://www.chinaknowledge.de/History/Han/personshangaozu.html",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "史記 卷16 秦楚之際月表",
+          "excerpt": "太史公讀秦楚之際，曰：初作難，發於陳涉；虐戾滅秦，自項氏；撥亂誅暴，平定海內，卒踐帝祚，成於漢家。五年之閒，號令三嬗。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷016",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

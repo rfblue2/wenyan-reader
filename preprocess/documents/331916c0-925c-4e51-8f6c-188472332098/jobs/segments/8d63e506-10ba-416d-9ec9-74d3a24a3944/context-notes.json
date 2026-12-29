@@ -1,0 +1,49 @@
+{
+  "segmentId": "8d63e506-10ba-416d-9ec9-74d3a24a3944",
+  "model": "editor",
+  "inputHash": "sha256:9c534c0bc36218c7f340c36225dc743f77a58e923a2e4cc6ff2ef4c1066c2873",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b13ab17b-032a-4132-934e-9d5eb73e3391",
+      "anchorTokenIds": [
+        "95329981-8200-4fac-8ee3-50737c12d198",
+        "2e097202-d192-46b5-ad08-6d27668c3564",
+        "88f77b87-e499-43ae-9f4b-4157d485dab7",
+        "6b8fdc01-f7ae-4caa-a69b-fa3f76ae6208",
+        "de7ca667-8b34-4928-b947-d19d6292fc4c",
+        "08c17656-4f3e-42f8-96fb-f69e983813a9",
+        "94b5af80-ea6e-4bfe-bba4-7e22e63fae47",
+        "db2618fc-dd23-4786-afaa-f8c627003374",
+        "c30f4c1d-9ef7-48f2-9d9f-347a610dd0ce",
+        "fad10ae3-d30d-4698-b166-cf66256c7de0",
+        "59d99085-4dc9-43f1-b1b3-bf0733e79b70",
+        "8497d53c-9ec6-4038-8504-e35e9d4b6cdb",
+        "96da249e-def9-40c2-b8ac-885f25b88fdb",
+        "9b3a0677-9bad-4c8a-93b8-824a34f14026",
+        "cb4c9108-7ff4-4d70-81c2-010dac12d33f"
+      ],
+      "body": "In the Book of the Later Han (後漢書) it is not Liu Bei who wants to accept. When Han Zhong begs to surrender, the major (司馬) Zhang Chao 張超, the provincial inspector Xu Qiu 徐璆 and the governor Qin Jie 秦頡 are all for agreeing. The history gives none of their reasons, so this appeal to the example of Gaozu does not come from there.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "後太守秦頡擊殺曼成",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "儁與荊州刺史徐璆及秦頡合兵萬八千人圍弘",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 (Biography of Zhu Jun)",
+          "excerpt": "賊餘帥韓忠復據宛拒儁。儁兵少不敵，乃張圍結壘，起土山以臨城內，因鳴鼓攻其西南，賊悉衆赴之。儁自將精卒五千，掩其東北，乘城而入。忠乃退保小城，惶懼乞降。司馬張超及徐璆、秦頡皆欲聽之。儁曰：「兵有形同而埶異者。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}

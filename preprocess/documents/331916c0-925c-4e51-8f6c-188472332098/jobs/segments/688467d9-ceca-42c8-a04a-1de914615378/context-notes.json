@@ -1,0 +1,43 @@
+{
+  "segmentId": "688467d9-ceca-42c8-a04a-1de914615378",
+  "model": "editor",
+  "inputHash": "sha256:f483aebfe02f5a3b3b3bc6aad517d958eea5539277a0491b7bab50c15d1d5171",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "591b8c73-bf3f-4632-873e-4160e6af97b0",
+      "anchorTokenIds": [
+        "22f5d3a0-7456-4f50-870f-fc4344b57daf",
+        "9ce53499-f2b3-4190-8fad-0e59b5910a0a",
+        "0d535fd7-f061-4f55-8577-db743459e4b0"
+      ],
+      "body": "The Book of the Later Han (後漢書) traces these rebels back to the start of the rising. In the third month of 184, Zhang Mancheng 張曼成 and the Yellow Turbans of Nanyang 南陽 killed the governor there, and then camped below the city of Yuan 宛 for more than a hundred days. After his death they made Zhao Hong their chief. Where the novel has Sun Zhong, the history names a chief called Sun Xia 孫夏.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "中平元年春二月，鉅鹿人張角自稱「黃天」，其部師有三十六萬，皆著黃巾，同日反叛。……三月……庚子，南陽黃巾張曼成攻殺郡守褚貢。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "時南陽黃巾張曼成起兵，稱「神上使」，衆數萬，殺郡守褚貢，屯宛下百餘日。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "後太守秦頡擊殺曼成，賊更以趙弘為帥，衆浸盛，遂十餘萬，據宛城。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        },
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "朱儁，字公偉……賊餘帥韓忠復據宛拒儁……餘衆懼不自安，復以孫夏為帥，還屯宛中。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-28"
+        }
+      ]
+    }
+  ]
+}
