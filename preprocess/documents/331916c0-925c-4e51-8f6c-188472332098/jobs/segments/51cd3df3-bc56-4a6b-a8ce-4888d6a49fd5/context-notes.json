@@ -1,0 +1,31 @@
+{
+  "segmentId": "51cd3df3-bc56-4a6b-a8ce-4888d6a49fd5",
+  "model": "editor",
+  "inputHash": "sha256:5f6b1ae06958df909cd7ca47d3a0fc1179c4db15637cce36035e2b3d0c21e763",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "198e2b3e-8360-41ad-899e-9c1aae08ad60",
+      "anchorTokenIds": [
+        "3ec8c8d3-d6fb-418c-8fcb-27a5238dcdb3",
+        "5f4d58cc-e61d-4c81-bc32-7bc9dd1920e2",
+        "17fc23cb-8d0a-4cd5-9955-44c492628d63",
+        "0a55ae1a-9c70-4a2c-8118-ef0b71ed6c1c",
+        "38698e4a-91ba-40e6-8479-28263b3dad09",
+        "0fad7940-48fa-4296-a022-84c6217f8a41",
+        "9a9d59d7-c530-418c-ae98-dba4d7554dac",
+        "d65784a6-aaf6-4df9-bf63-cef4371ed14b",
+        "3ed9f290-2351-4c03-be6a-e34d156f3a3f"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the grudge is personal. On the way to fight Zhang Jue, Huangfu Song saw that Zhao Zhong’s house at Ye 鄴 was grander than the rules allowed, and had it confiscated. He also refused Zhang Rang fifty million cash. The two accused him of fighting without success and at great cost. He was recalled, and lost his general’s seal and six thousand households of his fief.",
+      "sources": [
+        {
+          "label": "後漢書 卷71 皇甫嵩朱儁列傳 (Wikisource)",
+          "excerpt": "初，嵩討張角，路由鄴，見中常侍趙忠舍宅踰制，乃奏沒入之。又中常侍張讓私求錢五千萬，嵩不與，二人由此為憾，奏嵩連戰無功，所費者多。其秋徵還，收左車騎將軍印綬，削戶六千",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

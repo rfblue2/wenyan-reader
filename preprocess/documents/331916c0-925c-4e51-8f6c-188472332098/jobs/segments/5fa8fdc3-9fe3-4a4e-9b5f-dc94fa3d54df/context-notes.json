@@ -1,0 +1,36 @@
+{
+  "segmentId": "5fa8fdc3-9fe3-4a4e-9b5f-dc94fa3d54df",
+  "model": "editor",
+  "inputHash": "sha256:f2846d0ece039517c5d4244dfc6fea6725492e3df26858e88962a0b3e3b2a9b0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ca90a1fb-6f0e-40c7-b9e9-d9d3d16a29d4",
+      "anchorTokenIds": [
+        "41058907-5a5d-41b4-b968-c56b219e6583",
+        "6b9a088b-9cac-4607-982f-9b1c03e0daa5",
+        "4b74b698-5777-4e22-9d55-935964cf402b",
+        "b30effbd-37aa-4597-8987-538ca937e413",
+        "eb144370-aed0-4f51-8d32-42d93451385d",
+        "fda6d80d-c428-4ae1-a45e-18fddcd86a53",
+        "57b572ab-dfa8-4c40-9b13-6319157d7f7f",
+        "916a7e71-fd57-4f19-897f-8fc50adb114f"
+      ],
+      "body": "The Zizhi tongjian (資治通鑑) has two separate rewards. In the sixth month of 185 CE twelve eunuchs, Zhang Rang and eleven others, not thirteen, were made marquises for their merit in the campaign against Zhang Jue. In 186 Zhao Zhong became General of Chariots and Cavalry. The emperor then had him judge what others had earned in the war against the Yellow Turbans.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平二年（乙丑，公元一八五年）……六月，以討張角功，封中常侍張讓等十二人為列侯。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平三年（丙寅，公元一八六年）……以中常侍趙忠為車騎將軍。帝使忠論討黃巾之功",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

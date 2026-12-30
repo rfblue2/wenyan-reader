@@ -1,0 +1,51 @@
+{
+  "segmentId": "8a4602ba-8cdc-4e21-b0c5-9b2c9da01065",
+  "model": "editor",
+  "inputHash": "sha256:d3a7386c31a39b39b46869bdad13407e0cd56590e9c8dbd3b10619fca43db890",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "08549c8d-9ce8-4b44-9e9c-b9a97618a9d7",
+      "anchorTokenIds": [
+        "d73c9065-d032-4ad0-9f95-ed9ee9da0e8f",
+        "cfc45545-2102-44dc-935c-58cc93dcc6c0",
+        "d0adbd0b-c117-4b97-81e0-0d9a7a3b94e7",
+        "1e084284-c060-4426-81d2-17deed5da5ae",
+        "4b4eede3-a050-41bf-a76a-b097f55b658d",
+        "366754aa-f57b-4beb-b9d1-d99cdbc138cd",
+        "eccc5ca2-f45c-4397-80a5-29cfa302c049",
+        "e38a2a71-a422-4807-82ed-e18445c6f2a0",
+        "cec38115-023f-4bb9-81da-1d71c48d3897",
+        "e732cf22-0de2-4acb-bf6e-05c5a5b92f4b",
+        "6bf6192e-61d6-47f2-a6aa-652aeb271784"
+      ],
+      "body": "The Zizhi tongjian (資治通鑑) puts both revolts in 187 CE. Zhang Chun had asked to lead three thousand Wuhuan 烏桓 horsemen and was refused. Angry at this, he joined with Zhang Ju and a Wuhuan chief. Zhang Ju did call himself Son of Heaven, but Zhang Chun’s title was 彌天將軍、安定王, not 大將軍. They declared that Zhang Ju was to take the place of the Han, and told the emperor to step down.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平四年（丁卯，公元一八七年）……長沙賊區星自稱將軍，眾萬餘人",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平四年（丁卯，公元一八七年）……張溫發幽州烏桓突騎三千以討涼州，故中山相漁陽張純請將之，溫不聽",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平四年（丁卯，公元一八七年）……張純忿不得將，乃與同郡故泰山太守張舉及烏桓大人丘力居等連盟",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平四年（丁卯，公元一八七年）……舉稱天子，純稱彌天將軍、安定王……云舉當代漢，告天子避位",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
