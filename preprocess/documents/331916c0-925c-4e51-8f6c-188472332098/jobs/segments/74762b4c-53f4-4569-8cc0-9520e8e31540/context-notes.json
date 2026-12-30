@@ -1,0 +1,35 @@
+{
+  "segmentId": "74762b4c-53f4-4569-8cc0-9520e8e31540",
+  "model": "editor",
+  "inputHash": "sha256:19a4bde2e0f28582979935a46f165bf4827ff1d6caf5d42da8938a19d8f09851",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4ca4edd8-3fc8-4146-8a9f-e3094bacf821",
+      "anchorTokenIds": [
+        "41aa6153-dd81-49c4-83a7-ef54b543bb9d",
+        "1d662e43-c944-4053-850d-09f1a74b4e49",
+        "5d80cc5b-9adf-434d-a828-08bc6265d351",
+        "528f3779-0dd7-4989-8c0c-adfebfc05efc",
+        "e4e8a930-f14d-4415-a0bf-c181f6fa8c93",
+        "16525c05-10a2-40cf-867a-cd98e6377e9b",
+        "2c7244e4-6ebe-4657-a4c8-5ac51d180520"
+      ],
+      "body": "The histories tell this of Liu Bei too. In the Records of the Three Kingdoms (三國志) he unties his seal cord, ties it round the inspector’s neck, gives up his post and flees. In the Dianlüe (典略), quoted in the commentary, he also puts the cord on the man’s neck. He then has a mind to kill him, but lets him go when he begs for mercy.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource)",
+          "excerpt": "先主求謁，不通，直入縛督郵，杖二百，解綬繫其頸着馬枊，〈五葬反。〉棄官亡命。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "三國志 卷32 先主傳, commentary quoting 典略 (Wikisource)",
+          "excerpt": "備恨之，因還治，將吏卒更詣傳舍……自解其綬以繫督郵頸，縛之著樹，鞭杖百餘下，欲殺之。督郵求哀，乃釋去之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

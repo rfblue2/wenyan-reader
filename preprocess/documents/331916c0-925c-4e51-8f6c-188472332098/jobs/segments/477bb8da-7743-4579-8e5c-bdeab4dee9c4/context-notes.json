@@ -1,0 +1,29 @@
+{
+  "segmentId": "477bb8da-7743-4579-8e5c-bdeab4dee9c4",
+  "model": "editor",
+  "inputHash": "sha256:22c17d40afdbffa84289b5c57cdbb82470578190a1b1dc7757282f3ccfcd4909",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "388c0d95-6adb-4529-b88e-cebec963ead6",
+      "anchorTokenIds": [
+        "8c3b8f65-6d3e-4ab8-aa1a-77dd44f670dc"
+      ],
+      "body": "Like 定州, 代州 is a name from later times. Under the Han there was a commandery called Yanmen 雁門 here. The Yuanhe junxian tuzhi (元和郡縣圖志), a gazetteer, says that the Qin set it up and the Han kept it. A province called 肆州 was later moved here, and the Sui renamed it 代州 in 585 (開皇五年).",
+      "sources": [
+        {
+          "label": "元和郡縣圖志 卷14 (Wikisource)",
+          "excerpt": "秦置三十六郡，雁門是其一焉。漢因之。……周宣帝大象元年，自九原城移肆州於今理，隋開皇五年改肆州為代州，大業三年改為雁門郡。",
+          "url": "https://zh.wikisource.org/wiki/元和郡縣圖志/卷14",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "隋書 卷30 地理志中 (Wikisource)",
+          "excerpt": "雁門郡後周置肆州。開皇五年改為代州",
+          "url": "https://zh.wikisource.org/wiki/隋書/卷30",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

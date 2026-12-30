@@ -1,0 +1,32 @@
+{
+  "segmentId": "9f7acb88-95e4-47ae-8d81-9dcc8284331d",
+  "model": "editor",
+  "inputHash": "sha256:725f06ca76ecfed5a4c4ec02048f641ba963e35c17e0652bc63ba78fad7c298c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "57700520-ae33-4d80-9636-4c9c04750a67",
+      "anchorTokenIds": [
+        "58518bed-668e-44df-ad3c-a856c9d4ab5e",
+        "9e4ee57a-15c6-4f64-8f3c-df9e63ab3f24",
+        "2b290052-033b-4def-94fa-df1791d71cf0",
+        "c8dddf99-794e-41fb-bba3-6572150a9da3"
+      ],
+      "body": "The saying comes from the Book of the Later Han (後漢書). Wang Huan 王渙, magistrate of Kaocheng 考城, had made Qiu Lan 仇覽 his chief clerk. He came to think the post too small for so worthy a man. “Thorn bushes are not where luan birds and phoenixes perch” (枳棘非鸞鳳所棲), he told him, and he sent him off to the Imperial Academy with a month’s salary.",
+      "sources": [
+        {
+          "label": "後漢書 卷76 循吏列傳, biography of Qiu Lan 仇覽 (Wikisource)",
+          "excerpt": "時考城令河內王渙，政尚嚴猛，聞覽以德化人，署爲主簿。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷76",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "後漢書 卷76 循吏列傳, biography of Qiu Lan 仇覽 (Wikisource)",
+          "excerpt": "渙謝遣曰：「枳棘非鸞鳳所棲，百里豈大賢之路？今日太學曳長裾，飛名譽，皆主簿後耳。以一月奉爲資，勉卒景行。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷76",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
