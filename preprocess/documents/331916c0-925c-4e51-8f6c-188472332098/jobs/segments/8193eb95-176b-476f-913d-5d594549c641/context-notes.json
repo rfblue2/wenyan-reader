@@ -1,0 +1,43 @@
+{
+  "segmentId": "8193eb95-176b-476f-913d-5d594549c641",
+  "model": "editor",
+  "inputHash": "sha256:7b72df48341495df193569562737f510ff36a076db0039e2c640654912ddc54a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1d5f3b12-7b15-4358-820d-2cd9d8479604",
+      "anchorTokenIds": [
+        "f66dfe2d-6711-4ddf-9427-ddba328e98cf",
+        "fc47686c-7eae-4f7c-b176-a1f6744b6b01",
+        "c46c3020-bbf5-45c9-b87b-edd1fe8557c6",
+        "f75e3db8-efcd-4474-8ed3-7c4898040d48",
+        "c3ee6069-1448-4868-94a9-abd7566707da",
+        "68fc1eeb-2a85-49bb-a1ce-c3ad40414992",
+        "dd12b16f-ea29-4e13-baed-bb8afb1cbc6c",
+        "5d53d03c-3733-4514-835c-d6e7ab20478f",
+        "da7112cd-fe49-481c-aa82-c19be841f34e"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) also has Sun Jian made governor of Changsha when Ou Xing, with more than ten thousand men, was besieging towns. It does not say who appointed him. The Zizhi tongjian (資治通鑑) says that he was appointed by imperial edict (詔), in 187 CE, two years after the year it gives for the deaths of Liu Tao and Chen Dan. Neither passage speaks of a forgery.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "孫堅字文臺……時長沙賊區星自稱將軍，衆萬餘人攻圍城邑，乃以堅爲長沙太守。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平四年（丁卯，公元一八七年）……長沙賊區星自稱將軍，眾萬餘人；詔以議郎孫堅為長沙太守",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平二年（乙丑，公元一八五年）……諫議大夫劉陶上言：……遂閉氣而死。前司徒陳耽為人忠正，宦官怨之，亦誣陷，死獄中。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

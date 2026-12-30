@@ -1,0 +1,40 @@
+{
+  "segmentId": "031afeea-9146-47a7-8af7-638164110200",
+  "model": "editor",
+  "inputHash": "sha256:13d0b0e274eae7d325bfb8d59f666f606df04f75a727a35b2d796dee038b1001",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "51e8d05d-39c4-4b58-9016-7287a4827052",
+      "anchorTokenIds": [
+        "38231147-ccbc-42a1-b9a5-5b35732bd350",
+        "d1193fd8-ebfd-489f-bc6d-12fdb201e3a7",
+        "0269043c-4afc-4ed4-a3c8-7a88f96be930",
+        "e4b177a9-117d-46ae-917a-07d834670bd1",
+        "8ae17510-ab38-44e0-846f-cd4cf1592f6f",
+        "9a1dd662-62eb-4ccd-88c0-bf9c779b4348"
+      ],
+      "body": "The Book of the Later Han (後漢書) tells these deaths differently. Liu Tao, questioned under the lash in prison, held his breath until he died (閉氣而死). The eunuchs hated Chen Dan for a memorial he had sent in with Cao Cao; they accused him falsely, and he too died in prison. The Zizhi tongjian (資治通鑑) puts both deaths in 185 CE and calls Chen Dan “former” (前) Minister over the Masses.",
+      "sources": [
+        {
+          "label": "後漢書 卷57 杜欒劉李劉謝列傳, 劉陶傳 (Wikisource)",
+          "excerpt": "劉陶字子奇……於是收陶，下黃門北寺獄，掠按日急。……遂閉氣而死",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷57",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "後漢書 卷57 杜欒劉李劉謝列傳, 劉陶傳 (Wikisource)",
+          "excerpt": "時司徒東海陳耽，亦以非罪與陶俱死。……耽與議郎曹操上言：……宦官怨之，遂誣陷耽死獄中。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷57",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "中平二年（乙丑，公元一八五年）……諫議大夫劉陶上言：……於是收陶下黃門北寺獄，掠按日急。……遂閉氣而死。前司徒陳耽為人忠正，宦官怨之，亦誣陷，死獄中。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
