@@ -1,0 +1,30 @@
+{
+  "segmentId": "92426bb6-f525-43e3-9917-27c97cad5638",
+  "model": "editor",
+  "inputHash": "sha256:e5ef9df9c80e64d209f757eab50e646f7abcb79dd03aa7f9b1d132246ef3a1ba",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "41de99b5-b59a-4205-806a-b12f09bc928c",
+      "anchorTokenIds": [
+        "83f3b371-b37c-4f90-bfd9-1ff224da5aa3",
+        "6f5f4518-8f60-416c-b69a-ff86a594decc"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) it is Liu Bei himself, not Zhang Fei, who beats the inspector. Refused an audience, he goes straight in, ties the man up and gives him two hundred strokes of the rod (杖二百). In the Dianlüe (典略), quoted in the commentary, Liu Bei brings clerks and soldiers, bursts in at the gate and ties the inspector up at his couch.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource)",
+          "excerpt": "督郵以公事到縣，先主求謁，不通，直入縛督郵，杖二百",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "三國志 卷32 先主傳, commentary quoting 典略 (Wikisource)",
+          "excerpt": "備恨之，因還治，將吏卒更詣傳舍，突入門，言「我被府君密教收督郵」。遂就床縛之",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
