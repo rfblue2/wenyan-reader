@@ -1,0 +1,39 @@
+{
+  "segmentId": "75686c43-990f-45ea-919f-5deee2c320fb",
+  "model": "editor",
+  "inputHash": "sha256:6ad28ad22f559d8f8589bb1dc35b8a4a59672956cb8a251b848adc280529541a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "687fe096-8bd1-4547-9d83-d8d73bbac8f6",
+      "anchorTokenIds": [
+        "c7e65b84-dd54-4a97-9f18-4810b8b76f01",
+        "57f10fcb-02f1-4678-8f59-450b325cdc4f",
+        "c1e82a80-ecbc-437e-9441-8631360a074d",
+        "629eb81f-ba55-4fb4-90fc-48d6f074d456",
+        "76138b59-7c45-4ee4-8b7e-c0eaed49a5d1"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the real Liu Tao makes this charge in writing, in a memorial to the throne: the great disorder in the realm all comes from the eunuchs. They answer with slander. Everywhere is quiet now, they say, and no province has reported trouble, so how would Liu Tao know of any? They suspect him of being in touch with the rebels.",
+      "sources": [
+        {
+          "label": "後漢書 卷57 杜欒劉李劉謝列傳, 劉陶傳 (Wikisource)",
+          "excerpt": "劉陶字子奇……是時天下日危，寇賊方熾，陶憂致崩亂，復上疏曰",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷57",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "後漢書 卷57 杜欒劉李劉謝列傳, 劉陶傳 (Wikisource)",
+          "excerpt": "劉陶字子奇……其八事，大較言天下大亂，皆由宦官。宦官事急，共讒陶曰：「……今者四方安靜，而陶疾害聖政，……州郡不上，陶何緣知？疑陶與賊通情。」",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷57",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "諫議大夫劉陶上言：……大較言天下大亂，皆由宦官。",
+          "url": "https://zh.wikisource.org/zh-hant/資治通鑑/卷058",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

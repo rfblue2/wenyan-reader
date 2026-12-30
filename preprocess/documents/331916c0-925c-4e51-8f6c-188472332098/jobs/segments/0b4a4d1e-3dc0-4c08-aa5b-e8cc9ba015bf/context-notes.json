@@ -1,0 +1,30 @@
+{
+  "segmentId": "0b4a4d1e-3dc0-4c08-aa5b-e8cc9ba015bf",
+  "model": "editor",
+  "inputHash": "sha256:d9c800ffae7c3b54abf47bf4efd71ed81b397caa82bc1d59c2f1a746a4eb6c46",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "cdcd3a48-9efd-4c8a-9846-dc8f9f944682",
+      "anchorTokenIds": [
+        "df604aa5-bb53-4b1f-86bc-a823ad6b484f",
+        "a59e813b-3b48-498f-b35f-f138c36cc09c"
+      ],
+      "body": "To take off one’s cap was a way to beg pardon. In the Records of the Grand Historian (史記), the judge Zhang Shizhi 張釋之 takes off his cap, knocks his head on the ground and apologizes (免冠頓首謝) when a sentence he proposes enrages Emperor Wen of the Han. The emperor himself takes off his cap to the empress dowager, to apologize for his sons’ upbringing.",
+      "sources": [
+        {
+          "label": "史記 卷102 張釋之馮唐列傳 (Wikisource)",
+          "excerpt": "張廷尉釋之者，堵陽人也……文帝怒，下廷尉治。釋之案律盜宗廟服御物者為奏，奏當棄市。上大怒曰……釋之免冠頓首謝曰：「法如是足也。」",
+          "url": "https://zh.wikisource.org/zh-hant/史記/卷102",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "史記 卷102 張釋之馮唐列傳 (Wikisource)",
+          "excerpt": "薄太后聞之，文帝免冠謝曰：「教兒子不謹。」",
+          "url": "https://zh.wikisource.org/zh-hant/史記/卷102",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}

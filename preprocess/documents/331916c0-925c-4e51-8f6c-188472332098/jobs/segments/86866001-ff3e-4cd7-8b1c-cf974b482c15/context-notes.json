@@ -1,0 +1,34 @@
+{
+  "segmentId": "86866001-ff3e-4cd7-8b1c-cf974b482c15",
+  "model": "editor",
+  "inputHash": "sha256:38170fd7509a3a19014c9229130acda6ba0dbfda177fbe29c7b395a999cc5682",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1e91adbb-8e63-4da4-9827-18b3a8f27124",
+      "anchorTokenIds": [
+        "90359364-4bb0-43a3-8293-ad929bc31286",
+        "65c92696-b398-4a6f-ab2c-a32726c16384",
+        "a91de01f-623a-4ee2-8242-831686f621d3",
+        "e64a1ca2-f858-4964-9761-b94718219b31",
+        "844a5cf6-7039-45b1-ba38-c35d1b00923c",
+        "487edcbd-bca1-4250-b634-18e68caa4700"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the eunuchs make this offer when Zhang Jun 張鈞 accuses them. They take off their caps and shoes, knock their heads on the ground, ask to be sent to prison in Luoyang, and offer their family wealth to help pay for the army (助軍費). The emperor has them put their caps and shoes back on and carry on as before.",
+      "sources": [
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：……宜斬十常侍，縣頭南郊，以謝百姓",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-29"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳, 張讓趙忠傳 (Wikisource)",
+          "excerpt": "郎中中山張鈞上書曰：……天子以鈞章示讓等，皆免冠徒跣頓首，乞自致洛陽詔獄，並出家財以助軍費。有詔皆冠履視事如故。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-29"
+        }
+      ]
+    }
+  ]
+}
