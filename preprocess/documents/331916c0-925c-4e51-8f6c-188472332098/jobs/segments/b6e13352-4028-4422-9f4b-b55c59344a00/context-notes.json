@@ -1,0 +1,31 @@
+{
+  "segmentId": "b6e13352-4028-4422-9f4b-b55c59344a00",
+  "model": "editor",
+  "inputHash": "sha256:7231e3886065589a71d23b404dfab52fea6e87f2f96cd19544aec35258467f7f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "be95ff44-43cb-4b5c-86ba-f586c822f852",
+      "anchorTokenIds": [
+        "57e53e2c-1596-4971-bca0-148add045d08",
+        "05a1154a-12cc-4c4e-9e16-85331edd0383",
+        "c28ae218-e17f-4cd9-b17f-5d426f381b90"
+      ],
+      "body": "The Book of the Later Han (後漢書) has two brief accounts of this death, and neither mentions a back hall. The annals say only that Dong Zhong was put in prison and died. The biography of Empress Dowager Dong says that He Jin surrounded his headquarters with troops and arrested him, and that he was dismissed from office and killed himself.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "五月辛巳，票騎將軍董重下獄死。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "以后兄子衞尉脩侯重……爲票騎將軍，領兵千餘人。……何進遂舉兵圍驃騎府，收重，重免官自殺。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "segmentId": "d1ef4a45-d7b5-4f69-adbe-a556b54c114f",
+  "model": "editor",
+  "inputHash": "sha256:544407f01a2bb4a5ee7cf156c1f16aaa425f865ae2243ef7375b41c704a5291a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "08f3a5ad-de90-47b9-a290-13226627441b",
+      "anchorTokenIds": [
+        "3e6125e1-4854-4084-94da-ceb6fafb5f3c",
+        "0f333996-fc16-4f98-b85c-6ed42b31425a",
+        "17993ab4-114d-462f-bedf-e4aa3f957830",
+        "792f3e0d-d6f2-4a42-b63f-db0aa1301a83",
+        "2088b772-4bc2-46a8-8dfb-1b07cf333e11",
+        "328afbb4-970e-408f-953e-fbbd4d10a91d",
+        "becc8ed3-c294-4271-b55f-1bf0e1158089",
+        "010a12dc-8bc4-40b6-9ce8-81a8361b7b75",
+        "8b250c8e-95f7-4a76-b65a-a364f62752c5",
+        "654799b0-89d4-4701-b19e-d46ce9664eb0",
+        "aa7d5517-28e6-4948-b1e5-fb6448d61f95",
+        "85d0be26-8729-470d-b65c-065a2ac7797e"
+      ],
+      "body": "The Lady of Wuyang was Empress Dowager He’s mother, Xing 興. She was not He Jin’s: he and the empress dowager had the same father but different mothers. He Miao had the same mother as the empress dowager, and one old account says that he came from their mother’s earlier marriage, to a man named Zhu 朱. The Book of the Later Han (後漢書) also says that he and the Lady several times took bribes from the eunuchs.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 靈思何皇后紀 (Wikisource)",
+          "excerpt": "靈思何皇后諱某，南陽宛人。……追號后父真爲車騎將軍、舞陽宣德侯，因封后母興爲舞陽君。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高，南陽宛人也。異母女弟選入掖庭為貴人，有寵於靈帝",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷103 五行志一 (Wikisource)",
+          "excerpt": "皇后同父兄何進爲大將軍，同母弟苗爲車騎將軍",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷103",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "三國志 卷6 董卓傳, commentary quoting 英雄記 (Wikisource)",
+          "excerpt": "《英雄記》云：苗，太后之同母兄，先嫁朱氏之子。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "而太后母舞陽君及苗數受諸宦官賂遺",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

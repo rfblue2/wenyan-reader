@@ -1,0 +1,41 @@
+{
+  "segmentId": "e71358cc-b0ab-4a7c-a17b-e93a0ec2346d",
+  "model": "editor",
+  "inputHash": "sha256:e9a95ae31b4f116715f2618e65e6f94e4f4ab3f23e730fb769e51fb453894814",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ee496d67-8521-46b0-9fc6-40ca2aac77e1",
+      "anchorTokenIds": [
+        "a0902a6b-c24d-4f6f-af7e-61447d3e1158",
+        "3e634b86-5343-4aed-b135-74022e745e39",
+        "63709c9b-6bf0-478f-ae20-1d394a9ef645",
+        "148b25b6-4bc7-4aa3-ac46-9741bbacdb1f",
+        "2af5d990-3636-4bf0-a52b-1ba3104d3918",
+        "4d375588-8e02-4491-8142-914ae980f46c",
+        "e69f23aa-c019-45e1-ba32-aeb73b930b08"
+      ],
+      "body": "In the Book of the Later Han (後漢書) He Jin, the 三公 and others send this memorial. It appeals to a precedent: a 蕃后, a consort from a fief, may not stay in the capital. The commentary takes this to mean Emperor Ping’s mother, kept out while Wang Mang 王莽 was regent. Empress Dowager Dong counts as a 藩妃 because her husband was only a marquis.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 皇后紀 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。爲解犢亭侯萇夫人，……生靈帝。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 皇后紀 (Wikisource)",
+          "excerpt": "重與太后兄大將軍進權埶相害，……進與三公及弟車騎將軍苗等奏：「孝仁皇后使故中常侍夏惲、永樂太僕封諝等交通州郡，……蕃后故事不得留京師，……請永樂后遷宮本國。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 皇后紀, commentary (Wikisource)",
+          "excerpt": "蕃后謂平帝母衞姬。時王莽攝政，恐其專權，后不得留在京師，故云故事也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
