@@ -1,0 +1,51 @@
+{
+  "segmentId": "0705499b-639d-49d4-acd1-468a845de0f4",
+  "model": "editor",
+  "inputHash": "sha256:20c4b860f185007d377f6b46895073c36b973529f737793d1f8c3ca10975e40e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "be75b7ff-dd59-40b0-865e-838d5d4ac54b",
+      "anchorTokenIds": [
+        "6f5192f9-2ec4-4505-8ae4-94f35629abfb",
+        "f98d16ea-2f22-41fb-83ea-d6ecd292748b",
+        "9cd51964-509b-496e-9ec5-33de83f6a3dd",
+        "c4911b6e-1442-4767-aa57-4d6797526276",
+        "13f3687c-55bc-49b2-b925-5d855f22e2eb"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) says that from Yuan An 袁安 on, four generations of this clan held the three highest offices. Both brothers here rose that high, but in the histories 司徒 was Yuan Wei’s office, and Yuan Feng was 司空. One old account makes Yuan Shao Feng’s son by a concubine, given as heir to Feng’s elder brother Cheng 成.",
+      "sources": [
+        {
+          "label": "三國志 卷6 袁紹傳 (Wikisource)",
+          "excerpt": "袁紹字本初，汝南汝陽人也。高祖父安，爲漢司徒。自安以下四世居三公位，由是勢傾天下。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷45 袁安傳 (Wikisource)",
+          "excerpt": "逢弟隗，少歷顯官，〈隗字次陽。〉先逢為三公。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷45",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "屯騎校尉袁逢爲司空。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "太常袁隗爲司徒。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷74上 袁紹傳, commentary (Wikisource)",
+          "excerpt": "紹，司空逢之孽子，出後伯父成。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷74上",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

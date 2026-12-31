@@ -1,0 +1,41 @@
+{
+  "segmentId": "1c2161ad-4411-4c85-b803-4761a2358037",
+  "model": "editor",
+  "inputHash": "sha256:8e681287f385263e36c84439d1eee36a422a96dc2346ec901c94c30687c40b08",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bcd17a2a-6f35-4946-9d61-9861edf5b968",
+      "anchorTokenIds": [
+        "c89b72ee-3ca8-4df8-9a8e-21c18068272d",
+        "d25203ad-c706-47a8-a965-e7cc15b753be",
+        "30d3d4d9-6560-404f-833a-1ea03095b3ed",
+        "0ccb5a1c-1c77-42de-b962-4472ca30544e",
+        "784c346e-c24d-4be0-8579-a1d54e77fdf5",
+        "bc34567d-457b-43d9-8ccf-f4e22c247510",
+        "24010e86-3b7b-4802-9c24-c40884312b03"
+      ],
+      "body": "The Book of the Later Han (後漢書) puts this two days after the emperor’s death. It gives Bian’s age as seventeen; the Zizhi tongjian (資治通鑑) says fourteen. His mother held court for him as empress dowager. The biography of He Jin tells of no attack on the palace: he stays away, pleading illness, Jian Shuo’s plan fails, and Bian takes the throne.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "丙辰，帝崩于南宮嘉德殿，年三十四。戊午，皇子辯即皇帝位，年十七。尊皇后曰皇太后，太后臨朝。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "戊午，皇子辯即皇帝位，年十四。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "及進從外入，碩司馬潘隱與進早舊，迎而目之。進驚，馳從儳道歸營，引兵入屯百郡邸，因稱疾不入。碩謀不行，皇子辯乃即位，何太后臨朝",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
