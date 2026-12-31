@@ -1,0 +1,38 @@
+{
+  "segmentId": "80b82836-4a73-4088-b744-8054241b21bf",
+  "model": "editor",
+  "inputHash": "sha256:c4f621542bb0ca314d4b92cdd24976ec036646b88521f88c44c1278270f01c31",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d1613def-19fc-4a9c-9182-6a89fe9b2dc7",
+      "anchorTokenIds": [
+        "8fc27ad8-52c8-45da-a2ab-69f7b985ede3",
+        "1a0d048b-f6bc-4cd7-a03c-4f9d0e6a2982",
+        "99f4467c-5956-49ce-a741-e3896cd589a0",
+        "fe0186a6-6dca-4ef6-b84a-c9aee21b6022"
+      ],
+      "body": "The boy, Liu Hong 劉宏, was not picked at random. The Book of the Later Han (後漢書) shows that he and Emperor Huan came from one line: his great-grandfather, Liu Kai 劉開, King Xiao of Hejian, was Emperor Huan’s grandfather. Asked which nobles of Hejian were worthy, an official from there gave Liu Hong’s name. By then he had inherited the title Marquis of Jiedu himself.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "孝靈皇帝諱宏，……肅宗玄孫也。曾祖河閒孝王開，祖淑，父萇。世封解瀆亭侯，……帝襲侯爵。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷7 孝桓帝紀 (Wikisource)",
+          "excerpt": "孝桓皇帝諱志，……肅宗曾孫也。祖父河閒孝王開，父蠡吾侯翼",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 竇武傳 (Wikisource)",
+          "excerpt": "其冬帝崩，無嗣。武召侍御史河閒劉儵，參問其國中王子侯之賢者，儵稱解瀆亭侯宏。武入白太后，遂徵立之，是為靈帝。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

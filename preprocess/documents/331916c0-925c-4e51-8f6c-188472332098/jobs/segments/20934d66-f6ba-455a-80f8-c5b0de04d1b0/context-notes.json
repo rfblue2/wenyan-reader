@@ -1,0 +1,40 @@
+{
+  "segmentId": "20934d66-f6ba-455a-80f8-c5b0de04d1b0",
+  "model": "editor",
+  "inputHash": "sha256:d09f23281d5d6f43c01900b024e74c44f76f86b369e2541fb04c2630cd8456bb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "72ab4273-1a01-4f43-94dd-474e2aaed653",
+      "anchorTokenIds": [
+        "eeed26f0-5763-4009-93ea-6d5f3e77328f",
+        "20c6dfba-7cd2-40f9-8860-88145c6c7450",
+        "b5126ce9-6cdd-476b-a033-beb5cb5f1d0f",
+        "3dbc6c39-f7e5-4250-b541-4c59de3fe069",
+        "21634c1a-a54f-451e-ba5b-3717ff3fc48a",
+        "c3cde397-8da9-4b61-a945-ff814ec7c909",
+        "0a872824-d896-40c5-ba4a-7c8bb2893255",
+        "bc345ff1-7422-4c04-ab1f-8ad1ffffe44f",
+        "c9fdcb4d-2b1a-43ea-b369-05069f8d03a5",
+        "05048f2e-dfc8-407b-92f0-4e303889ca4c",
+        "fe53493b-371a-42ac-bcda-29f28aacd1a0",
+        "257b9d0f-04c5-4cb9-85c5-8a55820f1d39"
+      ],
+      "body": "The Book of the Later Han (後漢書) says that Beauty Wang was so afraid of Empress He that she took a drug to end her pregnancy, but it failed. When Xie was born, in 181 CE, the empress poisoned her. The emperor was furious and wanted to depose the empress, but the eunuchs pleaded hard for her and stopped him. He later wrote a rhapsody in memory of Beauty Wang.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 靈思何皇后紀 (Wikisource)",
+          "excerpt": "靈思何皇后諱某，南陽宛人。……光和三年，立爲皇后。……時王美人任娠，……畏后，乃服藥欲除之，而胎安不動，又數夢負日而行。四年，生皇子恊，后遂酖殺美人。帝大怒，欲廢后，諸宦官固請得止。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 靈思何皇后紀 (Wikisource)",
+          "excerpt": "王美人，趙國人也。……帝愍協早失母，又思美人，作追德賦、令儀頌。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

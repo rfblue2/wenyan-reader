@@ -1,0 +1,36 @@
+{
+  "segmentId": "67da7fc3-a934-4cfc-b4c2-547da5fbff7d",
+  "model": "editor",
+  "inputHash": "sha256:928a4cfe7af17b2abaafd45fd42ebbe111f36d7a528993d3681dc57e0c92dfce",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f21582c5-683d-4aaf-b899-4885d8972dfb",
+      "anchorTokenIds": [
+        "06879ea9-a191-4356-b553-a43a0d1fe3b0",
+        "c1f7406a-3239-499e-ac26-8f95022c0db6",
+        "a2ba7bc3-929d-4354-b710-6a9d903f8f67",
+        "dd1f43b9-1128-46f7-b6dd-4f4993e2d900",
+        "ea6e90f1-aa25-4996-82d6-773054429a4c",
+        "5975d3b7-dce2-4ed2-9975-26e17dd61f15",
+        "d9261a35-5ddb-48b9-b506-dc15c02f6f5c",
+        "c0123e2d-7054-4db0-855f-d4c2cd0f5eb0"
+      ],
+      "body": "The Book of the Later Han (後漢書) tells it less simply. Emperor Huan’s widow was already empress dowager. When Emperor Ling came to the throne in 168 CE, his mother was made only an Honored Lady (貴人), attached to his father’s tomb. The next year, after the widow’s family, the Dou, had been destroyed, he sent a eunuch to fetch her. Her new title was Empress Xiaoren (孝仁皇后).",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。爲解犢亭侯萇夫人，……生靈帝。建寧元年，帝即位，追尊萇爲孝仁皇，陵曰慎陵，以后爲慎園貴人。及竇氏誅，明年，帝使中常侍迎貴人，并徵貴人兄寵到京師，上尊號曰孝仁皇后",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 桓思竇皇后紀 (Wikisource)",
+          "excerpt": "桓思竇皇后諱妙，……及崩，無嗣，后爲皇太后。太后臨朝定策，立解犢亭侯宏，是爲靈帝。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
