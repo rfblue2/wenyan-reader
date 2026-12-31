@@ -1,0 +1,36 @@
+{
+  "segmentId": "02da07de-1a25-4629-92b5-dc5e9f11e7d9",
+  "model": "editor",
+  "inputHash": "sha256:cfed3ec564837e10f24d8e4c00772f4b3976d3d99504860b1dc19246d4cb2aa2",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b4ef004a-8039-4126-8030-50c7d0cbb7ea",
+      "anchorTokenIds": [
+        "6047575d-b8cf-46fb-a23f-c1a641aa6474",
+        "6ef73be1-0a4b-4245-9005-23e0a9999c0f",
+        "6fe1da60-d43d-4fc0-9fb2-631f58f4ce44",
+        "0ce19e92-3a96-4a62-b576-349d49802d0d",
+        "6408131b-4fa1-4597-b7fd-a4e88c84b4c7",
+        "bc2b19c1-6ee8-41a9-92b7-2015e5f54353",
+        "f3da8018-4955-42bc-b301-6f6622901b66",
+        "2678389e-8270-4a3d-89ac-a963d92dce19"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Liu Yu disbands garrison troops and offers a reward for Zhang Ju and Zhang Chun. The two flee beyond the frontier, and the rest surrender or scatter. Zhang Chun is then killed by one of his own retainers, Wang Zheng 王政, who sends the head to Liu Yu. The Zizhi tongjian (資治通鑑) dates this to 189 CE.",
+      "sources": [
+        {
+          "label": "後漢書 卷73 劉虞傳 (Wikisource)",
+          "excerpt": "虞到薊，罷省屯兵，務廣恩信。……又設賞購舉、純。舉、純走出塞，余皆降散。純為其客王政所殺，送首詣虞。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷73",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "中平六年（己巳，公元189年）……幽州牧劉虞到部，遣使至鮮卑中，告以利害，責使送張舉、張純首……三月，張純客王政殺純，送首詣虞。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "segmentId": "dac5266e-8965-42ce-a40e-bcd4c29b15b1",
+  "model": "editor",
+  "inputHash": "sha256:49ab87cc18b73de14c8edc52a73384df5131ef6bcb349fe9767a77fa77370e11",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8a0f51d8-c7d7-48ba-9ded-624329710c56",
+      "anchorTokenIds": [
+        "789fb0a2-f23d-4fcf-bde0-8e33adce98eb",
+        "d8158dd0-1dc0-4164-8b40-d1b46117c621",
+        "de6c4be0-748b-4547-bca1-e839f44b8cc2"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) the rebel whom Sun Jian defeats is Ou Xing of Changsha, within about a month (旬月之間) of his arrival there. He then goes beyond his own borders after others who had risen in support, until three commanderies are quiet. This account of the campaign does not mention Jiangxia.",
+      "sources": [
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "時長沙賊區星自稱將軍，衆萬餘人攻圍城邑，乃以堅爲長沙太守。到郡親率將士，施設方略，旬月之間，克破星等。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "三國志 卷46 孫破虜討逆傳 (Wikisource)",
+          "excerpt": "周朝、郭石亦帥徒衆起於零桂，與星相應。遂越境尋討，三郡肅然。漢朝録前後功，封堅爲烏程侯。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷46",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

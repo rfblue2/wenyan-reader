@@ -1,0 +1,29 @@
+{
+  "segmentId": "31a30602-88c5-4ad5-ad1e-bcc9a1aa9c99",
+  "model": "editor",
+  "inputHash": "sha256:b7fc437e3648044e2b022f8f86c60541ac60617afb3b9fea789ae752ef0fce68",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ded14417-f048-4ae8-a7e7-3ed41210ed08",
+      "anchorTokenIds": [
+        "e9d8ba1b-0c64-4993-90d3-cea453c617e7",
+        "322489d6-b95c-4b60-8264-2c7dd5d5bfb0",
+        "3a04d2f4-583b-4f6e-a220-cc419e0636ca",
+        "6fa9ec95-9371-43a6-9375-3ff8619a0d06",
+        "3f81d9d0-5e6c-4365-ae80-376605570316",
+        "b49f4711-8023-4f6a-ae8a-8ed3c616b269",
+        "2cb4227c-6f40-43fb-aa81-975c637f1a65"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) connects neither post with Zhang Chun’s revolt and mentions no pardon. Liu Bei becomes assistant magistrate of Xiami for fighting hard against rebels at Xiapi 下邳, on the way to recruit troops, and later gives the post up. After that he is commandant of Gaotang, which is written 高唐 there, and then its magistrate.",
+      "sources": [
+        {
+          "label": "三國志 卷32 先主傳 (Wikisource)",
+          "excerpt": "大將軍何進遣都尉毌丘毅詣丹楊募兵，先主與俱行，至下邳遇賊，力戰有功，除為下密丞。復去官。後為高唐尉，遷為令。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

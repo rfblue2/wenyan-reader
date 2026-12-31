@@ -1,0 +1,37 @@
+{
+  "segmentId": "ffb6d8f9-e0d8-44c9-8463-460bff09eaa0",
+  "model": "editor",
+  "inputHash": "sha256:045fb1c726052d8f88dae832fdcd7d1ffcdd4b0c8ed6d046ca46306ccf479e91",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "7a9ca9eb-0fef-4a79-9e93-a15098294f53",
+      "anchorTokenIds": [
+        "6e8e9d67-3a5f-4dc8-bff0-c2b637298268",
+        "bca9af55-c0d1-45a1-adee-9df5633b7b6f",
+        "02cd8f26-974d-44a8-af85-d37b43f7ad48"
+      ],
+      "body": "The histories place Liu Yu’s appointment in 188 CE, as part of a reform. Liu Yan 劉焉 had argued that provincial inspectors (刺史) carried too little authority to stop the revolts, and proposed governors (牧) chosen from eminent ministers. Liu Yu, a minister at court, was among those sent out. From then on, the histories say, a provincial post was a weighty one.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "中平五年（戊辰，公元188年）……朝廷遂從焉議，選列卿、尚書為州牧，各以本秩居任。以焉為益州牧，太僕黃琬為豫州牧，宗正東海劉虞為幽州牧。州任之重，自此而始。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷75 劉焉傳 (Wikisource)",
+          "excerpt": "靈帝政化衰缺，四方兵寇，焉以為刺史威輕，既不能禁，且用非其人，輒增暴亂，乃建議改置牧伯，鎮安方夏，清選重臣，以居其任。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷75 劉焉傳 (Wikisource)",
+          "excerpt": "宗正劉虞為幽州牧，皆以本秩居職。州任之重，自此而始。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
