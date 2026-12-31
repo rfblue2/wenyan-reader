@@ -1,0 +1,26 @@
+{
+  "segmentId": "ff2f3f56-acdd-46c7-bab7-b5a40218a51e",
+  "model": "editor",
+  "inputHash": "sha256:a6fa701b7cd4bf9efb4b6178472e1de9c4b812680e8de58d798f24d5827d3d1f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "4ad2e48b-927b-468f-b97b-78f9081ba62f",
+      "anchorTokenIds": [
+        "b52ee91d-535b-4f34-814e-306c264a4eca",
+        "ff69b34f-ee20-404a-819e-1b467d35c1ed",
+        "5dd53542-07fe-43f3-969f-17adce2dc302",
+        "16ca9908-27d0-4574-9932-5c05adc810a0"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Jian Shuo does not die in a garden, and Guo Sheng does not kill him. Uneasy, Jian Shuo wrote to Zhao Zhong 趙忠 and other eunuchs, urging them to shut the palace doors and seize and kill He Jin. Guo Sheng, who was close to the He family, helped to turn the plan down and get the letter to He Jin, who had Jian Shuo arrested and put to death.",
+      "sources": [
+        {
+          "label": "Book of the Later Han (後漢書), ch. 69, biography of He Jin",
+          "excerpt": "蹇碩疑不自安，與中常侍趙忠等書曰：「大將軍兄弟秉國專朝，今與天下黨人謀誅先帝左右，埽滅我曹。但以碩典禁兵，故且沈吟。今宜共閉上閤，急捕誅之。」中常侍郭勝，進同郡人也。太后及進之貴幸，勝有力焉。故勝親信何氏，遂共趙忠等議，不從碩計，而以其書示進。進乃使黃門令收碩，誅之",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

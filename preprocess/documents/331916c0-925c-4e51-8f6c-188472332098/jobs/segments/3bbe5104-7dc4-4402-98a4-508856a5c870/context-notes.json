@@ -1,0 +1,33 @@
+{
+  "segmentId": "3bbe5104-7dc4-4402-98a4-508856a5c870",
+  "model": "editor",
+  "inputHash": "sha256:36cb752e0ad448f26147782eeb55661e45974706bd8c70a9df9f3c2e9f55af8b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6911859e-9a97-4ee6-af7d-289fb22962bd",
+      "anchorTokenIds": [
+        "33e10bae-1d3a-438f-8ea4-cf5e9e114b57",
+        "0987acc7-aeaa-4312-9345-567c269dc69d",
+        "8f7fd3ce-43b0-44fe-8a79-c7f5160a2c3e",
+        "62c16d01-c91a-4dd6-936e-28ad95dbbb27",
+        "8b0b0163-3540-403a-8438-4542ab6ce7bc"
+      ],
+      "body": "The Book of the Later Han (後漢書) gives the credit to another eunuch, Guo Sheng 郭勝. He came from He Jin’s own commandery, it says, and had done much to bring both the empress dowager and He Jin to rank and favor. Zhang Rang had a different tie to the family: his son’s wife was the empress dowager’s younger sister.",
+      "sources": [
+        {
+          "label": "Book of the Later Han (後漢書), ch. 69, biography of He Jin",
+          "excerpt": "中常侍郭勝，進同郡人也。太后及進之貴幸，勝有力焉。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "Book of the Later Han (後漢書), ch. 69, biography of He Jin",
+          "excerpt": "張讓子婦，太后之妹也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
