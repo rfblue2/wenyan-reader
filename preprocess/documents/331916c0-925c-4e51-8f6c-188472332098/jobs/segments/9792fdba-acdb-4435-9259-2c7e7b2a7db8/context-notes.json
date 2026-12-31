@@ -1,0 +1,29 @@
+{
+  "segmentId": "9792fdba-acdb-4435-9259-2c7e7b2a7db8",
+  "model": "editor",
+  "inputHash": "sha256:97636e2c07b67bb327de90c9397eeedb5867cf204b3f97dceffc5c7f4dec0a7a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "eef644d3-cf4d-4ac6-8e2e-001d645588d7",
+      "anchorTokenIds": [
+        "91669cce-e666-43c8-bab3-4e12b89cd913",
+        "80d64d5e-35e6-4df1-abc4-8d6189ba0929",
+        "b8c5dd21-8a6c-4658-b265-cec322d3c2d9",
+        "427e28f1-7bcb-4769-9b43-e9e19e293c3f",
+        "a15e6ba1-831e-44a4-ad89-4b895d74aebd",
+        "c7e85f82-6cd0-4275-a409-ee8403182e22",
+        "210c0153-0afc-406d-a180-bf745beb1900"
+      ],
+      "body": "The Book of the Later Han (後漢書) records this threat in much the same words: “I will order the General of Agile Cavalry to cut off He Jin’s head and bring it here” (當勑票騎斷何進頭來). It tells of no banquet, though. Empress Dowager Dong keeps trying to take part in government, Empress Dowager He blocks her every time, and she says this in her anger.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。……何太后臨朝，重與太后兄大將軍進權埶相害，后每欲參干政事，太后輒相禁塞。后忿恚詈言曰：「汝今輈張，怙汝兄耶？……當勑票騎斷何進頭來。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

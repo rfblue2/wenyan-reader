@@ -1,0 +1,39 @@
+{
+  "segmentId": "33635137-4b2a-45e9-9869-95cce15f19bb",
+  "model": "editor",
+  "inputHash": "sha256:3853213b79b707fa7e1f7b638a224eb7428e12bd0b09d257596bff01b2dceb47",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "552fd7a1-8bc2-4712-bf21-da1a9134c1e1",
+      "anchorTokenIds": [
+        "edc3d720-5e6e-4559-a94f-4728421f627d",
+        "9481e82d-2adb-4137-940f-c288ae06cc07",
+        "fcee7962-469e-4022-9dc1-fa51cd202d64",
+        "e3a5fb41-74d4-46d7-a20d-3bb49e412811",
+        "b7576104-dc05-4802-9ec1-604b9c1a8166"
+      ],
+      "body": "The Book of the Later Han (後漢書) gives Xie two titles, one after the other. When his brother Bian took the throne in the fourth month, Xie was made Prince of Bohai (渤海王). In the seventh month he was moved to Chenliu. The empress dowager who held court when he got the first title was Bian’s mother, Empress Dowager He, not Empress Dowager Dong.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "戊午，皇子辯即皇帝位，年十七。尊皇后曰皇太后，太后臨朝。大赦天下，改元爲光喜。封皇弟協爲渤海王。……秋七月，……徙渤海王協爲陳留王。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷9 孝獻帝紀 (Wikisource)",
+          "excerpt": "孝獻皇帝諱協，靈帝中子也。……中平六年四月，少帝即位，封帝爲勃海王，徙封陳留王。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷9",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "初，后自養皇子協，數勸帝立爲太子，而何皇后恨之，議未及定而帝崩。何太后臨朝",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
