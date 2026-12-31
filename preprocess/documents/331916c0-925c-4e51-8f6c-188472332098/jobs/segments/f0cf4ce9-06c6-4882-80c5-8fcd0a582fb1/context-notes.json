@@ -1,0 +1,30 @@
+{
+  "segmentId": "f0cf4ce9-06c6-4882-80c5-8fcd0a582fb1",
+  "model": "editor",
+  "inputHash": "sha256:4fa2378a9c25baa434654c241cb28ccc8ae17ea1c7134e44614cc32057b24a0d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "77387f9a-5572-463b-ac4f-98065513e25f",
+      "anchorTokenIds": [
+        "92b148a6-cc74-4ea1-8f4c-70252834740c",
+        "c56f224b-4ea8-4d4d-943b-18cef2bdd823"
+      ],
+      "body": "This was one of eight colonelcies (八校尉) set up in the Western Garden (西園) in 188 CE. Jian Shuo held the first of them and commanded them all. So Cao Cao’s post put him under the very eunuch whom Pan Yin has just accused. The Book of the Later Han (後漢書) adds that even the General-in-Chief was placed under Jian Shuo.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "中平五年（戊辰，公元188年）……八月，初置西園八校尉，以小黃門蹇碩為上軍校尉，虎賁中郎將袁紹為中軍校尉，屯騎校尉鮑鴻為下軍校尉，議郎曹操為典軍校尉，……皆統於蹇碩。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "帝以蹇碩壯健而有武略，特親任之，以為元帥，督司隸校尉以下，雖大將軍亦領屬焉。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

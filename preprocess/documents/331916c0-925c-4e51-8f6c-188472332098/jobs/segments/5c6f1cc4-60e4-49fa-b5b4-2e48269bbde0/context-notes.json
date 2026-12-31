@@ -1,0 +1,37 @@
+{
+  "segmentId": "5c6f1cc4-60e4-49fa-b5b4-2e48269bbde0",
+  "model": "editor",
+  "inputHash": "sha256:b3cae67ae47ae1b66cf72e44c1e55cdda238ae4d4626c780d108e77b2cfa7e63",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ef505275-4623-4c44-b950-ef623f8d26b7",
+      "anchorTokenIds": [
+        "c018bffb-dc52-4092-af39-5751c461fcbd",
+        "1f844a81-b099-4d9b-b104-ba9633906773",
+        "830f0a7c-60bc-4fa2-b68c-1068bc0269c1",
+        "304f863c-00eb-45d9-913b-1055f0d54fbf",
+        "1adb50dd-78ab-4b7e-bdcd-9d5487807265",
+        "9ab9f230-ed4c-4361-8084-38816b0595de",
+        "704369b5-55d9-4434-9153-817a2931bbc6",
+        "33218f17-9549-49d7-b238-f8616ccde655",
+        "da96ea4e-34f7-42b0-b2e4-ae93c0b814c7"
+      ],
+      "body": "The Book of the Later Han (後漢書) also says that she urged the emperor several times to make Xie his heir. It adds that the ministers had asked him to name one. The emperor thought Bian frivolous, without dignity and unfit to rule. But Bian’s mother, Empress He, was in favor and He Jin held great power, so for a long time nothing was settled.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。……生靈帝。……初，后自養皇子協，數勸帝立爲太子，而何皇后恨之",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高，南陽宛人也。……初，何皇后生皇子辯，王貴人生皇子協。群臣請立太子，帝以辯輕佻無威儀，不可為人主，然皇后有寵，且進又居重權，故久不決。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

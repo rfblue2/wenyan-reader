@@ -1,0 +1,55 @@
+{
+  "segmentId": "4fef4c0b-9f33-405b-b88f-5bacfdf4f8fc",
+  "model": "editor",
+  "inputHash": "sha256:55d73da79170fc26be274e9e49b3cf2f8dde282561c8abdc6be763faf353c3a1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "ada79d22-3e8e-48fa-a155-bc9c5d61b1f2",
+      "anchorTokenIds": [
+        "7b723479-cf0a-4b8c-98d2-fbbee1b626b1",
+        "4130e228-de35-4944-b654-a6ac375e2bf3",
+        "8fde6257-40cf-4940-9cd3-d443c8aaffda",
+        "9355c993-82f1-4936-ac23-f753b895fc76",
+        "d2748fbd-6fcd-48ab-bccc-75a6431f6b58",
+        "eda6c48f-442b-4dcf-99fb-598bd0e498c5",
+        "3b94e3ef-f8b5-4fa1-a948-ffddc70f9762",
+        "f65aa8b1-f578-4db6-a242-a1d219e9cb44",
+        "f72d17b0-4c78-45d1-a48d-759d3432c696"
+      ],
+      "body": "Emperor Chong (r. 144–145 CE) came to the throne at two and Emperor Zhi (r. 145–146 CE) at eight, by the traditional count. The Book of the Later Han (後漢書) puts the rise of the eunuchs earlier, under Emperor He, who came to the throne in 88 CE. The eunuch Zheng Zhong 鄭眾 helped him bring down the Dou family. It was then, the history says, that eunuchs first flourished (中官始盛).",
+      "sources": [
+        {
+          "label": "後漢書 卷6 孝順孝沖孝質帝紀 (Wikisource)",
+          "excerpt": "孝沖皇帝諱炳，……其年八月庚午，即皇帝位，年二歲。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷6",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷6 孝順孝沖孝質帝紀 (Wikisource)",
+          "excerpt": "孝質皇帝諱纘，……其日即皇帝位，年八歲。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷6",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "The Han Period: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "They were able to control three successive child emperors, Emperor Chong 漢沖帝 (r. 144-145 CE), Emperor Zhi 漢質帝 (r. 145-146 CE), and Emperor Huan 漢桓帝",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷78 宦者列傳 (Wikisource)",
+          "excerpt": "和帝即祚幼弱，而竇憲兄弟專總權威，內外臣僚，莫由親接，所與居者，唯庵宦而已。故鄭眾得專謀禁中，終除大憝，遂享分土之封，超登宮卿之位。於是中官始盛焉。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "The Han Period: Event History (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "When the 10 years old Emperor He 和帝 mounted the throne in 88 CE, ……A eunuch of Emperor He called Zheng Zhong 鄭眾 finally destroyed the power of the Dou family",
+          "url": "http://www.chinaknowledge.de/History/Han/han-event.html",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
