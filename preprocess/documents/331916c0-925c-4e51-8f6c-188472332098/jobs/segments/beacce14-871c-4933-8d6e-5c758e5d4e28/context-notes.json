@@ -1,0 +1,35 @@
+{
+  "segmentId": "beacce14-871c-4933-8d6e-5c758e5d4e28",
+  "model": "editor",
+  "inputHash": "sha256:76c8b1dc79843a3fd022b15cbdbaef1085fc86e0de341b40f609e16d08ae1350",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "15de9226-fe84-4ba8-aabc-d000d36937e7",
+      "anchorTokenIds": [
+        "18573aaf-9fa5-4523-80c0-6c03c53a8d70",
+        "23e0074a-afc4-4748-8953-dc4c394327e4",
+        "53c9c459-d6a2-43b2-b604-c2bad4aa992a",
+        "47d59d6d-c308-4cfe-9589-88a72080941c",
+        "976ee62e-11c8-4ecc-8e3e-4a6484dd1614",
+        "3dc4af03-2c7e-4fac-94fa-739291d96ca3",
+        "3db2e2ca-8ebe-47ac-bc22-4d1ff0646489",
+        "61f8d96d-f112-4c71-a2a4-4a875532aefa",
+        "1aa22bf3-0415-4b6a-9afb-8f8f3c5477eb",
+        "3a35b34b-2f29-4278-880b-19c0e5e2760f",
+        "56b445b9-3e5c-4552-ac42-99dd2762cd7b",
+        "7dbb7770-0e78-49f0-950c-33dc047babae",
+        "cc6cabeb-91dd-4009-b32a-7798ad0cd0c0"
+      ],
+      "body": "The novel brings Pan Yin to He Jin twice. In the Zizhi tongjian (資治通鑑) he comes once, after the emperor’s death. Jian Shuo, to whom the dying emperor had entrusted Xie, wants to kill He Jin first and then install the prince. He sends someone to fetch He Jin for a talk; no forged edict is mentioned. Pan Yin, an old friend of He Jin, meets him and alarms him with a look.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "孝靈皇帝下……會疾篤，屬協於蹇碩。丙辰，帝崩於嘉德殿。碩時在內，欲先誅何進而立協，使人迎進，欲與計事；進即駕往。碩司馬潘隱與進早舊，迎而目之。進驚",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}

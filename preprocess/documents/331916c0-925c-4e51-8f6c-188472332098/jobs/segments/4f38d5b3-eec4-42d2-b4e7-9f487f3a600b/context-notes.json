@@ -1,0 +1,36 @@
+{
+  "segmentId": "4f38d5b3-eec4-42d2-b4e7-9f487f3a600b",
+  "model": "editor",
+  "inputHash": "sha256:e50cab46bb7c86ef90681aacd2a201f38360dc8469cdfb340458569ea1befee7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2e0d1b36-9eb6-4106-bbbe-478e54158ebb",
+      "anchorTokenIds": [
+        "e2e9389b-c865-4069-aa60-33cd8872b704",
+        "a401d29f-ffd1-4a44-b999-4c809be16652"
+      ],
+      "body": "Emperor Ling died in 189 CE, in the hall called 嘉德殿 in the Southern Palace. He was still in his early thirties, but he had been on the throne for more than twenty years.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "孝靈皇帝下……中平六年（己巳，公元189年）……丙辰，帝崩於嘉德殿。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "後漢書 卷8 (Wikisource)",
+          "excerpt": "孝靈皇帝諱宏……丙辰，帝崩于南宮嘉德殿，年三十四。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-30"
+        },
+        {
+          "label": "ChinaKnowledge.de, Emperor Han Lingdi",
+          "excerpt": "Emperor Han Lingdi 漢靈帝 (156-189, r. 167-189), personal name Liu Hong 劉宏",
+          "url": "http://www.chinaknowledge.de/History/Han/personshanlingdi.html",
+          "accessedAt": "2026-12-30"
+        }
+      ]
+    }
+  ]
+}
