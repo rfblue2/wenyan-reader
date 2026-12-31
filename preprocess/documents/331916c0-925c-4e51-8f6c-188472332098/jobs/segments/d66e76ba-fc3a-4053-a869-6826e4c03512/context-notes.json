@@ -1,0 +1,38 @@
+{
+ "segmentId": "d66e76ba-fc3a-4053-a869-6826e4c03512",
+ "model": "editor",
+ "inputHash": "sha256:98840faddc35ef8b976cf00369d4150c4cf5acfa98a8e28a475a68588b613713",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "e0049306-92bc-4d94-b314-ef3455d708db",
+   "anchorTokenIds": [
+    "620549a1-21f8-4156-8303-ec017a42d4ff",
+    "792faad3-d0a3-4729-981b-0d2622e2e83b",
+    "d86c94a5-ead0-484e-8e2f-501aa005d92b",
+    "e3cfab3d-d018-410f-84ea-a763f7bb5dd6"
+   ],
+   "body": "As a 國舅, Dong Zhong ought to be a brother of Empress Dowager Dong. In the Book of the Later Han (後漢書) he is her nephew, the son of her elder brother. Nor does he owe his rise to this advice. He was made a general in 188 CE, the year before Emperor Ling died, and had more than a thousand soldiers under him.",
+   "sources": [
+    {
+     "label": "後漢書 卷8, commentary (Annals of Emperor Ling)",
+     "excerpt": "董重，孝仁皇后之兄子也。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+     "accessedAt": "2026-12-30"
+    },
+    {
+     "label": "資治通鑑 卷59 (中平五年, 188 CE)",
+     "excerpt": "以衛尉條侯董重為票騎將軍。重，永樂太后兄子也。",
+     "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+     "accessedAt": "2026-12-30"
+    },
+    {
+     "label": "後漢書 卷10下 (Annals of Empresses: 孝仁董皇后), with its commentary",
+     "excerpt": "中平五年，以后兄子衞尉脩侯重〈脩，今德州縣也，故城在縣南。「脩」今作「蓨」，音條。〉爲票騎將軍，領兵千餘人。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+     "accessedAt": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}

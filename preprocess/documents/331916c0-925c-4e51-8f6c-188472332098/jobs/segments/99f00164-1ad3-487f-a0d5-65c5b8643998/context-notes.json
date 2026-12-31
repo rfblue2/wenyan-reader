@@ -1,0 +1,38 @@
+{
+ "segmentId": "99f00164-1ad3-487f-a0d5-65c5b8643998",
+ "model": "editor",
+ "inputHash": "sha256:6cb1908327fea9f91839c8fb07dec62aef04ebc9e67a67da38819551784af66f",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "ec481f74-0492-45d7-b9d5-b0c045e99167",
+   "anchorTokenIds": [
+    "bcdad6b7-e81e-45b8-ba8c-90f51329e9ea",
+    "f5d75da1-ebaf-40f2-a0c3-45211c5076d0",
+    "7a997bd4-c23e-40c7-89c6-37e72850866d",
+    "3fba4525-6207-46ad-ac12-09fffd7edeaa"
+   ],
+   "body": "In the Later Han official documents, among them commissions and appointments, came from the Secretariat (尚書). The historian Rafe de Crespigny says that control of it “gave administrative command of government”, but that an empress dowager who was regent still had the final power. In the Book of the Later Han (後漢書) He Jin shares this charge with the Grand Tutor (太傅), Yuan Wei 袁隗.",
+   "sources": [
+    {
+     "label": "Rafe de Crespigny, “The Administrative Structure of Later Han”, in A Biographical Dictionary of Later Han to the Three Kingdoms (Brill)",
+     "excerpt": "The General-in-Chief and some other senior officials could have \"control of the Imperial Secretariat\" (錄尚書事 lu shangshu shi), which gave administrative command of government, but the regent Dowager had ultimate power, and could defy her male kinsmen.",
+     "url": "https://ll-chinesereferenceshelf.brillonline.com/dictionary-han/prelims/sim-208574",
+     "accessedAt": "2026-12-30"
+    },
+    {
+     "label": "Rafe de Crespigny, “The Administrative Structure of Later Han”, on the Secretariat",
+     "excerpt": "As the essential source for any official documents, including commissions and appointments to office, the Secretariat had great potential power, already reflected in the right to control the Secretariat (lu shangshu shi), which had been held by some high officials during Former Han and which continued during Later Han.",
+     "url": "https://ll-chinesereferenceshelf.brillonline.com/dictionary-han/prelims/sim-208574",
+     "accessedAt": "2026-12-30"
+    },
+    {
+     "label": "後漢書 卷8 (Annals of Emperor Ling)",
+     "excerpt": "後將軍袁隗爲太傅，與大將軍何進參錄尚書事。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+     "accessedAt": "2026-12-30"
+    }
+   ]
+  }
+ ]
+}
