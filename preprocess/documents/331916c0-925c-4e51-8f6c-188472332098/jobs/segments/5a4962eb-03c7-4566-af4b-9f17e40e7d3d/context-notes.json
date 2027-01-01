@@ -1,0 +1,27 @@
+{
+  "segmentId": "5a4962eb-03c7-4566-af4b-9f17e40e7d3d",
+  "model": "editor",
+  "inputHash": "sha256:36783c2dfe660cd8402e6d3c71cb7f8ad0620da914e40caa848416be4a593b5f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "92e32f05-5178-48a1-a329-a0bd5ef94086",
+      "anchorTokenIds": [
+        "a3fc1bc7-5b0e-4781-b865-4983e06bdf15",
+        "96129aee-7d90-49a7-95ac-27d964a40ac1",
+        "d577cc25-2ff4-4a45-9538-f8ac16eb84a1",
+        "10511858-3782-420f-9eb8-0a2f21c0b5c5",
+        "05f5f74a-9cd8-437b-bf1f-e18741ef9f4b"
+      ],
+      "body": "The Book of the Later Han (後漢書) says that Dong Zhuo had arrived with no more than three thousand men and feared that so few would not win obedience. Every four or five days he slipped troops out by night, and in the morning marched them back with banners and drums, as if more had come from the west. Soon the troops once led by He Jin and his brother, He Miao, all came over to him.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "初，卓之入也，步騎不過三千，自嫌兵少，恐不為遠近所服，率四五日輒夜潛出軍近營，明旦乃大陳旌鼓而還，以為西兵復至，洛中無知者。尋而何進及弟苗先所領部曲皆歸於卓",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "segmentId": "f1a08c16-45a2-4e18-a312-8d28e754cdcd",
+  "model": "editor",
+  "inputHash": "sha256:307c1cddae8968b4b040563fd8f19e732a1b0f54f7b1a76826cc4942abf80e45",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "f27bf7fe-f7f1-466d-a6e2-a53a7cc6684e",
+      "anchorTokenIds": [
+        "9f6d2561-ebf1-4a6f-8b0a-53dc7b6c0c63",
+        "ca730bc0-408b-4184-9af7-737e43fa3fa4",
+        "cf052aa3-8b9c-4680-83ee-e19fc8dcf957"
+      ],
+      "body": "For Bao Xin this was the way home. The Zizhi tongjian (資治通鑑) calls him a man of Taishan, and says that He Jin had sent him back there to recruit troops. He arrived with them, gave Yuan Shao his warning, and when nothing came of it led them back to Taishan.",
+      "sources": [
+        {
+          "label": "Zizhi tongjian (資治通鑑), vol. 59, on the recruiting",
+          "excerpt": "進府掾王匡，騎都尉鮑信，皆泰山人，進使還鄉里募兵",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "Zizhi tongjian (資治通鑑), vol. 59, on the warning",
+          "excerpt": "騎都尉鮑信自泰山募兵適至，說袁紹曰：「董卓擁強兵，將有異志，今不早圖，必為所制；乃其新至疲勞，襲之，可禽也！」紹畏卓，不敢發。信乃引兵還泰山。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

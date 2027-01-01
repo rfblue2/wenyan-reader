@@ -1,0 +1,39 @@
+{
+  "segmentId": "99a0fd4a-dd3c-46ce-a857-9a3c44c54642",
+  "model": "editor",
+  "inputHash": "sha256:7e3a36d73d9cd07e6b284d2d8b2039e5cdf381f5b2510d72ec97919edca75cec",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bc6ac429-9596-40dc-a64f-dfc4059069ba",
+      "anchorTokenIds": [
+        "753c26b2-cb57-4dd4-9054-f34164e1d9f7",
+        "fafb39c6-0b5b-4bcc-a11f-cd07a028aa46",
+        "816bc721-0208-4a5e-b75a-b2175c4c53ed",
+        "52a2246e-c4a7-48d2-8534-f93e858912d0",
+        "ff4677ad-5dbd-40d8-921d-dad0f27808fa"
+      ],
+      "body": "The seal was traced back to the First Emperor of Qin. The Book of Han (漢書) says that the last Qin ruler gave it up to Liu Bang, the founder of the Han, and that it was then handed down from generation to generation. One early account, by Wei Hong 衛宏, gives its inscription as 受命于天，既壽永昌, “Mandated by Heaven: long life and lasting prosperity”. The Zizhi tongjian (資治通鑑) also has it lost when the emperor came back to the palace, though the other seals were all recovered.",
+      "sources": [
+        {
+          "label": "Book of Han (漢書), biography of Empress Yuan (元后傳)",
+          "excerpt": "漢高祖入咸陽至霸上，秦王子嬰降於軹道，奉上始皇璽。及高祖誅項籍，即天子位，因御服其璽，世世傳受，號曰漢傳國璽",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷098",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "Wei Hong 衛宏, quoted in the commentary to the Book of the Later Han (後漢書), vol. 48",
+          "excerpt": "秦以來天子獨稱璽，又以玉，羣下莫得用。其玉出藍田山，題是李斯書，其文曰『受命于天，旣壽永昌』，號曰傳國璽。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷48",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "Zizhi tongjian (資治通鑑), vol. 59",
+          "excerpt": "是日，帝還宮，赦天下，改光熹為昭寧。失傳國璽，餘璽皆得之。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

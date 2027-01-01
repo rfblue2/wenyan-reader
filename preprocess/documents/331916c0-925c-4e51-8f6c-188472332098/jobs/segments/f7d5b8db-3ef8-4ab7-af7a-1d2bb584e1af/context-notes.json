@@ -1,0 +1,29 @@
+{
+  "segmentId": "f7d5b8db-3ef8-4ab7-af7a-1d2bb584e1af",
+  "model": "editor",
+  "inputHash": "sha256:fa7846a8e913596aa8dc5b7acf435a775a158414ff72ab238788a7bad2602f08",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "38b6fb7a-9e0c-4a0b-8f84-f3ca778abe73",
+      "anchorTokenIds": [
+        "21801896-d85a-487a-b95a-278c11e6f73b",
+        "540888f1-b5f2-4058-a5ce-72b582509e60",
+        "b1c9cbf0-3e3c-49a2-8812-dcd478468cd7",
+        "bb056fe0-0549-4222-8924-c66ee9da21cc",
+        "db531266-6d93-439e-866d-34999522d962",
+        "748e2a46-bcf9-4b97-82a7-a37b99c80f72",
+        "58f6cf07-0120-4cc9-834e-c2482d7f3677"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) what holds Yuan Shao back is not that the court has only just settled, but fear. Bao Xin gives him much the same warning there, and adds that Dong Zhuo’s men have only just arrived and are tired: a surprise attack now could capture him. But Yuan Shao “was afraid of Zhuo and did not dare to act” (紹畏卓，不敢發).",
+      "sources": [
+        {
+          "label": "Records of the Three Kingdoms (三國志), vol. 6, biography of Dong Zhuo",
+          "excerpt": "進遣騎都尉太山鮑信所在募兵，適至，信謂紹曰：「卓擁彊兵，有異志，今不早圖，將爲所制；及其初至疲勞，襲之可禽也。」紹畏卓，不敢發",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
