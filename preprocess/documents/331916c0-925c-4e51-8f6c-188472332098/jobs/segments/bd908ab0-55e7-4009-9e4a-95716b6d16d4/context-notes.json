@@ -1,0 +1,37 @@
+{
+  "segmentId": "bd908ab0-55e7-4009-9e4a-95716b6d16d4",
+  "model": "editor",
+  "inputHash": "sha256:21125f6efe9529dacdc8939c56a548edad7ae972f1993b3bbffed9631ae5d018",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3bf108a8-8321-488d-b4bb-8bac9297717c",
+      "anchorTokenIds": [
+        "8d67b773-4cd1-48c7-9b57-227e251b1d2d",
+        "f2257968-6c2a-40ac-95cd-10a9b8cc8c7f",
+        "83bdc964-3280-4095-b56d-72eaad02d3cd"
+      ],
+      "body": "The Book of the Later Han (後漢書) has this warning too, but without the wolf. It writes Zheng Tai’s name 鄭太, because its author, Fan Ye 范曄, avoided 泰, his own father’s name. In that version Zheng Tai calls Dong Zhuo violent and cruel, with little sense of what is right. He adds that He Jin has the power to punish the guilty by his own decision, and should not borrow Dong Zhuo’s support.",
+      "sources": [
+        {
+          "label": "後漢書 卷70 鄭孔荀列傳 (Wikisource)",
+          "excerpt": "鄭太〈范曄避父諱「泰」改。〉字公業",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷70",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷70 鄭孔荀列傳 (Wikisource)",
+          "excerpt": "鄭太……字公業……公業謂進曰：「董卓彊忍寡義，志欲無猒。……明公以親德之重，據阿衡之權，秉意獨斷，誅除有罪，誠不宜假卓以爲資援也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷70",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "Houhanshu 後漢書 (ChinaKnowledge.de, Ulrich Theobald)",
+          "excerpt": "This third official dynastic history was written by Fan Ye 范曄",
+          "url": "http://www.chinaknowledge.de/Literature/Historiography/houhanshu.html",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

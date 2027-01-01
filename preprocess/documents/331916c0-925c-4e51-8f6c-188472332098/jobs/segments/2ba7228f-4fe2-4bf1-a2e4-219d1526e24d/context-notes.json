@@ -1,0 +1,31 @@
+{
+  "segmentId": "2ba7228f-4fe2-4bf1-a2e4-219d1526e24d",
+  "model": "editor",
+  "inputHash": "sha256:f093fb3a04270a59dabc5b492f25edc40905829951f63419bd81d7cd4c1db4bd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a351e2b7-1783-4346-a0f1-3eb050d381dd",
+      "anchorTokenIds": [
+        "c12415f0-0198-46e9-bb9d-8858c15832cc",
+        "65a585b6-7d7c-4ce5-8e6b-1751849951e4",
+        "1a540317-226d-41ee-af71-1dd8ce989e0c",
+        "8c1682b3-eb92-4800-9520-d3f9176e761d",
+        "3520bf3e-0778-46f3-9c1a-a6d11fb3547d",
+        "6a1677db-14bb-4ebb-b4da-3af9a345f735",
+        "ba1643c4-6916-4339-bfa2-03c300efbb68",
+        "c85e9c63-30c3-4eab-b1b3-80bc20c1a6c3",
+        "7bf60a52-7533-4d18-bfb8-bf49ef10b011"
+      ],
+      "body": "The Book of the Later Han (後漢書) also has Lu Zhi try to stop He Jin from calling in Dong Zhuo. It gives his reason in words close to these: Dong Zhuo would surely bring trouble later (必生後患). But it says nothing of a kindly face that hides a cruel heart. What Lu Zhi knows there is that Dong Zhuo is “fierce and hard to control” (凶悍難制).",
+      "sources": [
+        {
+          "label": "後漢書 卷64 盧植傳 (Wikisource)",
+          "excerpt": "盧植字子幹……大將軍何進謀誅中官，乃召并州牧董卓，以懼太后。植知卓凶悍難制，必生後患，固止之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
