@@ -1,0 +1,25 @@
+{
+  "segmentId": "4cfb45a7-7bee-4592-a625-294d2644fe17",
+  "model": "editor",
+  "inputHash": "sha256:9e627f43bae5f76914e27e1ce58303c0e186a694f792cfba119e2346d277e7bd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8360a7ea-e965-40ad-8a42-5e3f8e1521dc",
+      "anchorTokenIds": [
+        "c4949218-19cf-4b43-b1ae-62ee02c554c4",
+        "d3df3125-7f63-437b-b456-f97f4ea2e742",
+        "eb4db851-edbe-4177-bb88-1ef1aef0ddc1"
+      ],
+      "body": "The Rites of Zhou (周禮) grades horses by size in chi. Those of six chi and over are simply “horses” (馬), those of seven and over are 騋, and those of eight and over are called “dragons” (龍). With its height of eight chi, this horse would belong to the highest grade.",
+      "sources": [
+        {
+          "label": "周禮 夏官司馬, 廋人",
+          "excerpt": "馬八尺以上為龍，七尺以上為騋，六尺以上為馬。",
+          "url": "https://zh.wikisource.org/wiki/周禮/夏官司馬",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "segmentId": "6c7980c0-35c2-4cff-b691-405df135eabb",
+  "model": "editor",
+  "inputHash": "sha256:8471b5c1417beba37a99ff56d8b7b4b6e0219c45cdd5cf3fbcc62367b480e1cb",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "87768f2d-bf11-474d-9c95-a42e9aedce39",
+      "anchorTokenIds": [
+        "f256149b-7d54-47f2-af3b-4cdf68231ff0",
+        "54d17aba-a1cf-418c-9efa-cc34c724c004",
+        "fed61786-e750-461c-9e89-509a7f12ab35",
+        "4226b319-6956-4111-901b-ff50e50f9514"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) says that Lü Bu had a fine horse (良馬) called 赤兔. Its commentary quotes a saying of the time: “Among men there is Lü Bu; among horses there is Red Hare.” The Book of the Later Han (後漢書) says the horse could gallop over walls and fly across moats. Neither passage says how he got it.",
+      "sources": [
+        {
+          "label": "三國志 卷7, 呂布傳",
+          "excerpt": "布有良馬曰赤兔。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "三國志 卷7, 呂布傳, commentary quoting the 曹瞞傳",
+          "excerpt": "時人語曰：「人中有呂布，馬中有赤兔。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書, 呂布傳 (四庫全書 edition, 卷105)",
+          "excerpt": "布常御良馬號曰赤莵能馳城飛塹",
+          "url": "https://zh.wikisource.org/wiki/後漢書_(四庫全書本)/卷105",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
