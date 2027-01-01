@@ -1,0 +1,23 @@
+{
+  "segmentId": "62a15e63-7286-4ea8-b019-238ad26ffbee",
+  "model": "editor",
+  "inputHash": "sha256:f26f58b5db632a204d4c6318a734ebd8f60259633fd9bc4e37c993175201a279",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e4b15bb3-1880-4f98-8f27-f177cd9b46cb",
+      "anchorTokenIds": [
+        "a7498915-2ca4-4715-9e80-c431cf82fd22"
+      ],
+      "body": "Ding Jianyang is Ding Yuan 丁原. His courtesy name comes from the 英雄記, quoted in the commentary to the Records of the Three Kingdoms (三國志), which also gives a short portrait of him. He came from a poor and humble family, it says, and was rough in his ways, but he was brave and warlike, and good at riding and archery.",
+      "sources": [
+        {
+          "label": "三國志 卷7 呂布傳, commentary quoting 英雄記 (Wikisource)",
+          "excerpt": "《英雄記》曰：原字建陽。本出自寒家，為人粗略，有武勇，善騎射。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "segmentId": "daa1483e-3d19-4033-af7c-e5acd53fc846",
+  "model": "editor",
+  "inputHash": "sha256:3073219bcc4b1230cf367cfa68671cb92ae96792184b1f6bcc5c27f2f216b68e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "07a99470-cf8b-40f5-8065-2f312647910c",
+      "anchorTokenIds": [
+        "4ec83f70-d939-4d8e-88e0-74735ff8b5c1",
+        "b7f60d37-fb27-463d-931e-89f80d16df11",
+        "94966cd6-0b68-41af-ba2f-60179bead1af",
+        "d0dcc7a5-46fb-437e-afd2-0a7bb2ce1aa9",
+        "5e0b6f30-50b2-47ab-ab4c-7d39d5b77f1f",
+        "32f46c75-3326-476b-a556-dcf98e84d4f8",
+        "02e99f5d-7ec9-4316-9df9-593dc6296985",
+        "580deb5f-3460-484e-88b8-807dda7dd577"
+      ],
+      "body": "The Records of the Grand Historian (史記) tells the story in nearly these words and adds the ending. Tai Jia was a grandson of Tang 湯, and Yi Yin himself had put him on the throne. He proved “unenlightened and cruel” (不明，暴虐). After three years in Tong Palace he had repented, and Yi Yin welcomed him back and returned the government to him.",
+      "sources": [
+        {
+          "label": "史記 卷3 殷本紀 (Wikisource)",
+          "excerpt": "伊尹迺立太丁之子太甲。太甲，成湯適長孫也，是為帝太甲。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷003",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "史記 卷3 殷本紀 (Wikisource)",
+          "excerpt": "帝太甲既立三年，不明，暴虐，不遵湯法，亂德，於是伊尹放之於桐宮。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷003",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "史記 卷3 殷本紀 (Wikisource)",
+          "excerpt": "帝太甲居桐宮三年，悔過自責，反善，於是伊尹迺迎帝太甲而授之政。",
+          "url": "https://zh.wikisource.org/wiki/史記/卷003",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

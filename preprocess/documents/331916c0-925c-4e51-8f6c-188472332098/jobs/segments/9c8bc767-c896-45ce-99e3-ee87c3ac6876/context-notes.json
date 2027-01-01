@@ -1,0 +1,42 @@
+{
+  "segmentId": "9c8bc767-c896-45ce-99e3-ee87c3ac6876",
+  "model": "editor",
+  "inputHash": "sha256:79457b67afe3f34289bf012a1750c5c3a7082713305d19de65933ba90bba14af",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e7a70a39-893b-410b-a8f9-3a902cd1dc21",
+      "anchorTokenIds": [
+        "de933397-a358-4380-b38a-4badd4eb38bc",
+        "ab7c9452-362e-44de-9bf5-c09db1f1956b",
+        "c9ddfdde-ac68-4775-aeaa-21edc2d4bfa5",
+        "446142e6-bb4a-4ca1-b1b3-2b75aceacf72",
+        "57d99f9e-1603-4bc9-951d-a559dea0ebd4",
+        "220448c1-5ca7-40c1-8b43-7ab68cfcec9a",
+        "2776cacf-71a6-435a-88ae-85c9d62473a0",
+        "a71245d4-d311-460a-bb30-9b58d55ca0f4"
+      ],
+      "body": "The prince is Liu He 劉賀, a grandson of Emperor Wu. An early account quoted in the commentary to the Records of the Three Kingdoms (三國志) gives Lu Zhi nearly this speech. The twenty-seven days are there too, but the faults are “more than a thousand” (罪過千餘), not three thousand. A commentary to the Book of the Later Han (後漢書) gives an exact figure: 1,127 requisitions (徵發).",
+      "sources": [
+        {
+          "label": "漢書 卷68 霍光傳 (Wikisource)",
+          "excerpt": "賀者，武帝孫，昌邑哀王子也。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷068",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "三國志 卷6 董卓傳, commentary quoting 獻帝紀 (Wikisource)",
+          "excerpt": "尚書盧植曰：「案尚書太甲旣立不明，伊尹放之桐宮。昌邑王立二十七日，罪過千餘，故霍光廢之。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷72 董卓列傳, commentary (Wikisource)",
+          "excerpt": "昌邑王凡所徵發一千一百二十七事。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

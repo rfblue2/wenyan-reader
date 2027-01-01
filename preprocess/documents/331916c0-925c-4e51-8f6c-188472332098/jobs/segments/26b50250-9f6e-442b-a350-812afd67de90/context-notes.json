@@ -1,0 +1,31 @@
+{
+  "segmentId": "26b50250-9f6e-442b-a350-812afd67de90",
+  "model": "editor",
+  "inputHash": "sha256:1355aefaf3cb772b8490a52b175e66f90a94c60aecef2f55f354a6473a8b561d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3b25af9b-098a-4ff4-b667-74fb8f125cc4",
+      "anchorTokenIds": [
+        "012b2c05-bfbb-42f7-8d88-a2354980ea7d",
+        "226ae85a-f70c-4a02-a748-eba38dc40e10",
+        "27cfd60e-8be6-4b95-b16c-452abcb5d22f"
+      ],
+      "body": "The sage is Mencius (孟子), and the novel quotes him word for word. In the Mencius, Gongsun Chou 公孫丑 brings up Yi Yin’s banishing of Tai Jia 太甲 and then asks a general question: when a worthy man is a minister and his ruler is not worthy, may he banish him? This sentence is the answer.",
+      "sources": [
+        {
+          "label": "孟子 盡心上 (Wikisource)",
+          "excerpt": "公孫丑曰：「伊尹曰：『予不狎于不順。』放太甲于桐，民大悅；太甲賢，又反之，民大悅。賢者之為人臣也，其君不賢，則固可放與？」",
+          "url": "https://zh.wikisource.org/wiki/孟子/盡心上",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "孟子 盡心上 (Wikisource)",
+          "excerpt": "孟子曰：「有伊尹之志，則可；無伊尹之志，則篡也。」",
+          "url": "https://zh.wikisource.org/wiki/孟子/盡心上",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

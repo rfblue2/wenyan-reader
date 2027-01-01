@@ -1,0 +1,28 @@
+{
+  "segmentId": "74b9ab5e-540f-45ac-959f-a3bc9fdf1906",
+  "model": "editor",
+  "inputHash": "sha256:77dbf3d139eea5c96b81aa9da2342028c8d83c25ab827419e9e7ec426433e500",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "37be6eb3-2cfe-438c-888f-cc6bd1d8bcec",
+      "anchorTokenIds": [
+        "42999d0a-f3ae-406e-bc66-c869a8b50a43",
+        "36457bd0-6fb9-43cb-84d0-d426c9a3625f",
+        "d36d0566-49b6-47a1-be0c-fdaf8ec62654",
+        "8ccc43bd-8e15-48de-8078-861c77db864a",
+        "892501cd-028f-41fd-b3f0-f548c9b6fd86",
+        "0d536b83-16f6-4185-b7ef-2facf4921ed3"
+      ],
+      "body": "Peng Bo’s plea is close to the one in the Book of the Later Han (後漢書). There he calls Lu Zhi “a great Confucian scholar of the realm” (海內大儒) and one to whom people look up (人之望).",
+      "sources": [
+        {
+          "label": "後漢書 卷64 盧植傳 (Wikisource)",
+          "excerpt": "又議郎彭伯諫卓曰：「盧尚書海內大儒，人之望也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷64",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
