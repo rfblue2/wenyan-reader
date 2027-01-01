@@ -1,0 +1,30 @@
+{
+  "segmentId": "2fae7dfb-18c6-4717-8754-595d3848e282",
+  "model": "editor",
+  "inputHash": "sha256:8161bacf9d245de091ecccafdee853f81971d6486ed9a25dd1df07eb4b171aa3",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2613b6dd-147b-43b5-8221-76015de5eb3e",
+      "anchorTokenIds": [
+        "e69bb294-a53e-49d1-9ed4-6632365fc9a7",
+        "9774d663-f41f-47d6-9500-fee306ee694d"
+      ],
+      "body": "The sun is an old image of the ruler. In the Book of Han (漢書) Li Xun 李尋, asked about strange signs when Emperor Ai had just come to the throne, calls the sun “the emblem of the ruler of men” (人君之表). There should be only one. In the Book of Rites (禮記) Confucius says: “Heaven does not have two suns, and the land does not have two kings.”",
+      "sources": [
+        {
+          "label": "漢書 卷75 李尋傳 (Wikisource)",
+          "excerpt": "哀帝初即位，召尋待詔黃門，使侍中衛尉傅喜問尋曰：「間者水出地動，日月失度，星辰亂行，災異仍重，極言毋有所諱。」尋對曰：……夫日者，眾陽之長，輝光所燭，萬里同晷，人君之表也。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷075",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "禮記 曾子問 (Wikisource)",
+          "excerpt": "孔子曰：「天無二日，土無二王。",
+          "url": "https://zh.wikisource.org/wiki/禮記/曾子問",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

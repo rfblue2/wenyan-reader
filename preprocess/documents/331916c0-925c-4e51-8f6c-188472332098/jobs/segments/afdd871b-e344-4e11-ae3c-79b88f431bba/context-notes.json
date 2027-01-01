@@ -1,0 +1,31 @@
+{
+  "segmentId": "afdd871b-e344-4e11-ae3c-79b88f431bba",
+  "model": "editor",
+  "inputHash": "sha256:db2e913ab6c9c8d8ea03625279ed40fb10a0f5d4a54505b52cec8d7d5c1fb36d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "29cf29e1-f776-40a5-b737-66d8e73b6235",
+      "anchorTokenIds": [
+        "530ce302-b43b-437b-9869-8856d12af6a7",
+        "e25a7bfd-7169-4450-b962-f8850aa57a27",
+        "03a8f465-7d82-4013-985b-444758b626bf"
+      ],
+      "body": "The fireflies are in the histories too. The Book of the Later Han (後漢書) says that the emperor and the Prince of Chenliu walked by night, following the glow of fireflies, for several li. They then got a cart from a commoner’s household and rode in it together. It does not say that the fireflies gathered before the emperor, or that Heaven had sent them.",
+      "sources": [
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "帝與陳留王協夜步逐熒光行數里，得民家露車，共乘之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "帝與陳留王夜步逐螢光南行，欲還宮，行數里，得民家露車，共乘之",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
