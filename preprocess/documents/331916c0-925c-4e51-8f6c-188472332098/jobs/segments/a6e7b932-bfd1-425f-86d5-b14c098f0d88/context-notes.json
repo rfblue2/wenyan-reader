@@ -1,0 +1,32 @@
+{
+  "segmentId": "a6e7b932-bfd1-425f-86d5-b14c098f0d88",
+  "model": "editor",
+  "inputHash": "sha256:a819bfbfe974bbd93d6b70c55fab62b6d3c64517d8ec389c8216dfa532cb986e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "8978c597-1069-408b-8d7d-2425ef1af206",
+      "anchorTokenIds": [
+        "97475b71-4db5-4da5-bbc9-f24e5a2d62e4",
+        "93c316d3-2766-4d09-bb39-fb42c426b9a3",
+        "c7125ed2-cd8e-4c8a-b697-9eb004c49263",
+        "50b33a2b-02e8-40c2-ae41-7b78e87a4786"
+      ],
+      "body": "Nearly all of this speech is in the 魏書, a history quoted in the commentary to the Records of the Three Kingdoms (三國志). The scene is different there. Cao Cao hears that generals are being summoned from outside, laughs, and makes this remark. The passage does not say whom he is speaking to, and it gives no answer from He Jin.",
+      "sources": [
+        {
+          "label": "三國志 卷1 武帝紀, commentary quoting 魏書 (Wikisource)",
+          "excerpt": "《魏書》曰：太祖聞而笑之曰：「閹豎之官，古今宜有，但世主不當假之權寵，使至於此。旣治其罪，當誅元惡，一獄吏足矣，何必紛紛召外將乎？欲盡誅之，事必宣露，吾見其敗也。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "三國志 卷1 武帝紀 (Wikisource)",
+          "excerpt": "太祖武皇帝，沛國譙人也，姓曹，諱操，字孟德",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
