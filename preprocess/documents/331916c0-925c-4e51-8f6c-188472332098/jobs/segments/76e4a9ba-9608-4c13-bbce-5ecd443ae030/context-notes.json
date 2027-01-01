@@ -1,0 +1,45 @@
+{
+  "segmentId": "76e4a9ba-9608-4c13-bbce-5ecd443ae030",
+  "model": "editor",
+  "inputHash": "sha256:aa4f882001dcce56ecc97a7352d53401d744445f98dde50aa8a2e45699c6442e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c50762c9-0a15-4579-a8c3-2b73f7aefb77",
+      "anchorTokenIds": [
+        "22c84407-c462-4049-80df-50f4f4895e66",
+        "5d0150e3-452a-4993-a495-50fd489768a2",
+        "5ea93d17-a386-4cf6-8bbd-82a93eb7df2b",
+        "e07ea902-b5a3-4ed3-ae97-10ffdcbd4c12",
+        "7986877e-713e-45d2-a002-8f53b6447628"
+      ],
+      "body": "Two of these four eunuchs had long been dead. The Zizhi tongjian (資治通鑑) records that Hou Lan killed himself in 172 CE and that Cao Jie died in 181. 太子 does not fit either, since Liu Bian is already emperor. In the Book of the Later Han (後漢書) the eunuchs take the empress dowager, “the Son of Heaven” (天子) and the Prince of Chenliu.",
+      "sources": [
+        {
+          "label": "資治通鑑 卷57 (Wikisource)",
+          "excerpt": "熹平元年（壬子，公元一七二年）……長樂太僕侯覽坐專權驕奢，策收印綬，自殺。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷057",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 卷58 (Wikisource)",
+          "excerpt": "光和四年（辛酉，公元一八一年）……大長秋華容侯曹節卒",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "戊午，皇子辯即皇帝位",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "讓等入白太后，言大將軍兵反，燒宮，攻尚書闥，因將太后、天子及陳留王，又劫省內官屬",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

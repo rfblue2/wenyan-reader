@@ -1,0 +1,36 @@
+{
+  "segmentId": "01b5387f-4478-492a-b82b-3bbd3e928b47",
+  "model": "editor",
+  "inputHash": "sha256:f1964367b0cc5b2290f74010869902903e47dec307055acb69c22cf5638bda4b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "26d77a05-6634-4e5a-a8e0-dc736f9a3e85",
+      "anchorTokenIds": [
+        "20a1e3ff-6fa3-43bb-8305-7f3b7e321fa4",
+        "da4be5a3-4147-4d96-a13f-877ab593f764",
+        "3c1560dd-158a-4993-8263-fef29f720432",
+        "f5e137cb-d9fb-48f8-a626-6d44c750912b",
+        "f6d2d691-4e9b-4432-a602-0c4ff15d8615",
+        "d90ec0be-9a3a-4f7a-97c1-8aa7925a3460",
+        "256c55c1-d26d-4430-b74d-fe2d034133cb",
+        "88f0736e-dc04-41a2-b73d-efbb4e56acb8",
+        "f203bb4b-5079-43da-a172-5b6fef26928e",
+        "145eac37-7a09-4233-813a-edea17fdd6b5",
+        "361282ab-14a9-4706-8b95-d169af13e7c2",
+        "9ca372cd-82a1-45e3-a65e-07d9404c2a02",
+        "a67f59e8-5732-4f8d-8148-20d65beb8400",
+        "e39dc6f8-0769-4593-bf59-0e600f5fefd7"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the head is thrown to the secretaries (尚書), not from a wall. Zhang Rang, Duan Gui and others have drawn up an edict that puts new men in two key posts. The secretaries are suspicious and ask for the General-in-Chief to come out and discuss it. A eunuch throws them He Jin’s head and says just these words: 何進謀反，已伏誅矣.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "讓、珪等為詔，以故太尉樊陵為司隸校尉，少府許相為河南尹。尚書得詔板，疑之，曰：「請大將軍出共議。」中黃門以進頭擲與尚書，曰：「何進謀反，已伏誅矣。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

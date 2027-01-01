@@ -1,0 +1,34 @@
+{
+  "segmentId": "50cce984-b647-4a17-b944-58962f64e7bf",
+  "model": "editor",
+  "inputHash": "sha256:fedca19cbee0e4fa76bfd9486c1b94163959b2152c14fdcf8a079a4f04ba9e04",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "aac2cd06-4252-4aee-8231-7d4755dfd82b",
+      "anchorTokenIds": [
+        "80e4fe5e-f10c-413b-bdac-417d977292a6",
+        "a4dff8f4-3a7a-4295-a4fc-74d10944889a",
+        "69c03330-a684-43e2-a85f-a05fba927be0",
+        "d78ba750-b19f-4291-be5d-7c27d39330fb",
+        "6219a59f-d047-4341-ba9f-a6fe52d02c36",
+        "c52b35a8-8d9c-4c65-b1e4-6a2bb000215e"
+      ],
+      "body": "In the histories it is Yuan Shu who sets the fire. Wu Kuang wants to lead troops in, but the palace gates are shut, and he and Yuan Shu hack at them. At dusk Yuan Shu starts a fire to drive Zhang Rang and the others out. The Zizhi tongjian (資治通鑑) has him burn this same gate, 青瑣門; the Book of the Later Han (後漢書) names another, 九龍門.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "進部曲將吳匡、張璋，素所親幸，在外聞進被害，欲將兵入宮，宮閤閉。袁術與匡共斫攻之，中黃門持兵守閤。會日暮，術因燒南宮九龍門及東西宮，欲以脅出讓等。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "虎賁中郎將袁術與匡共斫攻之，中黃門持兵守閣。會日暮，術因燒南宮青瑣門，欲以脅出讓等。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
