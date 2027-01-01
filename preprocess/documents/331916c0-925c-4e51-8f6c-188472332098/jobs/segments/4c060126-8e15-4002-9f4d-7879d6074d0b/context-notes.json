@@ -1,0 +1,38 @@
+{
+  "segmentId": "4c060126-8e15-4002-9f4d-7879d6074d0b",
+  "model": "editor",
+  "inputHash": "sha256:da7cbc17f51caa1a8d42f778db3157c084c291a44c9f7ae8b0178562a172eed1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6baa01e2-9c2a-4968-bcaa-6895c5cdc5a1",
+      "anchorTokenIds": [
+        "b0e63cd5-1c9a-4081-b3ed-a60922610d0c",
+        "8322c5d3-a062-43d0-bf4a-dde41962dc04",
+        "5bac5344-4856-4932-b8c7-cdf44e8cb9c3",
+        "a9c1eaba-9f77-4b10-9c53-969b39ce8231"
+      ],
+      "body": "The Zizhi tongjian (資治通鑑) gives both men these offices only later: Wang Yun becomes 司徒 in the second month of 190, and Yang Biao 太尉 in the seventh month of 194. In 189, the year of these events, the post of 太尉 had gone in the fourth month to Liu Yu 劉虞.",
+      "sources": [
+        {
+          "label": "資治通鑑 (Zizhi tongjian), 卷059, 中平六年",
+          "excerpt": "中平六年（己巳，公元189年）……夏，四月，丙子朔，日有食之。太尉馬日磾免；遣使即拜幽州牧劉虞為太尉，封容丘侯。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 (Zizhi tongjian), 卷059, 初平元年",
+          "excerpt": "初平元年（庚午，公元190年）……二月，乙亥，……以光祿勳趙謙為太尉，太僕王允為司徒",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 (Zizhi tongjian), 卷061, 興平元年",
+          "excerpt": "興平元年（甲戌，西元194年）……秋，七月，壬子，太尉朱儁免。……戊午，以太常楊彪為太尉，錄尚書事。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷061",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

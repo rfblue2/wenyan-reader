@@ -1,0 +1,50 @@
+{
+  "segmentId": "fd536463-1e25-4f19-b3ec-14ec03b32fb7",
+  "model": "editor",
+  "inputHash": "sha256:d1078bf87af663073ebd1d2a49d0d9121fe0c3b57a6187751b74c1e260ed25d7",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "df90ac5c-6add-47f2-ab9b-db82f161e18b",
+      "anchorTokenIds": [
+        "6702eab1-760d-4aff-961f-304017ddccde",
+        "e9d34a3b-6168-4fb9-b5a9-60638f1aa703",
+        "4050d222-448f-4442-a8ce-13addf10aef3",
+        "84e0761b-2a4b-4c12-83f7-7d3d1de3e13b",
+        "84321db0-283f-405c-9539-e99dea63ae7e",
+        "e8d30848-6a22-4067-9b99-6b504e715b68",
+        "d670fa71-aa48-4981-b071-830178326784",
+        "a2e63bc4-851f-4705-b6bd-3546428e6fc8",
+        "9401b96d-e324-49a9-9694-e64999d08c31",
+        "c9491465-c269-4c64-9a28-8f355612dffb"
+      ],
+      "body": "The Book of the Later Han (後漢書) has this rhyme too, in its treatise on the five phases (五行志), but there it begins 侯非侯, “the marquis is no marquis”, and ends 上北芒, “go up Beimang”. The treatise applies it to this same flight with Duan Gui, in 189. For the “marquis” it points to 史侯, “Marquis Shi”, the young emperor’s name as a child, who by then was on the throne.",
+      "sources": [
+        {
+          "label": "後漢書 (Book of the Later Han), 卷103, 五行一",
+          "excerpt": "靈帝之末，京都童謠曰：「侯非侯，王非王，千乘萬騎上北芒。」案到中平六年，史侯登躡至尊",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷103",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 (Book of the Later Han), 卷103, 五行一",
+          "excerpt": "為中常侍段珪等數十人所執，公卿百官皆隨其後，到河上，乃得來還。此為非侯非王上北芒者也。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷103",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 (Book of the Later Han), 卷10下, 靈思何皇后",
+          "excerpt": "靈思何皇后諱某，南陽宛人。……生皇子辯，養於史道人家，號曰史侯。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷10下",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 (Zizhi tongjian), 卷059",
+          "excerpt": "中平六年（己巳，公元189年）",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
