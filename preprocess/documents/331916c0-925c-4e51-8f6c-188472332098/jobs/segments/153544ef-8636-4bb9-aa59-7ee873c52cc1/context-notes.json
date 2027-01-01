@@ -1,0 +1,31 @@
+{
+  "segmentId": "153544ef-8636-4bb9-aa59-7ee873c52cc1",
+  "model": "editor",
+  "inputHash": "sha256:8305c536cca449ead98e1b5f8774c6c9d1213ffc439685b542885eab3be50614",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "aa8a7f8a-cd21-4921-8b59-5726c9436947",
+      "anchorTokenIds": [
+        "c6f6da94-29da-40b3-b3f8-ccdd4d66b2b0",
+        "17e33a3c-c196-472e-b8c3-e140345a0a44",
+        "ebf1e658-fa63-4690-b44f-6fd50e28bf75",
+        "9f0f1ebe-f703-4842-b407-b38b356a0ef6",
+        "7bac7b94-dc27-4af6-a12d-9fecf15d49ea",
+        "d2d97e31-5512-4a44-9614-4950261d7175",
+        "a6bb3add-e685-41a5-afc5-17f42a90189a",
+        "965b895e-721b-4068-87d6-87c61cc5cd70",
+        "fcaeba47-21bd-4289-b89d-5d29418ca338"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Yuan Shao says something close to this, 形埶已露 “the situation has already come to light”, but he draws the opposite lesson from it. There he is afraid that He Jin will change his plans. He presses him to wait no longer and settle the matter soon. Here he uses the leak to hold He Jin back from the palace.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "紹懼進變計，乃脅之曰：「交搆已成，形埶已露，事留變生，將軍復欲何待，而不早決之乎？」",
+          "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B769",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

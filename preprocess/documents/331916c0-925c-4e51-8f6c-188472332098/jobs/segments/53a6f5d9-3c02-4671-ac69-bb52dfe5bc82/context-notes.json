@@ -1,0 +1,33 @@
+{
+  "segmentId": "53a6f5d9-3c02-4671-ac69-bb52dfe5bc82",
+  "model": "editor",
+  "inputHash": "sha256:48c60d20a93b041f5288b87d0bd3b030f81f48c3f5ea027828a90e811e058c21",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "e89c6ac4-3bd9-4d63-9b8e-a4326949bc45",
+      "anchorTokenIds": [
+        "39c2eadc-bf64-4f8f-99da-8bdef0ab16fe",
+        "9dcb1cee-e851-4de9-b940-9ff9479cd855",
+        "71cb3f03-b0fa-4160-a891-62a87fede613",
+        "1da3c5b8-439d-4285-ba66-05ba31c08697",
+        "4299c155-b623-45db-9488-267ac4cf3e96"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the empress dowager does not send this summons. He Jin has gone to her palace, Changle 長樂, of his own accord, to ask her to have the regular attendants and all the eunuchs below them put to death. Zhang Rang and the others have someone listen in secret. When He Jin has come out, they call him back with an edict falsely issued in her name.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "八月，進入長樂白太后，請盡誅諸常侍以下，選三署郎入守宦官廬。",
+          "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B769",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "又張讓等使人潛聽，具聞其語，乃率常侍段珪、畢嵐等數十人，持兵竊自側闥入，伏省中。及進出，因詐以太后詔召進。",
+          "url": "https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8/%E5%8D%B769",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

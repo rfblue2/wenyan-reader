@@ -1,0 +1,28 @@
+{
+  "segmentId": "ad103213-0ff1-4966-b036-46a4de8eecff",
+  "model": "editor",
+  "inputHash": "sha256:18532836416e659d2c34a6c7bc67791a1349534dcf66ede75c11ee9ea3dd615f",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d5ea18b2-4ae2-4ebb-9ff3-022409a92b61",
+      "anchorTokenIds": [
+        "b1206d58-940a-41a2-a922-a3cd02683dba",
+        "f0f65a51-8c8c-409e-87f6-b9205064c077",
+        "66b06941-460e-4602-8e9c-e19c65e59e93",
+        "f9a02d44-d78e-41cd-b929-c0a0f0a4ab01",
+        "a1879ef3-2ff9-4909-af1b-c2b6080c0d8f",
+        "2f1ff00d-bd12-4140-9e35-175cb537c64a"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the eunuchs do go to He Jin to apologize. That is just after the frightened empress dowager has sent them home from the palace. They leave it to him to deal with them as he sees fit. He tells them that Dong Zhuo is about to arrive, and asks why they do not go off to their fiefs at once.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "太后乃恐，悉罷中常侍小黃門，使還里舍，唯留進素所私人，以守省中。諸常侍小黃門皆詣進謝罪，唯所措置。進謂曰：「天下匈匈，正患諸君耳。今董卓垂至，諸君何不早各就國？」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

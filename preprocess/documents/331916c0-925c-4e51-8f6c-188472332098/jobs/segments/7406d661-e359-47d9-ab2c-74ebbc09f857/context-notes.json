@@ -1,0 +1,32 @@
+{
+  "segmentId": "7406d661-e359-47d9-ab2c-74ebbc09f857",
+  "model": "editor",
+  "inputHash": "sha256:c7ebb4cfec1cfbdeefd7ccdf1d827a51abe3fdd346e3d845bc0ebe67a7b66eae",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b24fc1eb-5924-46f6-9c96-325dc16bf3e7",
+      "anchorTokenIds": [
+        "3d21a59b-675a-4759-bb75-40b224d092be",
+        "9f4db745-84ec-41b1-99e3-2a7cd2a5c06e",
+        "638bceff-2509-460e-bc54-60d5a7c8896c",
+        "b3557b0d-d087-46b2-879a-2563103ee5f1"
+      ],
+      "body": "In the Book of the Later Han (後漢書) a messenger goes to Mianchi to halt Dong Zhuo, not to welcome him. He Jin had called him in to help put the eunuchs to death. By the time Dong Zhuo got as far as Mianchi, He Jin had grown more doubtful, and he sent Chong Shao 种劭, a court adviser, with an edict to stop him.",
+      "sources": [
+        {
+          "label": "後漢書 卷56 种劭傳 (Wikisource)",
+          "excerpt": "劭字申甫。少知名。中平末，為諫議大夫。大將軍何進將誅宦官，召并州牧董卓，至澠池，而進意更狐疑，遣劭宣詔止之。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷56",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "卓至澠池，而進更狐疑，使諫議大夫種邵宣詔止之。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

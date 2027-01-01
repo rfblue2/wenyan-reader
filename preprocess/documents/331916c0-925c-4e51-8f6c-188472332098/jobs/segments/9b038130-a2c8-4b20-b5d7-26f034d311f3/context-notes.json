@@ -1,0 +1,39 @@
+{
+  "segmentId": "9b038130-a2c8-4b20-b5d7-26f034d311f3",
+  "model": "editor",
+  "inputHash": "sha256:a03800a8659931ff17995a3c8f6fbf130ea7e3385eaa703abdc69a2561765df8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "94fb6dc3-2959-4a19-bb5b-5658af1e69db",
+      "anchorTokenIds": [
+        "a3ef957f-b2c6-4b3e-b19f-f87b2fe63081",
+        "c7427c12-6ef3-4fb5-bb86-3f26d6cec384",
+        "c97a49a0-3f46-4abd-a462-b27039b18087",
+        "27ce9650-3a25-4e6c-857a-8f43b1264f3c",
+        "54c32631-fc4f-4e32-b0f0-db245f28fa5f"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Zhang Rang’s appeal goes through the family. The empress dowager has sent the eunuchs home from the palace. He bows to the ground before his son’s wife, her younger sister, and begs to serve there once more and see her a last time. The Lady of Wuyang, her mother, is told, then she herself, and the eunuchs are called back.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "太后乃恐，悉罷中常侍小黃門，使還里舍",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "張讓子婦，太后之妹也。讓向子婦叩頭曰：「老臣得罪，當與新婦俱歸私門。惟受恩累世，今當遠離宮殿，情懷戀戀，願復一入直，得暫奉望太后、陛下顏色，然後退就溝壑，死不恨矣。」子婦言於舞陽君，入白太后，乃詔諸常侍皆復入直。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "太后母舞陽君及苗數受諸宦官賂遺",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
