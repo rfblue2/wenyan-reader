@@ -1,0 +1,36 @@
+{
+  "segmentId": "a8194cfa-67cc-48dc-9884-98fcd7bcfcc2",
+  "model": "editor",
+  "inputHash": "sha256:8b400605254303c3f24b378c23e2b18ea3bfae167af18d6777e4be26a1306628",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "fe67b3ed-2837-4361-ac22-c96de6fb8cba",
+      "anchorTokenIds": [
+        "99c8c239-e9ad-4a21-82d9-baca1a716537",
+        "8a734a35-d8a6-4c13-85b1-7a82804273a1",
+        "8aaad09a-0c50-4f39-a39d-52c717bcefae",
+        "a3c3d57a-f120-4c88-9be1-bbe862219d73",
+        "44a0ff83-169e-4e86-b383-980cbc72cdf6",
+        "1e269c41-7f89-451f-9ed0-b378283f4e69",
+        "418a3ad6-229f-4f12-aa7f-3c12fcb9c29a",
+        "e982d34d-ce34-4bae-934e-e7f094d17486",
+        "f7633467-e12a-4f61-9007-e7bc111a8f37",
+        "7825c5b5-182e-42b7-8921-ac73d18d302c",
+        "98b90ace-f2cb-4308-a6dd-d780d3fcccaf",
+        "ec87051c-fbd6-4010-888e-b9d11d31824f",
+        "90098dfd-130a-4d79-b4f1-21a92305aea3",
+        "f0cdfe5f-82c1-4753-8277-b916628db8be"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) tells this of the eunuchs themselves and does not mention their families. Yuan Shao had them seized and killed, young and old alike. Some beardless men died by mistake, and it came to the point that men had to bare their bodies before they were let off. Even eunuchs of good conduct were caught up in it. More than two thousand died.",
+      "sources": [
+        {
+          "label": "三國志 卷6 袁紹傳 (Wikisource)",
+          "excerpt": "紹旣斬宦者所署司隷校尉許相，遂勒兵捕諸閹人，無少長皆殺之。或有無鬚而誤死者，至自發露形體而後得免，宦者或有行善自守而猶見及。其濫如此。死者二千餘人。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

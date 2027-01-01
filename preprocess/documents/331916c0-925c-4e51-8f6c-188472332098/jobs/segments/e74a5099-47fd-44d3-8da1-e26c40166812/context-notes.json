@@ -1,0 +1,29 @@
+{
+  "segmentId": "e74a5099-47fd-44d3-8da1-e26c40166812",
+  "model": "editor",
+  "inputHash": "sha256:4d73ef952961ffc3578d3dd61d2e62b46cf5068ac4a5c406e6f7ec9787d3bcee",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2276b30c-c2c3-4d9c-b55a-88dcf8033f72",
+      "anchorTokenIds": [
+        "13253692-eb76-4805-833d-f17d187def2b",
+        "fdf23160-51f6-4f15-95cc-d81414c8a7b4",
+        "088ee940-51c3-4d8e-bd1d-aca377ce9c01",
+        "b2e2cb52-7e2d-431b-8ad2-272938e506a8",
+        "191a4d5d-d2b2-47b0-8d43-5c2c39acc8c9",
+        "fcfa9cd4-9fb6-4aff-a30a-f78b692e2019",
+        "16ee10c3-f9f8-4796-b66c-43ad3aebafd3"
+      ],
+      "body": "This is close to the Book of the Later Han (後漢書). There Lu Zhi, still a secretary (尚書) at court, stands with a dagger-axe below a window of the raised walkway, looks up and upbraids Duan Gui. Duan Gui and the others take fright and let the empress dowager go. She throws herself down from the walkway (投閣) and so escapes. The passage mentions no further help from Lu Zhi.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "尚書盧植執戈於閣道窗下，仰數段珪。段珪等懼，乃釋太后。太后投閣得免。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
