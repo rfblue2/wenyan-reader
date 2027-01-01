@@ -1,0 +1,37 @@
+{
+  "segmentId": "1ea2447e-0556-463e-8b54-d3de44c8f90e",
+  "model": "editor",
+  "inputHash": "sha256:81cf1f86154ca8c0dc637558d500fe7bb38be958be306e9af5a07cf4569883e1",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bbad4d0e-2091-40c8-8715-62b85dd6eaee",
+      "anchorTokenIds": [
+        "53da6549-5413-4b4e-9770-eb00d9be52e0",
+        "1d9e084b-04db-454c-a0c2-3e8551e902a5",
+        "2280aeac-f220-4044-845e-c4aaaf11bf63"
+      ],
+      "body": "The histories write this title 斄鄉侯. The commentary to the Book of the Later Han (後漢書) says that 斄 was a county and sounds like 台 (tái). Dong Zhuo got the title after a campaign against the Qiang 羌, when the other armies were beaten and he alone brought his troops back whole. His province differs too: Emperor Ling, in his last illness, made him governor (牧) of Bing 并州.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "溫時亦使卓將兵三萬討先零羌……時眾軍敗退，唯卓全師而還，屯於扶風，封斄鄉侯，邑千戶。〈斄，縣，故城在今雍州武功縣。字或作「邰」，音台。〉",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "及靈帝寑疾，璽書拜卓為并州牧，令以兵屬皇甫嵩。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "三國志 卷6 董卓傳 (Wikisource)",
+          "excerpt": "卓獨全衆而還，屯住扶風。拜前將軍，封斄鄉侯，徵爲并州牧。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

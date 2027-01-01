@@ -1,0 +1,30 @@
+{
+  "segmentId": "814ebb45-322e-4d99-8ca1-0910c2149f7c",
+  "model": "editor",
+  "inputHash": "sha256:367240248790494b559e7f0c382713eeac9b3371675b2337faee89b12444cbbd",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "75d3c6ad-ab8b-4eec-8d19-d7d7b83dd297",
+      "anchorTokenIds": [
+        "d3fea4a4-24c1-4e63-80a2-90ebba473bb8",
+        "7ca927ea-9252-4c1f-8cba-959fea633e98"
+      ],
+      "body": "The bells and drums are more than marching music. The Book of the Later Han (後漢書) also has 鳴鐘鼓 in this memorial, and its commentary explains it as proclaiming someone’s guilt (聲其罪). It cites the Analects (論語), where Confucius disowns a follower who has been making a rich family richer, and tells the others to “sound the drums and attack him” (鳴鼓而攻之).",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "今臣輒鳴鐘鼓如洛陽，〈鳴鍾鼓者，聲其罪也。論語曰：「小子鳴鼓而攻之。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "論語 先進第十一 (Wikisource)",
+          "excerpt": "季氏富於周公，而求也爲之聚斂而附益之。子曰：「非吾徒也！小子鳴鼓而……攻之，可也。」",
+          "url": "https://zh.wikisource.org/wiki/論語/先進第十一",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

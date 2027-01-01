@@ -1,0 +1,35 @@
+{
+  "segmentId": "4c5406d2-f059-4264-8432-7fa50701b762",
+  "model": "editor",
+  "inputHash": "sha256:768ad26cbc09b3bc23ea6a20300f3d893cb413940a563c2f7c25a97f7c0d777e",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b64dd807-a561-4f53-b7da-d34958c93abd",
+      "anchorTokenIds": [
+        "0de24c10-f649-47df-8b8e-d932053a0447",
+        "faedae1e-de02-4583-a130-e418f200a253",
+        "bec18858-0579-40cf-bb19-7bb6ef10bbf5",
+        "9d2228cf-c7b6-456d-8262-d7fd0dbadfe2",
+        "d22e68ad-0db5-43bb-9688-e4f27433d2a0",
+        "5026ac05-311a-45f8-8aed-0d66fa5e2208",
+        "acd0fb8a-c6da-44d6-8815-a608005054c1"
+      ],
+      "body": "In the novel the memorial is Li Ru’s idea. In the Records of the Three Kingdoms (三國志) it is He Jin who, when he calls Dong Zhuo to the capital, secretly orders him to send one. The charge that Zhang Rang and the others 侮慢天常 is old: it is in the version of the memorial in the Dianlüe (典略), quoted in the commentary.",
+      "sources": [
+        {
+          "label": "三國志 卷6 董卓傳 (Wikisource)",
+          "excerpt": "大將軍何進與司隷校尉袁紹謀誅諸閹官，太后不從。進乃召卓使將兵詣京師，并密令上書",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "三國志 卷6 董卓傳 (Wikisource)",
+          "excerpt": "《典略》載卓表曰：「臣伏惟天下所以有逆不止者，各由黃門常侍張讓等侮慢天常，操擅王命",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
