@@ -1,0 +1,34 @@
+{
+  "segmentId": "2970f55f-9243-494b-af59-97299f0c3fe5",
+  "model": "editor",
+  "inputHash": "sha256:ad7ab7b969e3da9a4662e41b9b982aa13466ca36c2771593afb9dfde216eb5e8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a40c59e7-459b-4c55-9a23-ccf64192c599",
+      "anchorTokenIds": [
+        "55496ec5-b22d-4b8d-9a49-1bea12d04ffb",
+        "f6df0f03-9bde-49fc-a4dc-908b1423f033",
+        "688189fe-1fb5-48aa-a15f-e9eb31e79b96",
+        "ee68ce1c-d729-4bf9-ab6e-b42082d7fc91",
+        "7cb16262-5267-465b-b5e3-865b429a880f",
+        "e648786a-66b5-4910-b523-ac1038ffabf9"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the empress dowager also says 先帝新棄天下, but she draws something else from it. She mentions neither old officials nor the ancestral temple. She asks how she could deal with affairs face to face with gentlemen (士人). The Zizhi tongjian (資治通鑑) gives the background: He Jin had asked to replace the eunuchs with court gentlemen (三署郎).",
+      "sources": [
+        {
+          "label": "後漢書, 卷69 (何進)",
+          "excerpt": "遂與紹定籌策，而以其計白太后。太后不聽，曰：「中官統領禁省，自古及今，漢家故事，不可廢也。且先帝新棄天下，我奈何楚楚與士人對共事乎？」進難違太后意，且欲誅其放縱者。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "資治通鑑, 卷59",
+          "excerpt": "進乃白太后，請盡罷中常侍以下，以三署郎補其處。太后不聽，曰：「中官統領禁省，自古及今，漢家故事，不可廢也。且先帝新棄天下，我奈何楚楚與士人共對事乎！」",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

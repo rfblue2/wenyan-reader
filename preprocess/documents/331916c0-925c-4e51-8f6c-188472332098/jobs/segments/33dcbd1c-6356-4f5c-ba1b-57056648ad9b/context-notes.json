@@ -1,0 +1,35 @@
+{
+  "segmentId": "33dcbd1c-6356-4f5c-ba1b-57056648ad9b",
+  "model": "editor",
+  "inputHash": "sha256:135bbeff986a4940aea8e379a85bb57ea2d3b50cc112de44505182feb7c18c1c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1202fadc-4b16-4e7c-b007-dca716aabe0d",
+      "anchorTokenIds": [
+        "933015c9-dd7e-4532-babb-7b9e3d8161f0"
+      ],
+      "body": "禁省 brings together two names for one place. The Duduan (獨斷) of Cai Yong 蔡邕 says that the emperor’s residence was called 禁中 because its gates were barred (禁) and only those who attended on him could go in. It was later called 省中. 禁 was the personal name of the father of Emperor Yuan’s empress, and was therefore avoided.",
+      "sources": [
+        {
+          "label": "獨斷, header",
+          "excerpt": "《獨斷》二卷，漢蔡邕撰。",
+          "url": "https://zh.wikisource.org/wiki/獨斷",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "獨斷, 卷上",
+          "excerpt": "漢天子正號曰皇帝，自稱曰朕，臣民稱之曰陛下，其言曰制詔，史官記事曰上，車馬衣服器械百物曰乗輿，所在曰行在所，所居曰禁中，後曰省中",
+          "url": "https://zh.wikisource.org/wiki/獨斷",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "獨斷, 卷上",
+          "excerpt": "禁中者，門戶有禁，非侍禦者不得入，故曰禁中。孝元皇后父大司馬陽平侯名禁，當時避之，故曰省中。",
+          "url": "https://zh.wikisource.org/wiki/獨斷",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
