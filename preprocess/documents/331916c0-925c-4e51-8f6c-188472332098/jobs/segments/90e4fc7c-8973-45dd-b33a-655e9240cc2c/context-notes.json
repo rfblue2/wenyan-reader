@@ -1,0 +1,36 @@
+{
+  "segmentId": "90e4fc7c-8973-45dd-b33a-655e9240cc2c",
+  "model": "editor",
+  "inputHash": "sha256:dc49387c2603276a16bcb948215c414d67d4775303eeda5ff5c44eb5595c446d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "0d994e00-a0cb-4e45-9b47-10e6dda4619c",
+      "anchorTokenIds": [
+        "363a4e60-844e-4a2b-9fc5-fab7e9a0b12a",
+        "bae28a59-80e7-4c67-90e1-ce3cb2872051",
+        "54d58391-7764-4eda-8318-061fd92f9b04",
+        "a490e3ba-72cc-4f4e-9019-1ed3dffe0b5c",
+        "ae2395d0-3524-42bf-963f-215d6f50aaf7",
+        "0b98c201-9c21-4321-b6f8-fba6c9020154",
+        "6c5e1105-f39c-4659-8054-603f663608dd",
+        "2d2980a6-c6a6-4c91-b6cc-f0e627e409d3"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Dong Zhuo makes this proposal at a full assembly of the officials, called to discuss the deposition; the passage mentions no banquet. The emperor, he says, is “dim and weak” (闇弱) and cannot serve the ancestral temple and be ruler of the realm (不可以奉宗廟，為天下主). Then he asks what they think of setting up the Prince of Chenliu instead.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "因集議廢立。百僚大會，卓乃奮首而言曰：「大者天地，其次君臣，所以為政。皇帝闇弱，不可以奉宗廟，為天下主。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷72 董卓列傳, the same speech of Dong Zhuo (Wikisource)",
+          "excerpt": "更立陳留王，何如？」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

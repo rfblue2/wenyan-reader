@@ -1,0 +1,43 @@
+{
+  "segmentId": "4a91d86a-3b9c-47ba-86ea-56b42eff849c",
+  "model": "editor",
+  "inputHash": "sha256:febc8bf7f49cfc521010afa6b456f66c24e1cfceeb7009fd8028d7eb811684c9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "42908f01-cb98-4afb-b2d9-771f0a30eb9a",
+      "anchorTokenIds": [
+        "ea298641-7183-48c6-8502-9567654bd291",
+        "247d3659-1bcd-49f7-9307-aca24ac73593",
+        "fe63dd6e-15d8-43ea-b738-f9cf96f72a8f"
+      ],
+      "body": "In the Records of the Three Kingdoms (三國志) Ding Yuan is inspector of another province, Bing 并州. In the Book of the Later Han (後漢書) he burns Mengjin 孟津, as part of the pressure to have the eunuchs killed, and the fire lights up the city. The Zizhi tongjian (資治通鑑) has him made 執金吾, the officer who patrolled outside the palace, on the emperor’s return.",
+      "sources": [
+        {
+          "label": "三國志 卷17 張遼傳 (Wikisource)",
+          "excerpt": "漢末，并州刺史丁原以遼武力過人，召爲從事",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷17",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "使武猛都尉丁原燒孟津，火照城中，皆以誅宦官為言。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 卷59 (Wikisource)",
+          "excerpt": "是日，帝還宮，赦天下，改光熹為昭寧。失傳國璽，餘璽皆得之。以丁原為執金吾。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷117 百官志四, commentary (Wikisource)",
+          "excerpt": "衛尉巡行宮中，則金吾徼於外，相為表裏，以擒姦討猾。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷117",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
