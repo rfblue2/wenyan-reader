@@ -1,0 +1,37 @@
+{
+  "segmentId": "553b4cc7-d8cc-4e33-bc1c-11c6572c4d37",
+  "model": "editor",
+  "inputHash": "sha256:075a0eacdce67a121dc1a4d441fa3b73a8626b901979d6cae804b3209d487576",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "2337c1da-c77c-42c7-9dd7-05ccc2cb310e",
+      "anchorTokenIds": [
+        "0223bba3-8dc1-43a7-8583-0ac7be31d8ef",
+        "d2462bca-8dd5-46f0-849a-2a3582a7ea26",
+        "10b4f7ec-a51a-492a-b3f0-bf2737f75711",
+        "7e17e3fc-e565-4962-b08f-dc6913b370ea",
+        "a831551e-aa00-4bbf-a616-35c56f863da6",
+        "427ac829-4954-476e-9c18-d03732130428",
+        "d6b03655-867b-4dce-848b-d66b0f8075e2",
+        "89051522-897e-442c-b52b-90cd0d626ea3",
+        "e583684a-ba48-4c32-84e6-799946bb7618"
+      ],
+      "body": "An early account quoted in the commentary to the Records of the Three Kingdoms (三國志) has nearly this phrase. There Dong Zhuo talks with the emperor first, but can get nothing clear from him. He then asks the prince how the disorder came about, and the prince tells him “from beginning to end, leaving nothing out” (自初至終，無所遺失). Another account quoted there says that the prince was nine years old.",
+      "sources": [
+        {
+          "label": "三國志 卷6 董卓傳, commentary quoting 獻帝紀 (Wikisource)",
+          "excerpt": "卓與帝語，語不可了。乃更與陳留王語，問禍亂由起；王荅，自初至終，無所遺失。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "三國志 卷6 董卓傳, commentary quoting 張璠《漢紀》 (Wikisource)",
+          "excerpt": "時帝年十四，陳留王年九歲，兄弟獨夜步行欲還宮",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

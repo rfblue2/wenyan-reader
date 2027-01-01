@@ -1,0 +1,27 @@
+{
+  "segmentId": "036ca91b-f912-41d9-b95f-61b96cf85357",
+  "model": "editor",
+  "inputHash": "sha256:8df5730b72efec489e66a7975a9496687fcace5942facfe2642601dfc5e222b6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "bd2318dc-b452-4040-864c-40e6a47f0080",
+      "anchorTokenIds": [
+        "5cd99d6c-d27b-4f84-9b77-19945a129fff",
+        "bfe1232e-b96d-43fd-95c5-17c85b4887e0",
+        "bac3f2ac-ad6b-4942-b6b3-0ccfc3006cbf",
+        "670af030-5174-48ee-879a-d65b9286cf3b",
+        "35960e8d-963c-455d-9121-bda610fc3c4b"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Dong Zhuo also gets this idea when he meets the two brothers, and it gives a second reason. He thinks the prince worthy. But the prince had also been raised by Empress Dowager Dong, and Dong Zhuo counted himself as a member of her clan.",
+      "sources": [
+        {
+          "label": "後漢書 卷72 董卓列傳 (Wikisource)",
+          "excerpt": "卓與言，不能辭對；與陳留王語，遂及禍亂之事。卓以王為賢，且為董太后所養，卓自以與太后同族，有廢立意。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
