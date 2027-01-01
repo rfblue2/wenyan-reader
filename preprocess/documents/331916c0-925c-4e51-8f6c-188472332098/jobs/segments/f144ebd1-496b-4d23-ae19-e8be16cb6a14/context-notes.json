@@ -1,0 +1,26 @@
+{
+  "segmentId": "f144ebd1-496b-4d23-ae19-e8be16cb6a14",
+  "model": "editor",
+  "inputHash": "sha256:17033926c2ee4d10bb52a5c85cd37c30051e8f746c18f03154e9dc16a9077f7b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "05bac583-b280-43af-97d5-320030cec762",
+      "anchorTokenIds": [
+        "367c8ed0-5c8f-42f3-a3f5-e1f96e9f0a1c",
+        "1e100d66-b454-44ab-aca3-fa76b2145c2f",
+        "de091f8f-91c3-4fab-968f-42fcf99deac6",
+        "0bd8a8af-7b0f-46b0-a2a4-6e176169ec7f"
+      ],
+      "body": "There is an old parallel for removing bad men from the ruler’s side. The Gongyang Commentary (公羊傳) tells how Zhao Yang 趙鞅 of Jin 晉 took the armed men of Jinyang 晉陽 to drive out Xun Yin 荀寅 and Shi Jishe 士吉射, whom it calls “evil men at the ruler’s side” (君側之惡人). Why, it asks, is this spoken of as rebellion? Because he had no order from his ruler.",
+      "sources": [
+        {
+          "label": "春秋公羊傳 定公十三年 (Wikisource)",
+          "excerpt": "晉趙鞅取晉陽之甲以逐荀寅與士吉射。荀寅與士吉射者，曷為者也？君側之惡人也。此逐君側之惡人，曷為以叛言之？無君命也。",
+          "url": "https://zh.wikisource.org/wiki/春秋公羊傳/定公",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

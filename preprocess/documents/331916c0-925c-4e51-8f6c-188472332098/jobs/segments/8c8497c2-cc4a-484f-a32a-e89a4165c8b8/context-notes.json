@@ -1,0 +1,41 @@
+{
+  "segmentId": "8c8497c2-cc4a-484f-a32a-e89a4165c8b8",
+  "model": "editor",
+  "inputHash": "sha256:010e874e1b7b83fc4f0e405303ff6cb0132329e6617e9f08769c9cce99d1457a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "56545ad7-2aa3-439b-85c8-20323ba860f3",
+      "anchorTokenIds": [
+        "f9d90d40-a91f-4143-b0e9-40c6e2c4ec77",
+        "11c94737-39a3-4141-8d77-ba80e2b08213",
+        "e67cb500-94e2-494b-8296-ffb171b73321",
+        "6c05bd43-5573-4c21-b57b-cf767fb46bac",
+        "7c4e9c85-740d-4afb-9fc2-417cf24c14c6",
+        "f67fdd52-0bcf-49cf-87bd-9e14d3b57ca6",
+        "662f3423-1f6d-4bdc-8b23-b12908fbeb01",
+        "00590e43-bff4-4cc9-8cf2-bbc3611f5c6b",
+        "98466907-34ed-45a9-9c2a-7806f028c577",
+        "1632538f-8d41-4c01-98ce-15e0c258e171",
+        "be431ac5-0aed-4f83-a3a5-c5e4dd5c1936",
+        "f543a815-52c3-4cc3-aa27-00ac35866e6b",
+        "12ba0856-9528-4691-876a-5ff75e588fed"
+      ],
+      "body": "Much of this speech comes from history. In the Records of the Three Kingdoms (三國志) Chen Lin uses the same proverb, in the form 掩目捕雀, but he ends this question differently: how much less can the great affairs of the state “be accomplished by deceit” (以詐立)? There the troops are called toward the capital in order to frighten the empress dowager, who would not agree to the killing of the eunuchs.",
+      "sources": [
+        {
+          "label": "三國志 卷21 王粲傳附陳琳 (Wikisource)",
+          "excerpt": "進欲誅諸宦官，太后不聽，進乃召四方猛將，並使引兵向京城，欲以劫恐太后。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷21",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "三國志 卷21 王粲傳附陳琳 (Wikisource)",
+          "excerpt": "琳諫進曰：「易稱『即鹿無虞』。諺有『掩目捕雀』。夫微物尚不可欺以得志，況國之大事，其可以詐立乎？",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷21",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

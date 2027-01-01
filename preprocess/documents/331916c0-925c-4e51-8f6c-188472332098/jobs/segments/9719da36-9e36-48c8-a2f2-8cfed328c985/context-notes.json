@@ -1,0 +1,48 @@
+{
+  "segmentId": "9719da36-9e36-48c8-a2f2-8cfed328c985",
+  "model": "editor",
+  "inputHash": "sha256:4adae503d94d91815338401fd0d39fc3cc0973068ce1db2173abce6ef66a4c2c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "9c62a4c6-c8ab-41dc-aac2-26f0e0a6fe9b",
+      "anchorTokenIds": [
+        "03610bf2-9f7d-4577-929a-85d02555fb6e",
+        "5e006cfe-c03e-4dcf-bb8f-be43a3fa4144"
+      ],
+      "body": "Chen Lin, from Guangling 廣陵, is a historical figure, and the Records of the Three Kingdoms (三國志) also makes him He Jin’s 主簿. He is best remembered as a writer, one of the “Seven Masters of the Jian’an period” (建安七子). Cao Pi 曹丕 lists the same seven in an essay on literature and counts the memorials and letters of Chen Lin and Ruan Yu 阮瑀 among the finest of the day.",
+      "sources": [
+        {
+          "label": "三國志 卷21 王粲傳附陳琳 (Wikisource)",
+          "excerpt": "廣陵陳琳字孔璋",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷21",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "三國志 卷21 王粲傳附陳琳 (Wikisource)",
+          "excerpt": "琳前爲何進主簿。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷21",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "萌典〈建安七子〉（教育部《重編國語辭典修訂本》）",
+          "excerpt": "文學界著名的七位作家，即孔融、陳琳、王粲、阮瑀、應瑒、劉楨、徐幹等七人。",
+          "url": "https://www.moedict.tw/建安七子",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "曹丕《典論·論文》 (Wikisource)",
+          "excerpt": "今之文人，魯國孔融文舉，廣陵陳琳孔璋，山陽王粲仲宣，北海徐幹偉長，陳留阮瑀元瑜，汝南應瑒德璉，東平劉楨公幹：斯七子者，於學無所遺，於辭無所假",
+          "url": "https://zh.wikisource.org/wiki/典論/論文",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "曹丕《典論·論文》 (Wikisource)",
+          "excerpt": "琳、瑀之章表書記，今之雋也。",
+          "url": "https://zh.wikisource.org/wiki/典論/論文",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
