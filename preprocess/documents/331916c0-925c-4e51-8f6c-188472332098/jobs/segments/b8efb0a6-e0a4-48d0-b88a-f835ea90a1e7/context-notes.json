@@ -1,0 +1,32 @@
+{
+  "segmentId": "b8efb0a6-e0a4-48d0-b88a-f835ea90a1e7",
+  "model": "editor",
+  "inputHash": "sha256:735107f15ec25f0cd0392bf0828c448e5593a16d38cfc8f3d245bda5714873e8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "87e6c95a-f9be-416b-b281-6d238e919038",
+      "anchorTokenIds": [
+        "9812a95d-999d-4f79-8e2a-4ca916f4f334",
+        "14502677-89bd-4736-b91a-022d39008dfb",
+        "03f75477-d22e-4035-a884-9d95a8d83f39",
+        "e93c6d4e-8b1a-4c46-951e-5164dbe35522"
+      ],
+      "body": "The Book of the Later Han (後漢書) gives Min Gong’s post as 中部掾, staff officer for the Central Section of Henan. It also says who sent him: Wang Yun 王允, at that time governor of Henan (河南尹). By then only Lu Zhi had ridden out after the eunuchs, through the night to the river. Min Gong was sent to follow him.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳",
+          "excerpt": "公卿並出平樂觀，無得從者，唯尚書盧植夜馳河上，王允遣河南中部掾閔貢隨植後。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷66 王允傳",
+          "excerpt": "時大將軍何進欲誅宦官，召允與謀事，請為從事中郎，轉河南尹。獻帝即位，拜太僕，",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷66",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

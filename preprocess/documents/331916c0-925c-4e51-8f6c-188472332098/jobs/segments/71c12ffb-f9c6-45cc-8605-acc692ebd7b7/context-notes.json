@@ -1,0 +1,27 @@
+{
+  "segmentId": "71c12ffb-f9c6-45cc-8605-acc692ebd7b7",
+  "model": "editor",
+  "inputHash": "sha256:080eefe3c734ad7859859497496931c556f5f8f28ede0d0b19e7cf38d1fa9a0d",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a461eaca-2546-4bf1-9ee9-748d913e9d2b",
+      "anchorTokenIds": [
+        "2a9339f9-9bb5-49d0-bd92-65875500be0d",
+        "708d37bc-462a-48bb-acb0-65b27033e1c9",
+        "3fc600b6-894f-43ff-8adf-5f143e8b2fd9",
+        "66b4c1dd-f57e-47f2-b104-98c29411468d",
+        "c8c6abf3-5f02-4db9-b15e-6cecf2fffb11"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Zhang Rang and the others take leave of the emperor first. With the pursuit close behind, they say to him in tears: “Your servants are being wiped out, and the realm will fall into disorder. We only ask that Your Majesty take care of himself!” Then they all throw themselves into the river and die.",
+      "sources": [
+        {
+          "label": "後漢書 卷78 張讓傳",
+          "excerpt": "讓等數十人劫質天子走河上。追急，讓等悲哭辭曰：「臣等殄滅，天下亂矣。惟陛下自愛！」皆投河而死。",
+          "url": "https://zh.wikisource.org/zh-hant/後漢書/卷78",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
