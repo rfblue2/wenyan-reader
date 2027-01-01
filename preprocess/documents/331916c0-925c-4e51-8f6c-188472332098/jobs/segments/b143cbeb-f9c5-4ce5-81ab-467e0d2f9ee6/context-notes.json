@@ -1,0 +1,30 @@
+{
+  "segmentId": "b143cbeb-f9c5-4ce5-81ab-467e0d2f9ee6",
+  "model": "editor",
+  "inputHash": "sha256:511a2a1bf60f1f60aaf99aa7af0678a8a0396a591199df48c789f272c05ec6a6",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "6dd1e9b0-52e4-4970-9003-72aa75b99a45",
+      "anchorTokenIds": [
+        "2a8a54ae-90ba-4b9b-90c9-45a83e9fb9ea",
+        "ada48452-6885-4259-8868-8dfb805d2e40"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) names Lü Bu’s native place: Jiuyuan 九原, in Wuyuan commandery 五原. The Book of the Later Han (後漢書) shows it as a frontier commandery that had to guard against raiders from beyond the border.",
+      "sources": [
+        {
+          "label": "三國志 卷7 呂布傳 (Wikisource)",
+          "excerpt": "呂布字奉先，五原郡九原人也。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷52 崔寔傳 (Wikisource)",
+          "excerpt": "出為五原太守。……寔至官，……是時胡虜連入雲中、朔方，殺略吏民，一歲至九奔命。寔整厲士馬，嚴烽候，虜不敢犯，常為邊最。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷52",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

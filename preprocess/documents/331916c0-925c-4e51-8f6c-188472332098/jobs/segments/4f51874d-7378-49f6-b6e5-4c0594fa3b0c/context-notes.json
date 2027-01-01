@@ -1,0 +1,35 @@
+{
+  "segmentId": "4f51874d-7378-49f6-b6e5-4c0594fa3b0c",
+  "model": "editor",
+  "inputHash": "sha256:6c8bd7dd46dd7f33c966295a243636a192db218ab0e14553761d3b0c3e783889",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c0e79eee-4972-47c8-a5e6-d3b6b67e603d",
+      "anchorTokenIds": [
+        "ec112631-ed61-4592-8a75-de80845bba7a"
+      ],
+      "body": "The Book of the Later Han (後漢書) puts this officer in charge of the 虎賁, who did guard duty (宿衛) and were posted in the hall at court assemblies. The Book of Han (漢書) calls them guards who “bore weapons and served as escort”, renamed 虎賁 under Emperor Ping. An old commentary on the later book explains the name: it was once written 虎奔, because they “rush like tigers”.",
+      "sources": [
+        {
+          "label": "後漢書 卷115 百官志二 (Wikisource)",
+          "excerpt": "虎賁中郎將，比二千石。本注曰：主虎賁宿衞。……陛長，主直虎賁，朝會在殿中。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷115",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "漢書 卷19 百官公卿表 (Wikisource)",
+          "excerpt": "期門掌執兵送從，武帝建元三年初置，……平帝元始元年更名虎賁郎，……置中郎將，秩比二千石。",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷019",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷115 百官志二, commentary (Wikisource)",
+          "excerpt": "又虎賁舊作「虎奔」，言如虎之奔也",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷115",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
