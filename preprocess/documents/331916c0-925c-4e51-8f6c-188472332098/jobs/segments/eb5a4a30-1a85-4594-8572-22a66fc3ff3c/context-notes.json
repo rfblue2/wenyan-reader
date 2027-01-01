@@ -1,0 +1,40 @@
+{
+  "segmentId": "eb5a4a30-1a85-4594-8572-22a66fc3ff3c",
+  "model": "editor",
+  "inputHash": "sha256:beb2c7d3ce75059e5e432d995210d4e459770364904948c5a0093bb5e95d2aa8",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3661ec0a-7e5c-4a69-bf00-3b46c60f04aa",
+      "anchorTokenIds": [
+        "e72c52f2-8155-4b93-918a-3c17b4024f0c",
+        "73689914-c5fb-484d-a1f2-fc0ae3808864",
+        "9479c592-05f1-47ca-9d7a-5422f65f237f",
+        "2754ad31-71fa-4490-9435-6a7e2b4b2d92",
+        "e84f86ef-b9ec-4df8-ab88-8ad635cc047a",
+        "6f0abf83-5f4f-4541-8f7e-d3f9c6ad66cb",
+        "f69c733d-6a5a-4d87-b20a-5798719e8e73",
+        "e9f60ceb-4423-4bdb-8777-ffe9231d0f39",
+        "7574840f-da6b-4ed2-8d13-1159327afb28",
+        "a74c7574-b9f0-4b4c-b23d-f4deeda3f649",
+        "bdb7c062-0f85-4342-ba83-e25c9f697bf9",
+        "0b5b3ccd-140e-43c2-aaac-485adfcaed99"
+      ],
+      "body": "The biography of Empress Dowager Dong in the Book of the Later Han (後漢書) tells of no poison. Worried and afraid, it says, she fell ill and died suddenly, and the common people blamed the He family. Her coffin went the other way, back to Hejian, and she was buried with her husband at 慎陵. 文陵 was the tomb of her son, Emperor Ling.",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 孝仁董皇后紀 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。爲解犢亭侯萇夫人……生靈帝。……追尊萇爲孝仁皇，陵曰慎陵……后憂怖，疾病暴崩，在位二十二年。民間歸咎何氏。喪還河閒，合葬慎陵。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷8 孝靈帝紀 (Wikisource)",
+          "excerpt": "葬孝靈皇帝于文陵。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

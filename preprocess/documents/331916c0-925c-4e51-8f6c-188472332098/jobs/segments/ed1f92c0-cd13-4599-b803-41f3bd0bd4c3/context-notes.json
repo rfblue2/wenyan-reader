@@ -1,0 +1,41 @@
+{
+  "segmentId": "ed1f92c0-cd13-4599-b803-41f3bd0bd4c3",
+  "model": "editor",
+  "inputHash": "sha256:d44e14196b9d055c6a7d309c65543008f4a98165a8310c1359c419f98cb91fc9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "17ac9677-81db-4d9f-8e00-b417247ea1f0",
+      "anchorTokenIds": [
+        "e7d522f1-2611-4662-a6db-275eaeadd3db",
+        "653aac65-ed36-4b77-b2d0-f5308f52e192",
+        "abed395b-f731-48ae-8d9b-000435e34d0f",
+        "e02318f6-ed85-4349-8a75-8162c36f4d71",
+        "c707af22-d775-4ed4-a57a-fc3f9bda71f9",
+        "0e3560d6-0967-40d7-a04c-5b9d7c160449",
+        "23f7f787-c077-4442-844e-08907b805d5f",
+        "01c18fd5-aa74-438b-81e2-0920e0ffd20b",
+        "84c408e4-3fe9-4ca3-843a-df4f861da114",
+        "4340a495-43ce-471f-8a2e-f71b5ba98a82",
+        "fbb0a72f-f56a-4f15-871f-1df1e862f430",
+        "01fc8342-542e-4d96-8603-d0bac56a873d",
+        "68afc086-9c7c-4ccb-a5d3-0c682e5373af"
+      ],
+      "body": "This speech is close to history. In the Book of the Later Han (後漢書) Yuan Shao tells He Jin that he and his brother both lead strong troops, that their troops and officers are all “men of talent and name” (英俊名士), glad to give their full strength, and that “the matter is in your grasp” (事在掌握). He sets this against Dou Wu’s case: the soldiers of the “five camps” (五營) and the officials had feared the eunuchs.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "袁紹復說進曰：「前竇武欲誅內寵而反為所害者，以其言語漏泄，而五營百官服畏中人故也。今將軍既有元舅之重，而兄弟並領勁兵，部曲將吏皆英俊名士，樂盡力命，事在掌握",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "詔使進弟河南尹苗出擊之。……拜苗為車騎將軍",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

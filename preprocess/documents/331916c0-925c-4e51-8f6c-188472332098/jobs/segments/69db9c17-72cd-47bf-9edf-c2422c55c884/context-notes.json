@@ -1,0 +1,28 @@
+{
+  "segmentId": "69db9c17-72cd-47bf-9edf-c2422c55c884",
+  "model": "editor",
+  "inputHash": "sha256:215cc394c9ed78a78eca232322b8d4c49c26c348d7418a1cf08011dc8c50ffb3",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c0d24ede-fcd9-43b9-8245-986690f263d2",
+      "anchorTokenIds": [
+        "d5ce32fb-475e-4479-88ec-69229b426d06",
+        "a57a1ed6-42b0-4cc4-9be4-7ff76ec97bea",
+        "83a2b3de-f8d3-4408-87a7-afb8eb2f63c0",
+        "ce0c008d-4240-4884-ac7b-e40d3e63bb36",
+        "99df8764-5f09-4e8f-87fe-da928d19405c",
+        "31201d2e-2de9-4b56-b316-9b1975c210d6"
+      ],
+      "body": "In the Book of the Later Han (後漢書) the charge is as much about power as about killing. The Lady of Wuyang and He Miao plead for the eunuchs several times before the empress dowager. They add: “The General-in-Chief kills palace attendants on his own authority. He seizes power and so weakens the state.” She suspected, it says, that this was true.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "而太后母舞陽君及苗數受諸宦官賂遺，知進欲誅之。數白太后，為其障蔽。又言：「大將軍專殺左右，擅權以弱社稷。」太后疑以為然。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
