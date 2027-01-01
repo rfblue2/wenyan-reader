@@ -1,0 +1,42 @@
+{
+  "segmentId": "c4fc363f-31dc-4f0b-8725-d8014a10e0a9",
+  "model": "editor",
+  "inputHash": "sha256:5f29f1634f0dcd1996f52fbcb1a099545708145c6eb4a9fd272c685317e97ec9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "53f3eef7-cc51-40c4-83b9-bef685c48a72",
+      "anchorTokenIds": [
+        "ab3d6516-2a03-4ddb-a60f-6e9d9fb945fb",
+        "24b9ea6f-8ddb-4582-b311-f3f81de9e8c3"
+      ],
+      "body": "The speaker’s brother, Cui Lie, had himself bought the office of 司徒. The Book of the Later Han (後漢書) says that under Emperor Ling offices and ranks were put up for sale by public notice, and that he got his by paying five million cash. Later Cui Lie asked his son what people thought of him in so high a post. They dislike its “smell of copper” (銅臭), the son replied.",
+      "sources": [
+        {
+          "label": "後漢書 卷52, 崔駰列傳 (Cui Lie)",
+          "excerpt": "寔從兄烈，有重名於北州，歷位郡守、九卿。靈帝時，開鴻都門榜賣官爵，公卿州郡下至黃綬各有差。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷52",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷52, 崔駰列傳 (Cui Lie)",
+          "excerpt": "烈時因傅母入錢五百萬，得為司徒。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷52",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "資治通鑑 卷58",
+          "excerpt": "以廷尉崔烈為司徒。烈，寔之從兄也。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷058",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷52, 崔駰列傳 (Cui Lie)",
+          "excerpt": "久之不自安，從容問其子鈞曰：「吾居三公，於議者何如？」鈞曰：「大人少有英稱，歷位卿守，論者不謂不當為三公；而今登其位，天下失望。」烈曰：「何為然也？」鈞曰：「論者嫌其銅臭。」",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷52",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
