@@ -1,0 +1,67 @@
+{
+  "segmentId": "a67e22f2-0ed2-4bef-a0c6-a00a90d1193c",
+  "model": "editor",
+  "inputHash": "sha256:58571dd2b44580f8607edc65006a0a00b743980d82c38f34bf5bd05e7a519ec9",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "b1dc3151-0d6d-4cb7-b837-5a4849161022",
+      "anchorTokenIds": [
+        "808e774a-127d-4440-aa1b-b66d26c328e1",
+        "653b539a-77b6-4aad-a8c8-2b1f4978eb11",
+        "6e79c451-2f39-45d1-968f-826f9312550b"
+      ],
+      "body": "In the Later Han the 三公 were the 太尉, the 司徒 and the 司空. He Jin’s post, General-in-Chief (大將軍), was not one of them. But the treatise on offices in the Book of the Later Han (後漢書) says that from Emperor Shun’s reign the fathers and brothers of empresses held this post one after another, “like the 三公” (如三公焉). He Jin was an empress’s brother.",
+      "sources": [
+        {
+          "label": "後漢書 卷114 百官志一, entry on the 太尉 (Wikisource)",
+          "excerpt": "太尉，公一人。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷114 百官志一, entry on the 司徒 (Wikisource)",
+          "excerpt": "司徒，公一人。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷114 百官志一, entry on the 司空 (Wikisource)",
+          "excerpt": "司空，公一人。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷114 百官志一, entry on generals (Wikisource)",
+          "excerpt": "比公者四：第一大將軍，次驃騎將軍，次車騎將軍，次衞將軍。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷114 百官志一, entry on generals (Wikisource)",
+          "excerpt": "順帝即位，又以皇后父、兄、弟相繼爲大將軍，如三公焉。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "何進字遂高，南陽宛人也。異母女弟選入掖庭為貴人，有寵於靈帝",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "光和二年，貴人立為皇后，徵進入",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "中平元年，黃巾賊張角等起，以進為大將軍",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

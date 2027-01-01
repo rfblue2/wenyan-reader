@@ -1,0 +1,39 @@
+{
+  "segmentId": "565575c1-72bc-455d-903c-4307ea4d9c4b",
+  "model": "editor",
+  "inputHash": "sha256:a154d7baf41b18e009b7780736cec18856cc32a9c84e0e802bf2d8ba5304939c",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "10ee4add-6c3f-4685-bade-1aca8e03afa7",
+      "anchorTokenIds": [
+        "c3304875-ea89-42dc-aef7-4af6b07f51fe",
+        "0163bf2e-deea-4de1-b62d-8c938d54e695",
+        "8757c92f-cc57-485f-916b-6ec981fe0ac6",
+        "cbb8e44f-8655-4099-be4d-739f787020c9",
+        "423dcb62-1b0b-4211-b223-bd72ccc19eea"
+      ],
+      "body": "In the Book of the Later Han (後漢書) it is eunuchs who lie in wait. Zhang Rang leads Duan Gui and others, several dozen men with weapons, in by a side door, and they hide in the palace. The man who kills He Jin is named: Qu Mu 渠穆, a supervisor in the 尚方, the office that made swords and other fine things for the emperor. He drew his sword and cut He Jin down in front of the Jiade Hall.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "又張讓等使人潛聽，具聞其語，乃率常侍段珪、畢嵐等數十人，持兵竊自側闥入，伏省中。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "於是尚方監渠穆拔劍斬進於嘉德殿前。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷116 百官志三, entry on the 尚方令 (Wikisource)",
+          "excerpt": "尚方令一人，六百石。本注曰：掌上手工作御刀劍諸好器物。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷116",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

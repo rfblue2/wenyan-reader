@@ -1,0 +1,29 @@
+{
+  "segmentId": "6e218f7b-38f8-40f1-84e2-9696bbdc8d47",
+  "model": "editor",
+  "inputHash": "sha256:c87317c471f0cad23f66c700e13226768667e5ac52f7894bb1b9e5c844c82064",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "1674a07e-2136-462b-8df6-9f440a67b904",
+      "anchorTokenIds": [
+        "bea0bde3-1722-4393-a5a7-38b86d05ffc3",
+        "e5663f83-4737-4fe7-9572-538a832d3a92",
+        "275b7f2a-c4c5-4474-a02a-57f43b024b37",
+        "7c36a25b-ed4e-4dd2-a123-2401de25f83a",
+        "88ff84e4-9e58-4572-bcba-f1d8b6fa55e0",
+        "37c2557a-920f-49f9-b6cb-21f287007ef5",
+        "d876b999-9f68-4867-940f-8d8f94f0e900"
+      ],
+      "body": "In the Book of the Later Han (後漢書) Zhang Rang and the others make a different charge. They do not mention his low birth or say that they recommended him. The disorder in the realm, they say, is not their fault alone. When the late emperor was displeased with the empress dowager, they pleaded for her in tears, and each gave ten million cash to win him over. Now He Jin wants to destroy their families.",
+      "sources": [
+        {
+          "label": "後漢書 卷69 何進傳 (Wikisource)",
+          "excerpt": "讓等詰進曰：「天下憒憒，亦非獨我曹罪也。先帝嘗與太后不快，幾至成敗，我曹涕泣救解，各出家財千萬為禮，和悅上意，但欲託卿門戶耳。今乃欲滅我曹種族，不亦太甚乎？",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷69",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
