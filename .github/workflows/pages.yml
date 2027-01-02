@@ -1,0 +1,45 @@
+name: Publish reader
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - web/index.html
+      - content/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            web
+            content
+      - uses: actions/configure-pages@v6
+      - name: Stage reader and packaged books
+        run: |
+          mkdir _site
+          cp web/index.html _site/
+          cp -R content _site/
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v5
+        id: deployment

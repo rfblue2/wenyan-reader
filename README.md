@@ -1,5 +1,7 @@
 # Wenyan Reader
 
+[Read online](https://rfblue2.github.io/wenyan-reader/) · [Hosting instructions](docs/architecture/webapp.md#github-pages)
+
 A local reader for Classical Chinese (文言文). Learners read one segment at a time and reveal glosses (pinyin + English) or grammar and context notes on demand.
 
 The content is made ahead of time. A preprocessing CLI, with LLM and agent help, turns a full source text into a validated reader package. The reader app only reads those files and never calls an LLM.

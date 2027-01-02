@@ -268,7 +268,7 @@ async function library() {
   const lib = await json(base + 'index.json');
   const start = lib.commonWordsPath ? '<p class="start">New to Classical Chinese? Learn the <a href="#w">common words</a> first. They appear on almost every page, and the reader marks them in lighter ink.</p>' : '';
   $('main').innerHTML = `<div class="lib"><h1>Library</h1>${start}${lib.documents.length ? `<div class="shelf">${lib.documents.map(d =>
-    `<div class="book"><a class="cover" href="#r-${esc(d.id)}" lang="zh-Hant"><span>${esc(d.title)}</span></a><a class="st" href="#s-${esc(d.id)}">Progress</a></div>`).join('')}</div>`
+    `<div class="book"><a class="cover" href="#r-${esc(d.id)}" lang="zh-Hant"><span>${esc(d.title)}</span></a>${base === '../content/' ? `<a class="st" href="#s-${esc(d.id)}">Progress</a>` : ''}</div>`).join('')}</div>`
     : '<p class="msg">No texts are packaged yet. Run <code>uv run wenyan preprocess package-document &lt;slug&gt;</code> to add one.</p>'}</div>`;
 }
 
