@@ -1,0 +1,23 @@
+{
+  "segmentId": "413f1cac-d174-474f-aa6a-292faffcdb88",
+  "model": "editor",
+  "inputHash": "sha256:d68134c3c73f02cb9ec1274ba4e72b77afa9e95bcae75ade69c9416c20192d01",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "baf5884a-3695-41b4-841a-dceaebeda075",
+      "anchorTokenIds": [
+        "a59e7a42-ac87-4773-980a-cc5838ee7c22"
+      ],
+      "body": "According to the Zizhi tongjian (資治通鑑), when the Grand Commandant Liu Yu was made Grand Marshal, Dong Zhuo appointed himself Grand Commandant (太尉). He also took on the duties of General of the Van (前將軍).",
+      "sources": [
+        {
+          "label": "資治通鑑 卷059, 中平六年 (Wikisource)",
+          "excerpt": "乙酉，以太尉劉虞為大司馬，封襄賁侯。董卓自為太尉，領前將軍事，加節傳、斧鉞、虎賁，更封郿侯。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}

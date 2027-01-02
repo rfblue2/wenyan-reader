@@ -1,0 +1,35 @@
+{
+  "segmentId": "8c27ea0c-e3c1-495e-a2bd-61e462950bdd",
+  "model": "editor",
+  "inputHash": "sha256:0d36c39ff31ec51294cbf10b43fe9c6a91534f85ce3bb4f5454093e5d969f687",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "27b337c5-4ebd-46e9-ad3e-4a8bbd2355d2",
+      "anchorTokenIds": [
+        "51099274-098e-4f2a-b349-85e83de81a36",
+        "6e1f2a3c-481d-43a1-ad9f-330ae4820774",
+        "0d0cc7d0-1a0a-4fff-a3de-78af29ca39ac",
+        "4334fbc0-4afb-4dfc-ba77-db1430383b37",
+        "fbe1d332-c931-46af-b7f7-9db0c561477e",
+        "2beb8828-2e1f-4251-8693-170c5fbe73e7",
+        "5482f12b-ac9c-43cc-8748-a0c018ef927d"
+      ],
+      "body": "The Zizhi tongjian (資治通鑑) tells how Yuan Shao came by the staff. When appointed 司隸校尉 he was entrusted with it (假節) and empowered to punish offenders on his own authority. The chronicle names the gate where he hung it before fleeing to Ji Province as the Upper East Gate (上東門).",
+      "sources": [
+        {
+          "label": "資治通鑑 卷059, 中平六年 (Wikisource)",
+          "excerpt": "袁紹懼進變計，因脅之曰：「交構已成，形勢已露，將軍復欲何待而不早決之乎？事久變生，復為竇氏矣！」進於是以紹為司隸校尉，假節，專命擊斷",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-02"
+        },
+        {
+          "label": "資治通鑑 卷059, 中平六年 (Wikisource)",
+          "excerpt": "紹縣節於上東門，逃奔冀州。",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷059",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}
