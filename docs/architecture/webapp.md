@@ -2,7 +2,7 @@
 
 > **Architecture** — the reader app as built. UX: [Reader UX](../product/reader-ux.md). Data: [Reader Package](../spec/reader-package.md).
 
-One static page, `web/index.html`: inline CSS and vanilla JS, no build step, no dependencies beyond Google Fonts (Noto Serif TC, Inter).
+One static page, `web/index.html`: inline CSS and vanilla JS, no build step for local reading. Google Fonts (Noto Serif TC and LXGW WenKai TC) fall back to system fonts offline.
 
 ## Running
 
@@ -10,7 +10,13 @@ One static page, `web/index.html`: inline CSS and vanilla JS, no build step, no 
 
 ## GitHub Pages
 
-In **Settings → Pages**, choose **GitHub Actions** as the source. The **Publish reader** workflow deploys `web/index.html` and the packaged `content/` directory on pushes to `main` that change either or the workflow itself. To publish the current version after enabling Pages, run the workflow manually on `main`. After deployment the workflow checks the published HTML and library catalog against the staged files. Reading works under the repository subpath. The standalone layout with `content/` beside the page omits the Progress links because the Python API is unavailable there.
+In **Settings → Pages**, choose **GitHub Actions** as the source. The **Publish reader** workflow runs on pushes to `main` that change `web/`, `content/` or the workflow. To publish manually, run it on `main`. It runs `web/build.py` in a clean checkout and deploys only `_site/`. After deployment it compares the live HTML, catalog, manifest and service worker with the staged files. The public library omits Progress links because Pages has no Python API.
+
+### Offline reading
+
+The build copies the reader and packaged JSON, then generates gzip bundles for each chapter and a separate bundle for the indexes. The service worker stores the compressed bytes in Cache Storage under versioned URLs. It checks each download before installation, reuses unchanged files and removes old versions on activation. It inflates the indexes and a chapter in memory on demand. The canonical JSON remains available to ordinary browsers. The local `/web/` preview does not install a worker.
+
+To try the installable site locally, run `uv run python web/build.py` from the repository root with no existing `_site/`, then `uv run python -m http.server 3000 --directory _site`. Visit the site on localhost, wait for **Ready offline**, disconnect, reload and open a chapter. Non-local deployments require HTTPS. With a new build available, return to Library and choose **Update library** if prompted. Closing all reader windows also lets a waiting version take over.
 
 ## Behavior
 

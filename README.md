@@ -13,6 +13,10 @@ The content is made ahead of time. A preprocessing CLI, with LLM and agent help,
 
 Example document: [孫子兵法](sources/documents/sunzi-bingfa/) (`sunzi-bingfa`), partially processed in `preprocess/` and `content/`.
 
+## Read offline on iPhone
+
+Open [Wenyan Reader](https://rfblue2.github.io/wenyan-reader/) in Safari on iOS 16.4 or later. Choose **Share → Add to Home Screen**, leave **Open as Web App** on if shown, and tap **Add**. Launch Wenyan from the Home Screen while online and wait for **Ready offline** in the library. Return to the library online for updates and tap **Update library** when offered. If iOS clears site storage, reopen online to download the books again.
+
 ## Setup
 
 Requires [uv](https://docs.astral.sh/uv/) (Python 3.12+).

@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - web/index.html
+      - web/**
       - content/**
       - .github/workflows/pages.yml
   workflow_dispatch:
@@ -34,10 +34,7 @@ jobs:
             content
       - uses: actions/configure-pages@v6
       - name: Stage reader and packaged books
-        run: |
-          mkdir _site
-          cp web/index.html _site/
-          cp -R content _site/
+        run: python3 web/build.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
@@ -47,7 +44,7 @@ jobs:
         env:
           SITE: ${{ steps.deployment.outputs.page_url }}
         run: |
-          for file in index.html content/index.json; do
+          for file in index.html content/index.json sw.js manifest.webmanifest; do
             for attempt in {1..12}; do
               if curl -fsSL --max-time 15 "${SITE%/}/$file?rev=$GITHUB_SHA" -o "$RUNNER_TEMP/published" &&
                  cmp "_site/$file" "$RUNNER_TEMP/published"; then

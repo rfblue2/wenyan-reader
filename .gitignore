@@ -10,3 +10,4 @@ __pycache__/
 
 # Leftover atomic-write temps; final artifacts under preprocess/ and content/ are committed.
 **/*.tmp
+/_site/
