@@ -1,0 +1,31 @@
+{
+ "segmentId": "ff28c634-a70c-4dfd-9294-f668135e5221",
+ "model": "editor",
+ "inputHash": "sha256:96ea6e18e3fd070bcb76fd0e4f93ca01fc6aabcfa823efeb83112102e25221fd",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "12710ac7-400b-4cf3-8d5c-eaa83cbca3f4",
+   "anchorTokenIds": [
+    "10b14c3f-3688-48ab-a4e2-da3324e792cd",
+    "7175c157-fb87-4fdc-87b3-7887c1203488",
+    "1a65e820-48da-43a9-b0e8-3e28248b758d"
+   ],
+   "body": "The histories also make these two father and son. In the Records of the Three Kingdoms (三國志) Lü Bu cuts off Ding Yuan’s head and goes to Dong Zhuo. Dong Zhuo is very fond of him and trusts him, and they swear to be father and son (誓為父子). The Book of the Later Han (後漢書) uses the same words. Neither passage says whose idea it was.",
+   "sources": [
+    {
+     "label": "三國志 卷7 呂布傳 (Wikisource)",
+     "excerpt": "布斬原首詣卓，卓以布為騎都尉，甚愛信之，誓為父子。",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+     "accessedAt": "2027-01-02"
+    },
+    {
+     "label": "後漢書 卷75 呂布傳 (Wikisource)",
+     "excerpt": "董卓誘布殺原而併其兵。卓以布為騎都尉，誓為父子，甚愛信之。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+     "accessedAt": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}

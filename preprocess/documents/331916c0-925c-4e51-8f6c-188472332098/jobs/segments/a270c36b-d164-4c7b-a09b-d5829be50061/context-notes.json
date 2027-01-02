@@ -1,0 +1,30 @@
+{
+ "segmentId": "a270c36b-d164-4c7b-a09b-d5829be50061",
+ "model": "editor",
+ "inputHash": "sha256:f2b369cabf494545340bc56b89d79541de4875ccaa41f48cd99a644dbfe68238",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "c26480d5-0be7-4aa7-907f-4986f5d91ea2",
+   "anchorTokenIds": [
+    "c08f9865-4082-4e3a-88c6-df18d85408a1",
+    "65e2ec0a-548e-4b10-9136-f30cb0b3a7c4"
+   ],
+   "body": "The histories also have Lü Bu kill Ding Yuan, and they put Dong Zhuo behind it. In the Records of the Three Kingdoms (三國志) Dong Zhuo wants Ding Yuan dead so as to take over his troops. Seeing that Ding Yuan trusts Lü Bu, he entices Lü Bu to kill him. The Book of the Later Han (後漢書) is briefer: Dong Zhuo entices Lü Bu to kill Ding Yuan and takes over his troops. Neither passage mentions a go-between.",
+   "sources": [
+    {
+     "label": "三國志 卷7 呂布傳 (Wikisource)",
+     "excerpt": "進敗，董卓入京都，將為亂，欲殺原，併其兵眾。卓以布見信於原，誘布令殺原。",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+     "accessedAt": "2027-01-02"
+    },
+    {
+     "label": "後漢書 卷75 呂布傳 (Wikisource)",
+     "excerpt": "會進敗，董卓誘布殺原而併其兵。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷75",
+     "accessedAt": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "segmentId": "e4639d09-9345-49c9-8bd6-dea46788ff81",
+ "model": "editor",
+ "inputHash": "sha256:debeb57fa725f3a0c24242dc24245326751edbb4a09896fdda8bc74e232a9300",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "51907fe3-1b7d-42de-9275-5e65edf0039e",
+   "anchorTokenIds": [
+    "003be7ee-e4b3-49d7-a82b-601b78848a05",
+    "9ce0a600-cf9e-4926-990a-6b55b277b05b"
+   ],
+   "body": "These two posts belong to a set of four generals, named front, rear, left and right (前、後、左、右). The treatise on offices in the Book of the Later Han (後漢書) lists them after the four generals who ranked with the 三公, from the General-in-Chief (大將軍) down to the General of the Guards (衞將軍). Generals were not regularly appointed, it says, and their task was to put down rebels.",
+   "sources": [
+    {
+     "label": "後漢書 卷114 百官志一 (Wikisource)",
+     "excerpt": "將軍，不常置。本注曰：掌征伐背叛。比公者四：第一大將軍，次驃騎將軍，次車騎將軍，次衞將軍。又有前、後、左、右將軍。",
+     "url": "https://zh.wikisource.org/wiki/後漢書/卷114",
+     "accessedAt": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}
