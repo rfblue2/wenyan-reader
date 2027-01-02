@@ -1,0 +1,32 @@
+{
+  "segmentId": "08a26278-4560-4ef1-bc41-24b91abc71bf",
+  "model": "editor",
+  "inputHash": "sha256:b5f6688df4fd1ee61ee7bb2217db2c49574c0da201a25543c3e660ee1fe7999b",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3503484f-2dd4-4275-a0bd-d617a3a51504",
+      "anchorTokenIds": [
+        "466d2599-dfee-4319-a61c-af2198e7ad66",
+        "f1e314eb-2696-481f-832c-5d1d3e01c867",
+        "1f59b2d2-78b7-4410-9608-98a7277d0d62",
+        "ac65d630-561a-414c-a87c-06bc0d0f8500"
+      ],
+      "body": "To bring a gift when first received was an old rule of courtesy. The Ceremonies and Rites (儀禮) says that one who is seen by the ruler for the first time carries a gift (始見于君執摯). In the Zuo Commentary (左傳) the gifts that men bring range from jade and silk down to birds. Lü Bu wishes he had an achievement, 功, to bring instead.",
+      "sources": [
+        {
+          "label": "儀禮 · 士相見禮",
+          "excerpt": "始見于君執摯，至下，容彌蹙。",
+          "url": "https://zh.wikisource.org/wiki/儀禮/士相見禮",
+          "accessedAt": "2027-01-02"
+        },
+        {
+          "label": "春秋左氏傳 · 莊公二十四年",
+          "excerpt": "男贄大者玉帛，小者禽鳥，以章物也。",
+          "url": "https://zh.wikisource.org/wiki/春秋左氏傳/莊公",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}

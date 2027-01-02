@@ -1,0 +1,40 @@
+{
+  "segmentId": "57cc6cc9-979c-463d-8a03-e05c1512f660",
+  "model": "editor",
+  "inputHash": "sha256:48b15dbd959e7b556031d4426bdfd2325ab5c9979ab5e28d9dbafc5c8447b0d0",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "3f8eabfe-8400-4642-864d-5f10b73e6dbb",
+      "anchorTokenIds": [
+        "0fe27a39-ebdc-4c7e-a64e-5fd7028a2121",
+        "75966d87-ab54-441a-972e-c2a83932ad68",
+        "09cde7c8-e88a-40db-85db-7df36f86035c",
+        "811863b3-0a66-4319-ab54-d5a899213a5b",
+        "471b0c85-8cde-4d4e-822a-fe3cbf3b91de",
+        "1df02e34-5a91-4c8d-8b3d-4bcc8610fa5e"
+      ],
+      "body": "The image is an old one. In the Zuo Commentary (左傳), Kong Wenzi 孔文子 asks Confucius (仲尼) about an attack he is planning. Confucius calls for his carriage to leave and says: “The bird chooses the tree; how could the tree choose the bird?” In the Book of the Later Han (後漢書), Ma Yuan 馬援 tells Emperor Guangwu (世祖): “the minister chooses his ruler too” (臣亦擇君矣).",
+      "sources": [
+        {
+          "label": "左傳 哀公十一年 (Wikisource)",
+          "excerpt": "孔文子之將攻大叔也．訪於仲尼．仲尼曰．胡簋之事．則嘗學之矣．甲兵之事．未之聞也．退命駕而行．曰．鳥則擇木．木豈能擇鳥．",
+          "url": "https://zh.wikisource.org/wiki/春秋左氏傳/哀公",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷24 馬援傳 (Wikisource)",
+          "excerpt": "馬援字文淵，扶風茂陵人也。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷24",
+          "accessedAt": "2027-01-01"
+        },
+        {
+          "label": "後漢書 卷24 馬援傳 (Wikisource)",
+          "excerpt": "世祖笑謂援曰「卿遨遊二帝間，今見卿，使人大慚。」援頓首辭謝，因曰：「當今之世，非獨君擇臣也，臣亦擇君矣。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷24",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}

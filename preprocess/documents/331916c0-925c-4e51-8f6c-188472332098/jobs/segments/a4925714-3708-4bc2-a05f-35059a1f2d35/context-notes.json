@@ -1,0 +1,24 @@
+{
+  "segmentId": "a4925714-3708-4bc2-a05f-35059a1f2d35",
+  "model": "editor",
+  "inputHash": "sha256:c268b42137b238a232e8734b8b97b0291d037bf63a320a4452b4684ca4a78e03",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "c5162e01-602e-4861-a07c-d8bd733c3a70",
+      "anchorTokenIds": [
+        "4bfdcacb-e381-4cda-983e-742942fa9e5a",
+        "821325ad-2271-4056-ae74-01ebdff5c538"
+      ],
+      "body": "The Records of the Three Kingdoms (三國志) gives a warmer picture of Lü Bu’s service with Ding Yuan. When Ding Yuan was Commandant of Cavalry (騎都尉) and stationed at Henei 河內, it says, he made Lü Bu his registrar (主簿), and Lü Bu was treated with great closeness and favor (大見親待).",
+      "sources": [
+        {
+          "label": "三國志 卷7 呂布傳 (Wikisource)",
+          "excerpt": "呂布字奉先，五原郡九原人也。以驍武給并州。刺史丁原為騎都尉，屯河內，以布為主簿，大見親待。",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷07",
+          "accessedAt": "2027-01-01"
+        }
+      ]
+    }
+  ]
+}
