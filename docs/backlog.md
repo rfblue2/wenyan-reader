@@ -10,7 +10,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 
 | # | Item | P | Notes |
 |---|---|---|---|
-| F1 | **Continue sanguo-yanyi** | P1 | Chapters 1–3 are complete; next is chapter 4, after its source corrections. State and open points: [corrections.md](../sources/documents/sanguo-yanyi/corrections.md). Method: [the paragraph loop](../.opencode/skills/orchestrating-agent-preprocessing/paragraph-loop.md). |
+| F1 | **Continue sanguo-yanyi** | P1 | Chapters 1–3 are complete. Chapter 4 has been proofread. Resume at the first incomplete paragraph reported by `uv run wenyan preprocess status sanguo-yanyi --chapter 4`. State and open points: [corrections.md](../sources/documents/sanguo-yanyi/corrections.md). Method: [the paragraph loop](../.opencode/skills/orchestrating-agent-preprocessing/paragraph-loop.md). |
 | F2 | **Automated context notes** | P2 | Replace stub commands and skills with a tool-enabled model that cites sources. Keep the current artifact shapes; set `model` to the real id. |
 | F3 | **Preprocessor CI** | P2 | Run `validate-artifacts` and package checks on committed `preprocess/` and `content/`. Depends on G-V1. |
 | F4 | **Document / PDF export** | P3 | Export curated documents from packaged content. |

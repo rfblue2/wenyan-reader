@@ -1,0 +1,39 @@
+{
+  "segmentId": "1f1aed98-04d0-4b5b-acaf-03e61a13c26f",
+  "model": "editor",
+  "inputHash": "sha256:3fa94f870e82e188c26d4dd0a42a2d72d6e953f83835f58d6cec41da4260842a",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a8012ef1-23f2-4af1-9c07-eb6ffa2a62a7",
+      "anchorTokenIds": [
+        "f406c355-8fb0-4862-8246-0fff80a5faf6",
+        "15c06da4-e0c9-416b-8369-8bbe3851fa09",
+        "c77d82ad-d26a-4d98-ab8f-5154fd2fca0e",
+        "fbaa403c-938a-4d9f-9532-2badedca38b0",
+        "dc84bd13-c0f1-46bd-a3ec-2a225e38f73a",
+        "06a46003-7dec-412b-9687-b0dea158d5a2",
+        "e9669c24-14a8-4083-9c8b-4ba662673d6d",
+        "88726699-f2ca-4ad3-a821-8d802f7b7e71",
+        "c187b29d-6150-4273-8be3-eb1aa914e7bc",
+        "a8a82e7d-f080-4d0d-a4bf-543d27ee90a6",
+        "66ba9e0b-3e79-4ce2-93cc-028127ce58f3"
+      ],
+      "body": "The commentary to the Records of the Three Kingdoms (三國志) quotes a version of the decree from the 獻帝起居注. It too recommends the Prince of Chenliu, but ends with 皇太后還政. The novel adds this final appeal to Heaven and the wishes of the people.",
+      "sources": [
+        {
+          "label": "三國志 卷六 董卓傳 注引獻帝起居注 (Wikisource)",
+          "excerpt": "《獻帝起居注》載策曰：「孝靈皇帝不究高宗眉壽之祚，早棄臣子。……陳留王恊，聖德偉茂，規矩邈然，豐下兊上，有堯圖之表；居喪哀戚，言不及邪，岐嶷之性，有周成之懿。休聲美稱，天下所聞，宜承洪業，爲萬世統，可以承宗廟。廢皇帝爲弘農王。皇太后還政。」",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+          "accessedAt": "2027-01-02"
+        },
+        {
+          "label": "三國演義 第四回 (Wikisource)",
+          "excerpt": "皇太后還政。請奉陳留王為皇帝，應天順人，以慰生靈之望。」",
+          "url": "https://zh.wikisource.org/wiki/三國演義/第004回",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}

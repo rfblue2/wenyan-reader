@@ -1,0 +1,24 @@
+{
+  "segmentId": "5d4be521-3586-4a8e-afb6-0c770490c6be",
+  "model": "editor",
+  "inputHash": "sha256:5cf5563e521a70af8d1b4d270ae31bd214a1180c338db0b5c29a15607a4813af",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "a8a2d824-27a2-4484-9a3f-728646a4a5c2",
+      "anchorTokenIds": [
+        "a0306ef4-4494-41a8-a8c6-94585f5ec656",
+        "7202c51e-bd3b-478e-a637-0dccbdf3bee1"
+      ],
+      "body": "The White Tiger Hall Discussions (白虎通) explain how the Three Bonds reflect the order of the cosmos. The bond of ruler and subject takes Heaven as its model, that of father and son takes Earth, and that of husband and wife takes humanity.",
+      "sources": [
+        {
+          "label": "白虎通 卷七 三綱六紀 (Wikisource)",
+          "excerpt": "三綱者何謂也？謂君臣、父子、夫婦也。……三綱法天、地、人，六紀法六合。君臣法天，取象日月屈信歸功天也。父子法地，取象五行轉相生也。夫婦法人，取像人合陰陽有施化端也。",
+          "url": "https://zh.wikisource.org/wiki/白虎通/卷07",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}

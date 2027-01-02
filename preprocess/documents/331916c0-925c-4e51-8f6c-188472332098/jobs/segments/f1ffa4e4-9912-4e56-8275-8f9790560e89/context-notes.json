@@ -1,0 +1,23 @@
+{
+  "segmentId": "f1ffa4e4-9912-4e56-8275-8f9790560e89",
+  "model": "editor",
+  "inputHash": "sha256:2f7bf5afe1ff176264510d1ef4f2054fd7d1e02ae1861b91ecc4302f16a1ce38",
+  "attempts": 1,
+  "contextNotes": [
+    {
+      "id": "d8bff971-c4b2-447d-8b27-f4272ec4e400",
+      "anchorTokenIds": [
+        "b299170f-73d8-4507-9d7b-ef8bf4bfc37b"
+      ],
+      "body": "Why call Empress Dowager Dong “Yongle”? Her biography in the Book of the Later Han (後漢書) says that the mother of Emperor Ling lived in Jiade Hall (嘉德殿) in the Southern Palace. Her palace was called Yongle (永樂).",
+      "sources": [
+        {
+          "label": "後漢書 卷10下 孝仁董皇后 (Wikisource)",
+          "excerpt": "孝仁董皇后諱某，河閒人。爲解犢亭侯萇夫人，〈萇，河閒孝王開孫淑之子也。〉生靈帝。……上尊號曰孝仁皇后，居南宮嘉德殿，〈嘉德殿在九龍門內。〉宮稱永樂。",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷10下",
+          "accessedAt": "2027-01-02"
+        }
+      ]
+    }
+  ]
+}
