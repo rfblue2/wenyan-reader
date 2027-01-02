@@ -10,7 +10,7 @@ One static page, `web/index.html`: inline CSS and vanilla JS, no build step, no 
 
 ## GitHub Pages
 
-In **Settings → Pages**, choose **GitHub Actions** as the source. The **Publish reader** workflow deploys `web/index.html` and the packaged `content/` directory on pushes to `main` that change either or the workflow itself. To publish the current version after enabling Pages, run the workflow manually on `main`. Reading works under the repository subpath. The standalone layout with `content/` beside the page omits the Progress links because the Python API is unavailable there.
+In **Settings → Pages**, choose **GitHub Actions** as the source. The **Publish reader** workflow deploys `web/index.html` and the packaged `content/` directory on pushes to `main` that change either or the workflow itself. To publish the current version after enabling Pages, run the workflow manually on `main`. After deployment the workflow checks the published HTML and library catalog against the staged files. Reading works under the repository subpath. The standalone layout with `content/` beside the page omits the Progress links because the Python API is unavailable there.
 
 ## Behavior
 

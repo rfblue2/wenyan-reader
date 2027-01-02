@@ -43,3 +43,17 @@ jobs:
           path: _site
       - uses: actions/deploy-pages@v5
         id: deployment
+      - name: Check published reader and catalog
+        env:
+          SITE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for file in index.html content/index.json; do
+            for attempt in {1..12}; do
+              if curl -fsSL --max-time 15 "${SITE%/}/$file?rev=$GITHUB_SHA" -o "$RUNNER_TEMP/published" &&
+                 cmp "_site/$file" "$RUNNER_TEMP/published"; then
+                break
+              fi
+              if [ "$attempt" = 12 ]; then exit 1; fi
+              sleep 5
+            done
+          done
