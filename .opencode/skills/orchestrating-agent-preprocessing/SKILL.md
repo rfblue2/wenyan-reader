@@ -12,6 +12,8 @@ description: >-
 
 The pipeline is unchanged; only the model is swapped. With `WENYAN_MODEL_PROVIDER=agent`, every LLM call writes `.wenyan/agent-requests/<key>.request.json` and the job exits **3** (`awaiting-agent`). A subagent writes the matching `<key>.response.json`; rerunning the same command picks it up, validates it, and promotes the artifact. Context notes have no LLM job: subagents write them directly with the context skills.
 
+**For a long text, work as described in [The paragraph loop](paragraph-loop.md)**: one paragraph and one subagent at a time, with helper scripts, prompt outlines and the rules every prompt needs. Where it differs from the steps below, follow it. This page explains the mechanism and the general loop.
+
 You (the orchestrator) run commands, dispatch subagents, and keep the loop moving. Do not answer requests yourself; subagents do the content work.
 
 ## State lives on disk
@@ -77,9 +79,11 @@ If a subagent calls a character a miswriting, or a note has to explain one away,
 
 ### Correcting the source after annotation
 
-Rerunning the pipeline would redraft the affected segments. Patch them by script instead and redo only the reviews. Do not use `run` on them until step 4 is done. Hash formulas: [Artifacts — Input hashes](../../../docs/spec/artifacts.md#input-hashes).
+Before annotation, use `scripts/agent_preprocessing/fix_source.py` ([Before a new chapter](paragraph-loop.md#before-a-new-chapter)).
 
-1. With the editor's approval, edit `source.txt` and run `ingest-document --force`.
+After annotation, rerunning the pipeline would redraft the affected segments. Patch them by script instead and redo only the reviews. Do not use `run` on them until step 4 is done. Hash formulas: [Artifacts — Input hashes](../../../docs/spec/artifacts.md#input-hashes).
+
+1. With the editor's approval (an editor may give it in advance for clear misprints: see the document's `corrections.md`), edit `source.txt` and run `ingest-document --force`.
 2. Update the text and hashes in the chapter and paragraph proposals, paragraph `draft.json`, and segment `input.json`. If the length changed, shift the later offsets too.
 3. Patch `tokenization.json`, `glosses.json`, the glossary draft, and any grammar or context note that mentions the old reading. Keep token ids. Check which other segments reuse a gloss before changing it. Delete `context-review.json` where the notes changed.
 4. Redo tokenization reviews, then set the `inputHash` of glosses, grammar notes, and context notes to the new tokenization review.

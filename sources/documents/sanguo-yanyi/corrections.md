@@ -14,3 +14,36 @@ Since 2027-01-01 clear misprints are corrected without asking first and logged h
 | 2026-12-31 | ch3 p21 | 虎賁中郎李肅 | 虎賁中郎將李肅 | same |
 | 2026-12-31 | ch3 p27 | 立陳留王皇帝 | 立陳留王為帝 | same |
 | 2027-01-01 | ch3 p18 | 器字軒昂 | 器宇軒昂 | both simplified editions; the book's own 器宇軒昂 in two later places; only this form is in moedict; approved by the editor |
+
+## Comparison editions
+
+Compare each chapter with at least two of these before annotating it ([how](../../../.opencode/skills/orchestrating-agent-preprocessing/paragraph-loop.md#before-a-new-chapter)). None is authoritative, and Wikisource shares some of our misprints.
+
+- Wikisource, one chapter at a time: `https://zh.wikisource.org/w/index.php?title=三國演義/第004回&action=raw`
+- Simplified, whole book: `https://raw.githubusercontent.com/tennessine/corpus/master/三国演义.txt`
+- Simplified, whole book (GB18030): `https://raw.githubusercontent.com/naosense/Yiya/master/book/三国演义.txt`
+
+## Left as they are
+
+Editions differ and ours makes sense, or the oddity is the novel's own:
+
+- ch1 p4 作事不密
+- ch2 p16 室中 (others 宮中), p28 人士 (others 之士)
+- ch3: 荊州刺史丁原 (historically 并州); 約三更 (others 二更); 鰲鄉侯; p18 彭伯 speaks without 侍中蔡邕; p21 取天下 (others 破天下); p23 良駒 (others 龍駒)
+
+## Found, not yet applied
+
+Chapter 4, compared 2027-01-02 with Wikisource and the first simplified edition. Both have the corrected reading unless noted. Read the chapter through as well before annotating it.
+
+| Place | Now | Should be |
+|---|---|---|
+| ch4 p2 | 奔翼州去了 | 奔冀州去了 |
+| ch4 p2 | 太傳袁隗 | 太傅袁隗 |
+| ch4 p2 | 收豪傑以聚徙眾 | 收豪傑以聚徒眾 |
+| ch4 p3 | 皇帝，海內仰望 | 皇帝承嗣，海內仰望 |
+| ch4 p10 | 為巨逼兮 | 為臣逼兮 |
+| ch4 p18 | 馬贏行遲 | 馬羸行遲 |
+| ch4 p25 | 驢鞍前　懸酒 | 驢鞍前鞽懸酒 (the eBook left a gap for the character) |
+| ch4 p27 | 狠心之徒 | 狼心之徒 (both simplified editions; Wikisource has 狠) |
+
+Chapter 9 has 待中蔡邕, probably 侍中蔡邕.
