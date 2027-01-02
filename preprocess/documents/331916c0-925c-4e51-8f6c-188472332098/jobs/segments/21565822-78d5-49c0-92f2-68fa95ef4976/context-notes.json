@@ -1,0 +1,47 @@
+{
+ "segmentId": "21565822-78d5-49c0-92f2-68fa95ef4976",
+ "model": "editor",
+ "inputHash": "sha256:c762a97846d8701fefae832f17e5e2627c6477e72b00c7a5dd937e5d7f8e8406",
+ "attempts": 1,
+ "contextNotes": [
+  {
+   "id": "03f73519-92d4-4d64-8ea4-0426692d8df5",
+   "anchorTokenIds": [
+    "168ef674-5dc6-4ed7-b05c-428f7c92ba3c",
+    "4c81d885-053a-437c-b7fa-fe4846ce5d85",
+    "af90ad71-a4b1-44f3-b453-927e31732002",
+    "1a708192-2141-4ce3-928b-4ea6340cbdae",
+    "195e77a7-6b27-4654-960e-e0356b3ae035",
+    "71dfdfb8-adaa-451f-9d31-a63d7029c026",
+    "420f0669-90d4-4248-910d-6a11a4a88969",
+    "65737e2f-4467-4010-aa29-4fafd70311da",
+    "1b2c3907-5b0c-4168-9f6a-d1af63614431",
+    "fbf22add-b4a3-4c24-bf4d-7f0e16c123e5",
+    "371f4ef3-e6d0-4d54-81b3-3b8a9924f402",
+    "530562e8-b4b4-42c0-ada4-337863c9f368",
+    "c916d8c8-49fc-49d7-b563-36f9625b02d4"
+   ],
+   "body": "A quarrel much like this one stands in the 獻帝春秋, a work quoted in the commentary to the Records of the Three Kingdoms (三國志). There too Dong Zhuo asks who would dare disobey, and whether Yuan Shao takes his blade to be not sharp. But Yuan Shao’s answer is different: “Is Lord Dong the only strong man in the realm?” In the Records itself he pretends to agree (偽許之).",
+   "sources": [
+    {
+     "label": "三國志 卷6 袁紹傳 (Wikisource)",
+     "excerpt": "董卓呼紹，議欲廢帝，立陳留王。是時紹叔父隗爲太傅，紹偽許之，曰：「此大事，出當與太傅議。」",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+     "accessedAt": "2027-01-02"
+    },
+    {
+     "label": "三國志 卷6 袁紹傳 裴松之注引《獻帝春秋》 (Wikisource)",
+     "excerpt": "《獻帝春秋》曰：卓欲廢帝，謂紹曰：「皇帝沖闇，非萬乘之主。陳留王猶勝，今欲立之。",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+     "accessedAt": "2027-01-02"
+    },
+    {
+     "label": "三國志 卷6 袁紹傳 裴松之注引《獻帝春秋》 (Wikisource)",
+     "excerpt": "卓謂紹曰：「豎子！天下事豈不決我？我今爲之，誰敢不從？爾謂董卓刀爲不利乎！」紹曰：「天下健者，豈唯董公？」",
+     "url": "https://zh.wikisource.org/wiki/三國志/卷06",
+     "accessedAt": "2027-01-02"
+    }
+   ]
+  }
+ ]
+}
