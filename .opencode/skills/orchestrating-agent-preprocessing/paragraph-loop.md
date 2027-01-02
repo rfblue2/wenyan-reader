@@ -6,13 +6,18 @@ Paragraph 1 of a chapter is its heading. Chapter and paragraph numbers below are
 
 ## Helper
 
-`scripts/agent_preprocessing/paragraph.py` wraps the CLI calls (run it without arguments for usage). Below, `P` stands for `uv run python scripts/agent_preprocessing/paragraph.py`.
+`scripts/agent_preprocessing/paragraph.py` wraps the CLI calls (run it without arguments for usage). Define this first, in every new shell; a variable does not work in zsh:
+
+```shell
+P() { uv run python scripts/agent_preprocessing/paragraph.py "$@"; }
+```
 
 | Command | Use |
 |---|---|
 | `P next <slug> <ch> <p>` | Promote written answers and list the waiting requests. rc=3 waiting, rc=0 paragraph assembled, rc=1 a review was rejected or a context review is missing |
 | `P words <slug> <ch> <p>` | Tokens per segment; words in `[ ]` have no gloss yet |
-| `P show <slug> <ch> <p>` | Read the drafted glosses, notes and excerpts |
+| `P show <slug> <ch> <p>` | Read the drafted glosses, notes and excerpts (glosses and grammar appear after `P next`) |
+| `P find <slug> <text>` | How earlier segments split and glossed an expression, and the notes that mention it, in book order; `""` prints every note |
 | `P answer … <seg> <template>`, `P redo … <seg> <template> <file>` | Fix a rejected answer by hand |
 | `P unpark <slug> <ch> <p> [seg …]` | Release parked glosses |
 | `P ship <slug> "<message>"` | Package, validate, commit only this document's artifacts, push |
@@ -42,7 +47,7 @@ The reviewer's report gives the exact fix. Apply it yourself and let the *next* 
 
 ### Parking
 
-An approved new gloss becomes a candidate for later segments, and a second gloss with the same sense is rejected as a duplicate. So when two segments of one paragraph need the same **new** sense, the drafter answers the first and parks the later one in `.wenyan/parked/<slug>_c<ch>p<p>s<seg>.json`, with the identical gloss text. Once the first is approved, the reviewer runs `P unpark`, and the code merges the two. If a parked segment builds on another parked one, unpark them in order by segment number. Never redraft the glosses of a shipped segment: later segments reuse them.
+An approved new gloss becomes a candidate for later segments, and a second gloss with the same sense is rejected as a duplicate. So when two segments of one paragraph need the same **new** sense, the drafter answers the first and parks the later one in `.wenyan/parked/<slug>_c<ch>p<p>s<seg>.json`, with the identical gloss text (create the folder if it is missing). Two tokens of *one* segment may share a new sense: give both the identical text and the code merges them. Once the first is approved, the reviewer runs `P unpark`, and the code merges the two. If a parked segment builds on another parked one, unpark them in order by segment number. Leave a parked segment's grammar review unanswered until it is unparked; the request is then reissued under a new key. Never redraft the glosses of a shipped segment: later segments reuse them.
 
 ### Interruptions
 
@@ -53,8 +58,8 @@ After a usage limit, resume the same agent with a message ("continue; your writt
 Paste these into each prompt; agents start cold.
 
 - Answers: one JSON object valid against the request's `schema`, written to `responsePath` as soon as it is done. Every required field present.
-- Allowed commands: `P next`, `P unpark`, `validate-artifacts`. Never `agent-requests --clear`. Do not edit `sources/`, `docs/`, `web/`, `scripts/`.
-- Scratch files only in an own new folder under `.wenyan/tools/work/`; delete just that folder. If access is refused, stop and say so.
+- Allowed commands: `P next`, `show`, `words`, `find` and `unpark`, and `validate-artifacts`. Never `agent-requests --clear`. Do not edit `sources/`, `docs/`, `web/`, `scripts/`.
+- Scratch scripts run with `uv run python`, never bare `python3`. Scratch files only in an own new folder under `.wenyan/tools/work/`; delete just that folder. If access is refused, stop and say so.
 - Report suspected source misprints with what the other editions have; do not annotate around them.
 
 ### Glosses
@@ -65,7 +70,7 @@ Paste these into each prompt; agents start cold.
 
 ### Grammar
 
-- Each construction is explained once per book, whatever key it got then. Search earlier `grammar-notes.json`, including passing mentions; do not rename an old key.
+- Each construction is explained once per book, whatever key it got then. Search earlier notes with `P find`, including passing mentions; do not rename an old key.
 - A note that only helps with this sentence may stay without a key. Few notes; an empty list is fine.
 - The most useful notes say who the unstated subject or object is. Check that claim, and that each anchor is the right occurrence of a repeated character.
 - Two honest readings: give both and favor the better one.
@@ -74,14 +79,14 @@ Paste these into each prompt; agents start cold.
 ### Context
 
 - At most one note per segment, about 60 words, only where the reader needs history. Most segments get `[]`.
-- No repeats of earlier notes. No spoilers, in the note **or its excerpts**: tell the agent what the following paragraphs narrate so it knows what to hold back.
+- No repeats of earlier notes. No spoilers, in the note **or its excerpts**: tell the agent what the following paragraphs narrate so it knows what to hold back. Put a note on the segment where its event is complete, not on the first mention.
 - Every claim has an excerpt that says it and itself names the person, ruler or period. Check by script that the excerpt is on the cited page, and by reading that it is not cut so as to change its meaning.
 - Do not credit one source with what only another says. "Neither passage says …" is fine if the passages were read.
 - Primary texts on Wikisource (plain Chinese characters in the URL; follow redirects) or reference sites such as ChinaKnowledge.de. No blogs or unreferenced encyclopedia claims.
 
 ### Tokens
 
-- Single characters by default; longer tokens only for names, titles, numbers, dictionary idioms and fixed compounds. Look up in earlier `tokenization.json` files how a recurring expression was split and do the same; list such expressions in the prompt.
+- Single characters by default; longer tokens only for names, titles, numbers, dictionary idioms and fixed compounds. Look up with `P find` how a recurring expression was split and do the same; list such expressions in the prompt.
 
 ## Prompt outlines
 
@@ -114,6 +119,12 @@ Correct the source first: fixing it after annotation means patching and re-revie
 2. Fix clear misprints only: a reading that makes no sense and that the other editions do not share. Leave variant characters and readings on which editions honestly differ. Read the chapter once too; editions copied from each other share errors.
 3. `uv run python scripts/agent_preprocessing/fix_source.py <slug> <ch> 'old=new' …` (`--dry-run` first).
 4. Log each fix in the document's `corrections.md`, update the provenance in `document.yaml`, and commit `sources/documents/<slug>` and `preprocess/documents/<id>` by explicit path.
+
+## Web access
+
+Four sites cover nearly everything: `zh.wikisource.org` (primary texts, comparison editions), `www.moedict.tw` and `www.zdic.net` (senses, readings), `www.chinaknowledge.de` (offices, institutions). Web search is not needed. If a note needs a source elsewhere, leave the note out or ask the editor.
+
+Beyond those: `github.com` to push, `raw.githubusercontent.com` for a whole-book comparison edition, and `pypi.org` with `files.pythonhosted.org` the first time `uv` installs `opencc`.
 
 ## Sharing the checkout
 

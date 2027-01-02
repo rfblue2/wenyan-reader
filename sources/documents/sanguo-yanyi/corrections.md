@@ -29,7 +29,7 @@ Editions differ and ours makes sense, or the oddity is the novel's own:
 
 - ch1 p4 作事不密
 - ch2 p16 室中 (others 宮中), p28 人士 (others 之士)
-- ch3: 荊州刺史丁原 (historically 并州); 約三更 (others 二更); 鰲鄉侯; p18 彭伯 speaks without 侍中蔡邕; p21 取天下 (others 破天下); p23 良駒 (others 龍駒)
+- ch3: 荊州刺史丁原 (historically 并州); 約三更 (others 二更); 鰲鄉侯; p18 彭伯 speaks without 侍中蔡邕; p21 取天下 (others 破天下); p23 良駒 (others 龍駒); p27 卓拔劍曰 (others 按劍)
 
 ## Found, not yet applied
 
@@ -47,3 +47,8 @@ Chapter 4, compared 2027-01-02 with Wikisource and the first simplified edition.
 | ch4 p27 | 狠心之徒 | 狼心之徒 (both simplified editions; Wikisource has 狠) |
 
 Chapter 9 has 待中蔡邕, probably 侍中蔡邕.
+
+## For chapter 4
+
+- The gloss of 弘農王 (ch3 p27) says "if he is deposed as emperor", so as not to give chapter 4 away. Once he is deposed, give the title a new gloss rather than reusing it.
+- 侍中蔡邕 is introduced in chapter 4; chapter 3 deliberately says nothing about him.

@@ -8,6 +8,8 @@ Run from anywhere with `uv run python scripts/agent_preprocessing/paragraph.py <
   answer SLUG CH P SEG TEMPLATE         print the stored answer (edit a copy, then `redo`)
   redo   SLUG CH P SEG TEMPLATE FILE    replace an answer after a rejection and list the new review
   unpark SLUG CH P [SEG ...]            use parked glosses (all, or the given segments), then `next`
+  find   SLUG TEXT                      earlier splits, glosses and notes containing TEXT, in book order
+                                        ("" prints every note)
   ship   SLUG MESSAGE                   package, validate, commit this document's artifacts, push
 
 SEG is the segment's ordinal. TEMPLATE is segment-tokenization, segment-gloss or segment-grammar.
@@ -160,6 +162,42 @@ class Paragraph:
         self.next()
 
 
+def document_folder(slug):
+    registry = yaml.safe_load((ROOT / "sources/registry.yaml").read_text())["documents"]
+    document = next(d["documentId"] for d in registry if d["slug"] == slug)
+    return ROOT / "preprocess/documents" / document
+
+
+def find(slug, text):
+    folder = document_folder(slug)
+    glosses = {g["id"]: g for g in load(folder / "indexes/glossary-draft.json")["glosses"]}
+    for word in load(ROOT / "content/common-words.json")["words"]:
+        glosses |= {g["id"]: g for g in word["senses"]}
+    for c, chapter in enumerate(load(folder / "structure/chapter-proposal.json")["chapters"], 1):
+        proposal = folder / "structure/chapters" / chapter["id"] / "paragraph-proposal.json"
+        if not proposal.exists():
+            continue
+        for p, paragraph in enumerate(load(proposal)["paragraphs"], 1):
+            draft = folder / "jobs/paragraphs" / paragraph["id"] / "draft.json"
+            for n, segment in enumerate(load(draft)["segments"] if draft.exists() else [], 1):
+                job = folder / "jobs/segments" / segment["id"]
+                where = f"{c}.{p}.{n}"
+                path = job / "tokenization.json"
+                tokens = {t["id"]: t["surface"] for t in load(path)["tokens"]} if path.exists() else {}
+                if text and text in "".join(tokens.values()):
+                    print(where, "/".join(tokens.values()))
+                    path = job / "glosses.json"
+                    for d in load(path)["glossDecisions"] if path.exists() else []:
+                        gloss = glosses.get(d["glossId"])
+                        if gloss and (text in tokens[d["tokenId"]] or tokens[d["tokenId"]] in text):
+                            print("   ", gloss["surface"], gloss["pinyin"], "|", gloss["gloss"])
+                for name, key in (("grammar", "grammarNotes"), ("context", "contextNotes")):
+                    path = job / f"{name}-notes.json"
+                    for note in load(path)[key] if path.exists() else []:
+                        if text in note["body"] + " ".join(note.get("constructions", [])):
+                            print(where, name.upper(), note.get("constructions") or "", note["body"])
+
+
 def ship(slug, message):
     def git(*args):
         return subprocess.run(
@@ -171,8 +209,7 @@ def ship(slug, message):
         print(command, out.strip().splitlines()[-1:])
         if rc:
             sys.exit(out)
-    registry = yaml.safe_load((ROOT / "sources/registry.yaml").read_text())["documents"]
-    document = next(d["documentId"] for d in registry if d["slug"] == slug)
+    document = document_folder(slug).name
     paths = [f"preprocess/documents/{document}", f"content/documents/{document}"]
     git("add", "--", *paths)
     git("commit", "-m", message, "--", *paths)
@@ -192,6 +229,8 @@ def main(argv):
     command, slug, *rest = argv
     if command == "ship":
         return ship(slug, *rest)
+    if command == "find":
+        return find(slug, *rest)
     if command not in ("next", "words", "show", "answer", "redo", "unpark"):
         sys.exit(__doc__)
     ch, p, *rest = rest

@@ -10,6 +10,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 
 | # | Item | P | Notes |
 |---|---|---|---|
+| F1 | **Continue sanguo-yanyi** | P1 | Chapters 1–3 are complete; next is chapter 4, after its source corrections. State and open points: [corrections.md](../sources/documents/sanguo-yanyi/corrections.md). Method: [the paragraph loop](../.opencode/skills/orchestrating-agent-preprocessing/paragraph-loop.md). |
 | F2 | **Automated context notes** | P2 | Replace stub commands and skills with a tool-enabled model that cites sources. Keep the current artifact shapes; set `model` to the real id. |
 | F3 | **Preprocessor CI** | P2 | Run `validate-artifacts` and package checks on committed `preprocess/` and `content/`. Depends on G-V1. |
 | F4 | **Document / PDF export** | P3 | Export curated documents from packaged content. |
@@ -49,8 +50,7 @@ When asked what to work on next, start here and cross-check against the tree (`s
 | G-W7 | Merge segment reviews | P3 | One review call per segment with per-component verdicts instead of three. |
 | G-W8 | `prune` gaps | P3 | Does not report removed assembly dirs; never removes assembly dirs for deleted paragraphs. |
 | G-W9 | Batch writes not atomic | P3 | Multi-file promotion can leave partial sets; `.tmp` leftovers never cleaned. [Proposal](proposals/artifact-graph-integrity.md). |
-| G-W10 | No source comparison tool | P2 | Script that diffs a source against received editions, ignoring glyph variants and commentary, and reports where all of them disagree with it. Done by hand for sunzi-bingfa; see [preparing-source-structure](../.opencode/skills/preparing-source-structure/SKILL.md). |
-| G-W11 | No source correction command | P3 | Patch annotated segments after a source fix (text, offsets, token surfaces, hashes) and leave only the reviews stale. Manual steps: [orchestrating-agent-preprocessing](../.opencode/skills/orchestrating-agent-preprocessing/SKILL.md). |
+| G-W11 | No source correction command | P3 | `scripts/agent_preprocessing/fix_source.py` covers paragraphs not annotated yet. Still missing: patch annotated segments after a source fix (text, offsets, token surfaces, hashes) and leave only the reviews stale. Manual steps: [orchestrating-agent-preprocessing](../.opencode/skills/orchestrating-agent-preprocessing/SKILL.md). |
 
 ## Housekeeping
 
